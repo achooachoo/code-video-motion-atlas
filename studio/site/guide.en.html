@@ -1,0 +1,455 @@
+<section class="big" id="generate" data-kicker="WORKFLOWS">
+  <h2>Six production workflows</h2>
+  <p class="intro">
+    Start with the inputs and deliverable. The six workflows serve different production needs. One can
+    generate the subject while another handles the composite.
+  </p>
+  <div class="routes-release">
+    <article class="tool-card">
+      <h3>ManimGL</h3>
+      <p class="task">Spatial geometry and cameras</p>
+      <p>
+        Use a 3D scene when depth order or viewpoint carries the message. Place the subject, camera and
+        foreground reference in the same coordinate system.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Build a five-second ManimGL shot. Keep a lighthouse centered as the camera orbits. A nearby roof should briefly occlude the base and then clear it. Provide a fixed-frame-rate render command, first/middle/last frames, and the video.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-a">Workflow details</a>　·　<a href="#entry-087"
+          >Clip 087</a
+        >
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Canvas 2D</h3>
+      <p class="task">Frame-by-frame drawing and particles</p>
+      <p>
+        Use frame numbers to drive a known path, brush stroke or particle system. Define the motion
+        separately from draw order and seed any randomness.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Draw a coastal route in Canvas 2D. Advance its tip by arc length. Show the bridge label on the first frame the tip reaches the bridge. Rendering a frame twice must reproduce the same tip position.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-b">Workflow details</a>　·　<a href="#entry-056"
+          >Clip 056</a
+        >
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Manim Community</h3>
+      <p class="task">Mathematical explanations</p>
+      <p>
+        Use identifiable objects for each quantity in a derivation so viewers can follow what moved, what
+        stayed fixed and what the new relationship means.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Use Manim Community to explain the area of a right triangle. Rotate a congruent copy about the indicated vertex to form a rectangle. Keep the base and height labels attached. Reveal the area equation only after the pieces meet.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-c">Workflow details</a>　·　<a href="#entry-054"
+          >Clip 054</a
+        >
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>HyperFrames</h3>
+      <p class="task">HTML layers and timeline</p>
+      <p>
+        Let the browser handle text layout and masks. Drive all layers from one timeline when the timing
+        or occlusion of a page turn matters.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Build a field-notebook page turn in HyperFrames. Rotate about the spine, layering the reverse side, transmitted light and cast shadow correctly. Make the midpoint seekable and finish with the second page fully readable.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-d">Workflow details</a>　·　<a href="#entry-072"
+          >Clip 072</a
+        >
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Remotion</h3>
+      <p class="task">Data templates and versioned output</p>
+      <p>
+        When a table, caption track or locale drives the shot, validate the input first. Let components
+        determine layout, timing and layer visibility.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Read two library rankings from JSON in Remotion. Key rows by book ID and reorder them continuously. Use the same interpolated value for bar length and readout. Test a long title and a tie.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-e">Workflow details</a>　·　<a href="#entry-048"
+          >Clip 048</a
+        >
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>OpenMontage</h3>
+      <p class="task">Multi-shot assembly</p>
+      <p>
+        Track each shot’s inputs, cut point, audio bridge and renderer. A changed input can then be traced
+        to the shots that need another render.
+      </p>
+      <details>
+        <summary class="prompt-summary">Show workflow prompt</summary>
+        <div class="prompt-box">
+          <pre>
+Plan a match cut from a record to a wall clock in OpenMontage. Give each shot to its renderer. Match the circle center, diameter and rotation direction across the cut, and record the source time for each output shot.</pre>
+          <button type="button" data-copy="">Copy prompt</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.en.html#route-f">Workflow details</a>　·　<a href="#entry-073"
+          >Clip 073</a
+        >
+      </footer>
+    </article>
+  </div>
+  <h3 id="prompt-template">Write a production brief</h3>
+  <p>
+    For a specific effect, copy its entry prompt. To change the subject, language or frame size, replace
+    the bracketed fields below with your own inputs.
+  </p>
+  <div class="prompt-box">
+    <pre>
+Create a code-generated shot for [topic, audience, viewing context] at [duration, resolution, frame rate]. Use effect [ID and name]. The viewer should first feel [perceptual effect]. Inputs are [versioned assets, data, audio or key poses]. Preserve [exact text, values, identity or framing].
+Choose a production tool and frame-generation method and explain the choice. Specify the setup, peak and settling frames and layer order. Deliver runnable code, a render command and an MP4. Check real-time playback and keyframes against [observable acceptance criterion]. Identify any missing inputs.</pre>
+    <button type="button" data-copy="">Copy prompt</button><span role="status" aria-live="polite"></span>
+  </div>
+  <p class="release-linkline">
+    <a href="#entry-157">Inspect the impact timing in 157</a>　·　<a href="llms.en.md"
+      >Full Markdown for a model</a
+    >
+  </p>
+  <p class="caption-note">
+    For a hard-hitting action highlight, combine the action highlight, physics and impact filters. In
+    entry 157, compare the landing, the dust front and the near/far target reactions.
+  </p>
+  <details class="principles" open="open">
+    <summary>Four ways to generate a frame</summary>
+    <p class="intro">
+      Each entry lists a recommended way to generate its frames. An analytic curve can describe a simple
+      bounce, while collisions between several objects may call for a simulation. In the examples below, f
+      is the output frame number.
+    </p>
+    <div class="routes">
+      <div class="route">
+        <b>D · Per-frame calculation</b><strong>Render directly from the frame number</strong>
+        <p>
+          Use this for wipes, translations, outlines, and procedural textures. Set the start and end
+          frames, clamp progress to 0–1, then calculate position or color.
+        </p>
+        <pre>
+u = clamp((f-start)/(end-start), 0, 1)
+x = x0 + (x1-x0) * ease(u)</pre>
+      </div>
+      <div class="route">
+        <b>K · Source assets or keyframes</b><strong>Define what the animation must preserve</strong>
+        <p>
+          Inputs can include images, footage, skeletal poses, real data, or timecodes. Preserve object IDs
+          and define how output time maps to source time.
+        </p>
+        <pre>
+t = f / fps
+pose = interpolateKeys(keys, t)</pre>
+      </div>
+      <div class="route">
+        <b>S · Precomputed simulation</b><strong>Simulate first, then sample by frame</strong>
+        <p>
+          Use this for cloth, collisions, fluids, and flocks. Save the initial state, time step, and
+          cache. Interpolate continuous states and look up discrete events by timestamp.
+        </p>
+        <pre>
+cache = simulate(initial, fixedDt)
+pose = sample(cache, f / fps)</pre>
+      </div>
+      <div class="route">
+        <b>A · Input analysis</b><strong>Derive control values from footage or sound</strong>
+        <p>
+          Use this for tracking, word boundaries, optical flow, and audio features. Save source
+          timestamps, confidence scores, and correction points. Remap them when the edit changes.
+        </p>
+        <pre>
+sourceT = editMap(f / fps)
+value = sample(features, sourceT)</pre>
+      </div>
+    </div>
+    <div class="notice">
+      When using generated or live-action footage as a plate, lock the selected version. Keep text,
+      numbers, routes, labels, and beat cues that need exact timing or placement on separate code-driven
+      layers. A subtitle or one day's data can then be revised independently.
+    </div>
+    <details class="frame-demo">
+      <summary>Scrub through four illustrated examples</summary>
+      <figure>
+        <canvas id="demo" width="660" height="244" aria-label="Frame-by-frame illustration"></canvas>
+        <div class="figtools">
+          <select id="example" aria-label="Choose a technique demonstration">
+            <option value="chart">Data · Progressive line chart</option>
+            <option value="wipe">Compositing · Directional wipe</option>
+            <option value="sim">Simulation · Fall and bounce</option>
+            <option value="audio">Signal · Amplitude envelope</option></select
+          ><button id="play" type="button">Play</button
+          ><input
+            id="frame"
+            type="range"
+            min="0"
+            max="60"
+            value="34"
+            aria-label="Scrub through the demonstration"
+          /><output id="counter">34 / 60</output>
+        </div>
+        <figcaption class="figcap" id="caption"></figcaption>
+        <noscript
+          ><p class="noscript">
+            Enable JavaScript to use the interactive examples. The catalog entries are available below.
+          </p></noscript
+        >
+      </figure>
+    </details>
+  </details>
+</section>
+
+<section class="big" id="recipes" data-kicker="SHOT SEQUENCES">
+  <h2>Shot sequences</h2>
+  <p class="intro">
+    These general storyboarding suggestions show how subject, motion, and playback checks work together.
+    Select a technique to open its family.
+  </p>
+  <div class="recipes">
+    <div class="rec">
+      <b>Data journalism and sports</b>
+      <p>
+        Draw the ranking from the source table, then cut to the regional distribution. State the relevant
+        date as its value is highlighted. Spot-check ties, missing values, and the legend.
+      </p>
+      <div class="refs">
+        <a href="#f-data">Charts, Metrics, and Explanatory Diagrams</a> ·
+        <a href="#f-geo">Maps, Routes, and Geographic Storytelling</a> ·
+        <a href="#f-sub">Captions, Callouts, and Pointers</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Courses, science explainers, and mechanical demonstrations</b>
+      <p>
+        Move the subject through the steps of the explanation, then reveal the leader line on the
+        corresponding keyword. Pause at key phases and check that the driven part matches the narration.
+      </p>
+      <div class="refs">
+        <a href="#f-vector">Paths, Vectors, and Contour Morphing</a> ·
+        <a href="#f-data">Charts, Metrics, and Explanatory Diagrams</a> ·
+        <a href="#f-object">3D Objects, Structures, and Scenes</a> ·
+        <a href="#f-sub">Captions, Callouts, and Pointers</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Product tutorials, screen recordings, and e-commerce</b>
+      <p>
+        Locate the field in the real interface, then magnify it or use a slider to compare states. For
+        physical products, show only components supported by the reference materials.
+      </p>
+      <div class="refs">
+        <a href="#f-ui">Interface Interaction and Layout Changes</a> ·
+        <a href="#f-mask">Masks and Local Reveals</a> ·
+        <a href="#f-object">3D Objects, Structures, and Scenes</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Drama and live-action documentaries</b>
+      <p>
+        Let the next scene's sound arrive early over the preceding shot's ambience, then cut behind a
+        foreground obstruction. Check that an actor passing an inserted graphic correctly occludes it.
+      </p>
+      <div class="refs">
+        <a href="#f-edit">Time Remapping and Editing Rhythm</a> ·
+        <a href="#f-transition">Shot Transitions</a> ·
+        <a href="#f-comp">Tracking, Keying, and Live-Action Compositing</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Digital presenters, interviews, and talking heads</b>
+      <p>
+        Use word timing to drive the captions and phonemes to drive mouth shapes. Picture-in-picture works
+        for two speakers if the inset leaves their mouths visible.
+      </p>
+      <div class="refs">
+        <a href="#f-sub">Captions, Callouts, and Pointers</a> ·
+        <a href="#f-character">Characters, Rigs, and Facial Performance</a> ·
+        <a href="#f-layout">Multiple Views and Window Layouts</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Music videos, visual music, and virtual stages</b>
+      <p>
+        Add layers as the music moves between sections. Drive local brightness from frequency bands, then
+        trigger a transition on the main drum hit. Check the difference in intensity between quiet
+        passages and the climax.
+      </p>
+      <div class="refs">
+        <a href="#f-audio">Audio-Driven Visuals</a> ·
+        <a href="#f-light">Lighting, Shadows, and Lens Effects</a> ·
+        <a href="#f-particle">Particles, Flocks, and Environmental Emitters</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>2D shorts, games, and character animation</b>
+      <p>
+        Lock the action with walk or run poses and planted feet. Add scene parallax, weather, and trails
+        that follow the movement. Pause at contact to check for foot sliding.
+      </p>
+      <div class="refs">
+        <a href="#f-character">Characters, Rigs, and Facial Performance</a> ·
+        <a href="#f-draw">Frame-by-Frame Drawing and 2D Styles</a> ·
+        <a href="#f-camera">Camera Movement, Parallax, and Focus</a> ·
+        <a href="#f-particle">Particles, Flocks, and Environmental Emitters</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Architecture, industrial design, and materials</b>
+      <p>
+        Start with a turntable view to establish the exterior, then cut through or explode the actual
+        structure. For soft bodies or fluids, cache the most demanding contact sequence first.
+      </p>
+      <div class="refs">
+        <a href="#f-object">3D Objects, Structures, and Scenes</a> ·
+        <a href="#f-physics">Physics, Deformation, and Volumetric Simulation</a> ·
+        <a href="#f-light">Lighting, Shadows, and Lens Effects</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Generative shorts and stylized footage</b>
+      <p>
+        Lock the selected generated segment, track the subject, and mask occlusions. Add accurate captions
+        and color transitions separately. Check identity and texture stability across shots.
+      </p>
+      <div class="refs">
+        <a href="#f-comp">Tracking, Keying, and Live-Action Compositing</a> ·
+        <a href="#f-signal">Color, Image Styles, and Signal Distortion</a> ·
+        <a href="#f-sub">Captions, Callouts, and Pointers</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>Opening titles, program identities, and brand graphics</b>
+      <p>
+        Give the title, color plates, and transition one motion each. Establish which leads, then bring
+        the elements back to a clean final design. Reuse the timing with another subject.
+      </p>
+      <div class="refs">
+        <a href="#f-type">Titles and Typography</a> ·
+        <a href="#f-texture">Procedural Textures, Surfaces, and Print</a> ·
+        <a href="#f-transition">Shot Transitions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="big" id="evidence" data-kicker="SOURCES">
+  <h2>Sources and scope</h2>
+  <div class="sourcesgrid">
+    <div>
+      <h3>Implementations and source code</h3>
+      <p>
+        Each family links to GitHub projects or official documentation that implement the relevant
+        techniques. The use cases, parameter choices, and playback checks are production suggestions from
+        this report.
+      </p>
+    </div>
+    <div>
+      <h3>Production skills</h3>
+      <p>
+        <a
+          href="https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+          >video-shotcraft shot card skill</a
+        >
+        ·
+        <a
+          href="https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+          >Remotion captions skill</a
+        >
+        ·
+        <a
+          href="https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-maps/SKILL.md"
+          >Remotion maps skill</a
+        >
+        ·
+        <a
+          href="https://github.com/tuzhechen2005/opus-video-skills/blob/dafed5bd55eb8bca01baeff2b059cab2446cf042/skills/painted-animation/SKILL.md"
+          >painted-animation Skill</a
+        >
+        ·
+        <a
+          href="https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+          >motion-graphics Skill</a
+        >. Separate guides cover maps, captions, hand-drawn animation, and multi-shot sequences. Consult
+        engine documentation for subjects such as fluids and tracking.
+      </p>
+    </div>
+    <div>
+      <h3>What was verified</h3>
+      <p>
+        Entries 001–200 were rendered frame by frame as standalone H.264 clips. Each entry identifies its
+        actual shot and running time, along with adjustable production parameters. Some explanatory shots
+        use original drawings or preset poses. Individual entries document simulated viewpoints and
+        simplifications to assets or algorithms. The demonstration and the recommended production
+        implementation can use different techniques. An earlier round also ran Flubber, CircleOpen, and
+        Matter.js directly.
+      </p>
+    </div>
+  </div>
+  <p class="notice">
+    For like counts, overlaps with existing entries, and classification disagreements, see
+    <a href="references/research.en.html">Review of Popular Douyin Effects</a>. Entries 152–165 can be
+    cross-checked against descriptions of the original works in the research notes.
+  </p>
+  <p class="notice">
+    This report covers motion effects commonly used in timeline-based video. Its six broad groups make the
+    effects easier to find, and techniques from different families can be combined. Continue to the full
+    tool survey, tested examples, and general production routes below.<a href="references/github.en.html"
+      >Projects, skills, and three tested examples</a
+    >
+    · <a href="references/methods.en.html">Six methods and production choices</a>
+  </p>
+  <p class="notice">
+    <a href="references/expansion.en.html">Review criteria for the 35 additions</a> ·
+    <a href="llms.en.md">English Markdown</a>
+  </p>
+  <p class="credit">
+    The launch site and black-and-white photographer come from the scikit-image sample collection. The
+    illustrated astronaut is fictional. Places and numbers in diagrams are examples. Some shots use
+    imagery or performances from the earlier edition. All 19 soundtracks retain their original timing.
+    <a href="https://scikit-image.org/docs/stable/api/skimage.data.html">Photo samples and credits</a>
+  </p>
+</section>

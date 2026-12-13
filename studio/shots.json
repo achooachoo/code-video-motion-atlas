@@ -1,0 +1,1004 @@
+{
+  "1": {
+    "reel": "kinetic",
+    "hero": 0.54,
+    "plates": [
+      "lake"
+    ]
+  },
+  "2": {
+    "reel": "kinetic",
+    "hero": 0.47,
+    "plates": [
+      "bag"
+    ]
+  },
+  "3": {
+    "reel": "kinetic",
+    "hero": 0.56
+  },
+  "4": {
+    "reel": "kinetic",
+    "hero": 0.54
+  },
+  "5": {
+    "reel": "kinetic",
+    "hero": 0.78
+  },
+  "6": {
+    "reel": "kinetic",
+    "hero": 0.4,
+    "plates": [
+      "stone"
+    ]
+  },
+  "7": {
+    "reel": "kinetic",
+    "hero": 0.43
+  },
+  "8": {
+    "reel": "kinetic",
+    "hero": 0.52
+  },
+  "9": {
+    "reel": "letter",
+    "hero": 0.69,
+    "plates": [
+      "shop"
+    ]
+  },
+  "10": {
+    "reel": "letter",
+    "hero": 0.65,
+    "plates": [
+      "cape"
+    ]
+  },
+  "11": {
+    "reel": "letter",
+    "hero": 0.794,
+    "plates": [
+      "cape"
+    ]
+  },
+  "12": {
+    "reel": "letter",
+    "hero": 0.48
+  },
+  "13": {
+    "reel": "letter",
+    "hero": 0.56
+  },
+  "14": {
+    "reel": "letter",
+    "hero": 0.39,
+    "plates": [
+      "rail"
+    ]
+  },
+  "15": {
+    "reel": "letter",
+    "hero": 0.47,
+    "plates": [
+      "lake"
+    ]
+  },
+  "16": {
+    "reel": "letter",
+    "hero": 0.62
+  },
+  "17": {
+    "reel": "caption",
+    "hero": 0.51,
+    "plates": [
+      "mic"
+    ]
+  },
+  "18": {
+    "reel": "caption",
+    "hero": 0.51
+  },
+  "19": {
+    "reel": "caption",
+    "hero": 0.62,
+    "plates": [
+      "lake"
+    ]
+  },
+  "20": {
+    "reel": "caption",
+    "hero": 0.53,
+    "plates": [
+      "potter"
+    ]
+  },
+  "21": {
+    "reel": "caption",
+    "hero": 0.59
+  },
+  "22": {
+    "reel": "caption",
+    "hero": 0.549
+  },
+  "23": {
+    "reel": "traces",
+    "hero": 0.942
+  },
+  "24": {
+    "reel": "traces",
+    "hero": 0.527
+  },
+  "25": {
+    "reel": "traces",
+    "hero": 0.64
+  },
+  "26": {
+    "reel": "traces",
+    "hero": 0.348
+  },
+  "27": {
+    "reel": "traces",
+    "hero": 0.115
+  },
+  "28": {
+    "reel": "traces",
+    "hero": 0.872
+  },
+  "29": {
+    "reel": "masks",
+    "hero": 0.423,
+    "plates": [
+      "camera"
+    ]
+  },
+  "30": {
+    "reel": "masks",
+    "hero": 0.816
+  },
+  "31": {
+    "reel": "masks",
+    "hero": 0.686
+  },
+  "32": {
+    "reel": "masks",
+    "hero": 0.667
+  },
+  "33": {
+    "reel": "masks",
+    "hero": 0.291,
+    "plates": [
+      "room"
+    ]
+  },
+  "34": {
+    "reel": "masks",
+    "hero": 0.457
+  },
+  "35": {
+    "reel": "interfaces",
+    "hero": 0.751,
+    "plates": [
+      "lake",
+      "cape",
+      "rail"
+    ]
+  },
+  "36": {
+    "reel": "interfaces",
+    "hero": 0.805
+  },
+  "37": {
+    "reel": "interfaces",
+    "hero": 0.534
+  },
+  "38": {
+    "reel": "interfaces",
+    "hero": 0.803,
+    "plates": [
+      "camera"
+    ]
+  },
+  "39": {
+    "reel": "interfaces",
+    "hero": 0.736
+  },
+  "40": {
+    "reel": "interfaces",
+    "hero": 0.733
+  },
+  "41": {
+    "reel": "interfaces",
+    "hero": 0.87,
+    "plates": [
+      "coast"
+    ]
+  },
+  "42": {
+    "reel": "montage",
+    "hero": 0.563
+  },
+  "43": {
+    "reel": "montage",
+    "hero": 0.484,
+    "track": true
+  },
+  "44": {
+    "reel": "montage",
+    "hero": 0.857,
+    "plates": [
+      "quad"
+    ]
+  },
+  "45": {
+    "reel": "montage",
+    "hero": 0.574,
+    "track": true
+  },
+  "46": {
+    "reel": "montage",
+    "hero": 0.613,
+    "plates": [
+      "rail",
+      "lake"
+    ]
+  },
+  "47": {
+    "reel": "montage",
+    "hero": 0.435
+  },
+  "48": {
+    "reel": "charts",
+    "hero": 0.743
+  },
+  "49": {
+    "reel": "charts",
+    "hero": 0.791
+  },
+  "50": {
+    "reel": "charts",
+    "hero": 0.489
+  },
+  "51": {
+    "reel": "charts",
+    "hero": 0.683
+  },
+  "52": {
+    "reel": "charts",
+    "hero": 0.648
+  },
+  "53": {
+    "reel": "charts",
+    "hero": 0.763
+  },
+  "54": {
+    "reel": "charts",
+    "hero": 0.83
+  },
+  "55": {
+    "reel": "charts",
+    "hero": 0.651
+  },
+  "56": {
+    "reel": "cartography",
+    "hero": 0.965
+  },
+  "57": {
+    "reel": "cartography",
+    "hero": 0.834
+  },
+  "58": {
+    "reel": "cartography",
+    "hero": 0.782
+  },
+  "59": {
+    "reel": "cartography",
+    "hero": 0.55
+  },
+  "60": {
+    "reel": "cartography",
+    "hero": 0.86
+  },
+  "61": {
+    "reel": "cartography",
+    "hero": 0.866
+  },
+  "62": {
+    "reel": "atelier",
+    "hero": 0.376
+  },
+  "63": {
+    "reel": "atelier",
+    "hero": 0.834
+  },
+  "64": {
+    "reel": "atelier",
+    "hero": 0.979
+  },
+  "65": {
+    "reel": "atelier",
+    "hero": 0.849
+  },
+  "66": {
+    "reel": "atelier",
+    "hero": 0.465
+  },
+  "67": {
+    "reel": "atelier",
+    "hero": 0.507
+  },
+  "68": {
+    "reel": "cuts",
+    "hero": 0.826
+  },
+  "69": {
+    "reel": "cuts",
+    "hero": 0.498
+  },
+  "70": {
+    "reel": "cuts",
+    "hero": 0.392
+  },
+  "71": {
+    "reel": "cuts",
+    "hero": 0.409,
+    "plates": [
+      "rail"
+    ]
+  },
+  "72": {
+    "reel": "cuts",
+    "hero": 0.475
+  },
+  "73": {
+    "reel": "cuts",
+    "hero": 0.318
+  },
+  "74": {
+    "reel": "cuts",
+    "hero": 0.69,
+    "plates": [
+      "cape"
+    ]
+  },
+  "75": {
+    "reel": "cuts",
+    "hero": 0.568,
+    "plates": [
+      "whale"
+    ]
+  },
+  "76": {
+    "reel": "cuts",
+    "hero": 0.494
+  },
+  "77": {
+    "reel": "timing",
+    "hero": 0.492
+  },
+  "78": {
+    "reel": "timing",
+    "hero": 0.474
+  },
+  "79": {
+    "reel": "timing",
+    "hero": 0.546
+  },
+  "80": {
+    "reel": "timing",
+    "hero": 0.293
+  },
+  "81": {
+    "reel": "timing",
+    "hero": 0.879
+  },
+  "82": {
+    "reel": "timing",
+    "hero": 0.423
+  },
+  "83": {
+    "reel": "timing",
+    "hero": 0.538
+  },
+  "84": {
+    "reel": "camera",
+    "hero": 0.474
+  },
+  "85": {
+    "reel": "camera",
+    "hero": 0.833
+  },
+  "86": {
+    "reel": "camera",
+    "hero": 0.807
+  },
+  "87": {
+    "reel": "camera",
+    "hero": 0.535
+  },
+  "88": {
+    "reel": "camera",
+    "hero": 0.463,
+    "plates": [
+      "lake"
+    ]
+  },
+  "89": {
+    "reel": "camera",
+    "hero": 0.806
+  },
+  "90": {
+    "reel": "camera",
+    "hero": 0.517,
+    "track": true
+  },
+  "91": {
+    "reel": "solids",
+    "hero": 0.902,
+    "plates": [
+      "lake"
+    ]
+  },
+  "92": {
+    "reel": "solids",
+    "hero": 0.196
+  },
+  "93": {
+    "reel": "solids",
+    "hero": 0.57
+  },
+  "94": {
+    "reel": "solids",
+    "hero": 0.744
+  },
+  "95": {
+    "reel": "solids",
+    "hero": 0.537
+  },
+  "96": {
+    "reel": "solids",
+    "hero": 0.811
+  },
+  "97": {
+    "reel": "solids",
+    "hero": 0.672
+  },
+  "98": {
+    "reel": "acting",
+    "hero": 0.267
+  },
+  "99": {
+    "reel": "acting",
+    "hero": 0.384
+  },
+  "100": {
+    "reel": "acting",
+    "hero": 0.487
+  },
+  "101": {
+    "reel": "acting",
+    "hero": 0.196
+  },
+  "102": {
+    "reel": "acting",
+    "hero": 0.759
+  },
+  "103": {
+    "reel": "acting",
+    "hero": 0.561
+  },
+  "104": {
+    "reel": "weather",
+    "hero": 0.55,
+    "plates": [
+      "saw"
+    ]
+  },
+  "105": {
+    "reel": "weather",
+    "hero": 0.484
+  },
+  "106": {
+    "reel": "weather",
+    "hero": 0.74,
+    "plates": [
+      "lake"
+    ]
+  },
+  "107": {
+    "reel": "weather",
+    "hero": 0.37
+  },
+  "108": {
+    "reel": "weather",
+    "hero": 0.59,
+    "track": true
+  },
+  "109": {
+    "reel": "weather",
+    "hero": 0.553
+  },
+  "110": {
+    "reel": "weather",
+    "hero": 0.484
+  },
+  "111": {
+    "reel": "dynamics",
+    "hero": 0.41
+  },
+  "112": {
+    "reel": "dynamics",
+    "hero": 0.256
+  },
+  "113": {
+    "reel": "dynamics",
+    "hero": 0.475,
+    "plates": [
+      "lake"
+    ]
+  },
+  "114": {
+    "reel": "dynamics",
+    "hero": 0.315
+  },
+  "115": {
+    "reel": "dynamics",
+    "hero": 0.482
+  },
+  "116": {
+    "reel": "dynamics",
+    "hero": 0.641
+  },
+  "117": {
+    "reel": "dynamics",
+    "hero": 0.478,
+    "track": true
+  },
+  "118": {
+    "reel": "material",
+    "hero": 0.321
+  },
+  "119": {
+    "reel": "material",
+    "hero": 0.487
+  },
+  "120": {
+    "reel": "material",
+    "hero": 0.58
+  },
+  "121": {
+    "reel": "material",
+    "hero": 0.62
+  },
+  "122": {
+    "reel": "material",
+    "hero": 0.435
+  },
+  "123": {
+    "reel": "material",
+    "hero": 0.677
+  },
+  "124": {
+    "reel": "material",
+    "hero": 0.488,
+    "plates": [
+      "moon"
+    ]
+  },
+  "125": {
+    "reel": "optics",
+    "hero": 0.483
+  },
+  "126": {
+    "reel": "optics",
+    "hero": 0.529
+  },
+  "127": {
+    "reel": "optics",
+    "hero": 0.627
+  },
+  "128": {
+    "reel": "optics",
+    "hero": 0.38,
+    "plates": [
+      "coast"
+    ]
+  },
+  "129": {
+    "reel": "optics",
+    "hero": 0.487
+  },
+  "130": {
+    "reel": "optics",
+    "hero": 0.492
+  },
+  "131": {
+    "reel": "optics",
+    "hero": 0.455,
+    "plates": [
+      "lake"
+    ]
+  },
+  "132": {
+    "reel": "signal",
+    "hero": 0.637,
+    "plates": [
+      "rocket"
+    ]
+  },
+  "133": {
+    "reel": "signal",
+    "hero": 0.236,
+    "plates": [
+      "sign"
+    ]
+  },
+  "134": {
+    "reel": "signal",
+    "hero": 0.51
+  },
+  "135": {
+    "reel": "signal",
+    "hero": 0.41
+  },
+  "136": {
+    "reel": "signal",
+    "hero": 0.45,
+    "plates": [
+      "negative"
+    ]
+  },
+  "137": {
+    "reel": "signal",
+    "hero": 0.533
+  },
+  "138": {
+    "reel": "signal",
+    "hero": 0.435
+  },
+  "139": {
+    "reel": "composite",
+    "hero": 0.534,
+    "plates": [
+      "switch"
+    ]
+  },
+  "140": {
+    "reel": "composite",
+    "hero": 0.608,
+    "plates": [
+      "museum"
+    ]
+  },
+  "141": {
+    "reel": "composite",
+    "hero": 0.56,
+    "track": true
+  },
+  "142": {
+    "reel": "composite",
+    "hero": 0.474,
+    "plates": [
+      "bird",
+      "lake"
+    ]
+  },
+  "143": {
+    "reel": "composite",
+    "hero": 0.468,
+    "track": true,
+    "plates": [
+      "trail"
+    ]
+  },
+  "144": {
+    "reel": "composite",
+    "hero": 0.494,
+    "plates": [
+      "rocket"
+    ]
+  },
+  "145": {
+    "reel": "composite",
+    "hero": 0.563,
+    "plates": [
+      "negative"
+    ]
+  },
+  "146": {
+    "reel": "music",
+    "hero": 0.66
+  },
+  "147": {
+    "reel": "music",
+    "hero": 0.714
+  },
+  "148": {
+    "reel": "music",
+    "hero": 0.392
+  },
+  "149": {
+    "reel": "music",
+    "hero": 0.391
+  },
+  "150": {
+    "reel": "music",
+    "hero": 0.763
+  },
+  "151": {
+    "reel": "music",
+    "hero": 0.737,
+    "track": true
+  },
+  "152": {
+    "reel": "music",
+    "hero": 0.524,
+    "plates": [
+      "port"
+    ]
+  },
+  "153": {
+    "reel": "forces",
+    "hero": 0.48,
+    "plates": [
+      "falls"
+    ]
+  },
+  "154": {
+    "reel": "forces",
+    "hero": 0.5
+  },
+  "155": {
+    "reel": "forces",
+    "hero": 0.585,
+    "track": true,
+    "plates": [
+      "lake"
+    ]
+  },
+  "156": {
+    "reel": "forces",
+    "hero": 0.514,
+    "track": true
+  },
+  "157": {
+    "reel": "forces",
+    "hero": 0.414,
+    "track": true
+  },
+  "158": {
+    "reel": "forces",
+    "hero": 0.336,
+    "plates": [
+      "storm"
+    ]
+  },
+  "159": {
+    "reel": "forces",
+    "hero": 0.54,
+    "crf": 22
+  },
+  "160": {
+    "reel": "waveforms",
+    "hero": 0.56
+  },
+  "161": {
+    "reel": "waveforms",
+    "hero": 0.523
+  },
+  "162": {
+    "reel": "waveforms",
+    "hero": 0.59,
+    "track": true
+  },
+  "163": {
+    "reel": "waveforms",
+    "hero": 0.529
+  },
+  "164": {
+    "reel": "waveforms",
+    "hero": 0.832
+  },
+  "165": {
+    "reel": "waveforms",
+    "hero": 0.437
+  },
+  "166": {
+    "reel": "waveforms",
+    "hero": 0.564,
+    "plates": [
+      "alley"
+    ]
+  },
+  "167": {
+    "reel": "reveals",
+    "hero": 0.246,
+    "plates": [
+      "lake",
+      "cape"
+    ]
+  },
+  "168": {
+    "reel": "reveals",
+    "hero": 0.457,
+    "plates": [
+      "concert"
+    ]
+  },
+  "169": {
+    "reel": "reveals",
+    "hero": 0.489,
+    "plates": [
+      "rail",
+      "alley"
+    ]
+  },
+  "170": {
+    "reel": "reveals",
+    "hero": 0.427,
+    "track": true
+  },
+  "171": {
+    "reel": "reveals",
+    "hero": 0.483
+  },
+  "172": {
+    "reel": "reveals",
+    "hero": 0.604
+  },
+  "173": {
+    "reel": "reveals",
+    "hero": 0.236
+  },
+  "174": {
+    "reel": "exposure",
+    "hero": 0.319,
+    "plates": [
+      "rail"
+    ]
+  },
+  "175": {
+    "reel": "exposure",
+    "hero": 0.738
+  },
+  "176": {
+    "reel": "exposure",
+    "hero": 0.473,
+    "plates": [
+      "rail"
+    ]
+  },
+  "177": {
+    "reel": "exposure",
+    "hero": 0.532
+  },
+  "178": {
+    "reel": "exposure",
+    "hero": 0.18
+  },
+  "179": {
+    "reel": "exposure",
+    "hero": 0.498,
+    "plates": [
+      "rail"
+    ]
+  },
+  "180": {
+    "reel": "exposure",
+    "hero": 0.828,
+    "plates": [
+      "rail",
+      "alps",
+      "camera",
+      "cape",
+      "room",
+      "port",
+      "stone",
+      "coast",
+      "alley",
+      "kiln",
+      "shop",
+      "sign",
+      "tower",
+      "bag",
+      "valley"
+    ]
+  },
+  "181": {
+    "reel": "exposure",
+    "hero": 0.446,
+    "plates": [
+      "rail"
+    ]
+  },
+  "182": {
+    "reel": "screens",
+    "hero": 0.481
+  },
+  "183": {
+    "reel": "screens",
+    "hero": 0.39,
+    "plates": [
+      "rail"
+    ]
+  },
+  "184": {
+    "reel": "screens",
+    "hero": 0.48,
+    "plates": [
+      "shop"
+    ]
+  },
+  "185": {
+    "reel": "screens",
+    "hero": 0.214
+  },
+  "186": {
+    "reel": "screens",
+    "hero": 0.366
+  },
+  "187": {
+    "reel": "craft",
+    "hero": 0.83
+  },
+  "188": {
+    "reel": "craft",
+    "hero": 0.934
+  },
+  "189": {
+    "reel": "craft",
+    "hero": 0.375
+  },
+  "190": {
+    "reel": "craft",
+    "hero": 0.822
+  },
+  "191": {
+    "reel": "fluids",
+    "hero": 0.513
+  },
+  "192": {
+    "reel": "fluids",
+    "hero": 0.498
+  },
+  "193": {
+    "reel": "fluids",
+    "hero": 0.726
+  },
+  "194": {
+    "reel": "fluids",
+    "hero": 0.513
+  },
+  "195": {
+    "reel": "fluids",
+    "hero": 0.512
+  },
+  "196": {
+    "reel": "finale",
+    "hero": 0.679
+  },
+  "197": {
+    "reel": "finale",
+    "hero": 0.49
+  },
+  "198": {
+    "reel": "finale",
+    "hero": 0.89
+  },
+  "199": {
+    "reel": "finale",
+    "hero": 0.838
+  },
+  "200": {
+    "reel": "finale",
+    "hero": 0.917,
+    "picks": [
+      0,
+      0.06,
+      0.13,
+      0.492,
+      0.879,
+      0.917,
+      1
+    ]
+  }
+}

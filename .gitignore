@@ -1,0 +1,7 @@
+.DS_Store
+/.atlas-cache/
+/out/
+/out-audio/
+/out-all/
+/proofs/
+/checks.json

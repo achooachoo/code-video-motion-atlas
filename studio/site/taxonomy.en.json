@@ -1,0 +1,516 @@
+{
+  "families": [
+    {
+      "id": "move",
+      "title": "Object Motion and Performance Timing",
+      "section": "Subjects and Graphics",
+      "blurb": "Change an object's position, size, direction, or timing to draw attention to its entrance, accent, or exit.",
+      "use": "Common formats: program graphics, titles, interaction feedback, and 2D character animation. Tools: Canvas / SVG / GSAP / Remotion.",
+      "links": [
+        [
+          "W3C easing functions",
+          "https://www.w3.org/TR/css-easing-1/"
+        ],
+        [
+          "GSAP timeline skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "type",
+      "title": "Titles and Typography",
+      "section": "Subjects and Graphics",
+      "blurb": "Animate the strokes, letterforms, spacing, or word groups themselves to assemble a title, emphasize it, or change its form.",
+      "use": "Common formats: openers, lyric titles, ad copy, and chapter cards. Tools: SVG / Canvas / GSAP SplitText / Remotion.",
+      "links": [
+        [
+          "GSAP plugin skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins/SKILL.md"
+        ],
+        [
+          "SVG path specification",
+          "https://www.w3.org/TR/SVG2/paths.html"
+        ]
+      ]
+    },
+    {
+      "id": "sub",
+      "title": "Captions, Callouts, and Pointers",
+      "section": "Information and Layout",
+      "blurb": "The viewer reads the subject and explanatory text together. Word boundaries, where a pointer lands, and how long text stays visible determine whether the information can be understood.",
+      "use": "Common formats: talking heads, interviews, lessons, news, and live demonstrations. Tools: Remotion Captions / ASS with libass / Canvas.",
+      "links": [
+        [
+          "Remotion captions skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+        ],
+        [
+          "libass rendering interface",
+          "https://github.com/libass/libass/blob/841c52561c39df6767e3948efa8e5307efb11f1f/libass/ass.h"
+        ]
+      ]
+    },
+    {
+      "id": "vector",
+      "title": "Paths, Vectors, and Contour Morphing",
+      "section": "Subjects and Graphics",
+      "blurb": "Change the contour itself or a position along its path. These techniques suit icons, line drawings, and precisely controlled shape transitions.",
+      "use": "Common formats: diagrams, brand graphics, lessons, and engineering line drawings. Tools: SVG / Flubber / Canvas Path2D.",
+      "links": [
+        [
+          "SVG path specification",
+          "https://www.w3.org/TR/SVG2/paths.html"
+        ],
+        [
+          "Flubber shape interpolation",
+          "https://github.com/veltman/flubber/blob/0cadadf3eb15cd5b2ec7c45c70601ff88b76a6c3/README.md"
+        ]
+      ]
+    },
+    {
+      "id": "mask",
+      "title": "Masks and Local Reveals",
+      "section": "Subjects and Graphics",
+      "blurb": "Reveal, conceal, or replace part of the picture within a single shot. The mask determines exactly which areas the viewer sees.",
+      "use": "Common formats: interfaces, editorial graphics, titles, and product detail shots. Tools: Canvas compositing / SVG masks / GLSL / FFmpeg.",
+      "links": [
+        [
+          "W3C compositing and blending",
+          "https://www.w3.org/TR/compositing-1/"
+        ],
+        [
+          "Canvas pixel compositing",
+          "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation"
+        ],
+        [
+          "GL Transitions specification",
+          "https://github.com/gl-transitions/gl-transitions/blob/4b62c75b05a43738c4919d8e037b1250fb13f7c2/README.md"
+        ]
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "Interface Interaction and Layout Changes",
+      "section": "Information and Layout",
+      "blurb": "Preserve the identity of each element as its state, position, or interaction outcome changes. Viewers should be able to connect each action to its result.",
+      "use": "Common formats: software demos, product launches, interactive lessons, and e-commerce. Tools: HTML / SVG / GSAP Flip / Remotion.",
+      "links": [
+        [
+          "GSAP Flip layout transitions",
+          "https://gsap.com/docs/v3/Plugins/Flip/"
+        ],
+        [
+          "GSAP timeline skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Multiple Views and Window Layouts",
+      "section": "Information and Layout",
+      "blurb": "Show several views within one frame. Their relative sizes, timing, and positions establish how they relate.",
+      "use": "Common formats: interviews, sporting events, comparison reviews, and multi-scene narratives. Tools: FFmpeg overlay and xstack / Canvas / web layouts.",
+      "links": [
+        [
+          "FFmpeg filter documentation",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "W3C compositing and blending",
+          "https://www.w3.org/TR/compositing-1/"
+        ],
+        [
+          "Remotion transition guidelines",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-markup/transitions.md"
+        ]
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Charts, Metrics, and Explanatory Diagrams",
+      "section": "Information and Layout",
+      "blurb": "Encode time, quantities, relationships, or the steps of a derivation in the image. The meaning of the data determines which properties can be interpolated.",
+      "use": "Common formats: data journalism, science explainers, financial reports, lessons, and sports. Tools: D3 / SVG / Canvas / Manim.",
+      "links": [
+        [
+          "D3 lines and curves",
+          "https://d3js.org/d3-shape/line"
+        ],
+        [
+          "D3 scales",
+          "https://d3js.org/d3-scale"
+        ],
+        [
+          "Manim animation system",
+          "https://docs.manim.community/en/stable/guides/deep_dive.html"
+        ]
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "Maps, Routes, and Geographic Storytelling",
+      "section": "Information and Layout",
+      "blurb": "Geographic coordinates and boundaries define the picture. Changing the projection alters how routes, areas, and camera speed appear.",
+      "use": "Common formats: travel, news, history, logistics, and geography explainers. Tools: D3 Geo / MapLibre / Three.js.",
+      "links": [
+        [
+          "D3 geographic paths",
+          "https://d3js.org/d3-geo/path"
+        ],
+        [
+          "MapLibre GL JS",
+          "https://github.com/maplibre/maplibre-gl-js"
+        ],
+        [
+          "Remotion maps skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-maps/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "draw",
+      "title": "Frame-by-Frame Drawing and 2D Styles",
+      "section": "Subjects and Graphics",
+      "blurb": "Material marks, stroke order, and the number of frames held per pose establish the style. Design the surface texture and the movement timing separately.",
+      "use": "Common formats: hand-drawn music videos, picture books, science explainers, openers, and games. Tools: p5.js / Canvas / sprite atlases / hand-drawn key poses.",
+      "links": [
+        [
+          "painted-animation Skill",
+          "https://github.com/tuzhechen2005/opus-video-skills/blob/dafed5bd55eb8bca01baeff2b059cab2446cf042/skills/painted-animation/SKILL.md"
+        ],
+        [
+          "Aseprite frame animation and sprite sheets",
+          "https://github.com/aseprite/aseprite"
+        ],
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "transition",
+      "title": "Shot Transitions",
+      "section": "Camera and Editing",
+      "blurb": "Take two successive shots as inputs and calculate each frame of the transition. Establish the starting and ending compositions and give the viewer a reason for the visual change between them.",
+      "use": "Common formats: drama, variety shows, product films, music videos, and program graphics. Tools: FFmpeg xfade / GLSL / Remotion Transitions.",
+      "links": [
+        [
+          "GL Transitions specification",
+          "https://github.com/gl-transitions/gl-transitions/blob/4b62c75b05a43738c4919d8e037b1250fb13f7c2/README.md"
+        ],
+        [
+          "FFmpeg filter documentation",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "Remotion transition guidelines",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-markup/transitions.md"
+        ],
+        [
+          "video-shotcraft shot card skill",
+          "https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "edit",
+      "title": "Time Remapping and Editing Rhythm",
+      "section": "Camera and Editing",
+      "blurb": "Control which source frame appears at each output time, or which sound the viewer hears first.",
+      "use": "Common formats: sports, documentaries, drama, short-form video, and tutorials. Tools: FFmpeg / OpenTimelineIO / frame-based edit lists.",
+      "links": [
+        [
+          "OpenTimelineIO editorial timelines",
+          "https://github.com/AcademySoftwareFoundation/OpenTimelineIO"
+        ],
+        [
+          "FFmpeg filter documentation",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "motion-graphics Skill",
+          "https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "Camera Movement, Parallax, and Focus",
+      "section": "Camera and Editing",
+      "blurb": "Guide attention by changing viewpoint, focal length, depth of field, or camera path. Spatial relationships within a scene should remain traceable throughout.",
+      "use": "Common formats: product films, architecture, documentaries, virtual cinematography, and game cinematics. Tools: Three.js / Blender / 2.5D layers.",
+      "links": [
+        [
+          "Three.js perspective camera",
+          "https://threejs.org/docs/pages/PerspectiveCamera.html"
+        ],
+        [
+          "Three.js post-processing project",
+          "https://github.com/pmndrs/postprocessing"
+        ],
+        [
+          "OpenCV geometric transformations",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/imgproc/include/opencv2/imgproc.hpp"
+        ],
+        [
+          "video-shotcraft shot card skill",
+          "https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "object",
+      "title": "3D Objects, Structures, and Scenes",
+      "section": "Generative Motion and Performance",
+      "blurb": "Show an object's volume, connections, or interior relationships. The geometry, coordinates, and structure should have a clear interpretation.",
+      "use": "Common formats: industrial demonstrations, architecture, scientific visualization, and scene construction. Tools: Three.js / Blender / procedural modeling.",
+      "links": [
+        [
+          "Three.js animation system",
+          "https://github.com/mrdoob/three.js/blob/1d3772857eb8970ce24b3757980c5e9d46c0d6ff/src/animation/AnimationMixer.js"
+        ],
+        [
+          "Three.js perspective camera",
+          "https://threejs.org/docs/pages/PerspectiveCamera.html"
+        ],
+        [
+          "Blender rendering manual",
+          "https://docs.blender.org/manual/en/4.5/render/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "character",
+      "title": "Characters, Rigs, and Facial Performance",
+      "section": "Generative Motion and Performance",
+      "blurb": "Keep a character's anatomy, foot contact, gaze, and expression consistent from frame to frame.",
+      "use": "Common formats: character animation, digital humans, animated shorts, games, and talking heads. Tools: skeletons and IK / blend shapes / sprite sheets / cached motion.",
+      "links": [
+        [
+          "Three.js animation system",
+          "https://github.com/mrdoob/three.js/blob/1d3772857eb8970ce24b3757980c5e9d46c0d6ff/src/animation/AnimationMixer.js"
+        ],
+        [
+          "Spine skeletal animation runtimes",
+          "https://github.com/EsotericSoftware/spine-runtimes"
+        ]
+      ]
+    },
+    {
+      "id": "particle",
+      "title": "Particles, Flocks, and Environmental Emitters",
+      "section": "Generative Motion and Performance",
+      "blurb": "Emission, trajectories, lifetimes, and group behavior organize many independent elements into a coherent whole. Motion toward assigned endpoints and history-dependent flocking simulations call for different implementations.",
+      "use": "Common formats: opening titles, weather sequences, stage visuals, games, and scientific visualization. Tools: Canvas / Three.js Points / three.quarks / GPU instancing.",
+      "links": [
+        [
+          "three.quarks particle system",
+          "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/packages/three.quarks/src/ParticleSystem.ts"
+        ],
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "Physics, Deformation, and Volumetric Simulation",
+      "section": "Generative Motion and Performance",
+      "blurb": "Evolve elasticity, contact, flow, and fracture from the preceding state. Cache the simulation when exact reproduction is required.",
+      "use": "Common formats: material demonstrations, motion graphics ads, animation, and natural phenomena. Tools: Matter.js / Blender physics / mesh caches / volume sequences.",
+      "links": [
+        [
+          "Matter.js engine updates and time stepping",
+          "https://github.com/liabru/matter-js/blob/b8ee71cd7f9b49f53639ddaedd6254f1929bcbe5/src/core/Engine.js"
+        ],
+        [
+          "Blender physics simulation manual",
+          "https://docs.blender.org/manual/en/4.5/physics/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "texture",
+      "title": "Procedural Textures, Surfaces, and Print",
+      "section": "Generative Motion and Performance",
+      "blurb": "Change surface patterns, material properties, or procedural rules over time. Use the result as a background or attach it to an object.",
+      "use": "Common formats: visual music, program graphics, creative ads, and material showcases. Tools: GLSL / p5.js / procedural materials / Canvas color separation.",
+      "links": [
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ],
+        [
+          "p5.riso color separation examples",
+          "https://github.com/antiboredom/p5.riso/blob/a033edb2080bd937e16c3a4f0bbc81930c33da36/examples/Animation/sketch.js"
+        ],
+        [
+          "Blender procedural texture nodes",
+          "https://docs.blender.org/manual/en/4.5/render/shader_nodes/textures/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "light",
+      "title": "Lighting, Shadows, and Lens Effects",
+      "section": "Light, Color, and Live Action",
+      "blurb": "Lights, occlusion, motion, and lenses change the brightness, sharpness, and depth perceived by the viewer.",
+      "use": "Common formats: product films, cinema, architecture, openers, and virtual cinematography. Tools: Three.js / Blender / post-production compositing / HDR rendering.",
+      "links": [
+        [
+          "Three.js post-processing project",
+          "https://github.com/pmndrs/postprocessing"
+        ],
+        [
+          "Blender rendering manual",
+          "https://docs.blender.org/manual/en/4.5/render/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "Color, Image Styles, and Signal Distortion",
+      "section": "Light, Color, and Live Action",
+      "blurb": "Change color, sampling, or display characteristics to signal a shift in time, medium, or narrative style.",
+      "use": "Common formats: retro graphics, music videos, games, documentaries, and openers. Tools: FFmpeg / GLSL / PixiJS Filters / OpenColorIO.",
+      "links": [
+        [
+          "PixiJS Filters",
+          "https://github.com/pixijs/filters/blob/e9d1ca987864f121680bb0d7e9612c05b37748de/README.md"
+        ],
+        [
+          "OpenColorIO color management",
+          "https://github.com/AcademySoftwareFoundation/OpenColorIO"
+        ],
+        [
+          "FFmpeg filter documentation",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ]
+      ]
+    },
+    {
+      "id": "comp",
+      "title": "Tracking, Keying, and Live-Action Compositing",
+      "section": "Light, Color, and Live Action",
+      "blurb": "Match inserted elements to the source camera, foreground occlusions, color, and lighting. The quality of the plate and the information it provides for tracking or reconstruction determine what is achievable.",
+      "use": "Common formats: live-action product films, film and television, sports broadcasts, interviews, and screen replacement. Tools: OpenCV / FFmpeg / Blender compositing / alpha and depth channels.",
+      "links": [
+        [
+          "OpenCV video tracking",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/video/include/opencv2/video/tracking.hpp"
+        ],
+        [
+          "OpenCV geometric transformations",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/imgproc/include/opencv2/imgproc.hpp"
+        ],
+        [
+          "W3C compositing and blending",
+          "https://www.w3.org/TR/compositing-1/"
+        ]
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio-Driven Visuals",
+      "section": "Sound and Rhythm",
+      "blurb": "Use audio to supply timing or intensity. The image can respond differently to strong beats, frequency bands, waveforms, or keywords.",
+      "use": "Common formats: music videos, podcasts, stage visuals, talking heads, and narrated footage. Tools: librosa / Meyda / word-level timestamps / offline audio analysis.",
+      "links": [
+        [
+          "Meyda audio features",
+          "https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/docs/audio-features.md"
+        ],
+        [
+          "librosa beat tracking",
+          "https://librosa.org/doc/0.11.0/generated/librosa.beat.beat_track.html"
+        ],
+        [
+          "Remotion captions skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+        ],
+        [
+          "motion-graphics Skill",
+          "https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+        ]
+      ]
+    }
+  ],
+  "fx-type": {
+    "Particles": "1",
+    "Physics": "2",
+    "Lighting and optics": "3",
+    "Motion": "4",
+    "Text and graphics": "5",
+    "Information and interface": "6",
+    "Compositing and transitions": "7",
+    "Space and structure": "8",
+    "Characters": "9",
+    "Style and materials": "10",
+    "Audio-driven effects": "11",
+    "Other effects": "12"
+  },
+  "effect": {
+    "Showy": "1",
+    "High impact": "2",
+    "Shaky": "3",
+    "Sudden": "4",
+    "Fast": "5",
+    "Smooth": "6",
+    "Rhythmic": "7",
+    "Playful": "8",
+    "Calm": "9",
+    "Dreamlike": "10",
+    "Retro": "11",
+    "Handmade": "12",
+    "Lifelike": "13",
+    "Spatial depth": "14",
+    "Focused": "15",
+    "High contrast": "16",
+    "Layered reveal": "17"
+  },
+  "family": {
+    "Object Motion and Performance Timing": "move",
+    "Titles and Typography": "type",
+    "Captions, Callouts, and Pointers": "sub",
+    "Paths, Vectors, and Contour Morphing": "vector",
+    "Masks and Local Reveals": "mask",
+    "Interface Interaction and Layout Changes": "ui",
+    "Multiple Views and Window Layouts": "layout",
+    "Charts, Metrics, and Explanatory Diagrams": "data",
+    "Maps, Routes, and Geographic Storytelling": "geo",
+    "Frame-by-Frame Drawing and 2D Styles": "draw",
+    "Shot Transitions": "transition",
+    "Time Remapping and Editing Rhythm": "edit",
+    "Camera Movement, Parallax, and Focus": "camera",
+    "3D Objects, Structures, and Scenes": "object",
+    "Characters, Rigs, and Facial Performance": "character",
+    "Particles, Flocks, and Environmental Emitters": "particle",
+    "Physics, Deformation, and Volumetric Simulation": "physics",
+    "Procedural Textures, Surfaces, and Print": "texture",
+    "Lighting, Shadows, and Lens Effects": "light",
+    "Color, Image Styles, and Signal Distortion": "signal",
+    "Tracking, Keying, and Live-Action Compositing": "comp",
+    "Audio-Driven Visuals": "audio"
+  },
+  "usage": {
+    "Opening": "open",
+    "Transition": "transition",
+    "Ending": "end",
+    "Captions": "captions",
+    "Product showcase": "product",
+    "Data explanation": "data",
+    "Tutorial": "tutorial",
+    "Map tour": "map",
+    "Talking heads and interviews": "talk",
+    "Character performance": "acting",
+    "Narrative shot": "story",
+    "Action highlight": "highlight",
+    "Atmospheric background": "mood",
+    "Music synchronization": "music",
+    "Live-action graphics": "plate"
+  }
+}

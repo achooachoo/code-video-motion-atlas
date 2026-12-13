@@ -1,0 +1,311 @@
+<div class="filters">
+  <div class="scene-control">
+    <span id="scene-caption">使用场景</span>
+    <details class="scene-picker" id="usage-picker">
+      <summary aria-labelledby="scene-caption scene-choice"><span id="scene-choice">全部</span></summary>
+      <div class="scene-menu">
+        <p>可多选，显示适合任一已选场景的动效。</p>
+        <fieldset>
+          <legend>片段位置</legend>
+          <label><input type="checkbox" value="open" /><span>片头</span></label
+          ><label><input type="checkbox" value="transition" /><span>转场</span></label
+          ><label><input type="checkbox" value="end" /><span>片尾</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>信息呈现</legend>
+          <label><input type="checkbox" value="captions" /><span>字幕</span></label
+          ><label><input type="checkbox" value="product" /><span>产品展示</span></label
+          ><label><input type="checkbox" value="data" /><span>数据讲解</span></label
+          ><label><input type="checkbox" value="tutorial" /><span>教程演示</span></label
+          ><label><input type="checkbox" value="map" /><span>地图导览</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>人物与叙事</legend>
+          <label><input type="checkbox" value="talk" /><span>口播访谈</span></label
+          ><label><input type="checkbox" value="acting" /><span>角色表演</span></label
+          ><label><input type="checkbox" value="story" /><span>叙事镜头</span></label
+          ><label><input type="checkbox" value="highlight" /><span>动作高光</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>画面与声音</legend>
+          <label><input type="checkbox" value="mood" /><span>氛围背景</span></label
+          ><label><input type="checkbox" value="music" /><span>音乐卡点</span></label
+          ><label><input type="checkbox" value="plate" /><span>实拍包装</span></label>
+        </fieldset>
+        <button id="scene-done" type="button">完成</button>
+      </div>
+    </details>
+  </div>
+  <label for="fx-type"
+    >特效类型<select id="fx-type">
+      <option value="">全部</option>
+      <option value="1">粒子特效</option>
+      <option value="2">物理特效</option>
+      <option value="3">光影特效</option>
+      <option value="4">运动特效</option>
+      <option value="5">文字与图形特效</option>
+      <option value="6">信息与界面特效</option>
+      <option value="7">合成与转场特效</option>
+      <option value="8">空间与结构特效</option>
+      <option value="9">角色特效</option>
+      <option value="10">风格与材质特效</option>
+      <option value="11">音频驱动特效</option>
+      <option value="12">其他特效</option>
+    </select></label
+  ><label for="effect"
+    >观看效果<select id="effect">
+      <option value="">全部</option>
+      <optgroup label="冲击与速度">
+        <option value="1">炫酷</option>
+        <option value="2">震撼</option>
+        <option value="3">震动</option>
+        <option value="4">突然</option>
+        <option value="5">速度感</option>
+      </optgroup>
+      <optgroup label="动作与节奏">
+        <option value="6">丝滑</option>
+        <option value="7">节奏感</option>
+        <option value="8">轻快</option>
+        <option value="9">舒缓</option>
+      </optgroup>
+      <optgroup label="气氛与质感">
+        <option value="10">梦幻</option>
+        <option value="11">复古</option>
+        <option value="12">手作感</option>
+        <option value="13">自然真实</option>
+      </optgroup>
+      <optgroup label="空间与视线">
+        <option value="14">空间感</option>
+        <option value="15">聚焦</option>
+        <option value="16">对比鲜明</option>
+        <option value="17">逐层展开</option>
+      </optgroup>
+    </select></label
+  ><label for="family"
+    >动效家族<select id="family">
+      <option value="">全部</option>
+      <option value="move">物体运动与表演节奏</option>
+      <option value="type">标题与字形动画</option>
+      <option value="sub">字幕、标注与指示</option>
+      <option value="vector">路径、矢量与轮廓变形</option>
+      <option value="mask">遮罩与局部显隐</option>
+      <option value="ui">界面操作与布局变化</option>
+      <option value="layout">多画面与视窗编排</option>
+      <option value="data">图表、数值与知识图解</option>
+      <option value="geo">地图、路线与地理叙事</option>
+      <option value="draw">逐格绘画与二维画风</option>
+      <option value="transition">跨镜转场</option>
+      <option value="edit">时间重映射与剪辑节奏</option>
+      <option value="camera">摄影机、视差与焦点</option>
+      <option value="object">三维物体、结构与场景</option>
+      <option value="character">角色、骨骼与面部表演</option>
+      <option value="particle">粒子、群体与环境发射</option>
+      <option value="physics">物理、形变与体积模拟</option>
+      <option value="texture">程序纹理、表面与印刷</option>
+      <option value="light">照明、阴影与镜头成像</option>
+      <option value="signal">色彩、影像风格与信号失真</option>
+      <option value="comp">跟踪、抠像与实拍合成</option>
+      <option value="audio">音频驱动的视觉变化</option>
+    </select></label
+  ><label for="method"
+    >生成方式<select id="method">
+      <option value="">全部</option>
+      <option value="D">D · 按帧计算</option>
+      <option value="K">K · 素材或关键帧</option>
+      <option value="S">S · 预模拟</option>
+      <option value="A">A · 先分析输入</option>
+    </select></label
+  >
+</div>
+
+<details class="effect-guide">
+  <summary>使用场景、特效类型与观看效果怎么选</summary>
+  <h3>使用场景</h3>
+  <p>同一个动效可用在多个位置或任务。各场景的条数会重叠，结果按条目去重。</p>
+  <dl>
+    <div>
+      <dt>片头</dt>
+      <dd>建立片名、主题或首个视觉记忆点。</dd>
+    </div>
+    <div>
+      <dt>转场</dt>
+      <dd>在两个镜头、章节或画面状态之间交接。</dd>
+    </div>
+    <div>
+      <dt>片尾</dt>
+      <dd>让署名、收束图案或最后一幕落定，供观众停留。</dd>
+    </div>
+    <div>
+      <dt>字幕</dt>
+      <dd>呈现对白、歌词、姓名条和随画面出现的文字注释。</dd>
+    </div>
+    <div>
+      <dt>产品展示</dt>
+      <dd>展示外观、材质、结构、功能或使用细节。</dd>
+    </div>
+    <div>
+      <dt>数据讲解</dt>
+      <dd>解释数值、排名、趋势、分布或数据之间的关系。</dd>
+    </div>
+    <div>
+      <dt>教程演示</dt>
+      <dd>示范操作步骤，拆解工作原理或比较处理前后的差异。</dd>
+    </div>
+    <div>
+      <dt>地图导览</dt>
+      <dd>交代位置、地形、区域边界和路线进度。</dd>
+    </div>
+    <div>
+      <dt>口播访谈</dt>
+      <dd>配合说话人、对话、姓名介绍或讲者与插画的切换。</dd>
+    </div>
+    <div>
+      <dt>角色表演</dt>
+      <dd>表现人物、动物或拟人角色的姿态、表情与动作意图。</dd>
+    </div>
+    <div>
+      <dt>叙事镜头</dt>
+      <dd>通过视点、视线、动作或时间变化推进一段情节。</dd>
+    </div>
+    <div>
+      <dt>动作高光</dt>
+      <dd>突出运动、速度、碰撞或决定性瞬间。</dd>
+    </div>
+    <div>
+      <dt>氛围背景</dt>
+      <dd>用光色、纹理或环境运动维持场景气氛。</dd>
+    </div>
+    <div>
+      <dt>音乐卡点</dt>
+      <dd>让变化、字幕、切点或光效跟随节拍与乐段。</dd>
+    </div>
+    <div>
+      <dt>实拍包装</dt>
+      <dd>为实拍素材加标注、替换画面、调整影调或修整镜头。</dd>
+    </div>
+  </dl>
+  <h3>特效类型</h3>
+  <p>每项动效按最主要的画面变化归入一类，共 12 类。</p>
+  <dl class="type-legend">
+    <div>
+      <dt>粒子特效</dt>
+      <dd>大量小单元发射、飘散、聚形或沿流场运动，例如火花、鱼群和彩纸。</dd>
+    </div>
+    <div>
+      <dt>物理特效</dt>
+      <dd>重点看受力后的反应，例如落地挤压、绳索振荡、碰撞、飞溅或碎裂。</dd>
+    </div>
+    <div>
+      <dt>光影特效</dt>
+      <dd>焦点、曝光、投影、反射或折射改变成像，例如移焦、扫光和运动模糊。</dd>
+    </div>
+    <div>
+      <dt>运动特效</dt>
+      <dd>主体或机位改变位置、速度、朝向和大小，也包括对镜头抖动的补偿。</dd>
+    </div>
+    <div>
+      <dt>文字与图形特效</dt>
+      <dd>字形、笔画、路径或轮廓发生变化，例如手写签名、轮廓变形和印章阵列。</dd>
+    </div>
+    <div>
+      <dt>信息与界面特效</dt>
+      <dd>用动态标注、控件、图表或地图解释信息，例如榜单换位和路线推进。</dd>
+    </div>
+    <div>
+      <dt>合成与转场特效</dt>
+      <dd>把画面叠合、遮挡、替换或从一镜接到下一镜，例如分屏、绿幕和甩镜衔接。</dd>
+    </div>
+    <div>
+      <dt>空间与结构特效</dt>
+      <dd>前后景、部件或表面的空间关系是重点，例如多层视差、拆解和点云成面。</dd>
+    </div>
+    <div>
+      <dt>角色特效</dt>
+      <dd>动作姿势、骨骼、表情或口型体现角色表演，也包括机械臂的关节联动。</dd>
+    </div>
+    <div>
+      <dt>风格与材质特效</dt>
+      <dd>改变画面的绘制风格、表面纹理或信号外观，例如水彩铺染、半调网点和胶片颗粒。</dd>
+    </div>
+    <div>
+      <dt>音频驱动特效</dt>
+      <dd>按音量、频带、拍点或词句时间推动视觉变化，例如歌词扫色和频谱灯阵。</dd>
+    </div>
+    <div>
+      <dt>其他特效</dt>
+      <dd>本报告收录改变播放时间或声画剪接点的时间与剪辑特效，例如定格、倒放、跳切和声画错切。</dd>
+    </div>
+  </dl>
+  <h3>观看效果</h3>
+  <p>同一项动效可以有多种观感。</p>
+  <dl class="effect-legend">
+    <div>
+      <dt>炫酷</dt>
+      <dd>发光轨迹、变形或画面重组带来醒目的视觉变化。</dd>
+    </div>
+    <div>
+      <dt>震撼</dt>
+      <dd>撞击、空间骤变或舞台高潮带来强烈冲击。</dd>
+    </div>
+    <div>
+      <dt>丝滑</dt>
+      <dd>位置、形状或镜头连续衔接，转折流畅。</dd>
+    </div>
+    <div>
+      <dt>震动</dt>
+      <dd>镜头、物体或局部画面可见地抖动或往复振荡。</dd>
+    </div>
+    <div>
+      <dt>突然</dt>
+      <dd>动作或画面在一瞬间启动、停住或切换。</dd>
+    </div>
+    <div>
+      <dt>速度感</dt>
+      <dd>冲刺、甩动或方向性拖影让速度一眼可见。</dd>
+    </div>
+    <div>
+      <dt>节奏感</dt>
+      <dd>动作有可辨认的拍点、停顿或接力顺序。</dd>
+    </div>
+    <div>
+      <dt>轻快</dt>
+      <dd>弹跳、短促反馈或活泼的小动作显得轻盈。</dd>
+    </div>
+    <div>
+      <dt>舒缓</dt>
+      <dd>变化缓慢而柔和，视线可以停留。</dd>
+    </div>
+    <div>
+      <dt>梦幻</dt>
+      <dd>光晕、漂浮或反常的变化让画面带有幻想感。</dd>
+    </div>
+    <div>
+      <dt>复古</dt>
+      <dd>胶片、旧屏幕、机械字牌或印刷纹理唤起年代感。</dd>
+    </div>
+    <div>
+      <dt>手作感</dt>
+      <dd>纸边、笔触、着色或绘制姿态保留手工痕迹。</dd>
+    </div>
+    <div>
+      <dt>自然真实</dt>
+      <dd>重力、动作、光影或合成关系符合日常观察。</dd>
+    </div>
+    <div>
+      <dt>空间感</dt>
+      <dd>遮挡、远近、透视或不同平面之间的移动体现纵深。</dd>
+    </div>
+    <div>
+      <dt>聚焦</dt>
+      <dd>视线被引到某个字、物体或画面细节。</dd>
+    </div>
+    <div>
+      <dt>对比鲜明</dt>
+      <dd>前后状态或并列画面的差异容易辨认。</dd>
+    </div>
+    <div>
+      <dt>逐层展开</dt>
+      <dd>线条、部件或信息依次出现，逐步凑成全貌。</dd>
+    </div>
+  </dl>
+</details>

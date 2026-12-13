@@ -1,36 +1,48 @@
 # Motion Atlas · 代码生成视频动效图鉴
 
-[![Motion Atlas by achooachoo — 200 effects, 22 families, 6 workflows](assets/motion-atlas-cover.jpg)](https://achooachoo.github.io/code-video-motion-atlas/)
+[![Motion Atlas · 200 个代码动效，22 个家族。剪纸丹顶鹤飞过芦荡，下方是六个不同技法的镜头。](assets/motion-atlas-cover.jpg)](index.html)
 
-**《代码生成视频史上最全版-原理+提示词+动效三合一》**
+[中文图鉴](index.html)　·　[English](index.en.html)　·　[渲染与验证](studio/README.md)　·　[模型用中文资料](llms.zh.md)　·　[English Markdown](llms.en.md)
 
-[打开中文图鉴](https://achooachoo.github.io/code-video-motion-atlas/)　·　[Explore in English](https://achooachoo.github.io/code-video-motion-atlas/index.en.html)　·　[下载完整离线包 / Download](https://github.com/achooachoo/code-video-motion-atlas/releases/latest)　·　[中文 LLM 版](llms.zh.md)　·　[English LLM edition](llms.en.md)
-
-看到一个动效，怎么把它写成能执行的制作指令？这本图鉴把 **200 条可播放的成片**与各自的实现原理、镜头提示词、节奏参数和验收方法放在一起。你可以按观看效果、使用场景和特效类型组合筛选，也可以隐藏名称盲看，判断画面是否真的达到了预期。
+为了让纸鹤看起来像折出来的纸，抬翅时投影要离纸面多远？一块纸板怎样撑起一座小镇？这套图鉴把 **200 个镜头** 和实现它们的代码放在一起。每个条目都能逐帧看，附有实际做法、可改写的提示词和验收方法。
 
 ## 先看三个镜头
 
-[![三条成片同时播放。左侧是重块触地后的冲击波，中间是连续起伏的粒子波面，右侧是随翻页展开的立体纸景。](assets/motion-atlas-reel.gif)](https://achooachoo.github.io/code-video-motion-atlas/#catalog)
+[![左侧铜箔蛾翼在热边后碎成细粒，中间山村随书页打开，右侧液面在灯带下隆起尖峰。](assets/motion-atlas-reel.gif)](index.html#catalog)
 
-| 镜头 | 看哪里 | 打开条目 |
+| 编号 | 看哪里 | 实现 |
 | --- | --- | --- |
-| **157　砸地冲击环与命中反馈** | 波前先拍到近靶，再拍到远靶。停在两次撞击之间，远靶还应直立。 | [中文](https://achooachoo.github.io/code-video-motion-atlas/#entry-157) · [English](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#entry-157) |
-| **159　起伏粒子波面** | 沿波面追一粒亮点，看它怎样随相邻点升降，同时维持点阵的连续性。 | [中文](https://achooachoo.github.io/code-video-motion-atlas/#entry-159) · [English](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#entry-159) |
-| **187　立体书开页联动弹起** | 慢慢拖动进度条，观察纸景怎样跟随书页夹角立起，折脚始终连着纸面。 | [中文](https://achooachoo.github.io/code-video-motion-atlas/#entry-187) · [English](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#entry-187) |
+| [034　纹理溶蚀](media/034.mp4) | 停在半片翅膀尚存的瞬间，火星应该跟着正在分解的边缘。 | [masks.js](studio/masks.js) |
+| [187　立体书开页联动弹起](media/187.mp4) | 书页半开时，看近处房屋的折脚是否还连着纸面。 | [craft.js](studio/craft.js) |
+| [192　磁流体尖峰簇](media/192.mp4) | 追踪一条玫红反光，看它如何从低丘到尖顶逐渐收窄。 | [fluids.js](studio/fluids.js) |
 
-## 怎么用这本图鉴
+## 打开图鉴
 
-- **做镜头**：先在[代码生成方法](https://achooachoo.github.io/code-video-motion-atlas/#generate)选择路线。Canvas 2D 适合逐帧笔触和粒子，ManimGL 用于空间与机位，Manim Community 用于数学推演，HyperFrames 组织网页图层，Remotion 驱动数据模板，OpenMontage 编排多镜头。
-- **找效果**：在[动效目录](https://achooachoo.github.io/code-video-motion-atlas/#catalog)同时选用途、观感和特效类型。例如，想做有冲击力的动作高光，可以组合“动作高光”“震撼”“物理特效”，先看成片，再复制该条提示词。
-- **交给模型**：从 [llms.zh.md](llms.zh.md) 或 [llms.en.md](llms.en.md) 读取制作方法和目标编号。例如检索二级标题 `## 157`，取该段直到下一个二级标题，替换场景、主体和交付尺寸即可。
-- **离线使用**：从 [Releases](https://github.com/achooachoo/code-video-motion-atlas/releases/latest) 下载完整 ZIP，解压并打开 `index.html` 或 `index.en.html`。成片存放在 `media/`，按三位编号对应条目。
+- [线上中文图鉴](https://achooachoo.github.io/code-video-motion-atlas/) 和 [英文图鉴](https://achooachoo.github.io/code-video-motion-atlas/index.en.html) 显示 GitHub Pages 已部署的版本。查看当前分支，可在 GitHub 选择 **Code → Download ZIP**，完整解压后打开 index.html 或 index.en.html。浏览和播放无需安装依赖。
+- 先看 24 条精选，或按场景、类型、观感、家族和取帧方式交叉筛选。点击书签可在浏览器中收藏。盲看会打乱当前结果，等你揭晓后再显示技法。
+- 按 / 搜索，输入 062 会精确定位纸鹤。在播放器里用左右方向键逐帧前后移动，J 看下一条，K 看上一条。帧号从 0 开始。链接中的 #entry-062 可直接定位条目。
+- 200 条成片均为 1280 × 720、24 fps、H.264，保留 19 条 AAC 音轨和 6 套英文字幕。每一帧右上角的字标都使用同一个 [achooachoo 矢量文件](assets/achooachoo.svg)。
+
+## 用代码复现
+
+在仓库根目录执行以下命令，可以直接画出第 062 号剪纸鹤。
+
+~~~sh
+npm ci --prefix studio
+python3 studio/make.py 062 --output out
+python3 studio/verify.py 062 --media out
+~~~
+
+[渲染说明](studio/README.md) 列出了 Node.js、Python、FFmpeg 和字体要求，也说明如何一次重建全部成片。126 条可独立绘制，另外 74 条会读取早期版本的画面或音轨。完整克隆可以直接从版本历史提取所需文件。
+
+想改编镜头时，可查 [六种制作路线](references/methods.zh.html)、[工具与项目实测](references/github.zh.html)、[样本调研](references/research.zh.html) 和 [35 项扩充记录](references/expansion.zh.html)。把条目交给模型时，在 [llms.zh.md](llms.zh.md) 中按三位编号检索，取完整的二级标题段落。建议的制作路线、示意模型与实际渲染代码在条目中分开标明。
 
 ## English
 
-Motion Atlas is a bilingual field guide to making video with code. Across **22 motion families**, each of the 200 entries pairs a finished clip with its mechanism, a production prompt, timing parameters and a way to judge the result on screen. The six workflows at the front help you choose a tool before you build a shot.
+Motion Atlas is a bilingual collection of **200 playable studies in 22 families**. Each pairs a shot with its actual rendering code, an adaptable brief and practical review criteria. Try [034](media/034.mp4) for a moving erosion front, [187](media/187.mp4) for a hinged pop-up town and [192](media/192.mp4) for specular reflections on a rising fluid surface.
 
-[Choose a workflow](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#generate) · [Browse the films](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#catalog) · [Read the LLM edition](llms.en.md)
+The [live English site](https://achooachoo.github.io/code-video-motion-atlas/index.en.html) follows the deployed Pages version. To see this branch, download its ZIP, extract the whole folder and open index.en.html. Search by ID, combine filters, save clips locally or shuffle the current results for a blind screening. Press the arrow keys to step through frames, J for the next clip and K for the previous one. Six clips include timed English subtitles.
 
-The two editions share the same 720p, 24 fps clips. Six clips with Mandarin vocals have timed English captions. For a worked example, open [157 · Ground-Slam Shockwave](https://achooachoo.github.io/code-video-motion-atlas/index.en.html#entry-157) and pause between the two targets’ reactions. The farther target should still be upright.
+The [rendering guide](studio/README.md) covers dependencies, source footage and tests. The commands above draw the cut-paper crane using code alone. For an adaptable brief, find the corresponding three-digit heading in the [English Markdown edition](llms.en.md). See also the [six workflows](references/methods.en.html), [tool studies](references/github.en.html), [research notes](references/research.en.html) and [additional review criteria](references/expansion.en.html).
 
-发现成片、参数或翻译有出入？欢迎在 [Issues](https://github.com/achooachoo/code-video-motion-atlas/issues) 附上三位编号和时间点。For corrections, include the effect ID and the timestamp you checked.
+[提交问题或勘误 / Report an issue](https://github.com/achooachoo/code-video-motion-atlas/issues)　请附编号和时间点。Include the clip ID and timestamp.

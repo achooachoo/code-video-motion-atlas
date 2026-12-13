@@ -1,0 +1,516 @@
+{
+  "families": [
+    {
+      "id": "move",
+      "title": "物体运动与表演节奏",
+      "section": "主体与图形",
+      "blurb": "只改变一个对象的位置、尺寸、方向或运动时机，用于让观众注意到它的进入、强调和离开。",
+      "use": "常见片型　栏目包装、标题、操作反馈、二维角色　·　可用实现　Canvas / SVG / GSAP / Remotion",
+      "links": [
+        [
+          "W3C 缓动函数",
+          "https://www.w3.org/TR/css-easing-1/"
+        ],
+        [
+          "GSAP 时间轴 Skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "type",
+      "title": "标题与字形动画",
+      "section": "主体与图形",
+      "blurb": "变化发生在笔画、字形、字距或词组自身。主任务是让标题成立、强调或换形。",
+      "use": "常见片型　片头、歌词标题、广告文案、章节卡　·　可用实现　SVG / Canvas / GSAP SplitText / Remotion",
+      "links": [
+        [
+          "GSAP 插件 Skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins/SKILL.md"
+        ],
+        [
+          "SVG 路径规范",
+          "https://www.w3.org/TR/SVG2/paths.html"
+        ]
+      ]
+    },
+    {
+      "id": "sub",
+      "title": "字幕、标注与指示",
+      "section": "信息与版式",
+      "blurb": "观众同时看主体与解释文字。词界、指向和停留时间决定信息能否读懂。",
+      "use": "常见片型　口播、访谈、教学、新闻、实拍演示　·　可用实现　Remotion Captions / ASS + libass / Canvas",
+      "links": [
+        [
+          "Remotion 字幕 Skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+        ],
+        [
+          "libass 渲染接口",
+          "https://github.com/libass/libass/blob/841c52561c39df6767e3948efa8e5307efb11f1f/libass/ass.h"
+        ]
+      ]
+    },
+    {
+      "id": "vector",
+      "title": "路径、矢量与轮廓变形",
+      "section": "主体与图形",
+      "blurb": "变化发生在轮廓本身或沿线的位置，适合图标、线稿及精确的形状过渡。",
+      "use": "常见片型　图解、品牌图形、教学、工程线稿　·　可用实现　SVG / Flubber / Canvas Path2D",
+      "links": [
+        [
+          "SVG 路径规范",
+          "https://www.w3.org/TR/SVG2/paths.html"
+        ],
+        [
+          "Flubber 轮廓插值",
+          "https://github.com/veltman/flubber/blob/0cadadf3eb15cd5b2ec7c45c70601ff88b76a6c3/README.md"
+        ]
+      ]
+    },
+    {
+      "id": "mask",
+      "title": "遮罩与局部显隐",
+      "section": "主体与图形",
+      "blurb": "同一个镜头内，只有一部分内容被揭示、遮住或替换。遮罩画什么，观众就看到什么。",
+      "use": "常见片型　界面、编辑包装、标题、局部产品展示　·　可用实现　Canvas 合成 / SVG mask / GLSL / FFmpeg",
+      "links": [
+        [
+          "W3C 合成与混合",
+          "https://www.w3.org/TR/compositing-1/"
+        ],
+        [
+          "Canvas 像素合成",
+          "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation"
+        ],
+        [
+          "GL Transitions 转场规范",
+          "https://github.com/gl-transitions/gl-transitions/blob/4b62c75b05a43738c4919d8e037b1250fb13f7c2/README.md"
+        ]
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "界面操作与布局变化",
+      "section": "信息与版式",
+      "blurb": "元素的身份保持一致，状态、位置或交互结果发生改变。观众需要看懂操作因果。",
+      "use": "常见片型　软件演示、产品发布、交互教学、电商　·　可用实现　HTML / SVG / GSAP Flip / Remotion",
+      "links": [
+        [
+          "GSAP Flip 布局过渡",
+          "https://gsap.com/docs/v3/Plugins/Flip/"
+        ],
+        [
+          "GSAP 时间轴 Skill",
+          "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "多画面与视窗编排",
+      "section": "信息与版式",
+      "blurb": "多个画面在同一画幅中同时可见，通过大小、时序和位置建立对应关系。",
+      "use": "常见片型　访谈、赛事、对比评测、多场景叙事　·　可用实现　FFmpeg overlay / xstack / Canvas / 网页布局",
+      "links": [
+        [
+          "FFmpeg 滤镜文档",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "W3C 合成与混合",
+          "https://www.w3.org/TR/compositing-1/"
+        ],
+        [
+          "Remotion 转场规则",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-markup/transitions.md"
+        ]
+      ]
+    },
+    {
+      "id": "data",
+      "title": "图表、数值与知识图解",
+      "section": "信息与版式",
+      "blurb": "把时间、数量、关系或推导过程编码到画面。数据语义决定哪些属性可以插值。",
+      "use": "常见片型　数据新闻、科普、财报、课程、赛事　·　可用实现　D3 / SVG / Canvas / Manim",
+      "links": [
+        [
+          "D3 线与曲线",
+          "https://d3js.org/d3-shape/line"
+        ],
+        [
+          "D3 数据尺度",
+          "https://d3js.org/d3-scale"
+        ],
+        [
+          "Manim 动画机制",
+          "https://docs.manim.community/en/stable/guides/deep_dive.html"
+        ]
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "地图、路线与地理叙事",
+      "section": "信息与版式",
+      "blurb": "经纬度和地理边界决定画面，投影变化会影响路线、面积与镜头速度。",
+      "use": "常见片型　旅行、新闻、历史、物流与地理科普　·　可用实现　D3 Geo / MapLibre / Three.js",
+      "links": [
+        [
+          "D3 地理路径",
+          "https://d3js.org/d3-geo/path"
+        ],
+        [
+          "MapLibre GL JS",
+          "https://github.com/maplibre/maplibre-gl-js"
+        ],
+        [
+          "Remotion 地图 Skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-maps/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "draw",
+      "title": "逐格绘画与二维画风",
+      "section": "主体与图形",
+      "blurb": "材料痕迹、笔触顺序和换姿频率构成风格。纹理和动作节拍需要分别设计。",
+      "use": "常见片型　手绘 MV、绘本、科普、片头、游戏　·　可用实现　p5.js / Canvas / 图集 / 手绘关键姿势",
+      "links": [
+        [
+          "painted-animation Skill",
+          "https://github.com/tuzhechen2005/opus-video-skills/blob/dafed5bd55eb8bca01baeff2b059cab2446cf042/skills/painted-animation/SKILL.md"
+        ],
+        [
+          "Aseprite 逐格与精灵图",
+          "https://github.com/aseprite/aseprite"
+        ],
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "transition",
+      "title": "跨镜转场",
+      "section": "镜头与剪辑",
+      "blurb": "输入是前后两个镜头，输出是交接期间的一帧。两端落点与中段的视觉理由同样重要。",
+      "use": "常见片型　剧情、综艺、产品片、MV、栏目包装　·　可用实现　FFmpeg xfade / GLSL / Remotion Transitions",
+      "links": [
+        [
+          "GL Transitions 转场规范",
+          "https://github.com/gl-transitions/gl-transitions/blob/4b62c75b05a43738c4919d8e037b1250fb13f7c2/README.md"
+        ],
+        [
+          "FFmpeg 滤镜文档",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "Remotion 转场规则",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-markup/transitions.md"
+        ],
+        [
+          "video-shotcraft 镜头卡 Skill",
+          "https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "edit",
+      "title": "时间重映射与剪辑节奏",
+      "section": "镜头与剪辑",
+      "blurb": "控制观众在哪个输出时刻看到源片的哪一帧，或先听见哪一段声音。",
+      "use": "常见片型　体育、纪录、剧情、短视频、教程　·　可用实现　FFmpeg / OpenTimelineIO / 按帧剪辑表",
+      "links": [
+        [
+          "OpenTimelineIO 剪辑时间线",
+          "https://github.com/AcademySoftwareFoundation/OpenTimelineIO"
+        ],
+        [
+          "FFmpeg 滤镜文档",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ],
+        [
+          "motion-graphics Skill",
+          "https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "摄影机、视差与焦点",
+      "section": "镜头与剪辑",
+      "blurb": "通过视点、焦距、景深或轨迹变化组织注意力，同一场景里的空间关系要能追踪。",
+      "use": "常见片型　产品、建筑、纪录、虚拟摄影、游戏过场　·　可用实现　Three.js / Blender / 2.5D 图层",
+      "links": [
+        [
+          "Three.js 透视相机",
+          "https://threejs.org/docs/pages/PerspectiveCamera.html"
+        ],
+        [
+          "Three.js 后期处理项目",
+          "https://github.com/pmndrs/postprocessing"
+        ],
+        [
+          "OpenCV 几何变换",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/imgproc/include/opencv2/imgproc.hpp"
+        ],
+        [
+          "video-shotcraft 镜头卡 Skill",
+          "https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "object",
+      "title": "三维物体、结构与场景",
+      "section": "生成与表演",
+      "blurb": "展示物体的体积、连接方式或内部关系。需要几何、坐标与结构可解释。",
+      "use": "常见片型　工业演示、建筑、科学可视化、场景搭建　·　可用实现　Three.js / Blender / 程序建模",
+      "links": [
+        [
+          "Three.js 动画系统",
+          "https://github.com/mrdoob/three.js/blob/1d3772857eb8970ce24b3757980c5e9d46c0d6ff/src/animation/AnimationMixer.js"
+        ],
+        [
+          "Three.js 透视相机",
+          "https://threejs.org/docs/pages/PerspectiveCamera.html"
+        ],
+        [
+          "Blender 渲染手册",
+          "https://docs.blender.org/manual/en/4.5/render/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "character",
+      "title": "角色、骨骼与面部表演",
+      "section": "生成与表演",
+      "blurb": "让同一角色在多帧里保持身体结构、脚部接触、目光和表情连续。",
+      "use": "常见片型　角色动画、数字人、动画短片、游戏、口播　·　可用实现　骨骼与 IK / Blend Shapes / 精灵图 / 动作缓存",
+      "links": [
+        [
+          "Three.js 动画系统",
+          "https://github.com/mrdoob/three.js/blob/1d3772857eb8970ce24b3757980c5e9d46c0d6ff/src/animation/AnimationMixer.js"
+        ],
+        [
+          "Spine 骨骼动画运行库",
+          "https://github.com/EsotericSoftware/spine-runtimes"
+        ]
+      ]
+    },
+    {
+      "id": "particle",
+      "title": "粒子、群体与环境发射",
+      "section": "生成与表演",
+      "blurb": "大量独立元素用发射、轨迹、寿命和群体规则形成整体。确定终点的聚散和依赖历史的群体模拟需要分别实现。",
+      "use": "常见片型　片头、天气、舞台、游戏、科学可视化　·　可用实现　Canvas / Three.js Points / three.quarks / GPU 实例",
+      "links": [
+        [
+          "three.quarks 粒子系统",
+          "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/packages/three.quarks/src/ParticleSystem.ts"
+        ],
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ]
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "物理、形变与体积模拟",
+      "section": "生成与表演",
+      "blurb": "弹性、接触、流动或破裂由前一状态推导。需要精确复现时保存模拟结果。",
+      "use": "常见片型　材料演示、动效广告、动画、自然现象　·　可用实现　Matter.js / Blender 物理 / 网格缓存 / 体积序列",
+      "links": [
+        [
+          "Matter.js 步进引擎",
+          "https://github.com/liabru/matter-js/blob/b8ee71cd7f9b49f53639ddaedd6254f1929bcbe5/src/core/Engine.js"
+        ],
+        [
+          "Blender 物理模拟手册",
+          "https://docs.blender.org/manual/en/4.5/physics/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "texture",
+      "title": "程序纹理、表面与印刷",
+      "section": "生成与表演",
+      "blurb": "表面图案、材质参数或生成规则随时间变化。可独立用作背景，也可附着在物体上。",
+      "use": "常见片型　视觉音乐、包装、创意广告、材料展示　·　可用实现　GLSL / p5.js / 程序材质 / Canvas 分色",
+      "links": [
+        [
+          "algorithmic-art Skill",
+          "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art/SKILL.md"
+        ],
+        [
+          "p5.riso 色版示例",
+          "https://github.com/antiboredom/p5.riso/blob/a033edb2080bd937e16c3a4f0bbc81930c33da36/examples/Animation/sketch.js"
+        ],
+        [
+          "Blender 程序纹理节点",
+          "https://docs.blender.org/manual/en/4.5/render/shader_nodes/textures/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "light",
+      "title": "照明、阴影与镜头成像",
+      "section": "光色与实拍",
+      "blurb": "光源、遮挡、速度或镜片改变观众看到的亮度、锐度与空间感。",
+      "use": "常见片型　产品、电影、建筑、片头、虚拟摄影　·　可用实现　Three.js / Blender / 后期合成 / HDR 渲染",
+      "links": [
+        [
+          "Three.js 后期处理项目",
+          "https://github.com/pmndrs/postprocessing"
+        ],
+        [
+          "Blender 渲染手册",
+          "https://docs.blender.org/manual/en/4.5/render/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "色彩、影像风格与信号失真",
+      "section": "光色与实拍",
+      "blurb": "改变色调、采样方式或显示信号，适合时间、介质与叙事风格的转换。",
+      "use": "常见片型　复古包装、MV、游戏、纪录、片头　·　可用实现　FFmpeg / GLSL / PixiJS Filters / OpenColorIO",
+      "links": [
+        [
+          "PixiJS Filters",
+          "https://github.com/pixijs/filters/blob/e9d1ca987864f121680bb0d7e9612c05b37748de/README.md"
+        ],
+        [
+          "OpenColorIO 色彩管理",
+          "https://github.com/AcademySoftwareFoundation/OpenColorIO"
+        ],
+        [
+          "FFmpeg 滤镜文档",
+          "https://github.com/FFmpeg/FFmpeg/blob/b8da6e3cba7ed9033edcec8387ec56efecb3e8e2/doc/filters.texi"
+        ]
+      ]
+    },
+    {
+      "id": "comp",
+      "title": "跟踪、抠像与实拍合成",
+      "section": "光色与实拍",
+      "blurb": "已有镜头的机位、前景遮挡与色光约束新增元素。能否做好，先取决于素材质量和可解算信息。",
+      "use": "常见片型　实拍产品、影视、体育转播、采访、屏幕替换　·　可用实现　OpenCV / FFmpeg / Blender 合成 / alpha 与深度通道",
+      "links": [
+        [
+          "OpenCV 视频跟踪",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/video/include/opencv2/video/tracking.hpp"
+        ],
+        [
+          "OpenCV 几何变换",
+          "https://github.com/opencv/opencv/blob/4a401fd4aa7200166868da4a7e84566a04daa238/modules/imgproc/include/opencv2/imgproc.hpp"
+        ],
+        [
+          "W3C 合成与混合",
+          "https://www.w3.org/TR/compositing-1/"
+        ]
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "音频驱动的视觉变化",
+      "section": "声音与节奏",
+      "blurb": "听觉信息提供时间或强度，画面根据重拍、频段、波形或关键词作出不同响应。",
+      "use": "常见片型　MV、播客、舞台、口播、画面解说　·　可用实现　librosa / Meyda / 词级时间表 / 离线音频分析",
+      "links": [
+        [
+          "Meyda 音频特征",
+          "https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/docs/audio-features.md"
+        ],
+        [
+          "librosa 节拍追踪",
+          "https://librosa.org/doc/0.11.0/generated/librosa.beat.beat_track.html"
+        ],
+        [
+          "Remotion 字幕 Skill",
+          "https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+        ],
+        [
+          "motion-graphics Skill",
+          "https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+        ]
+      ]
+    }
+  ],
+  "fx-type": {
+    "粒子特效": "1",
+    "物理特效": "2",
+    "光影特效": "3",
+    "运动特效": "4",
+    "文字与图形特效": "5",
+    "信息与界面特效": "6",
+    "合成与转场特效": "7",
+    "空间与结构特效": "8",
+    "角色特效": "9",
+    "风格与材质特效": "10",
+    "音频驱动特效": "11",
+    "其他特效": "12"
+  },
+  "effect": {
+    "炫酷": "1",
+    "震撼": "2",
+    "震动": "3",
+    "突然": "4",
+    "速度感": "5",
+    "丝滑": "6",
+    "节奏感": "7",
+    "轻快": "8",
+    "舒缓": "9",
+    "梦幻": "10",
+    "复古": "11",
+    "手作感": "12",
+    "自然真实": "13",
+    "空间感": "14",
+    "聚焦": "15",
+    "对比鲜明": "16",
+    "逐层展开": "17"
+  },
+  "family": {
+    "物体运动与表演节奏": "move",
+    "标题与字形动画": "type",
+    "字幕、标注与指示": "sub",
+    "路径、矢量与轮廓变形": "vector",
+    "遮罩与局部显隐": "mask",
+    "界面操作与布局变化": "ui",
+    "多画面与视窗编排": "layout",
+    "图表、数值与知识图解": "data",
+    "地图、路线与地理叙事": "geo",
+    "逐格绘画与二维画风": "draw",
+    "跨镜转场": "transition",
+    "时间重映射与剪辑节奏": "edit",
+    "摄影机、视差与焦点": "camera",
+    "三维物体、结构与场景": "object",
+    "角色、骨骼与面部表演": "character",
+    "粒子、群体与环境发射": "particle",
+    "物理、形变与体积模拟": "physics",
+    "程序纹理、表面与印刷": "texture",
+    "照明、阴影与镜头成像": "light",
+    "色彩、影像风格与信号失真": "signal",
+    "跟踪、抠像与实拍合成": "comp",
+    "音频驱动的视觉变化": "audio"
+  },
+  "usage": {
+    "片头": "open",
+    "转场": "transition",
+    "片尾": "end",
+    "字幕": "captions",
+    "产品展示": "product",
+    "数据讲解": "data",
+    "教程演示": "tutorial",
+    "地图导览": "map",
+    "口播访谈": "talk",
+    "角色表演": "acting",
+    "叙事镜头": "story",
+    "动作高光": "highlight",
+    "氛围背景": "mood",
+    "音乐卡点": "music",
+    "实拍包装": "plate"
+  }
+}

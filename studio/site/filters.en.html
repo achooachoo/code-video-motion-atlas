@@ -1,0 +1,356 @@
+<div class="filters">
+  <div class="scene-control">
+    <span id="scene-caption">Use case</span>
+    <details class="scene-picker" id="usage-picker">
+      <summary aria-labelledby="scene-caption scene-choice"><span id="scene-choice">All</span></summary>
+      <div class="scene-menu">
+        <p>Select several to see effects suited to any of your choices.</p>
+        <fieldset>
+          <legend>Position in sequence</legend>
+          <label><input type="checkbox" value="open" /><span>Opening</span></label
+          ><label><input type="checkbox" value="transition" /><span>Transition</span></label
+          ><label><input type="checkbox" value="end" /><span>Ending</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Presenting information</legend>
+          <label><input type="checkbox" value="captions" /><span>Captions</span></label
+          ><label><input type="checkbox" value="product" /><span>Product showcase</span></label
+          ><label><input type="checkbox" value="data" /><span>Data explanation</span></label
+          ><label><input type="checkbox" value="tutorial" /><span>Tutorial</span></label
+          ><label><input type="checkbox" value="map" /><span>Map tour</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>People and narrative</legend>
+          <label><input type="checkbox" value="talk" /><span>Talking heads and interviews</span></label
+          ><label><input type="checkbox" value="acting" /><span>Character performance</span></label
+          ><label><input type="checkbox" value="story" /><span>Narrative shot</span></label
+          ><label><input type="checkbox" value="highlight" /><span>Action highlight</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Picture and sound</legend>
+          <label><input type="checkbox" value="mood" /><span>Atmospheric background</span></label
+          ><label><input type="checkbox" value="music" /><span>Music synchronization</span></label
+          ><label><input type="checkbox" value="plate" /><span>Live-action graphics</span></label>
+        </fieldset>
+        <button id="scene-done" type="button">Done</button>
+      </div>
+    </details>
+  </div>
+  <label for="fx-type"
+    >Effect type<select id="fx-type">
+      <option value="">All</option>
+      <option value="1">Particles</option>
+      <option value="2">Physics</option>
+      <option value="3">Lighting and optics</option>
+      <option value="4">Motion</option>
+      <option value="5">Text and graphics</option>
+      <option value="6">Information and interface</option>
+      <option value="7">Compositing and transitions</option>
+      <option value="8">Space and structure</option>
+      <option value="9">Characters</option>
+      <option value="10">Style and materials</option>
+      <option value="11">Audio-driven effects</option>
+      <option value="12">Other effects</option>
+    </select></label
+  ><label for="effect"
+    >Visual impression<select id="effect">
+      <option value="">All</option>
+      <optgroup label="Impact and speed">
+        <option value="1">Showy</option>
+        <option value="2">High impact</option>
+        <option value="3">Shaky</option>
+        <option value="4">Sudden</option>
+        <option value="5">Fast</option>
+      </optgroup>
+      <optgroup label="Motion and rhythm">
+        <option value="6">Smooth</option>
+        <option value="7">Rhythmic</option>
+        <option value="8">Playful</option>
+        <option value="9">Calm</option>
+      </optgroup>
+      <optgroup label="Atmosphere and texture">
+        <option value="10">Dreamlike</option>
+        <option value="11">Retro</option>
+        <option value="12">Handmade</option>
+        <option value="13">Lifelike</option>
+      </optgroup>
+      <optgroup label="Space and attention">
+        <option value="14">Spatial depth</option>
+        <option value="15">Focused</option>
+        <option value="16">High contrast</option>
+        <option value="17">Layered reveal</option>
+      </optgroup>
+    </select></label
+  ><label for="family"
+    >Motion family<select id="family">
+      <option value="">All</option>
+      <option value="move">Object Motion and Performance Timing</option>
+      <option value="type">Titles and Typography</option>
+      <option value="sub">Captions, Callouts, and Pointers</option>
+      <option value="vector">Paths, Vectors, and Contour Morphing</option>
+      <option value="mask">Masks and Local Reveals</option>
+      <option value="ui">Interface Interaction and Layout Changes</option>
+      <option value="layout">Multiple Views and Window Layouts</option>
+      <option value="data">Charts, Metrics, and Explanatory Diagrams</option>
+      <option value="geo">Maps, Routes, and Geographic Storytelling</option>
+      <option value="draw">Frame-by-Frame Drawing and 2D Styles</option>
+      <option value="transition">Shot Transitions</option>
+      <option value="edit">Time Remapping and Editing Rhythm</option>
+      <option value="camera">Camera Movement, Parallax, and Focus</option>
+      <option value="object">3D Objects, Structures, and Scenes</option>
+      <option value="character">Characters, Rigs, and Facial Performance</option>
+      <option value="particle">Particles, Flocks, and Environmental Emitters</option>
+      <option value="physics">Physics, Deformation, and Volumetric Simulation</option>
+      <option value="texture">Procedural Textures, Surfaces, and Print</option>
+      <option value="light">Lighting, Shadows, and Lens Effects</option>
+      <option value="signal">Color, Image Styles, and Signal Distortion</option>
+      <option value="comp">Tracking, Keying, and Live-Action Compositing</option>
+      <option value="audio">Audio-Driven Visuals</option>
+    </select></label
+  ><label for="method"
+    >Generation method<select id="method">
+      <option value="">All</option>
+      <option value="D">D · Per-frame calculation</option>
+      <option value="K">K · Source assets or keyframes</option>
+      <option value="S">S · Precomputed simulation</option>
+      <option value="A">A · Input analysis</option>
+    </select></label
+  >
+</div>
+
+<details class="effect-guide">
+  <summary>How to choose a use case, effect type, or visual impression</summary>
+  <h3>Use case</h3>
+  <p>
+    An effect can serve several purposes or positions in a sequence. Use-case counts overlap. Each
+    matching effect appears once in the results.
+  </p>
+  <dl>
+    <div>
+      <dt>Opening</dt>
+      <dd>Establish a title, theme, or memorable opening image.</dd>
+    </div>
+    <div>
+      <dt>Transition</dt>
+      <dd>Move between two shots, chapters, or visual states.</dd>
+    </div>
+    <div>
+      <dt>Ending</dt>
+      <dd>Let credits, a closing motif, or the final scene settle so viewers can linger.</dd>
+    </div>
+    <div>
+      <dt>Captions</dt>
+      <dd>Present dialogue, lyrics, name straps, and on-screen annotations.</dd>
+    </div>
+    <div>
+      <dt>Product showcase</dt>
+      <dd>Show appearance, material, structure, function, or details of use.</dd>
+    </div>
+    <div>
+      <dt>Data explanation</dt>
+      <dd>Explain values, rankings, trends, distributions, or relationships in data.</dd>
+    </div>
+    <div>
+      <dt>Tutorial</dt>
+      <dd>Demonstrate steps, explain a mechanism, or compare a result with its starting point.</dd>
+    </div>
+    <div>
+      <dt>Map tour</dt>
+      <dd>Establish locations, terrain, regional boundaries, and progress along a route.</dd>
+    </div>
+    <div>
+      <dt>Talking heads and interviews</dt>
+      <dd>
+        Accompany a speaker or conversation, introduce a name, or alternate between speaker and
+        illustration.
+      </dd>
+    </div>
+    <div>
+      <dt>Character performance</dt>
+      <dd>
+        Convey poses, expressions, and intentions through the movement of people, animals, or
+        anthropomorphic characters.
+      </dd>
+    </div>
+    <div>
+      <dt>Narrative shot</dt>
+      <dd>Advance a story through changes in viewpoint, gaze, action, or time.</dd>
+    </div>
+    <div>
+      <dt>Action highlight</dt>
+      <dd>Emphasize movement, speed, contact, or a decisive moment.</dd>
+    </div>
+    <div>
+      <dt>Atmospheric background</dt>
+      <dd>Sustain a scene's mood with light, color, texture, or environmental motion.</dd>
+    </div>
+    <div>
+      <dt>Music synchronization</dt>
+      <dd>Time changes, captions, cuts, or lighting to beats and musical sections.</dd>
+    </div>
+    <div>
+      <dt>Live-action graphics</dt>
+      <dd>Annotate live-action footage, replace imagery, adjust its tonal range, or clean up a shot.</dd>
+    </div>
+  </dl>
+  <h3>Effect type</h3>
+  <p>Each effect belongs to one of 12 types according to its principal visual change.</p>
+  <dl class="type-legend">
+    <div>
+      <dt>Particles</dt>
+      <dd>
+        Many small elements are emitted, disperse, form shapes, or follow a flow field. Examples include
+        sparks, schools of fish, and confetti.
+      </dd>
+    </div>
+    <div>
+      <dt>Physics</dt>
+      <dd>
+        Focus on how objects respond to forces, such as compression on landing, rope oscillation,
+        collisions, splashes, or fractures.
+      </dd>
+    </div>
+    <div>
+      <dt>Lighting and optics</dt>
+      <dd>
+        Focus, exposure, cast shadows, reflection, and refraction affect the image. Examples include rack
+        focus, highlight sweeps, and motion blur.
+      </dd>
+    </div>
+    <div>
+      <dt>Motion</dt>
+      <dd>
+        The subject or camera changes position, speed, orientation, or scale. Camera-shake compensation
+        also falls here.
+      </dd>
+    </div>
+    <div>
+      <dt>Text and graphics</dt>
+      <dd>
+        Letterforms, strokes, paths, or outlines change. Examples include a handwritten signature, a
+        contour morph, and an array of stamps.
+      </dd>
+    </div>
+    <div>
+      <dt>Information and interface</dt>
+      <dd>
+        Explain information with moving labels, controls, charts, or maps, such as reordering a ranking or
+        tracing a route.
+      </dd>
+    </div>
+    <div>
+      <dt>Compositing and transitions</dt>
+      <dd>
+        Combine, mask, or replace images, or connect two shots. Examples include split screen,
+        green-screen compositing, and whip-pan transitions.
+      </dd>
+    </div>
+    <div>
+      <dt>Space and structure</dt>
+      <dd>
+        Emphasize the spatial relationships between foreground and background, parts, or surfaces.
+        Examples include multiplane parallax, exploded views, and point clouds becoming surfaces.
+      </dd>
+    </div>
+    <div>
+      <dt>Characters</dt>
+      <dd>
+        Poses, rigs, expressions, and lip shapes convey a performance. Linked joints in robotic arms also
+        belong here.
+      </dd>
+    </div>
+    <div>
+      <dt>Style and materials</dt>
+      <dd>
+        Change the drawing style, surface texture, or signal characteristics, as in watercolor washes,
+        halftone dots, and film grain.
+      </dd>
+    </div>
+    <div>
+      <dt>Audio-driven effects</dt>
+      <dd>
+        Drive visuals from volume, frequency bands, beats, or word timing. Examples include karaoke color
+        sweeps and spectrum lights.
+      </dd>
+    </div>
+    <div>
+      <dt>Other effects</dt>
+      <dd>
+        This group covers changes to playback time or picture and sound edit points, including freeze
+        frames, reverse playback, jump cuts, and split edits.
+      </dd>
+    </div>
+  </dl>
+  <h3>Visual impression</h3>
+  <p>An effect can produce several visual impressions.</p>
+  <dl class="effect-legend">
+    <div>
+      <dt>Showy</dt>
+      <dd>Luminous trails, morphs, or image reassembly create a conspicuous visual change.</dd>
+    </div>
+    <div>
+      <dt>High impact</dt>
+      <dd>A collision, a sudden spatial shift, or a stage climax delivers a strong impact.</dd>
+    </div>
+    <div>
+      <dt>Smooth</dt>
+      <dd>Positions, shapes, or shots connect smoothly through changes of direction.</dd>
+    </div>
+    <div>
+      <dt>Shaky</dt>
+      <dd>The camera, subject, or a region of the picture visibly shakes or oscillates.</dd>
+    </div>
+    <div>
+      <dt>Sudden</dt>
+      <dd>An action or image starts, stops, or switches in an instant.</dd>
+    </div>
+    <div>
+      <dt>Fast</dt>
+      <dd>A sprint, whip movement, or directional trail makes speed immediately visible.</dd>
+    </div>
+    <div>
+      <dt>Rhythmic</dt>
+      <dd>The motion has distinct beats, pauses, or staggered cues.</dd>
+    </div>
+    <div>
+      <dt>Playful</dt>
+      <dd>Bounces, brief feedback, or lively small movements feel light on their feet.</dd>
+    </div>
+    <div>
+      <dt>Calm</dt>
+      <dd>Change is gentle and slow enough for the viewer's eye to linger.</dd>
+    </div>
+    <div>
+      <dt>Dreamlike</dt>
+      <dd>Halos, weightless motion, or improbable changes lend the image a dreamlike quality.</dd>
+    </div>
+    <div>
+      <dt>Retro</dt>
+      <dd>Film, old displays, mechanical signs, or print textures evoke a particular era.</dd>
+    </div>
+    <div>
+      <dt>Handmade</dt>
+      <dd>Paper edges, brushwork, coloring, or drawn poses preserve traces of handwork.</dd>
+    </div>
+    <div>
+      <dt>Lifelike</dt>
+      <dd>Gravity, movement, lighting, and compositing agree with everyday observation.</dd>
+    </div>
+    <div>
+      <dt>Spatial depth</dt>
+      <dd>Occlusion, distance, perspective, or movement between planes gives a sense of depth.</dd>
+    </div>
+    <div>
+      <dt>Focused</dt>
+      <dd>The viewer's eye is drawn to a word, object, or detail.</dd>
+    </div>
+    <div>
+      <dt>High contrast</dt>
+      <dd>Differences between successive states or adjacent views are easy to see.</dd>
+    </div>
+    <div>
+      <dt>Layered reveal</dt>
+      <dd>Lines, parts, or pieces of information appear in sequence until the whole is visible.</dd>
+    </div>
+  </dl>
+</details>

@@ -1,0 +1,5 @@
+# Keep the original CRLF line endings in the two standalone Markdown editions.
+llms.*.md -text whitespace=cr-at-eol
+*.mp4 binary
+*.jpg binary
+*.gif binary

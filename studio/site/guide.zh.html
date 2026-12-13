@@ -1,0 +1,356 @@
+<section class="big" id="generate" data-kicker="WORKFLOWS">
+  <h2>六种制作方法</h2>
+  <p class="intro">
+    先看输入和交付物。六条路线解决不同的制作任务，同一镜头可以由一条路线生成主体，再交给另一条合成。
+  </p>
+  <div class="routes-release">
+    <article class="tool-card">
+      <h3>ManimGL</h3>
+      <p class="task">空间结构与机位</p>
+      <p>当信息取决于前后遮挡或视角，先把主体、机位和近景参照放进同一三维坐标系。</p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 ManimGL 做一段 5 秒的空间演示。保持灯塔在构图中央，围绕它移动机位，让近处屋顶先遮住塔脚再移开。给出固定帧率的渲染入口，交付首、中、末帧和视频。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-a">操作详解</a>　·　<a href="#entry-087">示例 087</a>
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Canvas 2D</h3>
+      <p class="task">逐帧图形、笔触与粒子</p>
+      <p>
+        已有路线、路径或确定的形状时，直接由帧号计算坐标。把运动规则与绘制顺序分开，随机变化用固定种子。
+      </p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 Canvas 2D 绘制一条海岸步道。按路径实际弧长推进线尖，抵达桥的第一帧才亮出地名。用同一帧号重复渲染，端点必须落回同一坐标。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-b">操作详解</a>　·　<a href="#entry-056">示例 056</a>
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Manim Community</h3>
+      <p class="task">数学推导与对象对应</p>
+      <p>当观众需要跟随一次推导，把每个量映射到一个对象，让观众能跟踪它从哪一步变到哪一步。</p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 Manim Community 证明直角三角形的面积公式。复制一块等大的三角形，沿指定顶点旋转并拼成矩形，保留底和高的标注，拼合后才出现面积等式。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-c">操作详解</a>　·　<a href="#entry-054">示例 054</a>
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>HyperFrames</h3>
+      <p class="task">网页排版与时间轴</p>
+      <p>需要控制文字换行、遮罩和纸页遮挡时，让页面负责排版，用同一个时间轴定位每层。</p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 HyperFrames 将两页自然笔记做成翻页镜头。用书脊作旋转轴，把页背、背光和投影排在正确图层；能跳到翻页中点检查背面，最终完整显示第二页。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-d">操作详解</a>　·　<a href="#entry-072">示例 072</a>
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>Remotion</h3>
+      <p class="task">数据模板与多版本合成</p>
+      <p>内容由表格、字幕或多个语言版本驱动时，先校验输入，把版式、时长和图层写成可复用的组件。</p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 Remotion 读取两期借阅榜 JSON。按书目 ID 保持身份，名次改变时连续重排，数值与柱长共用同一个插值。用最长书名和并列数值各验一次。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-e">操作详解</a>　·　<a href="#entry-048">示例 048</a>
+      </footer>
+    </article>
+    <article class="tool-card">
+      <h3>OpenMontage</h3>
+      <p class="task">多镜头编排与交接</p>
+      <p>为每镜记录素材、切点、声桥和负责渲染的工具。素材变化时可定位到受影响的镜头。</p>
+      <details>
+        <summary class="prompt-summary">查看路线提示词</summary>
+        <div class="prompt-box">
+          <pre>
+用 OpenMontage 编排两个镜头，从唱片切到墙上时钟。先列镜头表，再交给相应渲染器。匹配切点两侧的圆心、直径和转向，保留各镜源时间与输出帧的对应。</pre>
+          <button type="button" data-copy="">复制提示词</button
+          ><span role="status" aria-live="polite"></span>
+        </div>
+      </details>
+      <footer>
+        <a href="references/methods.zh.html#route-f">操作详解</a>　·　<a href="#entry-073">示例 073</a>
+      </footer>
+    </article>
+  </div>
+  <h3 id="prompt-template">填一段制作需求</h3>
+  <p>
+    已选定动效时，可以直接使用条目内的提示词。需要更换题材、语言或画幅时，把下面方括号里的内容换成任务输入。
+  </p>
+  <div class="prompt-box">
+    <pre>
+请为【主题／受众／观看位置】制作一个【时长、分辨率、帧率】的代码生成镜头。使用动效【编号＋名称】，希望观众首先感到【观看效果】。输入为【素材与版本、数据、音频或关键姿势】，必须保持【精确文字、数值、身份或构图】。
+先给出适合的制作工具、取帧方式和选择理由。列出起手、峰值、收束的帧号及图层顺序，再交付可执行代码、渲染命令和 MP4。按【可观察的验收条件】检查正常播放和关键帧，缺少的输入请逐项标明。</pre>
+    <button type="button" data-copy="">复制提示词</button><span role="status" aria-live="polite"></span>
+  </div>
+  <p class="release-linkline">
+    <a href="#entry-157">打开 157 检查冲击节奏</a>　·　<a href="llms.zh.md">给模型的完整 Markdown</a>
+  </p>
+  <p class="caption-note">
+    例如，动作高光需要一次有重量的冲击，可组合筛选“动作高光 / 物理特效 / 震撼”，再打开 157
+    查看落点、尘环与远近反馈。
+  </p>
+  <details class="principles" open="open">
+    <summary>四种取帧方式与代码示意</summary>
+    <p class="intro">
+      条目标记的是建议优先采用的取帧方式。同一个效果可以换实现，例如简单回弹可用解析曲线，多个物体相撞就需要模拟。下列代码为示意，f
+      表示输出帧号。
+    </p>
+    <div class="routes">
+      <div class="route">
+        <b>D · 按帧计算</b><strong>给帧号就能画</strong>
+        <p>适合擦除、平移、描边和程序纹理。先规定起止帧，把进度限制到 0–1，再算空间或颜色。</p>
+        <pre>
+u = clamp((f-start)/(end-start), 0, 1)
+x = x0 + (x1-x0) * ease(u)</pre>
+      </div>
+      <div class="route">
+        <b>K · 素材或关键帧</b><strong>先定好要保持的东西</strong>
+        <p>输入可为图像、视频、骨骼姿势、真实数据或时间码。保留对象 ID，定义输出时间与源时间的对应。</p>
+        <pre>
+t = f / fps
+pose = interpolateKeys(keys, t)</pre>
+      </div>
+      <div class="route">
+        <b>S · 预模拟</b><strong>先推演，再按帧读取</strong>
+        <p>
+          用于布料、碰撞、流体或群体。保存初态、步长与缓存；连续状态之间可插值，离散事件按发生时刻查表。
+        </p>
+        <pre>
+cache = simulate(initial, fixedDt)
+pose = sample(cache, f / fps)</pre>
+      </div>
+      <div class="route">
+        <b>A · 先分析输入</b><strong>由画面或声音给出控制量</strong>
+        <p>用于跟踪、词界、光流和音频特征。保存来源时间、置信度和修正点，换剪辑后重映射。</p>
+        <pre>
+sourceT = editMap(f / fps)
+value = sample(features, sourceT)</pre>
+      </div>
+    </div>
+    <div class="notice">
+      AI
+      或实拍作为底片时，先锁定选中的版本；要求文字、数字、路线、贴标或节拍准确时，把这些内容留在独立代码层。要改一句字幕或一天数据，就能只重做受影响的部分。
+    </div>
+    <details class="frame-demo">
+      <summary>拖动进度查看四种原理示意</summary>
+      <figure>
+        <canvas id="demo" width="660" height="244" aria-label="按帧绘制的原理示例"></canvas>
+        <div class="figtools">
+          <select id="example" aria-label="选择原理样例">
+            <option value="chart">数据 · 折线推进</option>
+            <option value="wipe">合成 · 定向擦除</option>
+            <option value="sim">模拟 · 落下与回弹</option>
+            <option value="audio">信号 · 音量包络</option></select
+          ><button id="play" type="button">播放</button
+          ><input id="frame" type="range" min="0" max="60" value="34" aria-label="定位样例帧" /><output
+            id="counter"
+            >34 / 60</output
+          >
+        </div>
+        <figcaption class="figcap" id="caption"></figcaption>
+        <noscript><p class="noscript">可启用 JavaScript 查看演示；正文条目均可直接阅读。</p></noscript>
+      </figure>
+    </details>
+  </details>
+</section>
+
+<section class="big" id="recipes" data-kicker="SHOT SEQUENCES">
+  <h2>镜头组合</h2>
+  <p class="intro">
+    以下是通用分镜建议。每条例子说明主体、运动与验收怎样配合，点击技法名可回到对应家族。
+  </p>
+  <div class="recipes">
+    <div class="rec">
+      <b>数据新闻与赛事</b>
+      <p>从原始表绘制排名，再切到地区分布；数值高亮的同时说出对应日期。抽查并列、缺失值和图例。</p>
+      <div class="refs">
+        <a href="#f-data">图表、数值与知识图解</a> · <a href="#f-geo">地图、路线与地理叙事</a> ·
+        <a href="#f-sub">字幕、标注与指示</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>课程、科普与机械讲解</b>
+      <p>先让对象按推导步骤运动，再在关键词处显露引线。关键相位暂停，确认从动件与旁白说的是同一件事。</p>
+      <div class="refs">
+        <a href="#f-vector">路径、矢量与轮廓变形</a> · <a href="#f-data">图表、数值与知识图解</a> ·
+        <a href="#f-object">三维物体、结构与场景</a> · <a href="#f-sub">字幕、标注与指示</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>产品教程、录屏与电商</b>
+      <p>真实界面先定位字段，局部放大或用滑杆比较状态。涉及实物结构时只展示资料能证实的部件。</p>
+      <div class="refs">
+        <a href="#f-ui">界面操作与布局变化</a> · <a href="#f-mask">遮罩与局部显隐</a> ·
+        <a href="#f-object">三维物体、结构与场景</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>剧情与真人纪录</b>
+      <p>前镜保留环境声让下场先入耳，再用遮挡切到新场。实拍贴图检查演员经过时的前后遮挡。</p>
+      <div class="refs">
+        <a href="#f-edit">时间重映射与剪辑节奏</a> · <a href="#f-transition">跨镜转场</a> ·
+        <a href="#f-comp">跟踪、抠像与实拍合成</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>数字人、访谈与口播</b>
+      <p>逐词时间先驱动字幕，音素再驱动嘴形。双人对谈可用画中画，避免小窗盖住口型。</p>
+      <div class="refs">
+        <a href="#f-sub">字幕、标注与指示</a> · <a href="#f-character">角色、骨骼与面部表演</a> ·
+        <a href="#f-layout">多画面与视窗编排</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>MV、视觉音乐与虚拟舞台</b>
+      <p>按乐段逐步加层，频段驱动局部亮度，主鼓点再触发一次转场。核对弱音处和高潮处的强度差。</p>
+      <div class="refs">
+        <a href="#f-audio">音频驱动的视觉变化</a> · <a href="#f-light">照明、阴影与镜头成像</a> ·
+        <a href="#f-particle">粒子、群体与环境发射</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>二维短片、游戏与角色动画</b>
+      <p>用走跑姿势和支撑脚锁定动作，再叠场景视差、天气和方向一致的拖尾。停在触地姿势查滑步。</p>
+      <div class="refs">
+        <a href="#f-character">角色、骨骼与面部表演</a> · <a href="#f-draw">逐格绘画与二维画风</a> ·
+        <a href="#f-camera">摄影机、视差与焦点</a> · <a href="#f-particle">粒子、群体与环境发射</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>建筑、工业与材料演示</b>
+      <p>先转台交代外观，再剖切或拆解真实结构；有软体或流体时先缓存最难的接触段。</p>
+      <div class="refs">
+        <a href="#f-object">三维物体、结构与场景</a> · <a href="#f-physics">物理、形变与体积模拟</a> ·
+        <a href="#f-light">照明、阴影与镜头成像</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>生成式短片与影像转绘</b>
+      <p>
+        先固定选用的生成段，跟踪对象并给遮挡做蒙版，再单独加准确字幕与色彩过渡。跨镜检查身份和纹理稳定性。
+      </p>
+      <div class="refs">
+        <a href="#f-comp">跟踪、抠像与实拍合成</a> · <a href="#f-signal">色彩、影像风格与信号失真</a> ·
+        <a href="#f-sub">字幕、标注与指示</a>
+      </div>
+    </div>
+    <div class="rec">
+      <b>片头、栏目与品牌包装</b>
+      <p>在标题、色版和转场里各选一个动作，安排主次；统一收回干净定稿。可复用同一节拍换题材。</p>
+      <div class="refs">
+        <a href="#f-type">标题与字形动画</a> · <a href="#f-texture">程序纹理、表面与印刷</a> ·
+        <a href="#f-transition">跨镜转场</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="big" id="evidence" data-kicker="SOURCES">
+  <h2>资料与来源</h2>
+  <div class="sourcesgrid">
+    <div>
+      <h3>找实现与源码</h3>
+      <p>
+        各家族链接到实现相应能力的 GitHub
+        项目或官方技术文档。条目的适用场景、参数选择和验法是本报告的制作建议。
+      </p>
+    </div>
+    <div>
+      <h3>找制作 Skill</h3>
+      <p>
+        <a
+          href="https://github.com/Vincentwei1021/video-shotcraft/blob/1152363da5c824b32dba6d8a2ef7f935b677e445/SKILL.md"
+          >video-shotcraft 镜头卡 Skill</a
+        >
+        ·
+        <a
+          href="https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-captions/SKILL.md"
+          >Remotion 字幕 Skill</a
+        >
+        ·
+        <a
+          href="https://github.com/remotion-dev/skills/blob/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9/skills/remotion-maps/SKILL.md"
+          >Remotion 地图 Skill</a
+        >
+        ·
+        <a
+          href="https://github.com/tuzhechen2005/opus-video-skills/blob/dafed5bd55eb8bca01baeff2b059cab2446cf042/skills/painted-animation/SKILL.md"
+          >painted-animation Skill</a
+        >
+        ·
+        <a
+          href="https://github.com/igorls/motion-graphics/blob/c5cf0b711e6b3f4209d739d2ffca13d710cd40c4/skills/motion-graphics/SKILL.md"
+          >motion-graphics Skill</a
+        >。地图、字幕、手绘和多镜头编排分别有专项说明；涉及流体、跟踪等环节可直接查引擎文档。
+      </p>
+    </div>
+    <div>
+      <h3>验证到哪一步</h3>
+      <p>
+        001–200 均逐帧渲染为独立 H.264
+        视频。条目列出实际镜头及片长，制作建议给出可调整的参数。适合图解的镜头采用自绘或预设姿态；模拟机位、素材与算法简化在具体条目说明。原理样片和推荐的生产级实现可以使用不同技术。前一轮另实跑过
+        Flubber、CircleOpen、Matter.js。
+      </p>
+    </div>
+  </div>
+  <p class="notice">
+    抖音作品的点赞记录、与既有条目的重合及归类分歧，见<a href="references/research.zh.html"
+      >抖音高赞特效核对报告</a
+    >。152–165 可与调研记录中的原作描述交叉查阅。
+  </p>
+  <p class="notice">
+    本报告侧重时间线视频中常用的动效，六个大组供检索，家族之间允许组合。完整工具调研、动效片段实测和通用生成路线可从这里继续查。<a
+      href="references/github.zh.html"
+      >项目、Skill 与三个实测样例</a
+    >
+    · <a href="references/methods.zh.html">六种做法与通用生产选型</a>
+  </p>
+  <p class="notice">
+    <a href="references/expansion.zh.html">35 项扩充调研与成片判据</a>　·　<a href="llms.zh.md"
+      >中文 Markdown</a
+    >
+  </p>
+  <p class="credit">
+    发射场、黑白摄影师底片源自 scikit-image
+    示例数据。航天员为原创虚构插画，图解中的地点与数值仅供演示。部分场景沿用早期版本的底片或演出，19
+    条原声保留原始时间关系。
+    <a href="https://scikit-image.org/docs/stable/api/skimage.data.html">摄影样本与来源说明</a>
+  </p>
+</section>

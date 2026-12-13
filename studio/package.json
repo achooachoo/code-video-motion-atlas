@@ -1,0 +1,24 @@
+{
+  "name": "achooachoo-motion-atlas",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Frame-based Motion Atlas shot renderer",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "render": "python3 make.py",
+    "test:browser": "node --test test/browser.cjs",
+    "test:catalog": "python3 -m unittest discover -s test",
+    "catalog": "python3 catalog.py",
+    "verify": "python3 verify.py",
+    "showcase": "node showcase.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.0"
+  }
+}

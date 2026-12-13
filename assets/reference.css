@@ -1,0 +1,439 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 24px;
+}
+body {
+  margin: 0;
+  background: #f8f6ef;
+  color: #1c1a19;
+  font-family: "Avenir Next", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.65;
+}
+a {
+  color: #9c3926;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #9e411d;
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #b34b24;
+  outline-offset: 3px;
+}
+header,
+footer {
+  background: #241e19;
+  color: #f4f3e9;
+  padding: 15px max(5%, calc((100vw - 1220px) / 2));
+  display: flex;
+  align-items: center;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+}
+header a,
+footer a {
+  color: #fff8e7;
+}
+header a:hover,
+footer a:hover {
+  color: #ffe1a3;
+}
+.hero,
+main,
+.contents {
+  width: min(1220px, 90%);
+  margin-inline: auto;
+}
+.hero {
+  padding: 52px 0 26px;
+}
+.hero p {
+  font-size: 1.13rem;
+  max-width: 80ch;
+}
+.eyebrow {
+  color: #b33720;
+  font-weight: bold;
+  font-size: 0.84rem;
+  letter-spacing: 0.12em;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.23;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  max-width: 24ch;
+  margin: 0.35em 0;
+}
+.contents {
+  padding: 15px 0 22px;
+  border-block: 1px solid #d8d4c8;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+.contents strong {
+  width: 100%;
+}
+main {
+  padding: 10px 0 60px;
+}
+h2 {
+  margin: 2.2em 0 0.65em;
+  padding-top: 0.55em;
+  border-top: 2px solid #251e19;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+h3 {
+  margin: 1.75em 0 0.55em;
+}
+p,
+li,
+dd {
+  max-width: 95ch;
+}
+p {
+  margin: 0.65em 0 1em;
+}
+li + li {
+  margin-top: 0.3em;
+}
+figure,
+.card,
+.entry,
+.pair > article,
+.case {
+  background: #fffdf7;
+  border: 1px solid #d8d4c8;
+  border-radius: 5px;
+  padding: clamp(13px, 2vw, 23px);
+  margin: 1em 0;
+}
+.card h3,
+.entry h3,
+figure h3,
+figure h4 {
+  margin-top: 0;
+}
+.badge,
+.meta,
+.reflead,
+small,
+figcaption {
+  font-size: 0.9rem;
+  color: #58554f;
+}
+.meta span + span {
+  margin-left: 0.7em;
+}
+.badge {
+  font-weight: 600;
+}
+.cards,
+.entries,
+.pair,
+.shotlist {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 345px), 1fr));
+}
+.cards > *,
+.entries > *,
+.pair > * {
+  min-width: 0;
+  margin: 0;
+}
+.cards .card,
+.entries .entry,
+.pair > article {
+  margin: 0;
+}
+.card a {
+  overflow-wrap: anywhere;
+}
+.scroll,
+.tablewrap {
+  overflow: auto;
+  margin: 1em 0 1.7em;
+}
+table {
+  border-collapse: collapse;
+  min-width: 600px;
+  width: 100%;
+  font-size: 0.96rem;
+  line-height: 1.51;
+}
+td,
+th {
+  border: 1px solid #d8d4c8;
+  padding: 10px 12px;
+  vertical-align: top;
+  text-align: left;
+}
+thead th {
+  background: #272321;
+  color: white;
+}
+tbody tr:nth-child(even) {
+  background: #efebe1;
+}
+figure img,
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+video {
+  display: block;
+  background: #1c1a19;
+  margin: 12px 0;
+  width: min(100%, 640px);
+  aspect-ratio: 16/9;
+  object-fit: contain;
+}
+pre {
+  padding: 15px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #eeeadf;
+  border-left: 3px solid #c34429;
+}
+code {
+  overflow-wrap: anywhere;
+}
+details {
+  margin: 1em 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+dt {
+  font-weight: bold;
+  color: #822e1f;
+}
+dd {
+  margin: 0 0 0.85em;
+}
+.sources {
+  font-size: 0.93rem;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.shotlist {
+  padding-left: 1.1em;
+}
+.related {
+  font-size: 0.94rem;
+}
+.letter {
+  margin-right: 0.5rem;
+}
+.thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.thumbs figure {
+  flex: 1 1 170px;
+  margin: 0.3em 0;
+  padding: 6px;
+}
+.thumbs figcaption {
+  padding: 2px 4px;
+}
+.srnote {
+  color: #5a554e;
+}
+footer {
+  font-size: 0.94rem;
+}
+main > article {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  header,
+  footer {
+    gap: 8px 14px;
+  }
+  .hero {
+    padding: 27px 0 12px;
+  }
+  td,
+  th {
+    padding: 7px 9px;
+  }
+  .contents {
+    gap: 4px 13px;
+  }
+  h2 {
+    margin-top: 1.6em;
+  }
+  body {
+    line-height: 1.6;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  .contents,
+  header,
+  footer {
+    display: none;
+  }
+  .hero,
+  main {
+    width: 100%;
+  }
+  article,
+  tr {
+    break-inside: avoid;
+  }
+  a {
+    color: inherit;
+  }
+}
+header {
+  background: #f8f6ef;
+  border-bottom: 1px solid #26231e;
+  justify-content: flex-end;
+}
+header a {
+  color: #1c1a19;
+}
+header .brand {
+  margin-right: auto;
+  display: inline-flex;
+}
+header .brand img {
+  width: 120px;
+  height: auto;
+  display: block;
+}
+.filterbar {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+  margin: 1em 0;
+}
+.filterbar label {
+  display: grid;
+  gap: 4px;
+}
+.filterbar select,
+.filterbar input {
+  padding: 7px 10px;
+  background: #fff;
+  color: #1c1a19;
+  border: 1px solid #bcb5aa;
+  font: inherit;
+  max-width: 100%;
+}
+[hidden] {
+  display: none !important;
+}
+header a:hover {
+  color: #b33720;
+}
+header a,
+footer a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 550;
+}
+header {
+  min-height: 75px;
+}
+header .brand img {
+  width: 146px;
+}
+h1,
+h2 {
+  font-family: "Iowan Old Style", Baskerville, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+}
+.hero {
+  padding-top: clamp(40px, 5vw, 78px);
+}
+.hero h1 {
+  max-width: 23em;
+  font-size: clamp(2.3rem, 4.35vw, 4.7rem);
+  letter-spacing: -0.02em;
+  line-height: 1.13;
+  font-weight: 800;
+}
+.eyebrow {
+  font:
+    600 13px/1.4 Menlo,
+    monospace;
+}
+.contents strong {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.contents {
+  border-top: 1px solid #292521;
+  padding: 22px 0;
+  row-gap: 10px;
+}
+body {
+  overflow-wrap: anywhere;
+}
+pre {
+  font-size: 14px;
+  line-height: 1.64;
+}
+header .brand {
+  min-width: 114px;
+}
+figure img,
+video {
+  border-radius: 3px;
+}
+.filterbar label {
+  min-width: 0;
+  max-width: 100%;
+}
+.filterbar label input {
+  min-width: 0;
+}
+@media (max-width: 680px) {
+  .hero h1 {
+    font-size: 2.12rem;
+  }
+  header .brand {
+    width: 100%;
+  }
+  header {
+    padding: 17px 5%;
+  }
+  header a {
+    font-size: 13px;
+  }
+  header .brand img {
+    width: 129px;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .hero {
+    padding-top: 30px;
+  }
+  .contents {
+    font-size: 14px;
+  }
+  footer {
+    font-size: 14px;
+  }
+}

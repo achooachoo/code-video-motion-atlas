@@ -1,6 +1,8 @@
-# The Most Complete Guide to Code-Generated Video Ever — Principles, Prompts & Motion Effects in One
+# Motion Atlas · Making Video with Code
 
 LLM edition · English · [HTML](index.en.html) · [简体中文](llms.zh.md)
+
+[Rendering guide](studio/README.md) · “In this clip” describes the rendered example. Frame methods and timing are suggestions for adaptations. Install the dependencies and prepare any input plates first, then run the entry command at the repository root.
 
 ## Code-generation methods
 
@@ -65,7 +67,7 @@ Plan a match cut from a record to a wall clock in OpenMontage. Give each shot to
 
 Choose one to three IDs from the index. Retrieve the entire level-two section for each ID and adapt its prompt to the actual inputs. Retrieve by the stable anchor entry-157 or the heading prefix “## 157”. Context-limited systems can load just those sections and the workflow guide above.
 
-Supply a subject, audience, frame size, frame rate, available assets and fidelity constraints. Structure the response as tool choice, frame plan, runnable code and render command, then acceptance checks. When two sources disagree, keep their assumptions and propose a discriminating test frame for the user to judge. The moving wordmark identifies the packaged demonstration clips.
+Supply a subject, audience, frame size, frame rate, available assets and fidelity constraints. Structure the response as tool choice, frame plan, runnable code and render command, then acceptance checks. When two sources disagree, keep their assumptions and propose a discriminating test frame for the user to judge. The fixed achooachoo mark in the top right identifies the demonstration clips.
 
 ~~~text
 Create a code-generated shot for [topic, audience, viewing context] at [duration, resolution, frame rate]. Use effect [ID and name]. The viewer should first feel [perceptual effect]. Inputs are [versioned assets, data, audio or key poses]. Preserve [exact text, values, identity or framing].
@@ -129,6 +131,8 @@ Choose a production tool and frame-generation method and explain the choice. Spe
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/001.mp4) · [HTML](index.en.html#entry-001)
 
+- **In this clip**　The swallows cross the lake during the hold. The location tag accelerates back out along its entrance path.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 001 --output out`
 - **Reference scene**　A mountain ridge reflects in the lake at dusk. A location label slides in from the left across the dark bank, then slides out after a flock of swallows passes.
 - **Uses or shot design**　An object enters from the edge and slows to a stop. Often used for lower thirds and information straps.
 - **Visual intent**　The wide mountain-and-lake view establishes dusk. The label settles over the dark lower bank, leaving viewers free to look back up at the lake once they have read the place name.
@@ -157,6 +161,8 @@ Review: Hold long enough for viewers to read the label. Its trailing edge should
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/002.mp4) · [HTML](index.en.html#entry-002)
 
+- **In this clip**　The wheat emblem overshoots once. Paper and ink then move together as the camera eases toward the bag.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 002 --output out`
 - **Reference scene**　A baguette pokes out of a brown paper bag in slanting light on a windowsill. A vermilion wheat-ear stamp pops larger on the bag, then settles.
 - **Uses or shot design**　An element grows from small to large, briefly overshoots its final scale, then settles.
 - **Visual intent**　The round stamp appears printed in the middle of the bread bag. The design attracts attention first, and its small lettering becomes readable as the stamp settles.
@@ -185,6 +191,8 @@ Review: The final size holds steady, and the overshoot keeps the small lettering
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/003.mp4) · [HTML](index.en.html#entry-003)
 
+- **In this clip**　The fox crouches, stretches in flight and tucks its feet to land. Loose leaves follow a beat later.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 003 --output out`
 - **Reference scene**　Morning light filters through the firs. A red fox fixes its gaze on the bushes to the right, rocks back on its haunches and springs across the grass.
 - **Uses or shot design**　The subject draws back slightly in the opposite direction, then accelerates toward its target.
 - **Visual intent**　The fox points its eyes and muzzle toward the bushes on the right, then rocks back on its haunches. This makes the long forward leap the accented beat.
@@ -213,6 +221,8 @@ Review: The anticipation move is smaller than the main action, and viewers can t
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/004.mp4) · [HTML](index.en.html#entry-004)
 
+- **In this clip**　The nose follows the tangent to the flight path. The lip of the post box hides it on arrival.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 004 --output out`
 - **Reference scene**　A paper airplane leaves a wooden table, arcs over the city rooftops and comes to rest at the opening of a coral-colored mailbox.
 - **Uses or shot design**　An element follows a curved path around a foreground object or into a target.
 - **Visual intent**　The plane leaves the table corner and clears the roofs. At the top of the arc its silhouette has open sky behind it, and the viewer can already pick out the mailbox as its destination.
@@ -241,6 +251,8 @@ Review: Orientation changes continuously around bends, and the element does not 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/005.mp4) · [HTML](index.en.html#entry-005)
 
+- **In this clip**　Each card narrows as it turns. Staggered rows of arms lift fragments of the sunset into alignment.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 005 --output out`
 - **Reference scene**　Spectators lift placards row by row, their arms carrying a wave through the stands until the cards form a seascape at sunset.
 - **Uses or shot design**　Similar objects respond in sequence or progressively outward from the center.
 - **Visual intent**　The cards flip in a wave from left to right. Only when the final column settles do the scattered patches of color resolve into a sunset.
@@ -269,6 +281,8 @@ Review: Even with more objects, the last one still has time to settle. Deliver r
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/006.mp4) · [HTML](index.en.html#entry-006)
 
+- **In this clip**　Squash and stretch preserve the silhouette’s area. The cast shadow tightens on contact and the leaf keeps bouncing.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 006 --output out`
 - **Reference scene**　Window light falls across the kitchen tiles. A fresh orange with its leaf attached drops onto a stone countertop, squashes, rebounds, and settles after a second contact.
 - **Uses or shot design**　A shape flattens under load and stretches as it leaves the ground, giving it a sense of weight.
 - **Visual intent**　The countertop provides a fixed contact line. The orange's downward motion turns into a squash that spreads it sideways, then it rebounds to a nearly round shape.
@@ -297,6 +311,8 @@ Review: The contact edge stays against the supporting surface. Products that nee
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/007.mp4) · [HTML](index.en.html#entry-007)
 
+- **In this clip**　A sudden stop travels down the ribbon from its attachment to its free end.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 007 --output out`
 - **Reference scene**　A mint-green scooter brakes beside the seaside railing. The red-and-white ribbon at its tail settles from the attachment point out to the tip.
 - **Uses or shot design**　The main subject stops first, with the tail or attachments settling a little later.
 - **Visual intent**　The scooter stops first. The ribbon catches up progressively from its root to its tip, with the loosest movement at the free end.
@@ -325,6 +341,8 @@ Review: Motion at the tip dies away gradually, and the attachment point stays co
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/008.mp4) · [HTML](index.en.html#entry-008)
 
+- **In this clip**　The lantern pivots about the hook. The flame and the pool of light in the grass brighten together.
+- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 008 --output out`
 - **Reference scene**　A copper kerosene lantern hangs from a pine branch in the blue night. It sways slowly as the flame and its pool of light on the grass brighten and dim together.
 - **Uses or shot design**　Add subtle cyclic motion to an otherwise still interface, ornament, or character.
 - **Visual intent**　The lantern's hanging point stays fixed on the pine branch. The body sways gently and the flame brightens and dims slowly, with the surrounding trees visible throughout.
@@ -353,6 +371,8 @@ Review: Position and velocity meet at the loop point while the body text stays s
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/009.mp4) · [HTML](index.en.html#entry-009)
 
+- **In this clip**　The cursor advances by the measured width of the line, pausing twice as the message arrives.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 009 --output out`
 - **Reference scene**　Beside the window of a radio station on a rainy night, a shift log appears one character at a time. The cursor stops after “The last bus has crossed the bridge.”
 - **Uses or shot design**　Characters appear one at a time in reading order, as in terminal output or a quotation.
 - **Visual intent**　A message appears character by character in the shift log. The cursor waits at the end of the completed sentence, suggesting someone is still on duty at the station.
@@ -381,6 +401,8 @@ Review: Keep grapheme clusters intact and prevent later characters from rewrappi
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/010.mp4) · [HTML](index.en.html#entry-010)
 
+- **In this clip**　A darker headland keeps the three staggered title fragments legible against the surf.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 010 --output out`
 - **Reference scene**　A gold-lit cliff line opens the Fog Cape coastal documentary. The title groups “Cross” and “the mountain pass” drop into place in turn, then “see the sea” spans the sea and sky.
 - **Uses or shot design**　Groups of words arrive by meaning and assemble into a title.
 - **Visual intent**　“Cross” and “the mountain pass” lead the reading. “See the sea” follows as the payoff on a second level. The order of movement makes the hierarchy clear.
@@ -409,6 +431,8 @@ Review: The full title reads in the correct order at a glance. Punctuation stays
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/011.mp4) · [HTML](index.en.html#entry-011)
 
+- **In this clip**　A gilded nib follows a resampled path. Downstrokes widen, then the pen returns to dot the i and underline the name.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 011 --output out`
 - **Reference scene**　A coastal postcard opens on a wooden table. Blue-black ink traces the connected letters of Mira, dots the i and draws a long underline.
 - **Uses or shot design**　A pen tip follows the original stroke order to complete a signature or inscription.
 - **Visual intent**　Mira's name appears to flow from the pen in one continuous gesture. The connected letters form first. The dot over the i and the underline finish the signature.
@@ -437,6 +461,8 @@ Review: The turns follow the actual writing order, and thick strokes never revea
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 113 frames · silent · [MP4](media/012.mp4) · [HTML](index.en.html#entry-012)
 
+- **In this clip**　Gold fills the hollow letters from below while concentric sound waves move behind the counters.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 012 --output out`
 - **Reference scene**　On a poster for a late-night show, the four hollow letters of ECHO stand in front of concentric sound waves. After the accented beat, bright gold fills the strokes from the bottom up.
 - **Uses or shot design**　Letter outlines appear first and fill on the accented beat.
 - **Visual intent**　The ECHO letters first glow like fine metal wire. On the accented beat, gold fills the strokes, while the opening in the O still shows the dark background.
@@ -465,6 +491,8 @@ Review: Narrow counters inside letters stay recognizable at the final delivery s
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/013.mp4) · [HTML](index.en.html#entry-013)
 
+- **In this clip**　Each letter closes its own gap. The coral flowers open as the type draws together.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 013 --output out`
 - **Reference scene**　Five scattered black letterpress characters converge along the same baseline on a spring issue cover. A cluster of coral-red blossoms opens below the type area.
 - **Uses or shot design**　Widely spaced letters draw together and lock into the finished title.
 - **Visual intent**　The widely spaced letters of BLOOM draw together into the cover title. The central letter stays pinned in place while the letters on either side move toward it.
@@ -493,6 +521,8 @@ Review: The final kerning matches the approved title. Deliver runnable code and 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/014.mp4) · [HTML](index.en.html#entry-014)
 
+- **In this clip**　The reels brake at different times, with the colon and reflected light held in place.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 014 --output out`
 - **Reference scene**　Under a station canopy, a mechanical time display rolls from 04:18 to 06:42. The orange colon stays fixed as the digit wheels settle one after another.
 - **Uses or shot design**　A column of characters rolls vertically until the selected digit or word stops within the window.
 - **Visual intent**　Each hour and minute position has its own mechanical wheel. They settle into an aligned 06:42, with the colon providing a stationary reference.
@@ -521,6 +551,8 @@ Review: At rest, no edge of an adjacent cell shows and the digit positions have 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/015.mp4) · [HTML](index.en.html#entry-015)
 
+- **In this clip**　A stationary mountain image fills a growing letter mask until the upright of the L covers the frame.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 015 --output out`
 - **Reference scene**　A mountain lake first appears inside the heavy strokes of ALPS. The camera passes through the upright of the L into a wide view of the same snowy peaks and water.
 - **Uses or shot design**　Footage appears only inside the letter strokes, then the camera pushes through into the scene.
 - **Visual intent**　Let viewers read ALPS before pushing through one broad stem into the same mountain-and-lake scene. The letterform becomes a window onto the landscape.
@@ -549,6 +581,8 @@ Review: The title is legible at the start and the enlarging mask edge remains sh
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/016.mp4) · [HTML](index.en.html#entry-016)
 
+- **In this clip**　The copper baseline stays fixed while weight, width and slant change in separate phases.
+- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 016 --output out`
 - **Reference scene**　On a typesetting table, the skeleton of WAVE expands sideways. Its strokes grow heavier and lean right while their feet stay on a brass-colored baseline.
 - **Uses or shot design**　Vary a typeface's width, weight, or slant continuously to emphasize a change of tone.
 - **Visual intent**　The narrow letters of WAVE gradually widen, gain weight and lean forward. The baseline and composing table stay fixed, so the change in weight is easy to see.
@@ -578,7 +612,9 @@ Review: Extreme weights preserve the counters, and neighboring text stays in pla
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/017.mp4) · [HTML](index.en.html#entry-017)
 - **English captions**　[WebVTT](media/captions/017.en.vtt)
 
-- **Reference scene**　In a podcast studio on a rainy night, a speaker in headphones leans toward the microphone. Each content word in the subtitles lights up at its spoken onset.
+- **In this clip**　A word-sized highlight uses the voice timing. The speaker’s pauses clear it without removing the line.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 017 --output out`
+- **Reference scene**　In a podcast studio on a rainy night, a speaker wears headphones beside the microphone. Each word lights up as it is spoken.
 - **Uses or shot design**　The word being spoken changes color while the surrounding words remain visible for context.
 - **Visual intent**　The complete subtitle line establishes where to read. The highlight follows the speaker from “The rain has stopped” to “set off,” with a breath at the comma.
 - **Implementation**　Find the active word in a table of word-level start and end times. Lay out the whole line first, then change the active word's style.
@@ -589,7 +625,7 @@ Review: Extreme weights preserve the counters, and neighboring text stays in pla
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Word-by-Word Highlighting. Reference scene: In a podcast studio on a rainy night, a speaker in headphones leans toward the microphone. Each content word in the subtitles lights up at its spoken onset.
+Create a 120-frame shot at 24 fps (1280 × 720) using Word-by-Word Highlighting. Reference scene: In a podcast studio on a rainy night, a speaker wears headphones beside the microphone. Each word lights up as it is spoken.
 Implementation: Find the active word in a table of word-level start and end times. Lay out the whole line first, then change the active word's style.
 Timing: Mark the actual onset of each spoken word and change color over 1–2 frames around that onset. During the pause at the comma, keep the previous group highlighted or return to the base color. Switch when the speaker starts “we.”
 Review: The highlights follow both fast delivery and pauses. Sentence-level SRT files need additional word timing. Deliver runnable code and the rendered MP4.
@@ -607,6 +643,8 @@ Review: The highlights follow both fast delivery and pauses. Sentence-level SRT 
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/018.mp4) · [HTML](index.en.html#entry-018)
 - **English captions**　[WebVTT](media/captions/018.en.vtt)
 
+- **In this clip**　The sweep advances across each character in its own vocal interval while grooves turn under the stylus.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 018 --output out`
 - **Reference scene**　A stylus lands on a spinning record. As the singer delivers “The wind blows over the ridge,” a gold highlight travels through the lyric from left to right.
 - **Uses or shot design**　Color sweeps continuously along one line in time with the singing.
 - **Visual intent**　The gold travels from the opening word, “wind,” to the final word, “hill.” The last character fills gradually over the sustained note, making the lengthening melody visible.
@@ -636,9 +674,11 @@ Review: The sweep continues through sustained notes, and the first word on a new
 - **Media**　1280 × 720 · 24 fps · 168 frames · audio · [MP4](media/019.mp4) · [HTML](index.en.html#entry-019)
 - **English captions**　[WebVTT](media/captions/019.en.vtt)
 
-- **Reference scene**　At dawn beside a high mountain lake, the camera moves slowly along sunlit pines. Three lines of narration roll up in sequence at the same position in the lower left.
+- **In this clip**　Each new sentence rests on the same baseline. Its predecessor rolls up and loses opacity.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 019 --output out`
+- **Reference scene**　The camera slowly pushes toward a mountain lake at dawn. Three sentences roll upward from a shared position at lower left.
 - **Uses or shot design**　As a new sentence arrives, the previous one moves up a line or fades out.
-- **Visual intent**　Each new phrase appears on the same line as the old phrase moves up. Viewers can follow the narration and still see the mountain path.
+- **Visual intent**　Each new sentence settles on the same line. The older one moves up, leaving the peaks and lake visible above the captions.
 - **Implementation**　Provide phrase breaks and timecodes. Reserve fixed slots for the current and previous phrases.
 - **Timing and parameters**　Try line spacing of about 1.3 times the type size. When the phrase changes, shift the text by one line over 0.18–0.25 seconds. Trigger the move at a natural phrase break and fade the old phrase slightly as it rises.
 - **Troubleshooting**　If two lines overlap and become difficult to read, increase the leading and start fading the previous line earlier. Play it one line at a time. Viewers should be able to wait at a fixed position for the first character of the next line.
@@ -647,7 +687,7 @@ Review: The sweep continues through sustained notes, and the first word on a new
 **Adaptable production prompt**
 
 ~~~text
-Create a 168-frame shot at 24 fps (1280 × 720) using Caption Roll-Up by Phrase. Reference scene: At dawn beside a high mountain lake, the camera moves slowly along sunlit pines. Three lines of narration roll up in sequence at the same position in the lower left.
+Create a 168-frame shot at 24 fps (1280 × 720) using Caption Roll-Up by Phrase. Reference scene: The camera slowly pushes toward a mountain lake at dawn. Three sentences roll upward from a shared position at lower left.
 Implementation: Provide phrase breaks and timecodes. Reserve fixed slots for the current and previous phrases.
 Timing: Try line spacing of about 1.3 times the type size. When the phrase changes, shift the text by one line over 0.18–0.25 seconds. Trigger the move at a natural phrase break and fade the old phrase slightly as it rises.
 Review: Keep meaning groups intact and ensure that controls along the bottom of a phone do not cover the captions. Deliver runnable code and the rendered MP4.
@@ -664,6 +704,8 @@ Review: Keep meaning groups intact and ensure that controls along the bottom of 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/020.mp4) · [HTML](index.en.html#entry-020)
 
+- **In this clip**　Two reveals bring in the name ahead of the occupation. The potter’s face stays clear of the mark.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 020 --output out`
 - **Reference scene**　Potter Lin Qi sits behind a worktable, steadying a ceramic vase. An indigo lower third opens along the table edge, followed by the name and occupation.
 - **Uses or shot design**　On a person's first appearance, their name and role unfold from a backing panel.
 - **Visual intent**　The indigo panel occupies the empty space along the table. Viewers read Lin Qi's name before the occupation, with the potter's mouth and both hands fully visible.
@@ -692,6 +734,8 @@ Review: Long names remain complete, and the lower third leaves the mouth and imp
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/021.mp4) · [HTML](index.en.html#entry-021)
 
+- **In this clip**　A ring stays centered on the little pulley. The label trails the moving gear but remains inside the shot.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 021 --output out`
 - **Reference scene**　A bicycle glides past a workshop tool wall. The leader tip stays on the rear derailleur's pulley wheel while the label follows with a slight delay.
 - **Uses or shot design**　A text bubble or arrow follows a moving person or component.
 - **Visual intent**　The leader tip stays on the derailleur below the rear wheel. The label follows more slowly beside it, so viewers can read the text and still identify the part.
@@ -720,6 +764,8 @@ Review: Before and after occlusion the leader points to the same subject. Label 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/022.mp4) · [HTML](index.en.html#entry-022)
 
+- **In this clip**　A chisel tip highlights the date. A red pen then follows an open loop around B12 and lifts off the card.
+- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 022 --output out`
 - **Reference scene**　On a wooden table, a highlight sweeps across the check-in date on a camping reservation. A red pen then circles campsite B12.
 - **Uses or shot design**　A drawn circle, underline, or transparent marker sweeps over a key field.
 - **Visual intent**　The reservation directs the eye to the check-in date first, then to B12. The highlighter sits beneath the lettering, and a rim of white paper separates the campsite number from the red circle.
@@ -748,6 +794,8 @@ Review: The order of highlights follows the narration and the marks leave the nu
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/023.mp4) · [HTML](index.en.html#entry-023)
 
+- **In this clip**　Separate strokes build the rocks, tower, lantern room and small window. The beam switches on after the final stroke.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 023 --output out`
 - **Reference scene**　On a lighthouse blueprint, a white stroke runs from the rocks up the tower, around the balcony and into the lantern room. The last stroke closes the outline of a small window.
 - **Uses or shot design**　A line extends gradually as though it were being drawn.
 - **Visual intent**　The white line first establishes the lighthouse's tall silhouette on the rocks. The lantern room, doors and windows then identify its function. At every point, one advancing stroke is easy to follow.
@@ -776,6 +824,8 @@ Review: The path segments follow a plausible stroke order, without a stray conne
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/024.mp4) · [HTML](index.en.html#entry-024)
 
+- **In this clip**　Arc length controls travel along the hairpins. The frame and handlebars turn separately as the bike slows into a bend.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 024 --output out`
 - **Reference scene**　On a contour map of a valley, a yellow road bike climbs a series of hairpin bends. The handlebars and front wheel turn with each bend.
 - **Uses or shot design**　An arrow or small vehicle follows a curved route.
 - **Visual intent**　The yellow bike stays on the valley road, its front wheel steering into each bend. Its route remains legible even where it crosses a dark mountain shadow.
@@ -804,6 +854,8 @@ Review: The icon stays upright through tight bends and its center remains on the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/025.mp4) · [HTML](index.en.html#entry-025)
 
+- **In this clip**　Each petal and notch maps to a star edge. The central opening stays cut through both paper and foil.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 025 --output out`
 - **Reference scene**　On a cutting mat, a five-petaled vermilion paper flower draws in around a fixed center. Five points gradually replace the curved petals while the central cutout remains visible.
 - **Uses or shot design**　One closed silhouette changes continuously into another.
 - **Visual intent**　The petals draw into star points while the paper and the center of the motif stay fixed. Viewers can follow an individual petal as it becomes a point.
@@ -832,6 +884,8 @@ Review: Intermediate shapes preserve the holes and avoid self-intersection. Deli
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/026.mp4) · [HTML](index.en.html#entry-026)
 
+- **In this clip**　A continuous field defines the ink surface. Its normals reflect the window as the necks form, separate and retract.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 026 --output out`
 - **Reference scene**　Under a magnifier on a print bench, a drop of indigo ink stretches into two narrow necks, breaks into three beads, and merges again along the wet tracks.
 - **Uses or shot design**　One shape splits into several units, or several units merge in reverse.
 - **Visual intent**　A drop of blue ink narrows to a neck and breaks into three beads. After a one-beat hold, the beads merge along the original line of travel. All three should remain countable as they split and reunite.
@@ -860,6 +914,8 @@ Review: Splitting leaves no stray specks, and the number of parts matches the de
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/027.mp4) · [HTML](index.en.html#entry-027)
 
+- **In this clip**　The reflected pulse reverses sign. Colored strands follow the rope and the wall shadow lags behind it.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 027 --output out`
 - **Reference scene**　Two brass wall hooks hold a braided cord in a practice room. A single arch-shaped wave travels left to right, inverts on reaching the fixed right end, and fades.
 - **Uses or shot design**　A thin line transmits a wave like a length of rope.
 - **Visual intent**　A crest travels from the left wall hook to the right and weakens after reflecting from the endpoint. The two hooks provide stationary references for the cord's motion.
@@ -888,6 +944,8 @@ Review: The fixed endpoint stays steady, and local displacement does not make th
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/028.mp4) · [HTML](index.en.html#entry-028)
 
+- **In this clip**　Three rings of stamps use an offset second impression. Brief pressure marks leave small variations in the ink.
+- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 028 --output out`
 - **Reference scene**　An amber diamond-shaped stamp fills the inner ring, then completes the outer ring clockwise to form a sun motif on cotton paper.
 - **Uses or shot design**　Icons appear at regular intervals along a curve, in concentric rings, or across a grid.
 - **Visual intent**　Diamond-shaped stamps form the inner ring first and then lead the eye outward. Concentric negative spaces make the sun motif recognizable as soon as the ring closes.
@@ -916,6 +974,8 @@ Review: Spacing stays even through curves, and a closed array does not duplicate
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/029.mp4) · [HTML](index.en.html#entry-029)
 
+- **In this clip**　Two engraved metal shutters move away from the optical center. A highlight travels across the exposed lens.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 029 --output out`
 - **Reference scene**　A vertical slit first reveals a reflection at the center of an old camera lens. The shutters draw back symmetrically to uncover the leather-covered body and shutter release.
 - **Uses or shot design**　An object gradually appears at the boundary of a window while remaining hidden outside it.
 - **Visual intent**　A narrow opening first picks out the ring around the old camera lens. As the opening widens to both sides, it reveals the body and shutter, giving the lens the viewer's first glance.
@@ -944,6 +1004,8 @@ Review: As the mask moves, check that the window and its contents each use the c
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/030.mp4) · [HTML](index.en.html#entry-030)
 
+- **In this clip**　Paper brightness controls when the sails, sunset and engraved waves appear. One threshold passes through the whole print.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 030 --output out`
 - **Reference scene**　On cotton paper, a woodcut of a fishing boat appears first on the lightest fibers. The mast, twin sails, shoreline and parallel cuts in the water gradually join into a complete print.
 - **Uses or shot design**　Bright areas of a texture reveal the underlying image first, followed by darker areas.
 - **Visual intent**　The sailboat first appears in scattered patches on the light paper fibers. The patches join into sails and sea, while individual details of the paper grain stay in the same places throughout.
@@ -972,6 +1034,8 @@ Review: The first and last states are clean, and intermediate tones progress wit
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/031.mp4) · [HTML](index.en.html#entry-031)
 
+- **In this clip**　The reveal starts at twelve o’clock. Each sector brings out peel, seeds, membranes and small highlights.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 031 --output out`
 - **Reference scene**　On a botanical print, a citrus cross section is revealed clockwise from twelve o'clock. Membranes and translucent juice sacs appear segment by segment.
 - **Uses or shot design**　A circular area opens by angle, which can also indicate progress.
 - **Visual intent**　The citrus segments fill in clockwise from twelve o'clock to form a complete cross section. The center and rind stay concentric, and the last segment completes the disc.
@@ -1000,6 +1064,8 @@ Review: The sweep starts on the correct line and opens from zero to a full ring 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/032.mp4) · [HTML](index.en.html#entry-032)
 
+- **In this clip**　The loupe magnifies a crop of the same frame, keeping the screw slot aligned with the moving brass mechanism.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 032 --output out`
 - **Reference scene**　A watchmaker's loupe moves from the gear train to a slotted screw. The area of the movement directly beneath the glass appears magnified as the loupe moves.
 - **Uses or shot design**　Darken the surroundings while illuminating or magnifying the important region.
 - **Visual intent**　When the loupe stops over the screw, the watch movement is still recognizable outside the lens. Inside it, the screw slot and the surfaces of the gear teeth are clear.
@@ -1028,6 +1094,8 @@ Review: The magnified window shows the exact area indicated by the leader. Deliv
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/033.mp4) · [HTML](index.en.html#entry-033)
 
+- **In this clip**　Two channel grades share one image. The handle moves over matching edges on the sofa, cushions and window.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 033 --output out`
 - **Reference scene**　A vertical slider moves back and forth across a living room. The sofa, cushions, and window frame stay aligned as the window light changes from cool cyan to warm amber.
 - **Uses or shot design**　A divider shows two states of the same composition side by side.
 - **Visual intent**　The divider moves across the same sofa and window frame, revealing the warm and cool grades on matching parts of each object. The slider marks the boundary between the two versions.
@@ -1056,6 +1124,8 @@ Review: Align background features so viewers can attribute the difference to the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/034.mp4) · [HTML](index.en.html#entry-034)
 
+- **In this clip**　A fixed noise field erodes the metallic wing veins. Hot edges and flying sparks follow the moving boundary.
+- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 034 --output out`
 - **Reference scene**　A copper-foil moth on charcoal paper erodes diagonally. Fine amber particles travel along the wing veins as they break apart.
 - **Uses or shot design**　A granular pattern progressively eats away the shape and can leave a narrow rim of afterglow.
 - **Visual intent**　The copper-foil moth starts breaking up at one corner. Amber light travels along the vanishing edge while the intact wing veins stay still.
@@ -1084,6 +1154,8 @@ Review: The same texture erodes continuously over time, leaving no stray pixels 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/035.mp4) · [HTML](index.en.html#entry-035)
 
+- **In this clip**　The same lake image expands from the selected row into a wider crop before the route details arrive.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 035 --output out`
 - **Reference scene**　In a hiking-route list, the Pine Forest Loop card expands upward. Its mountain-lake thumbnail slides into the detail-page header in one continuous move, revealing the distance and route description.
 - **Uses or shot design**　A list card opens into the detail area while shared elements move continuously between the two layouts.
 - **Visual intent**　The same thumbnail for the Pine Forest Loop moves from its list row to the detail-page header so viewers can identify the route they opened.
@@ -1112,6 +1184,8 @@ Review: The thumbnail and detail view refer to the same item, and the body text 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/036.mp4) · [HTML](index.en.html#entry-036)
 
+- **In this clip**　Each race number stays with its name. Two rows make room for 08, then 25 enters the ranking.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 036 --output out`
 - **Reference scene**　On a white cross-country timing board, green number 08 climbs past two runners from third place to first. Number 25 enters from the bottom.
 - **Uses or shot design**　Existing items change places as new ones enter and old ones leave.
 - **Visual intent**　Watch green number 08 pass two competitors and reach first place before number 25 enters from below. Each number stays attached to its row throughout.
@@ -1140,6 +1214,8 @@ Review: Items with the same name or rank keep their individual identities. Deliv
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/037.mp4) · [HTML](index.en.html#entry-037)
 
+- **In this clip**　The press changes the icon, level and playback state on one frame. The playhead keeps moving.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 037 --output out`
 - **Reference scene**　In an audio editor, the pointer reaches the speaker button. A press sends out a ripple as the icon changes to mute and the audio preview falls silent.
 - **Uses or shot design**　The pointer reaches a control. Pressing it creates a ripple or a change of state.
 - **Visual intent**　The pointer settles on the speaker first. A single press triggers the ripple, and the muted icon remains as the final state.
@@ -1168,6 +1244,8 @@ Review: At the click, the pointer is inside the hit area and the feedback events
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/038.mp4) · [HTML](index.en.html#entry-038)
 
+- **In this clip**　A fixed chapter bar frames the scrolling page. The focus scale and lens drawing settle with their heading.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 038 --output out`
 - **Reference scene**　A camera manual scrolls beneath a fixed contents bar. “Focus Distance” settles at the top of the page, with the near/far focusing diagram and its fields in place.
 - **Uses or shot design**　A long page scrolls to a target field or page boundary.
 - **Visual intent**　The manual scrolls beneath the fixed contents bar until “Focus Distance” comes to rest immediately below it. The reader can tell exactly which section is open.
@@ -1196,6 +1274,8 @@ Review: The target field is readable at the scroll endpoint, and fixed navigatio
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/039.mp4) · [HTML](index.en.html#entry-039)
 
+- **In this clip**　Two moving ends stretch the switch as seven time samples turn into a weekly forecast.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 039 --output out`
 - **Reference scene**　A weather display's selector moves from “Today” to “Next seven days.” The temperature timeline switches to seven dates and their corresponding curve.
 - **Uses or shot design**　A selection bar, toggle thumb, or highlighted backing moves to the new option.
 - **Visual intent**　The selection indicator moves from “Today” to “Next Seven Days” and resizes to fit the longer label. The seven-day temperature curve confirms the change of view.
@@ -1224,6 +1304,8 @@ Review: After switching between short and long labels, the backing fits the sele
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/040.mp4) · [HTML](index.en.html#entry-040)
 
+- **In this clip**　File sizes drive the individual bars, the total and the completion marks on the recording deck.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 040 --output out`
 - **Reference scene**　Four field recordings copy in sequence, sized 12, 28, 16 and 24 MB. The overall bar reaches the end just as the copied-data readout reaches 80 MB.
 - **Uses or shot design**　A progress indicator fills gradually, or a looping placeholder shows that work is still pending.
 - **Visual intent**　Each recording advances the bar in proportion to its size. The bar and byte count describe the same transfer, and the completion notice appears only after the final file finishes.
@@ -1252,6 +1334,8 @@ Review: The displayed value, fill level, and completion state agree. Deliver run
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/041.mp4) · [HTML](index.en.html#entry-041)
 
+- **In this clip**　The ticket assembles in reading order, ending with the seat count and purchase button.
+- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 041 --output out`
 - **Reference scene**　On a coastal backdrop, a ferry booking page opens the route, lists departures and available seats, then enables the booking button.
 - **Uses or shot design**　Background, structure, and content appear in sequence, establishing the visual hierarchy.
 - **Visual intent**　The ferry page guides the eye from the route and departure to the booking button and remaining seats, matching the order in which a passenger books a trip.
@@ -1280,6 +1364,8 @@ Review: The main action is legible first, and secondary elements leave it in foc
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/042.mp4) · [HTML](index.en.html#entry-042)
 
+- **In this clip**　Each kayaker has an independent stroke cycle. Paddle depth determines which blade and splash appear in front.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 042 --output out`
 - **Reference scene**　Two kayakers paddle in the same direction, one in a turquoise fjord and the other on a golden mountain lake. The left and right views retain their separate paddle rhythms.
 - **Uses or shot design**　Show two sources simultaneously, side by side or stacked, for comparison.
 - **Visual intent**　The two kayaks travel in the same direction. Similar hull sizes on screen and matching horizon levels make it easy to compare when each paddler's blade enters the water.
@@ -1308,7 +1394,9 @@ Review: The subjects appear at comparable sizes, and cropping preserves what is 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/043.mp4) · [HTML](index.en.html#entry-043)
 
-- **Reference scene**　An overhead shot keeps both of the potter's hands and the wet clay in view. A synchronized upper-right inset shows the potter's face.
+- **In this clip**　Two synchronized views retain the original hand motion. A larger inset separates the potter’s face from the wheel.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 043 --output out`
+- **Reference scene**　An overhead view keeps both hands and the wet clay in frame. An inset at the right shows the potter’s face in sync.
 - **Uses or shot design**　Keep the main view on screen while a small window carries the speaker or a detail.
 - **Visual intent**　The potter's hands and clay fill the main view. The presenter’s eyes and mouth remain clear in the upper-right inset so viewers can look between the facial reaction and the hand movement.
 - **Implementation**　Scale and position the inset independently. Use keyframes to keep it clear of subtitles and controls.
@@ -1319,7 +1407,7 @@ Review: The subjects appear at comparable sizes, and cropping preserves what is 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Picture-in-Picture. Reference scene: An overhead shot keeps both of the potter's hands and the wet clay in view. A synchronized upper-right inset shows the potter's face.
+Create a 120-frame shot at 24 fps (1280 × 720) using Picture-in-Picture. Reference scene: An overhead view keeps both hands and the wet clay in frame. An inset at the right shows the potter’s face in sync.
 Implementation: Scale and position the inset independently. Use keyframes to keep it clear of subtitles and controls.
 Timing: Start with an inset about 25% of the frame width and an edge margin of about 3% of the frame width. Synchronize the explanation with the hand movements, then check the moments when the hands are farthest apart and highest in the frame.
 Review: Faces or gestures in the inset remain recognizable. Deliver runnable code and the rendered MP4.
@@ -1336,6 +1424,8 @@ Review: Faces or gestures in the inset remain recognizable. Deliver runnable cod
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/044.mp4) · [HTML](index.en.html#entry-044)
 
+- **In this clip**　Four moving crops reveal the market in different directions while the thin dividing lines stay put.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 044 --output out`
 - **Reference scene**　A morning market opens across four shots. Bread, citrus, bouquets, and fresh fish appear one after another in a four-panel grid, then remain on screen together.
 - **Uses or shot design**　Several sources enter a grid in sequence to create parallel rhythms.
 - **Visual intent**　Give each market panel one recognizable subject. Bread, citrus, bouquets, and fish fill the four panels in sequence, revealing the complete market only at the end.
@@ -1364,6 +1454,8 @@ Review: Each cell has an identifiable subject and the adjoining edges have no ga
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/045.mp4) · [HTML](index.en.html#entry-045)
 
+- **In this clip**　The conductor and cellist exchange screen space on the original bow stroke. Side light and fine dust accent the beat.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 045 --output out`
 - **Reference scene**　The conductor and cellist perform together. As the bow comes down, the cellist's upper-right inset expands to full frame. The conductor shrinks into the lower left and keeps marking time.
 - **Uses or shot design**　The inset grows to fill the main view, while the previous main view moves into a corner.
 - **Visual intent**　On the downbeat of the bow stroke, the cellist takes over the main view from the inset. The conductor continues the same beat alongside.
@@ -1392,6 +1484,8 @@ Review: Both videos keep playing through the handoff, with no black flash. Deliv
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/046.mp4) · [HTML](index.en.html#entry-046)
 
+- **In this clip**　Four scenes snap to the pitch of the film perforations. Trains keep moving inside their frames.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 046 --output out`
 - **Reference scene**　A perforated filmstrip slides sideways, stopping in sequence on a station platform, the suburbs, a railway in a river valley, and snowy mountains as the train leaves the city for the highlands.
 - **Uses or shot design**　Arrange shots in one long strip to be read continuously along its length.
 - **Visual intent**　The sprocket holes tie the platform and the mountain views into one strip. Its sideways movement establishes the journey's order, and each stop gives the viewer time to look into the frame.
@@ -1420,6 +1514,8 @@ Review: Each frame holds long enough to read, and travel follows the reading dir
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/047.mp4) · [HTML](index.en.html#entry-047)
 
+- **In this clip**　One continuous coordinate carries the parcel past three stations. Rollers and the inspection beam follow its passage.
+- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 047 --output out`
 - **Reference scene**　An orange-labeled box travels along a conveyor through packing, inspection, and loading stations. Its speed and size stay constant as it crosses panel boundaries.
 - **Uses or shot design**　One object exits one side of a panel and continues into the adjoining panel.
 - **Visual intent**　The viewer follows the same orange sticker through all three workstations. A panel edge marks a change of location while the conveyor keeps moving continuously.
@@ -1448,6 +1544,8 @@ Review: Speed, size, and direction remain continuous across the seam. Deliver ru
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/048.mp4) · [HTML](index.en.html#entry-048)
 
+- **In this clip**　Book spines form bars on one baseline. Lengths and counts share a value, with ranks exchanged at the crossover.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 048 --output out`
 - **Reference scene**　Three shelves in a fictional library show cumulative book loans from a shared zero baseline. Popular science draws level with literature and then overtakes it. Viewers can check the ranking against the axis.
 - **Uses or shot design**　Values determine bar lengths, and labels exchange rank when the values cross.
 - **Visual intent**　The three lending bars share a zero baseline and scale. Viewers first see two lengths become equal, then see the corresponding shelves exchange rank.
@@ -1476,6 +1574,8 @@ Review: Use the correct baseline and units, and explicitly handle ties, negative
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/049.mp4) · [HTML](index.en.html#entry-049)
 
+- **In this clip**　A time cursor crosses a hatched gap between 10:30 and 14:00. The line resumes at the next observation.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 049 --output out`
 - **Reference scene**　The coastal tide record extends to the right with spacing proportional to elapsed hours. The plot stays blank from 10:30 to 14:00, and the line resumes at the afternoon observation.
 - **Uses or shot design**　A curve advances on the actual time scale, showing the current value at its endpoint.
 - **Visual intent**　Grow the tide trace toward later times and leave a visible gap around midday. Viewers should be able to distinguish a tide change from a missing instrument reading.
@@ -1504,6 +1604,8 @@ Review: Unequal time intervals remain visible, and missing values never appear a
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/050.mp4) · [HTML](index.en.html#entry-050)
 
+- **In this clip**　The needle, numerical readout, peak mark and history curve all sample the same power trace.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 050 --output out`
 - **Reference scene**　A power meter's needle and central wattage display follow the same pedaling power curve, reaching 330 W before falling back to 184 W.
 - **Uses or shot design**　Digits roll or a needle sweeps to a target value.
 - **Visual intent**　The same wattage drives the needle as it rises and falls. The digits give an exact reading, while the needle shows when the rider is working hardest.
@@ -1532,6 +1634,8 @@ Review: Rounding, percentages, and final values agree with the source table. Del
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/051.mp4) · [HTML](index.en.html#entry-051)
 
+- **In this clip**　The identification ring stays with B08 as the bird samples move onto the scale and settles at 302 mm.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 051 --output out`
 - **Reference scene**　Twelve bird specimens move from their collection locations onto a wing-length scale. The selection ring and egret specimen B08 arrive together at 302 mm.
 - **Uses or shot design**　Remap the same sample population from one dimension to another.
 - **Visual intent**　The same ring follows the egret from its collection point to its place in the wing-length ordering. Viewers can see that the same birds have simply been rearranged.
@@ -1560,6 +1664,8 @@ Review: Points retain their identities, and observations entering or leaving the
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/052.mp4) · [HTML](index.en.html#entry-052)
 
+- **In this clip**　Each envelope follows its own route. A branch forwards the notice only after receiving it.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 052 --output out`
 - **Reference scene**　An interlibrary transfer notice reaches the North and South branches first. After receipt, each branch forwards it to two local libraries.
 - **Uses or shot design**　Nodes and edges light in sequence to reveal a route or the order in which a signal spreads.
 - **Visual intent**　The main library sends the notice first. Each branch forwards it to the next level only after receiving it. A stationary network layout makes the sender and recipient of each transfer clear.
@@ -1588,6 +1694,8 @@ Review: Edges connect the correct entities, and the layout remains steady enough
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/053.mp4) · [HTML](index.en.html#entry-053)
 
+- **In this clip**　The flow slows inside layers of gravel. Water starts to rise in the glass tank only after it reaches the inlet.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 053 --output out`
 - **Reference scene**　Rainwater runs down a sloping roof into a sand-and-gravel filter. Only after it passes through the filter bed and outlet pipe does the level in the tank on the right start to rise.
 - **Uses or shot design**　Completion of one step triggers the next, making the causal relationship visible.
 - **Visual intent**　Rain gathers on the roof, passes through the filter, and reaches the tank. Its route connects the three components, with the filter bed as the visual focus.
@@ -1616,6 +1724,8 @@ Review: At each step in the narration, emphasize only the corresponding change o
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/054.mp4) · [HTML](index.en.html#entry-054)
 
+- **In this clip**　A copy rotates about a visible pin at the midpoint of the hypotenuse. The equation follows the completed rectangle.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 054 --output out`
 - **Reference scene**　A vermilion right triangle keeps its base and height. A teal copy makes a half-turn about the midpoint of the hypotenuse and joins the original to form a rectangle. The area formula appears last.
 - **Uses or shot design**　Matching terms move to their corresponding places in the equation, and new terms appear at the appropriate steps.
 - **Visual intent**　Two congruent triangles meet along their hypotenuse to form a rectangle. Different colors distinguish the original and copy, showing why one triangle has half the rectangle's area.
@@ -1644,6 +1754,8 @@ Review: Verify symbol meanings, proportions, and correspondences one step at a t
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/055.mp4) · [HTML](index.en.html#entry-055)
 
+- **In this clip**　Five samples use one 15 × 7 grid and one color key. A change in color always means a change in density.
+- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 055 --output out`
 - **Reference scene**　Five timed observations track pedestrian traffic in a plaza over twenty minutes. A fixed color scale shows the hotspot shifting from the western entrance to the eastern stage.
 - **Uses or shot design**　Changing color or density traces the migration of a hotspot over time.
 - **Visual intent**　Keep the plaza fixed as warmer colors shift over time from the west entrance to the eastern stage. The legend should let viewers judge how the concentration changes.
@@ -1672,6 +1784,8 @@ Review: Color changes reflect the data, and the legend range stays fixed. Delive
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/056.mp4) · [HTML](index.en.html#entry-056)
 
+- **In this clip**　Arc length advances the route past four landmarks. Each place receives its label as the line arrives.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 056 --output out`
 - **Reference scene**　A white line advances along the coastal trail on a map of Fog Cape. Old Fishing Harbor, White Stone Steps, Wind Fir Slope and Fog Cape Lighthouse are marked in the order the route reaches them.
 - **Uses or shot design**　The endpoint advances along a road or route, revealing places in order.
 - **Visual intent**　The tip of the line guides the eye along the Fog Cape coast. Each of the four locations gains a name on arrival, while the base map keeps land and sea in view.
@@ -1700,6 +1814,8 @@ Review: Show each label when the endpoint reaches its location. At the internati
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/057.mp4) · [HTML](index.en.html#entry-057)
 
+- **In this clip**　Five fixed rainfall bands cover all three years. Hatching consistently marks the missing southwest region.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 057 --output out`
 - **Reference scene**　A map of a fictional watershed shows three years of rainfall using the same set of intervals in millimeters. Gray hatching marks the unmeasured area in the southwest in all three years.
 - **Uses or shot design**　Regional colors update with the selected indicator or year.
 - **Visual intent**　Use one color scale to compare rainfall across years. Gray hatching consistently means missing data in the southwest, and boundaries stay in place as the year changes.
@@ -1728,6 +1844,8 @@ Review: Distinguish a region with no reported data from one with a reported valu
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/058.mp4) · [HTML](index.en.html#entry-058)
 
+- **In this clip**　Three clusters separate into groups of four, five and three. Numbers appear after the markers spread out.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 058 --output out`
 - **Reference scene**　Three count bubbles on a wetland birdwatching map represent 4, 5 and 3 stations. They expand in turn to reveal all twelve individually numbered stations.
 - **Uses or shot design**　Individual points merge into counts at a wider zoom and spread apart again when the map moves closer.
 - **Visual intent**　Each count bubble breaks out into the observation stations in its region. Station IDs spread from their parent cluster to their final sites, showing where all twelve came from.
@@ -1756,6 +1874,8 @@ Review: The total count is conserved through clustering, and markers stay at the
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/059.mp4) · [HTML](index.en.html#entry-059)
 
+- **In this clip**　A moving viewpoint follows the tangent of the ship’s course. Nearby buoys travel faster than the distant coastline.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 059 --output out`
 - **Reference scene**　From low overhead, the map moves beneath a mail boat and turns with its heading. The bow holds its forward-facing position low in frame as buoys and sandbars pass on either side.
 - **Uses or shot design**　Move, tilt, or raise the camera along a route to establish location.
 - **Visual intent**　Leave the channel visible ahead of the mail boat while the coastline passes on either side. Through turns, the bow and direction of travel should remain easy to identify.
@@ -1784,6 +1904,8 @@ Review: Crossing a heading of zero degrees should not make the camera swing the 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/060.mp4) · [HTML](index.en.html#entry-060)
 
+- **In this clip**　Each year highlights the newly protected salt pans while retaining the boundaries of the earlier reserve.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 060 --output out`
 - **Reference scene**　A saltworks conservation archive switches between records for 1994, 2008 and 2022. Previously protected areas stay light, while newly included salt ponds darken one by one.
 - **Uses or shot design**　Boundaries expand, change, or contract as historical time advances.
 - **Visual intent**　Three archival years show the known protected-area boundaries. Pale existing boundaries contrast with the salt pans newly included in each year.
@@ -1812,6 +1934,8 @@ Review: Dates and sources are traceable. Distinguish interpolated outlines from 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/061.mp4) · [HTML](index.en.html#entry-061)
 
+- **In this clip**　Six contours lift in stages. Shading distinguishes exposed rock faces from the recessed crater.
+- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 061 --output out`
 - **Reference scene**　A volcanic island rises in layers from a blue-green seabed on a nautical chart, revealing the sides of the layers and an ochre-red crater.
 - **Uses or shot design**　Reveal slices through the elevation surface and show contour lines by height.
 - **Visual intent**　Stack six terrain layers from the dark green foot to the ocher summit. The visible sides show the thickness of the layers, while the contours seen from above describe the relief.
@@ -1840,6 +1964,8 @@ Review: Equal elevations use the same legend values, and the vertical exaggerati
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/062.mp4) · [HTML](index.en.html#entry-062)
 
+- **In this clip**　The crane changes wing pose every two frames. Cut-paper shadows grow longer as the folded wings lift.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 062 --output out`
 - **Reference scene**　A red-crowned crane glides over a reed bed made of layered paper. Its folded-paper wings and the foreground reed plumes each cast a shadow to one side.
 - **Uses or shot design**　Move paper cutouts in separate layers. Torn edges and cast shadows reveal how the layers overlap.
 - **Visual intent**　A crane flies in front of layered paper reeds. Red on its neck catches the eye first, and each turning paper wing casts a short shadow that moves with it.
@@ -1868,6 +1994,8 @@ Review: The object edges retain the appearance of paper, and the typography stay
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/063.mp4) · [HTML](index.en.html#entry-063)
 
+- **In this clip**　The stems appear first. Irregular wet edges, washes and veins build three irises one petal at a time.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 063 --output out`
 - **Reference scene**　Gray-green stems and leaves appear first on a paper painting of irises. Wet indigo edges and golden centers develop in sequence on three blossoms.
 - **Uses or shot design**　Build from pale to dark as pigment spreads locally, leaving some paper white.
 - **Visual intent**　An ochre wash first establishes the branching stems. Indigo bleeds into petals on the wet paper, and strips of bare paper between them separate the iris from the pale background.
@@ -1896,6 +2024,8 @@ Review: The highlights retain the paper's own color, and the pigment pattern sta
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/064.mp4) · [HTML](index.en.html#entry-064)
 
+- **In this clip**　Pressure changes along the bamboo stems. Split brush tips leave streaks of paper among the darker leaves.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 064 --output out`
 - **Reference scene**　Three bamboo stems take shape one joint at a time on bare, unsized xuan paper. Sweeps made with the side of the brush form dark leaves, streaked with the white paper showing through the dry ink.
 - **Uses or shot design**　Ink marks grow in the direction of the brushwork, varying in density with broken strokes and dry-brush streaks.
 - **Visual intent**　The bamboo joints appear before the leaves. The broad base of each stroke carries the ink, and the leaf tapers as the brush lifts. Dry-brush streaks follow the stroke and convey its speed.
@@ -1924,6 +2054,8 @@ Review: The dry-brush gaps follow the strokes, and the unpainted paper remains p
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/065.mp4) · [HTML](index.en.html#entry-065)
 
+- **In this clip**　Carved belly lines, short scales, fin rays and tail marks reveal the paper in separate passes.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 065 --output out`
 - **Reference scene**　On a woodblock, a mackerel's black outline fills in section by section with scale marks, fin rays, and patterns along the tail. The belly retains the bright paper.
 - **Uses or shot design**　Carve light lines into broad areas of black in sequence, using the direction of the hatching to describe volume.
 - **Visual intent**　The mackerel first reads as a black silhouette. Pale cuts reveal the belly contour, scales and tail fin in turn. The direction of the hatching gives the fish its volume.
@@ -1952,6 +2084,8 @@ Review: The light and shadow structure remains clear when the image is reduced. 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/066.mp4) · [HTML](index.en.html#entry-066)
 
+- **In this clip**　Four pixel poses drive the fox. The firs, moon and bridge scroll in distinct whole-pixel steps.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 066 --output out`
 - **Reference scene**　A red fox cycles through four poses as it crosses a brick bridge. The distant moon and firs and the foreground grass slide past in separate parallax layers, moving in whole pixels.
 - **Uses or shot design**　Switch between discrete character poses while retaining a pixel-grid silhouette.
 - **Visual intent**　The fox walks over the night-forest tiles in a four-pose cycle. Each planted foot provides a clear point of support and the pixel silhouette stays crisp.
@@ -1980,6 +2114,8 @@ Review: The walk loop maintains foot contact, and the enlarged sprite edges rema
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/067.mp4) · [HTML](index.en.html#entry-067)
 
+- **In this clip**　A two-frame smear stretches the rabbit over the ditch. Gravel kicks up only after its feet land.
+- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 067 --output out`
 - **Reference scene**　In a moonlit mountain hollow, a hare crouches, elongates for two frames as it clears a rocky ditch, then lands. Loose gravel bounces a beat later.
 - **Uses or shot design**　Add a few exaggerated in-betweens to the key poses for a short, forceful action.
 - **Visual intent**　The rabbit first compresses into a compact silhouette. Two elongated smear frames express the burst off the ground, followed by clearly drawn airborne and landing poses.
@@ -2008,6 +2144,8 @@ Review: At normal speed the action is readable, and stretched poses appear only 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/068.mp4) · [HTML](index.en.html#entry-068)
 
+- **In this clip**　Two aligned views of the headland share a horizon. The lighthouse beam sweeps the rocks as night takes over.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 068 --output out`
 - **Reference scene**　A headland at dusk dissolves into a starry night from the same camera position. The reflections on the sea turn cooler, and the lighthouse sweeps a warm beam across the water.
 - **Uses or shot design**　The first shot fades while the next appears, often to suggest the passage of time.
 - **Visual intent**　The lighthouse holds its position while dusk dissolves into a starry night. When its beam comes on, viewers register the passage of time.
@@ -2036,6 +2174,8 @@ Review: Avoid distracting doubled faces at the midpoint and keep the brightness 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/069.mp4) · [HTML](index.en.html#entry-069)
 
+- **In this clip**　A narrow feathered edge crosses roofs, wires, greenhouse arches and leaves arranged in depth.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 069 --output out`
 - **Reference scene**　A diagonal wipe moves right across the old town's rooftops, replacing the warm street scene with a glass greenhouse. Roof eaves meet leaf veins along the moving edge.
 - **Uses or shot design**　A moving boundary separates two shots, making it useful for successive steps.
 - **Visual intent**　The wipe travels from left to right, leading the viewer from the old town into the greenhouse. Leaves progressively take over the frame, and the eye can follow the edge to the new subject.
@@ -2064,6 +2204,8 @@ Review: The boundary travels in a direction consistent with the content movement
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/070.mp4) · [HTML](index.en.html#entry-070)
 
+- **In this clip**　Ten overlapping iris blades close over the sun. The observatory takes over at the same center while the iris is shut.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 070 --output out`
 - **Reference scene**　The orchard sunset contracts into a lens aperture. The iris blades close together, then open onto a starry night above the observatory dome.
 - **Uses or shot design**　Reveal the next scene outward from a central point, or close the current scene down to a point.
 - **Visual intent**　The observatory dome appears first through a small circular opening. As it expands to the four corners, the orchard disappears last at the edges.
@@ -2092,6 +2234,8 @@ Review: When the design calls for a circle it should stay circular, with its cen
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/071.mp4) · [HTML](index.en.html#entry-071)
 
+- **In this clip**　The train’s leading and trailing edges determine when the station can give way to the headland behind the carriage.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 071 --output out`
 - **Reference scene**　A train's side passes close to the camera in front of the station-hall glass. Once the rear of the train clears the view, the window looks out on a headland.
 - **Uses or shot design**　Cut when a foreground object fills the frame so the movement appears continuous.
 - **Visual intent**　The train side sweeps across the viewer's sightline like a curtain. The scene changes once the platform is hidden, and the continuing movement uncovers the coastal lighthouse.
@@ -2120,6 +2264,8 @@ Review: Match the foreground object's direction and speed on either side of the 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/072.mp4) · [HTML](index.en.html#entry-072)
 
+- **In this clip**　Each column of the ginkgo page follows the curling sheet. The reverse print and cast shadow bend with it.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 072 --output out`
 - **Reference scene**　The binding and paper stack stay on the table. The ginkgo illustration curls up, catching light on the back of the sheet and uncovering an illustration of a stream fish on the next page.
 - **Uses or shot design**　A page or curtain folds up to show its reverse side and reveal the next page.
 - **Visual intent**　The ginkgo page curls from one corner. Its crease, reverse side and cast shadow show the paper's thickness as the fish illustration emerges underneath.
@@ -2148,6 +2294,8 @@ Review: Halfway through the turn, the reverse face, fold line, and cast shadow a
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/073.mp4) · [HTML](index.en.html#entry-073)
 
+- **In this clip**　Record and clock share a center and radius at the hard cut. The pickup arm points in the direction of the clock hand.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 073 --output out`
 - **Reference scene**　A record spins under a shaft of slanting light. A hard cut matches its circular rim to the face of a station clock.
 - **Uses or shot design**　A similar subject in the second shot picks up a shape or action established in the first.
 - **Visual intent**　A hard cut carries the rim of the vinyl record into the rim of a clock. The eye holds on the same circle for an instant before recognizing the hands.
@@ -2176,6 +2324,8 @@ Review: Viewers should immediately find the matching subject in the second shot.
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/074.mp4) · [HTML](index.en.html#entry-074)
 
+- **In this clip**　Multiple camera samples stretch the bus and roofs in the direction of the pan. The motion settles on the lighthouse.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 074 --output out`
 - **Reference scene**　The camera whips right from a street corner with a bus, stretching the eaves into horizontal streaks. Blur moving in the same direction carries the cut to a headland. The surf resolves as the camera slows.
 - **Uses or shot design**　Blur from a fast horizontal whip-pan carries the cut into a new scene moving in the same direction.
 - **Visual intent**　A rightward whip pan turns the street and bus into horizontal bands of color. The coastal shot decelerates out of the same movement and settles on a clear horizon.
@@ -2204,6 +2354,8 @@ Review: The subject in the second shot resolves as the pan stops, and the horizo
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/075.mp4) · [HTML](index.en.html#entry-075)
 
+- **In this clip**　A brass rim and valve wheel pass the camera before fish and bubbles open onto the whale in deep water.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 075 --output out`
 - **Reference scene**　The camera pushes through a brass porthole and passes nearby silver fish and bubbles. A shaft of light in the canyon reveals an entire humpback whale, with a calf farther away.
 - **Uses or shot design**　Push the camera through a door, screen, or letter counter into the next scene.
 - **Visual intent**　The porthole first frames the school of fish. The viewpoint moves forward through the center until the rim clears all four edges and the underwater scene fills the frame.
@@ -2232,6 +2384,8 @@ Review: The vanishing point and direction of travel remain consistent across the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/076.mp4) · [HTML](index.en.html#entry-076)
 
+- **In this clip**　Local time travels diagonally through the panes. They narrow, turn and open again on a mountain night.
+- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 076 --output out`
 - **Reference scene**　Small panes in a greenhouse flip along a diagonal wavefront. Their dark backs pass across the image and reassemble into a starry sky behind the mountains.
 - **Uses or shot design**　Divide the old picture into tiles and replace it with the new one through staggered local flips.
 - **Visual intent**　Flip the greenhouse panes into a night sky along a diagonal wave from lower left to upper right. Its origin and endpoint should be clear.
@@ -2260,6 +2414,8 @@ Review: No last tile hangs unfinished, and the viewer can still identify a visua
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/077.mp4) · [HTML](index.en.html#entry-077)
 
+- **In this clip**　The skater and the dust freeze together at the top of the jump, leaving the trick name free to move.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 077 --output out`
 - **Reference scene**　A skateboarder clears a concrete step. The image freezes at the apex and the trick name appears. The dust and its shadow resume moving with the skater.
 - **Uses or shot design**　Stop the action abruptly, hold long enough to read, then resume.
 - **Visual intent**　The skater freezes at the apex, clearly showing the gaps between the board, the shoes and the ground. The trick name appears during the hold.
@@ -2288,6 +2444,8 @@ Review: Motion resumes from the right pose. Captions and narration each keep the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/078.mp4) · [HTML](index.en.html#entry-078)
 
+- **In this clip**　Integrated speed drives travel, wheels and pedals together. The rider’s knees follow the pedals through inverse kinematics.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 078 --output out`
 - **Reference scene**　A road cyclist races past the grandstand. Before the arch, the action slows enough to make out the spokes and pedals, then speeds up again beyond the bridge.
 - **Uses or shot design**　Speed through intermediate action and slow down at its climax.
 - **Visual intent**　The cyclist's acceleration past the stands builds anticipation. Only near the arch does the action slow enough to read the rider's pose. After passing through, the rider quickly leaves the frame.
@@ -2316,6 +2474,8 @@ Review: Speed changes join smoothly, and the target action lands on the designat
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/079.mp4) · [HTML](index.en.html#entry-079)
 
+- **In this clip**　Both balls follow one curve. The upper lane samples every sixth frame and the lower lane shows the intervening positions.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 079 --output out`
 - **Reference scene**　Two strips of court footage show the same spinning ball bouncing. The upper strip updates four times a second. The lower strip smoothly interpolates both the ball's position and its seam angle.
 - **Uses or shot design**　Slow rapid movement by estimating intermediate poses from adjacent frames.
 - **Visual intent**　Both views of the spinning ball start and arrive together. In the lower view the center and surface markings move continuously, so the difference is visible between the original samples.
@@ -2344,6 +2504,8 @@ Review: Inspect fingers, railings, and edges of crossing objects for interpolati
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/080.mp4) · [HTML](index.en.html#entry-080)
 
+- **In this clip**　Pebble, droplets, reflections and ripples all read the same time index in reverse on the return pass.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 080 --output out`
 - **Reference scene**　A flat stone arcs down into a stream. In reverse, each bright droplet retraces its path and the ripples draw back to a single point.
 - **Uses or shot design**　Play an action in reverse, or play it forward and then retrace its path.
 - **Visual intent**　On the reverse pass, the stone's splash gathers back together. Its earlier ripples and the stone's trajectory make the reversal of time legible.
@@ -2372,6 +2534,8 @@ Review: The join adds no duplicate hold, and the meaning of cause-and-effect mom
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/081.mp4) · [HTML](index.en.html#entry-081)
 
+- **In this clip**　Six pottery profiles share a base and turntable. Hard cuts interrupt the shape while highlights follow the clay.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 081 --output out`
 - **Reference scene**　From one fixed camera position in a pottery workshop, five hard cuts turn a low lump of clay into a vase, first building up the belly, then narrowing the neck and turning out a thin rim.
 - **Uses or shot design**　Use successive cuts at one location to remove waiting or repeated actions.
 - **Visual intent**　The potter's wheel stays fixed in the composition. Five cuts advance the vase's silhouette, so viewers can see the clay being drawn taller and the waist being narrowed.
@@ -2400,6 +2564,8 @@ Review: The edited sentence keeps its meaning, with no unintended jump in the su
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/082.mp4) · [HTML](index.en.html#entry-082)
 
+- **In this clip**　Six cabins stay upright. The wheel, lights and reflected water complete whole cycles across the loop.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 082 --output out`
 - **Reference scene**　A Ferris wheel at a seaside amusement park turns once through the dusk. Its six gondolas stay vertical and distant lights gently brighten and dim.
 - **Uses or shot design**　Match the end of the action naturally to its beginning for a repeating background.
 - **Visual intent**　The six gondolas orbit the axle repeatedly. Both the wheel rim and each gondola continue moving across the join, making the loop's starting point hard to spot.
@@ -2428,6 +2594,8 @@ Review: Watch three cycles. The join should introduce neither a single-frame hol
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/083.mp4) · [HTML](index.en.html#entry-083)
 
+- **In this clip**　The picture cuts at frames 42 and 81. The original bell sound bridges the greenhouse, clock and coast.
+- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 083 --output out`
 - **Reference scene**　A clock chimes while the greenhouse is still on screen. The picture cuts to the clock face, then to the shore, where the last strike continues to decay.
 - **Uses or shot design**　Let sound from the next scene arrive before its picture, or carry the previous scene's sound into the next shot.
 - **Visual intent**　The chime prepares the viewer to see the clock before the greenhouse shot ends. Its resonance continues after the cut to the shore, linking three locations with one complete striking sequence.
@@ -2456,6 +2624,8 @@ Review: The sound source is identifiable, and the edit introduces no clicks or c
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/084.mp4) · [HTML](index.en.html#entry-084)
 
+- **In this clip**　A fixed focal length and a track from three meters to two and back separate columns, floor tiles and the far window.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 084 --output out`
 - **Reference scene**　Dolly down a stone corridor toward a brass armillary sphere, then pull back. The nearest columns leave the frame first, while the distant window and floor tiles move according to their depth.
 - **Uses or shot design**　Move the camera toward or away from the subject. The relative positions of the foreground and background change with distance.
 - **Visual intent**　Place the armillary sphere between two columns. On the dolly in, the edges of the columns move apart while the distant window stays aligned with the sphere's axis, giving viewers a sense of moving forward.
@@ -2484,6 +2654,8 @@ Review: The foreground shows stronger parallax, and the approaching subject clea
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/085.mp4) · [HTML](index.en.html#entry-085)
 
+- **In this clip**　The camera stays in one place while the focal length changes from 35 to 60 mm. The entire gallery scales together.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 085 --output out`
 - **Reference scene**　Lock the camera in the stone corridor. The entire hall and brass armillary sphere enlarge by the same factor while focus stays on the rings.
 - **Uses or shot design**　Narrow or widen the angle of view with the camera in a fixed position. Framing changes while perspective relationships stay consistent.
 - **Visual intent**　The view tightens from a row of columns to the markings on the armillary sphere. The same column continues to hide the same part of the window frame, making the camera's fixed position apparent.
@@ -2512,6 +2684,8 @@ Review: Check that the camera position has stayed fixed and the final framing re
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/086.mp4) · [HTML](index.en.html#entry-086)
 
+- **In this clip**　Focal length falls from 48 to 32 mm as distance drops from three meters to two. The armillary sphere holds its size.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 086 --output out`
 - **Reference scene**　The armillary sphere stays in the same place on screen as the camera moves toward it. The distant window seems to shrink away while the near columns spread outward faster on both sides.
 - **Uses or shot design**　Keep the subject approximately the same size while the background perspective compresses or expands conspicuously.
 - **Visual intent**　Use the outer ring of the armillary sphere as a fixed-size reference. As the camera moves closer, the distant window shrinks behind the ring, drawing attention to the changing depth of the hall.
@@ -2540,6 +2714,8 @@ Review: The subject's size remains nearly locked while spatial relationships in 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/087.mp4) · [HTML](index.en.html#entry-087)
 
+- **In this clip**　The lighthouse, roofs, railing and lamps occupy different depths. Visibility changes as the viewpoint orbits the model.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 087 --output out`
 - **Reference scene**　The camera orbits the headland model. A house passes across the tower, and the overlap between the cast-iron streetlamp and the platform railing reverses as the viewpoint changes.
 - **Uses or shot design**　The camera moves around a central subject as foreground silhouettes occlude it in turn.
 - **Visual intent**　Let a side building hide part of the tower first. As the camera orbits, reveal the full tower shaft behind the railing. The changes in occlusion establish the layout of the headland lighthouse.
@@ -2568,6 +2744,8 @@ Review: The horizon avoids unintended roll, and viewers can reacquire the subjec
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/088.mp4) · [HTML](index.en.html#entry-088)
 
+- **In this clip**　Shoreline, pines and reeds cross the lake at different speeds. Reflections and birds reinforce the depth.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 088 --output out`
 - **Reference scene**　In a lateral move across the lake, the distant peaks drift slowly while layers of conifers slide past at different speeds. Reed tips close to the lens cross the horizon last.
 - **Uses or shot design**　Move flat layers at depth-dependent speeds, slower in the distance and faster nearby, to give a still image depth.
 - **Visual intent**　Use the shoreline pines as a midground reference. Nearby reeds sweep past, distant mountains drift slowly, and occasional glimpses of water through the reeds establish the layering.
@@ -2596,6 +2774,8 @@ Review: When foreground layers move aside they reveal filled areas, and the edge
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/089.mp4) · [HTML](index.en.html#entry-089)
 
+- **In this clip**　Near and distant layers exchange sharpness between the brass letter slot and the post office across the street.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 089 --output out`
 - **Reference scene**　The mail slot in a nearby red postbox is sharp first. Focus travels across the street until the English sign on the distant post-office porch becomes clear.
 - **Uses or shot design**　The subjects stay in place while the focus plane shifts from foreground to background.
 - **Visual intent**　The viewer first sees the slot in the nearby postbox clearly, then reads the sign on the distant post office. The shift in focus directs the eye across the street.
@@ -2624,6 +2804,8 @@ Review: Important information is readable during its in-focus interval, and occl
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/090.mp4) · [HTML](index.en.html#entry-090)
 
+- **In this clip**　The press and soundtrack keep their timing. A damped camera kick, swinging line and falling chips respond to the strike.
+- **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 090 --output out`
 - **Reference scene**　Slanting light reveals a copper blank beneath the die. The platen lifts slowly and slams down. The camera, the hanging plumb line and the copper shavings on the bench each recoil in their own way.
 - **Uses or shot design**　Low-frequency drift suggests breathing, while a short camera shake conveys impact.
 - **Visual intent**　Give the viewer time to see the gap between the platen and the base. One hard contact interrupts the handheld drift, followed by successively smaller vibrations.
@@ -2652,6 +2834,8 @@ Review: The movement avoids random single-frame jolts and exposes no empty borde
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/091.mp4) · [HTML](index.en.html#entry-091)
 
+- **In this clip**　The camera rises beside the mountain tram. Bridge piers pass faster than the village and lake below.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 091 --output out`
 - **Reference scene**　A red mountain tram runs along the hillside. The camera tracks beside it, then cranes above the guardrail to reveal a distant village on the valley floor.
 - **Uses or shot design**　Track alongside the subject, or rise above a foreground obstruction to reveal the scene.
 - **Visual intent**　The red tram establishes the travel direction. Only when the camera rises above the railing does the village appear beyond the tram, motivating the reveal.
@@ -2680,6 +2864,8 @@ Review: Leave lead room in the direction of travel, and stop the camera without 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/092.mp4) · [HTML](index.en.html#entry-092)
 
+- **In this clip**　A depth buffer handles the radio’s case, grille, handle and controls. Brief holds show both front and back.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 092 --output out`
 - **Reference scene**　A portable walnut radio rotates on a short-pile turntable. Its woven speaker grille, tuning scale, brass handle, and rear panel come into view in turn.
 - **Uses or shot design**　Rotate an object about a fixed axis to reveal its surfaces in sequence.
 - **Visual intent**　The rotating portable radio reveals its speaker, body thickness and back cover in turn. Highlights from a fixed light source help the viewer read its corners and materials.
@@ -2708,6 +2894,8 @@ Review: The model turns on its intended axis without orbiting an offset point in
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/093.mp4) · [HTML](index.en.html#entry-093)
 
+- **In this clip**　The cap, plunger, tapered spring and base separate along one axis and settle back in reverse order.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 093 --output out`
 - **Reference scene**　A ruby-red industrial push button separates along its assembly axis to reveal the cap, plunger, conical spring and base. The parts then return to their original arrangement.
 - **Uses or shot design**　Separate parts along their assembly directions, then return them in the original sequence.
 - **Visual intent**　Align the button cap, plunger, spring and base along one clear assembly axis. The spaces between the parts let viewers see how the button springs back after a press.
@@ -2736,6 +2924,8 @@ Review: Base the motion on the actual structure. Reassembled parts should align 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/094.mp4) · [HTML](index.en.html#entry-094)
 
+- **In this clip**　The cut plane exposes changing rock boundaries and a continuous gold vein beneath the terrain mesh.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 094 --output out`
 - **Reference scene**　A cut advances from the far edge of a geological specimen. Beneath the opened ridge, folded sedimentary layers and a gold-colored mineral vein running from top to bottom are revealed.
 - **Uses or shot design**　Pass a clipping plane through a solid to reveal its interior outlines or structure.
 - **Visual intent**　Use the mountain's outline to establish scale. Reveal the sedimentary layers on the cut face, then the mineral vein crossing them, so viewers can distinguish the exposed interior from the original slope.
@@ -2764,6 +2954,8 @@ Review: Keep the cut direction steady and assign a cross-section material that a
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/095.mp4) · [HTML](index.en.html#entry-095)
 
+- **In this clip**　A single rotating profile defines the wire grid, rim and glazed vessel as the reveal travels up its surface.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 095 --output out`
 - **Reference scene**　A horizontal sweep of light transforms the bottle's wireframe grid into peacock-blue glaze. The reflection on the shoulder and the thickness of the lip become visible.
 - **Uses or shot design**　Structural lines progressively resolve into a complete, shadeable model.
 - **Visual intent**　As the scan line crosses the vase, glazed ceramic gradually replaces the corresponding wireframe. The outlines of the shoulder and lip stay continuous across the transition.
@@ -2792,6 +2984,8 @@ Review: The two passes share coordinates and do not flicker from depth conflicts
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/096.mp4) · [HTML](index.en.html#entry-096)
 
+- **In this clip**　Wedges of seating descend ring by ring. Lighting separates the treads from their risers and keeps three aisles clear.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 096 --output out`
 - **Reference scene**　Wedge-shaped seating sections settle into a semicircular theater, tier by tier from the inner ring outward. Together they form an open-air auditorium with three stairways.
 - **Uses or shot design**　Assemble a building, set of blocks, or equipment modules in order.
 - **Visual intent**　Each lower row settles into place as a support for the one above. From the stage, the seating rises in tiers toward the back, with the center aisle providing a fixed direction reference.
@@ -2820,6 +3014,8 @@ Review: The hierarchy and load-bearing relationships make sense, with no parts f
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/097.mp4) · [HTML](index.en.html#entry-097)
 
+- **In this clip**　The point cloud and triangles share one terrain grid. The advancing scan fills successive rows using surface normals.
+- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 097 --output out`
 - **Reference scene**　Bright points scattered across a survey table assemble into triangular faces on a shared sampling grid of a mountain ridge. The shaded and illuminated slopes appear behind the advancing scan front.
 - **Uses or shot design**　Scan points gradually reveal solid terrain or the surface of an object.
 - **Visual intent**　Let the measured points first describe the ridgeline, then fill in triangular faces on that same sampling grid. Viewers can follow the summit as it changes from a set of points to a surface.
@@ -2848,6 +3044,8 @@ Review: Surface and point samples agree spatially. Keep the limits of sparse dat
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/098.mp4) · [HTML](index.en.html#entry-098)
 
+- **In this clip**　Shoulder, elbow and wrist curves are offset by a few frames. The tip of the baton finishes the rebound.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 098 --output out`
 - **Reference scene**　In side light, a conductor lifts the shoulder and elbow first. The forearm and wrist follow in sequence to drive a slender white baton, with the score in the foreground.
 - **Uses or shot design**　Movement passes down the hierarchy from upper arm to forearm to hand.
 - **Visual intent**　Let shoulder, elbow, and wrist act in sequence to draw the conductor's baton through an arc. The tip should mark the beat distinctly as the joints follow through.
@@ -2876,6 +3074,8 @@ Review: Elbows and knees bend in the intended direction, and the shape retains i
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/099.mp4) · [HTML](index.en.html#entry-099)
 
+- **In this clip**　A planted shoe holds a fixed position on the platform. The knee bends to connect it to the moving hip.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 099 --output out`
 - **Reference scene**　A worker crosses the marked floor of an old station platform. The swinging foot clears the supporting leg, and each heel in turn plants and holds its spot on the ground.
 - **Uses or shot design**　The body advances while the support foot stays briefly fixed on the ground.
 - **Visual intent**　Let the soles plant alternately on the marked floor. As each supporting foot holds steady, the hips pass over it so the contact conveys body weight.
@@ -2904,6 +3104,8 @@ Review: The soles maintain traction, and cadence matches forward speed. Deliver 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/100.mp4) · [HTML](index.en.html#entry-100)
 
+- **In this clip**　A two-link arm solves for the elbow. Ownership of the disc passes from rail to gripper and then to the stand.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 100 --output out`
 - **Reference scene**　A two-link robot arm waits at a sorting table, tracks a copper-colored disk along a rail, grips it, then carries it past the base and places it on a support at the far end.
 - **Uses or shot design**　Hold a hand or foot on its target while the joints upstream bend to accommodate it.
 - **Visual intent**　Follow the orange disk along the rail, then watch the gripper close and lift it clear. Its release onto the platform makes it clear what supports the disk at each stage.
@@ -2933,6 +3135,8 @@ Review: The elbow should retain its bend direction at the edge of the reachable 
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/101.mp4) · [HTML](index.en.html#entry-101)
 - **English captions**　[WebVTT](media/captions/101.en.vtt)
 
+- **In this clip**　Three syllable onsets cue closures, opening, spreading and rounding. The mouth relaxes between sounds.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 101 --output out`
 - **Reference scene**　In close-up, a speaker articulates three separate syllables: a closed-lip stop followed by release, spread lips, and rounded lips. The mouth returns naturally toward rest during pauses.
 - **Uses or shot design**　Mouth shapes change with phonemes or visemes, as in digital presenters and dubbed animation.
 - **Visual intent**　Give each syllable a visibly distinct mouth shape: start “ba” with closed lips that release, spread the lips sideways for “yi,” and round them for “wu.” Viewers should be able to tell the syllables apart from the face alone.
@@ -2961,6 +3165,8 @@ Review: The lips meet on closed-lip sounds and return to an appropriate resting 
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/102.mp4) · [HTML](index.en.html#entry-102)
 
+- **In this clip**　The eyes follow the butterfly first. The brows rise three frames later, followed by the corners of the mouth.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 102 --output out`
 - **Reference scene**　A golden butterfly flies from beside the character to the upper right. The eyes follow first, with a raised brow and the lift of a mouth corner following slightly later.
 - **Uses or shot design**　The eyes find the target first. The brows, eyelids, and corners of the mouth follow.
 - **Visual intent**　Have the pupils find the butterfly in the upper right first. The eyebrows lift and a slight smile follows, making the character look as though they have just spotted something.
@@ -2989,6 +3195,8 @@ Review: The changing expression preserves the character's identity, and both eye
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/103.mp4) · [HTML](index.en.html#entry-103)
 
+- **In this clip**　One sequence of joint angles drives both figures. The two sets of arm lengths produce different paths at the hands.
+- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 103 --output out`
 - **Reference scene**　The same shoulder and elbow curves drive a teal reference skeleton and a long-armed puppet. Their different proportions produce separate hand trajectories.
 - **Uses or shot design**　Transfer a live performer's motion to a character with different proportions.
 - **Visual intent**　Show the reference skeleton and the long-armed puppet side by side performing the same arm lift and turn. Their shared action beats let viewers see how proportions affect the hand paths.
@@ -3017,6 +3225,8 @@ Review: The ground height is correct, and differences in bone length between sou
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/104.mp4) · [HTML](index.en.html#entry-104)
 
+- **In this clip**　Sparks leave along the wheel tangent. A few rebound off the bench and each cools after leaving the contact point.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 104 --output out`
 - **Reference scene**　A grinding wheel bites into a corner of an angled metal workpiece. The white-hot contact point sends golden-orange sparks along the tangent, and a few embers bounce off the worktop.
 - **Uses or shot design**　Particles spread from a common origin within a cone and fade out. The entries below cover secondary bursts at branch tips and branching arcs that stay connected to a main channel.
 - **Visual intent**　Emit the brightest sparks from the contact point between the grinding wheel and the metal. Start them in a bundle tangent to the rim, then let them curve downward and dim so the contact angle is clear.
@@ -3047,6 +3257,8 @@ Review: The emitter follows the subject, and particles fade naturally at the end
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/105.mp4) · [HTML](index.en.html#entry-105)
 
+- **In this clip**　Separate feather, body and tail targets gather the stars in stages before wind releases the bird.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 105 --output out`
 - **Reference scene**　Specks of stardust drifting separately across the sky gather into a bird with wings spread. Its feathered silhouette holds briefly before the wind breaks it apart.
 - **Uses or shot design**　Scattered points gather into text, a figure, or an outline derived from data, then disperse.
 - **Visual intent**　Let the scattered lights form the wingtips, wing edges, and beak before filling the body. Hold the bird's complete silhouette long enough to recognize it before it disperses.
@@ -3077,6 +3289,8 @@ Review: The silhouette is still legible on the densest frame. Rendering that fra
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/106.mp4) · [HTML](index.en.html#entry-106)
 
+- **In this clip**　Two ribbons sample past wing positions while the glider’s nose follows the flight tangent.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 106 --output out`
 - **Reference scene**　A glider dives close to a mountain wall, then pulls up. Two narrow ribbons, ocher-red and ivory, retain the curvature of its earlier turns in the air.
 - **Uses or shot design**　A tapering ribbon trails a moving subject.
 - **Visual intent**　Keep the two-tone ribbon attached to the glider's tail. The widest, newest section marks the current turn. Thin older sections record the route the glider just followed.
@@ -3105,6 +3319,8 @@ Review: The ribbon keeps its orientation through tight turns. Clear its history 
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/107.mp4) · [HTML](index.en.html#entry-107)
 
+- **In this clip**　Neighbor separation and limited turn rates spread the leading fish’s change of direction through the school.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 107 --output out`
 - **Reference scene**　Silver jacks rise at the edge of a shipwreck's shadow and then turn. The front fish change direction first, followed by successive rows that keep their spacing.
 - **Uses or shot design**　Individuals maintain separation and align their movement with neighbors while staying with the group.
 - **Visual intent**　Have the leading fish round the bend first, followed in sequence by fish turning toward their neighbors' headings. Let the school tighten and loosen while visible strips of water separate the individuals.
@@ -3133,6 +3349,8 @@ Review: The group keeps enough separation to avoid a single overlapping mass, an
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/108.mp4) · [HTML](index.en.html#entry-108)
 
+- **In this clip**　Near and far snow cross the original street at different speeds. A pool of light and wet reflections separate the layers.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 108 --output out`
 - **Reference scene**　A wet street corner grows quiet under falling night snow. Large flakes fall quickly in front of the station lamp. Finer distant flakes descend slowly through light from a shop window.
 - **Uses or shot design**　Particles fall or drift at different depths, larger near the camera and smaller farther away. The snow-accumulation entry covers deposition on a surface and shedding when the surface moves.
 - **Visual intent**　Let snowflakes brighten briefly as they pass the warm lamp. Separate large nearby flakes from the small flakes near the distant station sign, keeping the night station recognizable.
@@ -3163,6 +3381,8 @@ Review: The entire population should never reset together at the loop point, and
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/109.mp4) · [HTML](index.en.html#entry-109)
 
+- **In this clip**　Midpoint integration builds the paths. Short pulses move along them and fade as they leave each vortex.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 109 --output out`
 - **Reference scene**　Two vortex cores bend gold-green tracer lines on either side of a flow field. Closely spaced short pulses travel continuously along the calculated streamlines.
 - **Uses or shot design**　Points or strands travel in streams that follow a local direction field.
 - **Visual intent**　Send luminous dashes from the horizontal main current into two vortices and out through the exit. Each dash's orientation should show the local direction of flow.
@@ -3191,6 +3411,8 @@ Review: Neighboring paths are smooth, and velocity and direction vary continuous
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/110.mp4) · [HTML](index.en.html#entry-110)
 
+- **In this clip**　Three shapes of confetti turn in the stage light, switching between lit faces, thin edges and dark backs.
+- **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 110 --output out`
 - **Reference scene**　Confetti falling between theater curtains flips in a cone of light. Long strips, triangles, and bright flakes near the lens sweep across the stage about their own axes.
 - **Uses or shot design**　Small flakes turn in the air, changing both their brightness and their projected outlines.
 - **Visual intent**　Against a stationary stage, viewers should be able to follow one piece of confetti from its broad face to a thin edge, around to its dimmer back, and toward the light again.
@@ -3219,6 +3441,8 @@ Review: Viewers see edges as well as faces. Falling debris turns through differe
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/111.mp4) · [HTML](index.en.html#entry-111)
 
+- **In this clip**　Contact angles constrain successive dominoes. The moving camera shows how the fallen tiles rest on one another.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 111 --output out`
 - **Reference scene**　A wooden ball rolls onto a long table. Dominoes fall from the near end to the far end and finish resting against their neighbors.
 - **Uses or shot design**　A ball strikes blocks, transmitting motion from one contact to the next.
 - **Visual intent**　Clearly show the wooden ball contacting the first domino. Each subsequent fall should be traceable to the preceding collision, establishing the direction of the chain reaction.
@@ -3247,6 +3471,8 @@ Review: Contact shows no obvious interpenetration. Rendering the shot in separat
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/112.mp4) · [HTML](index.en.html#entry-112)
 
+- **In this clip**　A damped oscillator drives the spring spacing, brass weight and pointer against one red reference line.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 112 --output out`
 - **Reference scene**　A brass weight drops beside a ruler and crosses a red reference line several times. The changes in coil spacing diminish with the oscillation amplitude.
 - **Uses or shot design**　A displaced, suspended object oscillates vertically with gradually diminishing amplitude.
 - **Visual intent**　The released weight crosses a fixed scale mark. Its first reversal has the largest amplitude, and it finally settles at that mark, showing the spring's equilibrium position.
@@ -3275,6 +3501,8 @@ Review: The attachment point stays fixed and the oscillation decays according to
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/113.mp4) · [HTML](index.en.html#entry-113)
 
+- **In this clip**　A traveling delay carries wind from the fixed edge to the free one. Cloth and checks share the same shaded mesh.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 113 --output out`
 - **Reference scene**　A checkered flag is fastened to a brass pole at a mountain camp. Crosswinds carry folds in waves toward the free edge, bending the checks with the cloth.
 - **Uses or shot design**　Soft material folds under the combined effects of anchors, gravity, and wind.
 - **Visual intent**　Keep the checks near the flagpole nearly straight and let folds develop toward the free edge. Viewers should be able to follow a single line in the pattern and see which way the wind wave travels.
@@ -3303,6 +3531,8 @@ Review: Attachment points stay in contact, the cloth clears the body, and the si
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/114.mp4) · [HTML](index.en.html#entry-114)
 
+- **In this clip**　The gel changes width and height together to approximate constant volume. Bubbles and reflections deform with it.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 114 --output out`
 - **Reference scene**　A bubble-filled emerald gel drops onto a glass plate. On contact it bulges sideways, and waves from the edges travel back toward the center.
 - **Uses or shot design**　An elastic object deforms locally on contact with a plane, then rebounds.
 - **Visual intent**　Flatten the gel's bottom edge against the glass before the sides bulge. As the gel rebounds, its top keeps swaying, showing weight transferring through the soft body.
@@ -3331,6 +3561,8 @@ Review: The contact zone deforms first. The object's overall volume agrees with 
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/115.mp4) · [HTML](index.en.html#entry-115)
 
+- **In this clip**　The crown has separate front and back walls. Individual drops leave near the peaks and ripples outlast the splash.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 115 --output out`
 - **Reference scene**　A drop strikes a shallow pool. A backlit crown rises with thin walls and pointed tips. Detached droplets then fall back into an expanding bright ring.
 - **Uses or shot design**　A liquid surface separates, merges, and sheds droplets.
 - **Visual intent**　Show the depression at impact and then the crown in the shallow pool. Droplets briefly separate from the crown tips before the expanding ripples draw attention farther out.
@@ -3359,6 +3591,8 @@ Review: In close-up, check that surface intersections, frame-to-frame flicker, a
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/116.mp4) · [HTML](index.en.html#entry-116)
 
+- **In this clip**　Rising noise at several scales produces a branching smoke core, curling edges and uneven absorption of the side light.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 116 --output out`
 - **Reference scene**　A copper incense burner releases a thin smoke plume in warm light from a side window. The dense core curls into two folds, branches as it rises, and dissipates into the dark.
 - **Uses or shot design**　A volumetric density field swirls, spreads, and rises.
 - **Visual intent**　Start with a thin wisp above the incense burner and let it curl open as it rises. The warm light from the left should reveal tonal depth only where smoke is present.
@@ -3387,6 +3621,8 @@ Review: The volume is lit consistently with the scene, and its edges never revea
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/117.mp4) · [HTML](index.en.html#entry-117)
 
+- **In this clip**　The original shards and impact sound set the timing for fine debris, brief camera shake and fading reflections.
+- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 117 --output out`
 - **Reference scene**　A hammer strikes a blue-and-white porcelain plate decorated with birds and flowers in window light. It breaks into 46 shards. The patterned fronts and plain backs alternate into view as the pieces turn and bounce along a wooden table.
 - **Uses or shot design**　A surface breaks into separate pieces that tumble and land independently.
 - **Visual intent**　Establish the ceramic piece's intact outline before cracks open outward from the impact. Keep the major shards recognizable and use small chips to describe the instant of breakage.
@@ -3415,6 +3651,8 @@ Review: The fracture begins where the action motivates it. Fragments settle with
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/118.mp4) · [HTML](index.en.html#entry-118)
 
+- **In this clip**　The carved plates and registration marks are drawn separately. A multiply blend leaves cuts and paper visible.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 118 --output out`
 - **Reference scene**　A metal ruler holds the edge of a sheet on a print bench. The cyan pear plate is set first, then the magenta plate shifts across a fine registration cross. Cuts in the pear skin and the overprinted inks come into register.
 - **Uses or shot design**　The edges of separate printing plates shift out of register and their overlaps change color before the plates return to alignment.
 - **Visual intent**　Treat the pear's cyan and magenta separations as transparent printing plates. Their darker overprint area grows as the registration crosses realign. Leave the paper color visible for comparison.
@@ -3443,6 +3681,8 @@ Review: Color fringes follow the plate displacement. The body text is clear when
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/119.mp4) · [HTML](index.en.html#entry-119)
 
+- **In this clip**　An angled screen holds dot centers still. Source brightness sets their radii on one side of a red dividing line.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 119 --output out`
 - **Reference scene**　A plaster sphere and an angular plinth fill the worktable. A dividing line travels left to right, replacing highlights, reflected light, and cast shadows with ink dots of varying density on paper.
 - **Uses or shot design**　Approximate continuous tones with a dot screen or discrete color values.
 - **Visual intent**　Compare the halftone dots from the plaster sphere's highlight down to its base. Show more paper in the highlights and heavier ink dots in the shadows. The sphere's volume should remain legible after the dividing line passes.
@@ -3471,6 +3711,8 @@ Review: Scaling and encoding preserve the image without introducing unintended m
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/120.mp4) · [HTML](index.en.html#entry-120)
 
+- **In this clip**　Layers of noise displace one shared flow field. Narrow gold contours follow the broader copper ridges.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 120 --output out`
 - **Reference scene**　A dark bronze vein runs across the image. Broad cloud-like ridges roll diagonally, while fine gold filaments appear only along their curling edges.
 - **Uses or shot design**　Multiple scales of noise produce mountain ranges, cloud patterns, or abstract backgrounds.
 - **Visual intent**　Establish the slow roll of the cloud ridges with large light and dark regions in the bronze texture. Keep fine detail close to the crests and preserve quiet dark areas.
@@ -3499,6 +3741,8 @@ Review: Motion is continuous over time. The random seed stays stable, avoiding f
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/121.mp4) · [HTML](index.en.html#entry-121)
 
+- **In this clip**　Alternate sectors reflect their polar angle. The rings slide independently while the glass borders meet at the seams.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 121 --output out`
 - **Reference scene**　Eight mirrored sectors combine peacock-green leaf veins, burgundy glass, and amber diamonds into a circular rosette. The patterns slide slowly within each sector and meet their reflected borders at the seams.
 - **Uses or shot design**　Repeat, rotate, or mirror a design around a central point.
 - **Visual intent**　Arrange eight mirrored petals around a fixed center. When a diamond reaches a sector boundary, it should share an outline with the neighboring sector, making the rosette read as one design.
@@ -3527,6 +3771,8 @@ Review: The center holds steady, with no visible lines at the sector boundaries.
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/122.mp4) · [HTML](index.en.html#entry-122)
 
+- **In this clip**　Sphere normals place the reflected window, floor and light box. Their highlights tighten as wood gives way to silver.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 122 --output out`
 - **Reference scene**　A turned wooden sphere on a ceramic base gradually loses its grain. Reflections of a window grid and narrow lightbox sharpen on the same surface until it resembles cool silver.
 - **Uses or shot design**　A single surface changes between finishes such as matte, gloss, wood, and metal.
 - **Visual intent**　Keep the sphere's silhouette fixed. As the wood grain fades, reflected light should change from broad and soft to narrow and bright. The same light reveals the transition to metal.
@@ -3555,6 +3801,8 @@ Review: Changes come from the material properties. The model's silhouette and te
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/123.mp4) · [HTML](index.en.html#entry-123)
 
+- **In this clip**　A seeded reaction–diffusion pattern evolves in two alternating buffers. Local concentration changes light the ridges.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 123 --output out`
 - **Reference scene**　A glass Petri dish is seen from above in slanting light. Scattered jade-green spots lengthen, their edges split, and a connected maze grows from the original patches.
 - **Uses or shot design**　Local spots gradually grow into stripes, branches, and mazes.
 - **Visual intent**　Let seed spots in the dish form short streaks and then branch into a maze. Viewers should be able to follow an established colony-like line into a new branch.
@@ -3583,6 +3831,8 @@ Review: The same seed reproduces the pattern. The boundary handling and time ste
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/124.mp4) · [HTML](index.en.html#entry-124)
 
+- **In this clip**　Mean brightness within each cell chooses a glyph and weight. Cool and warm tones keep the moon’s terminator readable.
+- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 124 --output out`
 - **Reference scene**　The half-lit moon hangs in a deep blue sky. Characters with different ink coverage appear along the conversion boundary while its craters and terminator remain recognizable.
 - **Uses or shot design**　Individual characters or blocks are visible up close, while the original image remains recognizable from a distance.
 - **Visual intent**　Use the ink coverage of monospaced glyphs to distinguish the lit lunar surface, crater shadows, and the dark side. The terminator should form one continuous arc across the conversion boundary.
@@ -3611,6 +3861,8 @@ Review: Check both viewing scales: the silhouette reads from a distance, and the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/125.mp4) · [HTML](index.en.html#entry-125)
 
+- **In this clip**　Different responses on the brushed face, bevel and knurled rim split the strip light into successive highlights.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 125 --output out`
 - **Reference scene**　A brass level knob on a studio mixing console fills the foreground. A strip light sweeps in turn across the machining rings, bevel, and knurled teeth.
 - **Uses or shot design**　A narrow band of light travels across the material, picking out curvature or relief.
 - **Visual intent**　Use the stationary edge and slots of the brass knob as reference points. As the strip light's highlight crosses the concentric machining marks, they light up ring by ring and describe the curvature.
@@ -3639,6 +3891,8 @@ Review: The highlight follows the surface, and lettering on flat areas remains l
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/126.mp4) · [HTML](index.en.html#entry-126)
 
+- **In this clip**　Light and ball positions determine the long shadow. As the ball rises the penumbra spreads and contact shading fades.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 126 --output out`
 - **Reference scene**　In a pale gallery a warm lamp on a swing arm moves past a terracotta sphere. A long shadow slides in the opposite direction across the tabletop. The contact shadow softens as the sphere rises and tightens as it descends.
 - **Uses or shot design**　A cast shadow lies on the receiving surface and moves as the object's height or the light position changes.
 - **Visual intent**　As the display lamp swings to one side, the sphere's cast shadow extends across the tabletop in the opposite direction. Raising the sphere softens the shadow edge, allowing viewers to distinguish the two movements.
@@ -3667,6 +3921,8 @@ Review: The contact shadow closes the gap when the object touches down, and the 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/127.mp4) · [HTML](index.en.html#entry-127)
 
+- **In this clip**　Separate circuits light the beacon, tower and waves. Brick reflections sit underneath halos and bright tube cores.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 127 --output out`
 - **Reference scene**　A lighthouse-shaped neon sign lights up on a brick wall in a night harbor. The yellow-green lamp, red tower, and cyan waves light in succession. Reflected light spreads across mortar lines and fixed tube mounts.
 - **Uses or shot design**　Bright image regions bloom outward, as on illuminated signs and glowing lines.
 - **Visual intent**　Show the narrow cores of the lighthouse sign's tubes first. As they brighten, let soft light spread onto the nearby brickwork so viewers can read both the tubes' shape and their distance from the wall.
@@ -3695,6 +3951,8 @@ Review: Dark subjects retain their contrast, and small lettering remains readabl
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/128.mp4) · [HTML](index.en.html#entry-128)
 
+- **In this clip**　The tower blocks the sun. Five groups of flare elements on the optical axis fade and return with the visible solar area.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 128 --output out`
 - **Reference scene**　The camera tracks along a cliffside path as a nearby lookout tower moves in front of the setting sun. Amber and teal hexagonal flare ghosts fade on both sides of the image center, returning once the sun reappears.
 - **Uses or shot design**　A light near the lens can produce flare ghosts, a soft wash across the frame, or a burned edge.
 - **Visual intent**　Keep the setting sun, image center, and hexagonal flare ghosts on a straight line that moves with the camera. When the tower blocks the sun, the ghosts should lose their light source.
@@ -3723,6 +3981,8 @@ Review: Flare ghosts respond consistently to the light source, and the subject r
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/129.mp4) · [HTML](index.en.html#entry-129)
 
+- **In this clip**　Both fans share geometry and speed. The right fan accumulates 19 exposure samples before the stationary screws are drawn.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 129 --output out`
 - **Reference scene**　Two cast-aluminum fan ducts share one cabinet. The rolled blade edges on the left remain distinct. At the same rotational speed on the right, a longer exposure stretches the blades into arcs while stationary screws stay sharp.
 - **Uses or shot design**　Exposure trails follow the direction of movement, giving fast action greater continuity.
 - **Visual intent**　Hold the two impellers at the same speed. Viewers can compare the sharply defined blades on the left with the exposure streaks following their direction of rotation on the right. The housing stays fixed as a reference.
@@ -3751,6 +4011,8 @@ Review: Stationary objects stay sharp. Sampling must stop at a cut so the two sh
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/130.mp4) · [HTML](index.en.html#entry-130)
 
+- **In this clip**　A ray from the lamp to each sample tests for the hanging moon, cutting a shadow through the haze and onto the stage.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 130 --output out`
 - **Reference scene**　In a hazy old theater, an overhead beam falls from the rigging to the stage. A descending prop moon blocks part of the beam, casting a dark wedge all the way to the pool of light.
 - **Uses or shot design**　A visible shaft of light crosses fog and is interrupted by a solid object.
 - **Visual intent**　Use stage haze to reveal the cone of the overhead light. A suspended sign cuts off part of the beam, and the gap from the sign's silhouette follows the light path into the space behind it.
@@ -3779,6 +4041,8 @@ Review: When the object blocks the source, the corresponding part of the beam vi
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/131.mp4) · [HTML](index.en.html#entry-131)
 
+- **In this clip**　Surface curvature bends the inverted village view inside the glass. Window reflections strengthen toward the rim.
+- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 131 --output out`
 - **Reference scene**　A glass sphere moves slowly in front of a mountain village. Cabins and mountains remain sharp outside it. Inside it, roofs appear upside down and bend with the curvature, while a small window reflection lies on the glass surface.
 - **Uses or shot design**　Water or glass bends the view of its surroundings, and reflected highlights change with the viewing angle.
 - **Visual intent**　Make the inverted village recognizable through the glass sphere. The stationary roofline outside the sphere and the reflection at its rim show that the transparent object is moving.
@@ -3807,6 +4071,8 @@ Review: Edge sampling leaves no black holes, and the amount of distortion is con
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/132.mp4) · [HTML](index.en.html#entry-132)
 
+- **In this clip**　One source frame blends into a grade with cool shadows and warm highlights. A readout tracks the strength.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 132 --output out`
 - **Reference scene**　At twilight, a rocket and launch tower stand among ground work lights. The original plate shifts smoothly into teal shadows and warm highlights while retaining tonal separation in the sky.
 - **Uses or shot design**　A single shot transitions between two color moods.
 - **Visual intent**　Shift the dark launchpad structure gradually toward teal and warm the highlights in the sky. Change the mood of dusk while preserving detail in the clouds and the tower.
@@ -3835,6 +4101,8 @@ Review: Preserve tonal detail in skin and highlights. Apply the display transfor
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/133.mp4) · [HTML](index.en.html#entry-133)
 
+- **In this clip**　Green stays aligned while red and blue shift and settle around the route sign. The rest of the street stays still.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 133 --output out`
 - **Reference scene**　A last-service sign for the riverside pier hangs over a street at night. A power fluctuation briefly pulls red and cyan edges from the route number and glowing letters, then brings them back into alignment. The streetlights stay steady in the rain.
 - **Uses or shot design**　Separated colored edges, often red and cyan, appear along contours to punctuate a brief impact.
 - **Visual intent**　Limit the impact to brief red and cyan edges on the bright lettering of the night-service sign. Keep the sign readable and let the channels snap back into alignment for a clear ending.
@@ -3863,6 +4131,8 @@ Review: The channels realign at the end, leaving the body text free of a persist
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/134.mp4) · [HTML](index.en.html#entry-134)
 
+- **In this clip**　Isobars, scan lines and the moving phosphor band have separate clocks inside the curved television screen.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 134 --output out`
 - **Reference scene**　A curved CRT on a wooden shelf shows a mountain weather forecast. Isobars drift across the image as a bright beam sweeps down its dark green phosphor screen.
 - **Uses or shot design**　Horizontal scanning, phosphor persistence, and slight screen curvature recreate an old display.
 - **Visual intent**　Treat the weather text, map, and curved glass as one CRT image surface. A passing luminous beam briefly brightens the area underneath it.
@@ -3891,6 +4161,8 @@ Review: Fine text stays readable and the lines remain stable after encoding. Del
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/135.mp4) · [HTML](index.en.html#entry-135)
 
+- **In this clip**　Displaced strips and stored frames disturb a test card twice. Its running hand makes the return to live time visible.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 135 --output out`
 - **Reference scene**　A broadcast test card begins with a steady circular station ID and color wedges. A brief signal dropout misaligns several horizontal bands and freezes them momentarily before the original channel returns.
 - **Uses or shot design**　Horizontal bands shift locally, color blocks freeze, or scanlines appear displaced.
 - **Visual intent**　Establish the station ID on the test card first. A brief row displacement and frozen color blocks mark a single signal dropout. On recovery, viewers should immediately recognize the original station.
@@ -3919,6 +4191,8 @@ Review: The glitch has a controlled area and duration. The original picture retu
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/136.mp4) · [HTML](index.en.html#entry-136)
 
+- **In this clip**　The film gate and perforations stay still. The photographic plate moves slightly as fresh silver grain and light leaks pass over it.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 136 --output out`
 - **Reference scene**　A black-and-white photograph of a photographer leaning toward a tripod weaves gently inside a fixed film gate. Silver grain changes from frame to frame in the gray sky, and light occasionally leaks in along the gate edge.
 - **Uses or shot design**　Grain and a slight weave within the frame evoke physical film stock.
 - **Visual intent**　Let the black-and-white photograph weave slightly within the gate while fine grain changes frame by frame in the silver midtones. The face remains legible, giving the impression of film running through a projector.
@@ -3947,6 +4221,8 @@ Review: Grain preserves shadow detail, and the movement never exposes an uninten
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/137.mp4) · [HTML](index.en.html#entry-137)
 
+- **In this clip**　Three earlier poses sampled at offsets of three, six and nine frames trail the sharp leading runner.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 137 --output out`
 - **Reference scene**　A side camera tracks a sprinter on a running track. Several exposures trail diagonally behind, each holding a different stride. The leading figure and toe remain sharp.
 - **Uses or shot design**　Show a moving subject at several points in time within the same frame.
 - **Visual intent**　Keep the current runner in front, with exposures of different strides trailing along the track. Leave enough space between them to read the leg movements and direction of travel.
@@ -3975,20 +4251,22 @@ Review: The temporal order is clear, and no afterimage carries over from the pre
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/138.mp4) · [HTML](index.en.html#entry-138)
 
-- **Reference scene**　An archival astronaut portrait and crops of the face and helmet become a five-color poster. Edges in the same photograph supply details around the eyes, folds in the collar, and reflections on the helmet.
+- **In this clip**　An original illustration of a fictional astronaut feeds the main view, two detail crops and the five-color print.
+- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 138 --output out`
+- **Reference scene**　An original illustration of a fictional astronaut turns into a five-color print from left to right. Close-ups show the same changes around the eyes, cheek and helmet.
 - **Uses or shot design**　The picture resolves into poster-like color blocks or outlined comic-book forms.
 - **Visual intent**　Reduce the light and shadow on the astronaut's helmet and face to five broad color levels. Fine contours around the eyes, collar, and helmet rim preserve recognition.
 - **Implementation**　Reduce the number of tonal levels in a defined color space. Recover outlines from gradients or surface normals.
-- **Timing and parameters**　Hold the original portrait for 0.4 seconds, then introduce a five-level mapping over about 1 second. Set thresholds from the face’s luminance distribution. Try outlines around 1–2 px wide.
+- **Timing and parameters**　Hold the illustration for about half a second. Reveal the mapping over roughly three seconds. Test four cutoffs on the face and start with 1–2 pixel outlines.
 - **Troubleshooting**　If the face turns into a mask, move the two middle thresholds to separate the eye sockets from the cheeks, then suppress minor edges in the suit fabric. Both eyes and the helmet rim should remain identifiable at a reduced size.
 - **Playback check**　Gentle skin tones stay clean, and the thresholds preserve small subjects.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Posterization and Contour Lines. Reference scene: An archival astronaut portrait and crops of the face and helmet become a five-color poster. Edges in the same photograph supply details around the eyes, folds in the collar, and reflections on the helmet.
+Create a 126-frame shot at 24 fps (1280 × 720) using Posterization and Contour Lines. Reference scene: An original illustration of a fictional astronaut turns into a five-color print from left to right. Close-ups show the same changes around the eyes, cheek and helmet.
 Implementation: Reduce the number of tonal levels in a defined color space. Recover outlines from gradients or surface normals.
-Timing: Hold the original portrait for 0.4 seconds, then introduce a five-level mapping over about 1 second. Set thresholds from the face’s luminance distribution. Try outlines around 1–2 px wide.
+Timing: Hold the illustration for about half a second. Reveal the mapping over roughly three seconds. Test four cutoffs on the face and start with 1–2 pixel outlines.
 Review: Gentle skin tones stay clean, and the thresholds preserve small subjects. Deliver runnable code and the rendered MP4.
 ~~~
 
@@ -4003,6 +4281,8 @@ Review: Gentle skin tones stay clean, and the thresholds preserve small subjects
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/139.mp4) · [HTML](index.en.html#entry-139)
 
+- **In this clip**　A color-weighted centroid locates the red light on each frame. Ring, line and label follow that measurement.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 139 --output out`
 - **Reference scene**　The camera moves across an old pump-station control cabinet, passing metal pipes, dial gauges, and warning lights. A callout's leader tip stays on the glowing center of the real red lamp.
 - **Uses or shot design**　Attach a sticker, arrow, or effect to a tracked feature in live-action footage.
 - **Visual intent**　Keep the leader tip pinned to the red light's center on the control cabinet. Leave a gap between the text and the light, with the connection still obvious as the camera tracks sideways.
@@ -4031,6 +4311,8 @@ Review: The graphic stays registered after fast motion and occlusion. Its size i
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/140.mp4) · [HTML](index.en.html#entry-140)
 
+- **In this clip**　Four corners map the visitor guide into the angled sign. A post and its hanging rope pass in front.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 140 --output out`
 - **Reference scene**　A guide map is inserted into a museum display filmed at an angle. Its lettering and routes foreshorten with all four edges. A nearby guidepost passes in front of the screen during the camera's sideways move.
 - **Uses or shot design**　A replacement screen image, poster, or floor advertisement changes perspective with the underlying plane.
 - **Visual intent**　Fit the new guide map to all four edges of the angled display and let its lines foreshorten with the screen. A foreground signpost must still pass in front of the map.
@@ -4059,6 +4341,8 @@ Review: The four corners and straight lines align. A hand crossing the screen st
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/141.mp4) · [HTML](index.en.html#entry-141)
 
+- **In this clip**　Both panes use the same moving plaza. The bronze loop and its shadow follow the paving in the right pane.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 141 --output out`
 - **Reference scene**　Two synchronized views move across a stone-paved plaza. A twisted bronze ring appears only at right. Its base stays on the same paving joint as the buildings, sculpture, and near ground move at different speeds.
 - **Uses or shot design**　A virtual object appears grounded in the filmed scene, with parallax consistent with the camera move.
 - **Visual intent**　Use the unobstructed plaza at left for reference. The base of the bronze sculpture at right must stay on the same paving stone while camera movement naturally changes its alignment with the distant architecture.
@@ -4087,6 +4371,8 @@ Review: Near and distant objects show the correct relative parallax, and the ins
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/142.mp4) · [HTML](index.en.html#entry-142)
 
+- **In this clip**　A green-screen matte and edge spill correction reveal the spaces between the bird’s toes as the boundary passes.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 142 --output out`
 - **Reference scene**　A robin perches on a branch against studio green. The green screen gives way to a misty habitat. Distant mountains show between fine feathers and toes while the orange-red breast retains its original color.
 - **Uses or shot design**　Isolate a person against a colored screen and place them over a new background.
 - **Visual intent**　The misty habitat should show through narrow gaps between feathers. Keep the feather tips translucent while retaining the original color and solidity of the bird's belly and beak.
@@ -4115,6 +4401,8 @@ Review: Hair retains its fine edges. Check both bright and dark backgrounds for 
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/143.mp4) · [HTML](index.en.html#entry-143)
 
+- **In this clip**　A high-contrast arrow replaces the sign graphics. The left pane shows the hiker’s moving foreground mask.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 143 --output out`
 - **Reference scene**　A hiker in an orange jacket passes a mileage sign on a mountain-lake trail. The shoulder and back obscure the lettering first, then the swinging arm and lower leg. The left view shows the actual foreground silhouette in sync.
 - **Uses or shot design**　A moving foreground object correctly hides part of a composited layer as it passes.
 - **Visual intent**　Have the hiker's shoulder, arm, and leg obscure the mileage label in sequence. The white outline on the left identifies which body part covers each area of text.
@@ -4143,6 +4431,8 @@ Review: Check the front-to-back order and match the matte edge to the motion blu
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/144.mp4) · [HTML](index.en.html#entry-144)
 
+- **In this clip**　A single push-in moves the marked tower, bolts and clean plate together on both sides of the removal boundary.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 144 --output out`
 - **Reference scene**　An orange temporary marker with bolts obscures part of a launch tower. A removal pass advances from one side, reconnecting the tower structure, sky, and pipes beneath it. They enlarge together with the camera move.
 - **Uses or shot design**　Remove unwanted markers or obstructions while following the original camera move.
 - **Visual intent**　After removing the temporary orange marker, extend the launch site's beams, wall texture, or sky continuously from the original photograph. The repair should enlarge with the rest of the image during the gentle push-in.
@@ -4171,6 +4461,8 @@ Review: The patched region preserves continuous texture, parallax, and brightnes
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/145.mp4) · [HTML](index.en.html#entry-145)
 
+- **In this clip**　Both views use one crop and scale. The right view cancels most of the injected shake while the traces record displacement.
+- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 145 --output out`
 - **Reference scene**　The same photographer appears in two nearly equal-width windows. The left view jumps with the handheld camera. The right compensates for that shake, and the photographer's eye stays against the viewfinder.
 - **Uses or shot design**　Suppress high-frequency handheld shake or keep a subject centered when adapting landscape footage to portrait.
 - **Visual intent**　Give the two views of the same photographer a similar field of view. Even as the left image jolts, the eye and camera viewfinder should stay steady within the composition on the right.
@@ -4199,6 +4491,8 @@ Review: The result should show no black borders or sudden changes of heading, an
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/146.mp4) · [HTML](index.en.html#entry-146)
 
+- **In this clip**　A rising zero crossing anchors a 20 ms window of the original waveform alongside an estimate of pitch.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 146 --output out`
 - **Reference scene**　Three pitches in the original sound form peaks of different densities on an analog oscilloscope's amber-green screen. The trace begins on a zero crossing in the same direction each time, while the filament and scale remain fixed.
 - **Uses or shot design**　Show an actual waveform or stereo trace in sync with the audio.
 - **Visual intent**　Let viewers count the different numbers of peaks produced by different pitches across the same screen width. The trace's vertical amplitude represents loudness, and the central baseline remains still.
@@ -4227,6 +4521,8 @@ Review: The trace settles during quiet passages. A wide time window should still
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 138 frames · audio · [MP4](media/147.mp4) · [HTML](index.en.html#entry-147)
 
+- **In this clip**　A windowed spectrum feeds 30 logarithmic bands. The lights respond quickly to attacks and fade more slowly.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 147 --output out`
 - **Reference scene**　Thirty columns of glass lamps form a spectrum wall in a black box. Bass notes light the amber end, midrange notes the green center, and high notes the blue end. All three bands appear during the ensemble passage.
 - **Uses or shot design**　Use low, middle, and high frequencies to drive separate bands, lights, or regions of the image.
 - **Visual intent**　Let low, middle, and high notes light their corresponding parts of the array. When the parts sound together, all three regions should light, making each part identifiable by its frequency band.
@@ -4256,6 +4552,8 @@ Review: Bass leaves room in the display range for other bands, and silence produ
 - **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/148.mp4) · [HTML](index.en.html#entry-148)
 - **English captions**　[WebVTT](media/captions/148.en.vtt)
 
+- **In this clip**　An asymmetric volume envelope drives the flame and surrounding glow inside the bamboo frame.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 148 --output out`
 - **Reference scene**　A bamboo-framed paper lantern hangs before a latticed window at night. Its warm halo expands as the announcer speaks more forcefully. When the voice subsides, the quiet central light and thin bamboo strips become visible again.
 - **Uses or shot design**　A subject grows, glows, or pulses with the intensity of speech.
 - **Visual intent**　Let the paper lantern's halo rise and fall with the actual soft–loud–soft delivery while its central light stays steady. The halo size should show the relative vocal intensity.
@@ -4284,6 +4582,8 @@ Review: Plosives keep the graphic within the frame, and audible breaths do not c
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/149.mp4) · [HTML](index.en.html#entry-149)
 
+- **In this clip**　Eight onsets in the original track drive two sticks and separate center and rim ripples. The decays produce no extra strikes.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 149 --output out`
 - **Reference scene**　A frame drum rests on an old wooden platform in an overhead shot. Each drumbeat or rim strike sends out ripples from its impact point. The sustained decay produces no additional rings.
 - **Uses or shot design**　Place a cut, flash, or graphic impact on a drumbeat.
 - **Visual intent**　Give each drum onset one new ring. As the drum decays, let the existing ring continue expanding and trigger the beat indicator only once.
@@ -4313,6 +4613,8 @@ Review: Strong accents should coincide with what the listener hears. Leave enoug
 - **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/150.mp4) · [HTML](index.en.html#entry-150)
 - **English captions**　[WebVTT](media/captions/150.en.vtt)
 
+- **In this clip**　Three spoken cues advance the two routes and the station stamp. The meeting point lights only when both lines arrive.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 150 --output out`
 - **Reference scene**　On a paper map of a valley, a blue northern route and vermilion southern route advance with the spoken announcement. The main station marker at their meeting point lights only when the narrator says “junction.”
 - **Uses or shot design**　Connect routes when the narrator says “junction,” or highlight a label when its component is named.
 - **Visual intent**　Trigger the corresponding map element on each of the terms “north route,” “south route,” and “junction.” Attention should move from an individual line to the place where the lines meet, timed to the words the viewer hears.
@@ -4341,6 +4643,8 @@ Review: The picture and speech can still be matched phrase by phrase through slo
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 150 frames · audio · [MP4](media/151.mp4) · [HTML](index.en.html#entry-151)
 
+- **In this clip**　Instrument entrances and the energy envelope expand the lighting across the original stage. Drum accents add shorter flashes.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 151 --output out`
 - **Reference scene**　A soloist begins in a single warm pool of light. The bass entry lights the bassist at center stage. On the drum downbeat, the rig brightens from the center outward and the full bank of lights sweeps across the stage front and the audience.
 - **Uses or shot design**　Increase the scale of the space, the number of layers, or the particle display as the verse develops into the chorus.
 - **Visual intent**　Give the solo, bass part, and drums a distinct layer of light or motion each. The stage should be fullest in the ensemble passage. Listeners should be able to identify the corresponding changes in the soundtrack alone.
@@ -4369,6 +4673,8 @@ Review: At normal speed, the sections should feel distinct in scale or intensity
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/152.mp4) · [HTML](index.en.html#entry-152)
 
+- **In this clip**　The main burst and three secondary bursts use timed audio cues. Each cluster starts at a parent branch tip and fades in the river.
+- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 152 --output out`
 - **Reference scene**　A golden streak rises from a river pier and opens into a willow-shaped main burst. Cyan-white and coral secondary bursts ignite at different heights around its outer tips. Reflections on the river fade with the embers.
 - **Uses or shot design**　The source shows lift-off, successive layers opening, and fading embers. This clip places later bursts at the tips of the main branches, creating three beats suited to a festive ending.
 - **Visual intent**　Lead the eye from the rising point on the riverbank to the golden main burst. Let the viewer discover cyan-white or coral bursts at the tips of its branches, making the birthplaces of the two generations distinct.
@@ -4399,6 +4705,8 @@ Review: Check frame by frame that each second-generation spark first appears at 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/153.mp4) · [HTML](index.en.html#entry-153)
 
+- **In this clip**　Both panes share the same waterfall plate. The right palette advances once every three frames while both color tables stay visible.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 153 --output out`
 - **Reference scene**　Two moonlit canyon views share pixel-identical cliffs and pines. In the right view, the cyan and white palette entries on the waterfall cycle frame by frame, sending water down through a fixed opening in the cliff. The left view retains the original frame.
 - **Uses or shot design**　Cycle one indexed image to animate flowing water, a conveyor, or chasing lights in a short pixel-art loop.
 - **Visual intent**　Keep the left canyon still as a reference. On the right, only the bright bands in the waterfall should travel downward. Pixel boundaries along the water, cliffs, and moon should all confirm that the composition is fixed.
@@ -4429,6 +4737,8 @@ Review: Pause and compare the two images. The edges of the cliffs and water chan
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/154.mp4) · [HTML](index.en.html#entry-154)
 
+- **In this clip**　Dial marks, pointers and rings are projected back to different depths from the alignment view. They separate again as the camera passes.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 154 --output out`
 - **Reference scene**　Suspended brass fragments appear scattered in depth from the side. As the camera reaches the center of the gallery, metal arcs and an eight-point needle align into a complete compass, then separate again beyond that viewpoint.
 - **Uses or shot design**　The figure resolves only from a chosen viewpoint. Use it to reveal a title, present a spatial installation, or explain perspective projection.
 - **Visual intent**　From the side, the compass fragments should occupy visibly different depths. At the alignment viewpoint, the outer ring and eight-point needle should close into one figure together, then separate again as the camera moves on.
@@ -4459,6 +4769,8 @@ Review: On the alignment frame, check that the ring closes and the needle segmen
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/155.mp4) · [HTML](index.en.html#entry-155)
 
+- **In this clip**　The original hand motion cues three particle configurations and the forward movement of a lake photograph.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 155 --output out`
 - **Reference scene**　A pine tree made of light particles hangs over a dark workbench. An open palm spreads its needles into a spherical shell, a pinch brings forward a mountain-lake photograph, and releasing the hand draws the same particles back into a tree.
 - **Uses or shot design**　Hand gestures control the particle formation and photo selection in an interactive exhibit or album. This clip composites a hand in the foreground and uses predetermined open-palm, pinch, and release cues to change states.
 - **Visual intent**　An open palm produces a spherical shell, a pinch brings a photograph forward, and releasing the hand draws the particles back into a tree. Keep the gesture in the same frame so viewers can connect cause and effect.
@@ -4489,6 +4801,8 @@ Review: Slowly replay the input near the threshold. A single gesture should prod
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/156.mp4) · [HTML](index.en.html#entry-156)
 
+- **In this clip**　A moving snow layer follows the carriage roof. Clumps break from the rear edge as the vehicle pulls away.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 156 --output out`
 - **Reference scene**　A thin edge of snow gradually thickens on the roof of a dark green narrow-gauge cart. When the cart pulls sharply away from the platform, the snow slides backward, breaks into clumps, and falls beside the track.
 - **Uses or shot design**　Store snow depth in the receiving surface's local coordinates. Snow builds up on a stationary object and sheds when the object moves.
 - **Visual intent**　Build a visibly thick white edge of snow on the cart roof. Let the edge clumps slide off only when the cart accelerates. Keep snow falling in the air to give a continuous reference.
@@ -4519,6 +4833,8 @@ Review: Snow continues accumulating while the object is stationary. During accel
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/157.mp4) · [HTML](index.en.html#entry-157)
 
+- **In this clip**　The ring starts at contact. Foreground stones rotate and the two targets react in sequence as the dust wall reaches them.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 157 --output out`
 - **Reference scene**　From a low camera at a steelworks test yard, a suspended cast-iron weight slams into concrete. A wall of dust rises at contact, stones cross the foreground, and two target boards at different distances tip and rebound as the wavefront reaches each one.
 - **Uses or shot design**　Link ground contact, shock propagation, and the hit reaction into a readable chain of cause and effect for action shots and ability demonstrations.
 - **Visual intent**　Show a visible chain of events: the weight hits the ground, the dust ring travels outward, and each target falls. Two targets at different distances make the shock's travel time readable.
@@ -4549,6 +4865,8 @@ Review: On the frame before contact, no dust ring should be visible. Step throug
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/158.mp4) · [HTML](index.en.html#entry-158)
 
+- **In this clip**　The leader, main strike and return flash reuse a branching path. Clouds and water briefly catch the light.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 158 --output out`
 - **Reference scene**　In front of a dark mountain ridge, a thin electrical leader crosses the cloud base. The main flash connects and branches spread from the channel. A return flash follows the same jagged path, lighting the rock face before the valley goes dark again.
 - **Uses or shot design**　The branching silhouette is derived from a physical model. A rapid breakdown, decay, and return flash adapt the connected shape to a thunderstorm above snowy peaks.
 - **Visual intent**　Let the main flash connect the cloud to the ridge first. Thinner branches split away from it, and the next flash retraces the same jagged channel so viewers recognize the earlier arc.
@@ -4579,6 +4897,8 @@ Review: Step through the frames and verify that each side branch connects to the
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/159.mp4) · [HTML](index.en.html#entry-159)
 
+- **In this clip**　Three traveling waves cross a fixed mesh. Perspective changes the apparent dot size as the colored crests move through it.
+- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 159 --output out`
 - **Reference scene**　A sea of fine points undulates in the night as diagonal crests travel from the distance toward the camera. Each point retains its grid location. Nearby points appear brighter and farther apart.
 - **Uses or shot design**　A dense field of points describes a surface in motion, useful for abstract openings and atmospheric backgrounds.
 - **Visual intent**　Viewed obliquely, near points should appear bigger and farther apart, distant ones smaller and closer together. A continuous crest crosses the mesh, and viewers can follow adjacent points to trace its direction of travel.
@@ -4609,6 +4929,8 @@ Review: Track a single point and check that its planar coordinates stay fixed. A
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/160.mp4) · [HTML](index.en.html#entry-160)
 
+- **In this clip**　Three sets of surface slopes redirect light onto the pool floor. Bilinear weights distribute it over stationary tiles and sand.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 160 --output out`
 - **Reference scene**　Seen from above, slanting light bends through a shallow pool's moving surface and converges into bright lines on turquoise tiles. The light pattern moves while the dark tile joints and grains of sand on the bottom stay fixed.
 - **Uses or shot design**　Glass or water refracts incoming light, concentrating transmitted rays into bright patterns on another surface. This can reveal the relationship between material and lighting.
 - **Visual intent**　Keep the tiles on the tank floor fixed as a scale reference. Surface waves squeeze bright lines together and pull them apart as the caustics cross the tile joints, revealing where light converges on the floor.
@@ -4639,6 +4961,8 @@ Review: The caustic pattern on the receiving surface should move with the refrac
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/161.mp4) · [HTML](index.en.html#entry-161)
 
+- **In this clip**　Each nested window repeats at one third the scale. Exponential travel omits the repeated end frame.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 161 --output out`
 - **Reference scene**　The camera pushes through a vermilion geometric window lattice. Beyond each layer of diamonds and angular wooden bars, the small central opening becomes the entire outer window of the next layer.
 - **Uses or shot design**　Let motifs at neighboring scales take over from one another for a continuous inward push. This works for looping backgrounds and for moving from an overview into a detail.
 - **Visual intent**　Hold attention on the central lattice. As the inset pattern grows, it should coincide with the initial outer layer so the viewer perceives continuous forward movement through the loop.
@@ -4669,6 +4993,8 @@ Review: Play two cycles continuously. The center should keep advancing through t
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/162.mp4) · [HTML](index.en.html#entry-162)
 
+- **In this clip**　The original funnel gains a denser inner spiral, dust at ground level and debris rising in successive layers.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 162 --output out`
 - **Reference scene**　A storm bears down on an abandoned field. The broad top of a funnel meets the low cloud, while its narrow tail sweeps up dust. Debris climbs around the vortex core along widening orbits before reaching the cloud base.
 - **Uses or shot design**　Send dust, mist, or burning particles up and around a vertical axis. The wide top and narrow base can suggest a tornado or a fire whirl.
 - **Visual intent**　Make particles near the ground circle a narrow core and rise along progressively wider orbits. These paths at different heights describe the funnel below the storm cloud.
@@ -4699,6 +5025,8 @@ Review: Follow one cluster to see it turn as it rises. The lower tip should keep
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/163.mp4) · [HTML](index.en.html#entry-163)
 
+- **In this clip**　Two signed wave slopes combine to displace pebbles and vary the brightness of overlapping ripples.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 163 --output out`
 - **Reference scene**　Two drops strike a shallow pool in succession. Their rings travel outward and form alternating bright and dark interference bands between the sources. The stone bed and leaves resting on the water remain visible.
 - **Uses or shot design**　The source contents list ripples. This clip starts two wave sources at different times and lets them act together to show how waves superimpose when they meet.
 - **Visual intent**　Show clear rings around each source before the two wave trains meet. In the middle, alternate regions of reinforcement and cancellation while keeping both source centers identifiable.
@@ -4729,6 +5057,8 @@ Review: The first ripple should arrive later with increasing distance from the i
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/164.mp4) · [HTML](index.en.html#entry-164)
 
+- **In this clip**　The 38 strongest Fourier terms of a resampled swallow outline move the red pen along a closed path.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 164 --output out`
 - **Reference scene**　On a drafting table, a chain of rotating vectors of different lengths drives a vermilion pen tip. Large circles trace a swallow’s wings, shorter vectors shape its tail feathers and beak, and the final stroke returns to the starting point.
 - **Uses or shot design**　The source contents include Fourier mathematics. This example uses rotating vectors to explain how circular motions can combine to trace a periodic contour.
 - **Visual intent**　Use long vectors to establish the overall contour and shorter ones to trace fine reversals. Viewers should be able to follow the final endpoint directly onto the newly drawn line.
@@ -4759,7 +5089,9 @@ Review: Verify frame by frame that adjacent vectors remain connected head to tai
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/165.mp4) · [HTML](index.en.html#entry-165)
 
-- **Reference scene**　A bronze moth brooch rests on dark blue velvet. As the incoming light turns across the enamel sections, mica flakes in the wings flash in sequence according to their orientation. The fine gold edging and brooch silhouette stay fixed.
+- **In this clip**　Mica flakes have fixed orientations. Moving light picks out individual glints in the enamel beside sapphire insets.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 165 --output out`
+- **Reference scene**　An enamel moth rests on dark blue velvet. Gold rims and sapphire insets stay fixed as moving light makes the mica in the two pairs of wings sparkle.
 - **Uses or shot design**　Slightly differently oriented reflective flakes produce distinct glints as the angle changes, as in gold powder or sequins.
 - **Visual intent**　Fix the ornament’s outline and the position of every flake. Let a rotating incident light pick out differently oriented flakes in succession so the surface sparkles while the material stays solid.
 - **Implementation**　Assign a stable normal to each stationary flake. As the light or camera moves, evaluate the highlight against the light/view half-vector. Use roughness to control how long each flake stays bright.
@@ -4772,7 +5104,7 @@ Research references · [Douyin video · Physical gold powder and pink sequin win
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Glitter and Microflake Highlights. Reference scene: A bronze moth brooch rests on dark blue velvet. As the incoming light turns across the enamel sections, mica flakes in the wings flash in sequence according to their orientation. The fine gold edging and brooch silhouette stay fixed.
+Create a 132-frame shot at 24 fps (1280 × 720) using Glitter and Microflake Highlights. Reference scene: An enamel moth rests on dark blue velvet. Gold rims and sapphire insets stay fixed as moving light makes the mica in the two pairs of wings sparkle.
 Implementation: Assign a stable normal to each stationary flake. As the light or camera moves, evaluate the highlight against the light/view half-vector. Use roughness to control how long each flake stays bright.
 Timing: Fix the flake normals and random seed, then sweep the light through 45° in about 2 seconds. Adjust the specular lobe width so a readable sparkle usually lasts 2–4 frames.
 Review: Bright points should stay fixed while paused. Scrubbing back to the same lighting angle should illuminate the same flakes, while a change in angle moves the highlights elsewhere. Deliver runnable code and the rendered MP4.
@@ -4789,6 +5121,8 @@ Review: Bright points should stay fixed while paused. Scrubbing back to the same
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/166.mp4) · [HTML](index.en.html#entry-166)
 
+- **In this clip**　Brass teeth turn with the opening fabric. The moving slider lets the evening alley take over the whole frame.
+- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 166 --output out`
 - **Reference scene**　A brass zipper slider travels along the teeth of a blue travel bag. The fabric opens on either side to reveal a street at dusk.
 - **Uses or shot design**　In a travel-packing sequence, the zipper slider cuts an arc across a bag, revealing a street in the next shot between the two rows of teeth.
 - **Visual intent**　Draw attention to the slider and the first three or four teeth that have just separated. The teeth ahead remain interlocked as the street scene grows from a narrow slit to fill the frame.
@@ -4822,6 +5156,8 @@ Review: If it resembles an ordinary directional wipe, inspect the tooth just ahe
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/167.mp4) · [HTML](index.en.html#entry-167)
 
+- **In this clip**　Uneven notches, thin backing paper and individual fibers separate along a diagonal tear that pauses partway through.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 167 --output out`
 - **Reference scene**　A corner peels away from an old mountaineering poster. Fibers separate along a diagonal tear to reveal a cliff and lighthouse beneath the paper.
 - **Uses or shot design**　One corner of an old neighborhood poster lifts, revealing a new photograph along an expanding, irregular edge of torn fibers.
 - **Visual intent**　Show the corner being pinched first, then the tear running across the paper under tension. Confine the ragged edge to a narrow strip so the second shot has room to emerge.
@@ -4855,6 +5191,8 @@ Review: If the edge resembles moving white sawteeth, anchor the paper texture, n
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/168.mp4) · [HTML](index.en.html#entry-168)
 
+- **In this clip**　A hot red edge and yellow band surround the blown-out center. The warm audience appears as the flare recedes.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 168 --output out`
 - **Reference scene**　A blue-lit concert hall burns red in a patch on the right. Overexposure hides the cut before amber-lit auditorium seats emerge.
 - **Uses or shot design**　An archival performance sequence cuts from a dark stage to backstage. One edge reddens first, then irregular overexposure consumes the image.
 - **Visual intent**　Expand the bright patch from one heat source. Leave part of the person's silhouette visible slightly longer so the viewer can see which way the burn is consuming the image.
@@ -4888,7 +5226,9 @@ Review: If the shot looks like a full-screen white flash, lower global exposure 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/169.mp4) · [HTML](index.en.html#entry-169)
 
-- **Reference scene**　A window view at dusk splits into slats with visible thickness. They turn edge-on in sequence from left to right and reassemble into a rainy night street.
+- **In this clip**　Eleven solid slats carry the station on one face and the alley on the other. Shaded edges turn in sequence.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 169 --output out`
+- **Reference scene**　Eleven solid vertical slats turn in sequence across an evening station. Their reverse faces form a narrow street.
 - **Uses or shot design**　Vertical strips in a furniture catalog turn edge-on one after another. Their reverse sides replace a daylight living room with the same view at night.
 - **Visual intent**　Emphasize the instant the strips turn edge-on. Each should briefly compress to a thin line, with their dark edges consistently offset to the same side.
 - **Implementation**　Divide both shots into the same slats and texture their front and back faces separately. Rotate each slat 180° about a local hinge. Switch visible faces edge-on and stagger adjacent slats in the travel direction.
@@ -4904,7 +5244,7 @@ Research references · [Liang sama · Grid-blinds transition tutorial](https://w
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Flipping Venetian Blinds Transition. Reference scene: A window view at dusk splits into slats with visible thickness. They turn edge-on in sequence from left to right and reassemble into a rainy night street.
+Create a 115-frame shot at 24 fps (1280 × 720) using Flipping Venetian Blinds Transition. Reference scene: Eleven solid vertical slats turn in sequence across an evening station. Their reverse faces form a narrow street.
 Implementation: Divide both shots into the same slats and texture their front and back faces separately. Rotate each slat 180° about a local hinge. Switch visible faces edge-on and stagger adjacent slats in the travel direction.
 Timing: At 24 fps, start with 8–12 slats, 8–12 frames per turn and a 1–2 frame offset between neighbors. Use fewer slats over faces so their outlines stay readable.
 Review: If the slats look like a row of wipe masks, add perspective foreshortening and correct the orientation of their reverse sides. On a middle frame, front faces, edges, and backs should all be visible at once. Deliver runnable code and the rendered MP4.
@@ -4921,6 +5261,8 @@ Review: If the slats look like a row of wipe masks, add perspective foreshorteni
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/170.mp4) · [HTML](index.en.html#entry-170)
 
+- **In this clip**　The original orbit and body motion remain visible against a new stage with side light, reflections and suspended droplets.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 170 --output out`
 - **Reference scene**　A dancer with red silk springs from bent knees. The fabric behind the shoulder and the airborne droplets freeze. The camera travels around the dancer's side, reversing which folds obscure the others, then motion resumes and the dancer lands.
 - **Uses or shot design**　At the apex of the dancer's leap, move the camera partway around one side. Keep the hem and suspended droplets at the same frozen instant, then let the action continue.
 - **Visual intent**　The viewer should sense that the action is frozen while the camera keeps moving. Keep both a foreground element and a distant reference in the same composition so their relative motion shows parallax. A tight crop on the face would hide it.
@@ -4954,6 +5296,8 @@ Review: If the orbit feels like circling a cardboard cutout, check how the shoul
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/171.mp4) · [HTML](index.en.html#entry-171)
 
+- **In this clip**　Each row samples the articulated hand at its own trigger time. Above the line the hand holds still while the lower part keeps moving.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 171 --output out`
 - **Reference scene**　In front of a tiled wall, a hand sweeps down and to the right along a scan line. Each scanned row holds the fingers at that instant, stretching the fingertips into ribbons while the wall grid stays straight.
 - **Uses or shot design**　A horizontal line scans across a portrait. The recorded area behind it freezes while the person can still move ahead of the line to stretch the brim of a hat.
 - **Visual intent**　Choose a gesture in front of the scan line that explains the result on its own. Use the wall's stationary vertical lines as a reference. The fingers should leave a clear, continuous contour as successive rows stretch them out.
@@ -4987,6 +5331,8 @@ Review: If the horizontal line seems only to brighten the whole image, compare a
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/172.mp4) · [HTML](index.en.html#entry-172)
 
+- **In this clip**　The clock tower stays on one axis. Arches, railings and pedestrians pass at different rates as sunlight changes.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 172 --output out`
 - **Reference scene**　A clock tower on the square stays on the same sightline. Stone arches, railings, and people hurrying to catch their rides cross the foreground, middle distance, and background at different speeds.
 - **Uses or shot design**　Take large steps across a square while keeping the clock-tower face in the same part of the frame. Pedestrians and clouds cross in compressed time.
 - **Visual intent**　Use the same clock face as a visual anchor. Nearby railings should pass continuously while distant buildings shift slowly. Preserve both the speed of pedestrian traffic and the stability of the landmark.
@@ -5020,6 +5366,8 @@ Review: If the view nods with every step, inspect the anchor trajectory and hori
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/173.mp4) · [HTML](index.en.html#entry-173)
 
+- **In this clip**　A spherical projection unfolds a continuous campus panorama. The clock tower returns to the center as the horizon levels.
+- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 173 --output out`
 - **Reference scene**　A ring-shaped campus hangs in a cloudy sky with buildings standing along the tiny planet's rim. The camera turns into a conventional view with a level horizon.
 - **Uses or shot design**　A campus plaza first appears as a little planet rimmed by buildings. As the camera descends, it returns gradually to a recognizable street view.
 - **Visual intent**　Place a recognizable, clearly oriented building at the planet's rim. Viewers should still be able to locate it after the panorama unfolds. The sky should join into a continuous ring around the outside.
@@ -5053,6 +5401,8 @@ Review: If the skyline has a seam, first check the longitude wrap and exposure m
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/174.mp4) · [HTML](index.en.html#entry-174)
 
+- **In this clip**　Blur varies with distance from the tracks. Focus briefly reaches the near platform before returning to the train windows.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 174 --output out`
 - **Reference scene**　A station platform resembles a tabletop model. A red train sits within a diagonal band of focus, while distant buildings and the near platform soften naturally.
 - **Uses or shot design**　From a high view of a station, keep several train cars in a narrow diagonal band of sharpness. Let the nearer and farther blocks fall out of focus to suggest a miniature.
 - **Visual intent**　Run the sharp band through a group of easily recognizable small objects. Use dense rows of small windows and pedestrians as additional scale references.
@@ -5086,6 +5436,8 @@ Review: If a high-rise looks cut horizontally into a sharp half and a blurred ha
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/175.mp4) · [HTML](index.en.html#entry-175)
 
+- **In this clip**　A moving light follows the shoe outline by distance. Only after closure do the mesh, laces and reflection appear.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 175 --output out`
 - **Reference scene**　A warm light traces the outline of a running shoe section by section. Only after the outline closes do the tabletop and shoe upper emerge from the dark.
 - **Uses or shot design**　In a dark studio, a moving light traces a running shoe's outline. Soft light reveals the shoe upper only after the path is complete.
 - **Visual intent**　Give the moving light tip, the thin line it has already drawn, and the physical object revealed at the end distinct brightness levels so viewers can distinguish all three.
@@ -5119,6 +5471,8 @@ Review: If slow curves burn into white blobs, reduce the energy deposited per un
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/176.mp4) · [HTML](index.en.html#entry-176)
 
+- **In this clip**　Near and distant layers use each row’s exposure time. The rail shows how the lean reverses with the pan.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 176 --output out`
 - **Reference scene**　Three thick window mullions start perfectly straight. When the camera pans rapidly left and right, line-by-line exposure displaces their tops and bottoms by nearly one pane. Reversing the pan reverses the slant.
 - **Uses or shot design**　Track sideways past a fence. During a fast pan the posts lean, then become straight when motion stops, illustrating line-by-line exposure.
 - **Visual intent**　Keep a vertical pole that should be straight and a stationary reference in frame. The distortion should correspond consistently to the direction of movement so viewers can recognize the shutter effect.
@@ -5152,6 +5506,8 @@ Review: If the stationary camera still produces a jello wobble, check that each 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/177.mp4) · [HTML](index.en.html#entry-177)
 
+- **In this clip**　Twelve spokes pass through a stationary-looking interval at two turns per second. A red valve keeps tracing the actual rotation.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 177 --output out`
 - **Reference scene**　A bicycle wheel turns continuously forward in sidelight. Its repeated silver spokes appear to slow and nearly stop, while the red valve marker continues forward.
 - **Uses or shot design**　The red wheel hub continues forward while the equally spaced spokes appear to slow, nearly stop, and then turn backward.
 - **Visual intent**　Show the true direction of the wheel and the apparent direction of its spokes in the same shot. Hold the near-stationary phase long enough for viewers to notice it.
@@ -5185,6 +5541,8 @@ Review: If the wheel turns into a gray disc, reduce motion blur first. Step thro
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/178.mp4) · [HTML](index.en.html#entry-178)
 
+- **In this clip**　The two eyes render stalls, pedestrians and umbrella at different horizontal offsets. Their luminance goes into red and cyan.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 178 --output out`
 - **Reference scene**　Street stalls appear in red–cyan stereo. Horizontal disparity decreases with depth from a nearby umbrella to pedestrians and then the distant buildings.
 - **Uses or shot design**　A person walks through a market. Through red–cyan glasses, the foreground awning, person, and distant passage should form three depth layers.
 - **Visual intent**　Place the face in a low-disparity region. Let the near edge project only slightly in front of the screen so viewers can fuse the left and right images.
@@ -5218,6 +5576,8 @@ Review: If all outlines have the same color offset, check for a simple translati
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/179.mp4) · [HTML](index.en.html#entry-179)
 
+- **In this clip**　Both hands share one continuous ticket path. The first traveler lets go before the second draws the ticket back.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 179 --output out`
 - **Reference scene**　Two versions of the same curly-haired traveler sit opposite each other beside a window. The one on the left slides a ticket to the center of the table. The one on the right takes it, looks down, and draws it back.
 - **Uses or shot design**　The same person sits on both sides of a counter in conversation. One version reaches out with a ticket and the other takes it.
 - **Visual intent**　Let the two characters look at each other before one hand reaches into the other's space. Their hands, the ticket, and their lines of sight establish that they share the room.
@@ -5251,7 +5611,9 @@ Review: If the composite seam is noticeable, freeze on contact and correct any d
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/180.mp4) · [HTML](index.en.html#entry-180)
 
-- **Reference scene**　A travel album pulls continuously back from a photograph by a window. Its 1,728 photo tiles, cropped from multiple source images, gradually resolve into a snow-covered peak and its reflection.
+- **In this clip**　A 54 × 32 grid matches the brightness of photographic crops to a mountain lake. The pullback starts on one station image.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 180 --output out`
+- **Reference scene**　The view pulls back from a station photograph until 1,728 photographic tiles resolve into a snowy mountain and its reflection.
 - **Uses or shot design**　An anniversary film pulls back from a single employee photograph to reveal a wall of small photos forming a portrait of the factory's main gate.
 - **Visual intent**　At close range, each tile should read as a photograph. Pull back until the mountain and its reflection emerge. In the anniversary-film variation, look for the factory gate instead. The lightest and darkest blocks should remain distinct at thumbnail size.
 - **Implementation**　Establish the target image’s broad tonal structure. Match each tile photo by mean color or luminance, preserving its texture. Animate viewing scale and only the local tonal corrections needed.
@@ -5267,7 +5629,7 @@ Research references · [PS Yiyi Design · Photomosaic tutorial](https://www.douy
 **Adaptable production prompt**
 
 ~~~text
-Create a 149-frame shot at 24 fps (1280 × 720) using Photomosaic Zoom Reveal. Reference scene: A travel album pulls continuously back from a photograph by a window. Its 1,728 photo tiles, cropped from multiple source images, gradually resolve into a snow-covered peak and its reflection.
+Create a 149-frame shot at 24 fps (1280 × 720) using Photomosaic Zoom Reveal. Reference scene: The view pulls back from a station photograph until 1,728 photographic tiles resolve into a snowy mountain and its reflection.
 Implementation: Establish the target image’s broad tonal structure. Match each tile photo by mean color or luminance, preserving its texture. Animate viewing scale and only the local tonal corrections needed.
 Timing: Hold a single photo for 0.5–0.8 seconds, pull back over roughly 1 second and pause long enough to read the full image. Start with 24–48 columns and inspect the smallest tile at delivery width.
 Review: If it looks like a conventional photo wall, shrink the clip to 160 pixels wide, blur it, and compare it with the target image. Correct the overall silhouette and key shadows while preserving color variation in the faces. Deliver runnable code and the rendered MP4.
@@ -5284,6 +5646,8 @@ Review: If it looks like a conventional photo wall, shrink the clip to 160 pixel
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 137 frames · audio · [MP4](media/181.mp4) · [HTML](index.en.html#entry-181)
 
+- **In this clip**　Four mechanical clicks set the flap timing. Old and new digits exchange faces as each flap turns edge-on.
+- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 181 --output out`
 - **Reference scene**　As an airport clock reaches the hour, its four digits flip in staggered succession. Upper flaps fold toward the central hinge, lower flaps open, and the clock settles at 10:00.
 - **Uses or shot design**　A platform clock flips from 09:59 to 10:00. Its flaps settle in sequence around a fixed horizontal hinge.
 - **Visual intent**　Give viewers time to read the old digit, see the thickness of the turning flap, and finally read the new digit. Keep the central seam thin enough to preserve the character's essential strokes.
@@ -5317,6 +5681,8 @@ Review: If a digit reads upside down halfway through the flip, correct the rever
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/182.mp4) · [HTML](index.en.html#entry-182)
 
+- **In this clip**　Letter widths determine positions around a circular path. Separate rear and front passes let the bottle hide the far letters.
+- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 182 --output out`
 - **Reference scene**　A ring of golden type wraps around a teal perfume bottle. The bottle hides the rear letters, and the visible letters narrow continuously as they approach the silhouette.
 - **Uses or shot design**　A short phrase wraps around the bottle like a label band. The bottle occludes the back of the ring, and the front remains readable.
 - **Visual intent**　Let viewers read the main word fully on the front before following the text around the back of the bottle. Characters may narrow at the sides, but front-facing weight and spacing should stay steady.
@@ -5350,6 +5716,8 @@ Review: If it resembles a scrolling caption, hide the rear half of the ring firs
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/183.mp4) · [HTML](index.en.html#entry-183)
 
+- **In this clip**　A comparison of the EAST and WEST dot patterns turns only the discs whose displayed values change.
+- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 183 --output out`
 - **Reference scene**　A station sign changes from EAST to WEST. Each yellow-and-black disc whose state must change flips on a horizontal axle. Unchanged discs keep their faces toward the passengers.
 - **Uses or shot design**　A station's dot display changes from an arrow to the station name. Only discs whose bright or dark face must change turn over.
 - **Visual intent**　Show one row of discs turn edge-on and then reveal their opposite faces. Let the entire sign resolve quickly, with unchanged regions remaining still.
@@ -5383,6 +5751,8 @@ Review: If the flip looks like an LED getting brighter, add a shaded rim and a n
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/184.mp4) · [HTML](index.en.html#entry-184)
 
+- **In this clip**　Bright pixels start local intervals along each row. A stable luminance sort stretches them before the original storefront returns.
+- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 184 --output out`
 - **Reference scene**　Warm nightclub window lights and a cool street stretch into streaks one row at a time. The sorting region sweeps downward, and the sign's outline reassembles at its trailing edge.
 - **Uses or shot design**　A sports car passes a neon sign at night. The bright tail lights stretch into colored ribbons in the direction of travel while the front emblem stays sharp.
 - **Visual intent**　Grow the streaks from actual bright edges and keep the main outline readable throughout. Preserve the colors present in the original texture within each streak.
@@ -5416,6 +5786,8 @@ Review: If it resembles full-screen motion blur, restrict sorting to contiguous 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/185.mp4) · [HTML](index.en.html#entry-185)
 
+- **In this clip**　Two fine grids overlap on a brass plate. A red registration mark makes the small rotation behind the broad bands readable.
+- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 185 --output out`
 - **Reference scene**　On a workbench, a fine-lined printing plate rotates slowly over a fixed base plate. Small changes in angle send broad bands of light and dark across the glass.
 - **Uses or shot design**　Two regular mesh screens turn slowly. The meshes themselves are fine, but together they produce a broad wave band across the full frame.
 - **Visual intent**　Let the broad bands of the moiré read first. Only on closer inspection should the viewer realize that the two fine grids have barely moved. Give one broad band a stationary edge to cross.
@@ -5449,6 +5821,8 @@ Review: If dirty speckles flicker on a small screen, increase sampling, widen th
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/186.mp4) · [HTML](index.en.html#entry-186)
 
+- **In this clip**　Six whale-tail poses interlace behind a moving two-pixel slit. A little light passes through the mask for smaller screens.
+- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 186 --output out`
 - **Reference scene**　An aquarium paper toy encodes six positions of a whale's tail. As a black barrier grid slides to the right, the tail beats up and down in the same patch of water.
 - **Uses or shot design**　As a toy box slides open, a little whale beats its tail behind narrow slits. The direction and progress of the slide directly control the tail's motion.
 - **Visual intent**　Keep the bars visually secondary so viewers first read three or four positions of the whale's tail. When the barrier grid stops, the animal should hold a single frame.
@@ -5482,8 +5856,10 @@ Review: If the edge shows two tails, check slit width and grid pitch. Slide the 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/187.mp4) · [HTML](index.en.html#entry-187)
 
+- **In this clip**　The cover and three cut-paper layers share the spine. Staggered lifts, visible folded tabs and a moving camera reveal their depth.
+- **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 187 --output out`
 - **Reference scene**　The cover opens to the left and settles as a page. A ridge, rooftops, and the front row of street houses rise in depth order from the central fold.
-- **Uses or shot design**　As a double-page spread opens, a near cottage, a midground windmill, and a distant ridge rise in sequence from the paper to form one scene.
+- **Uses or shot design**　Mountains, rooftops and a foreground street unfold in depth. This makes a useful introduction to a place through a tactile paper model.
 - **Visual intent**　Establish the spine as a stable pivot. Sidelight should reveal the paper's thickness, and the nearest layer should leave the main midground element visible as it rises.
 - **Implementation**　Use the page-opening angle as the master input. Place hinges on the spine and page folds, tie support heights and fold angles to it, and make the mechanism fold back down when the book closes.
 - **Timing and parameters**　Open to about 150° over 1–1.4 seconds. Delay the visible rise of the front layer by 3–5 frames, then hold for 0.6 seconds to read the depths. Keep joints attached to the moving page.
@@ -5515,6 +5891,8 @@ Review: If the result looks like three flat illustrations sliding, pause with th
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 151 frames · silent · [MP4](media/188.mp4) · [HTML](index.en.html#entry-188)
 
+- **In this clip**　Four diagonal creases keep the folded ends rigid as the sides rise. The camera turns to show the open hull.
+- **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 188 --output out`
 - **Reference scene**　An indigo sheet folds in half along its center crease. Two corners tuck in along diagonal creases, then the middle opens to form a hollow paper boat.
 - **Uses or shot design**　A flat sheet becomes a paper boat along two or three visible creases. The boat's shape becomes apparent when the corners close.
 - **Visual intent**　Make the active crease clear. Before the fold, catch the crease with a little sidelight. Afterward, show the reverse paper color to establish that this is a single sheet with two sides.
@@ -5548,6 +5926,8 @@ Review: If the paper looks like a lump of soft rubber, draw a test grid on each 
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 137 frames · silent · [MP4](media/189.mp4) · [HTML](index.en.html#entry-189)
 
+- **In this clip**　The shuttle and beater follow different timings. Each new row reverses the over-under order of the threads.
+- **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 189 --output out`
 - **Reference scene**　Undyed warp threads stretch across a loom as indigo and terracotta weft travel back and forth. Each new row is beaten up to the cloth edge, and the over-and-under order reverses.
 - **Uses or shot design**　A bag fabric starts with a few warp threads. A weft thread crosses them and is beaten into place, gradually forming a recognizable check.
 - **Visual intent**　Start close enough to one group of crossings to read the over–under–over sequence. Pull back afterward to show the overall weave and density.
@@ -5581,6 +5961,8 @@ Review: If the fabric resembles two transparent grids, correct occlusion and con
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/190.mp4) · [HTML](index.en.html#entry-190)
 
+- **In this clip**　A shoot meets the copper support and climbs a helix. Front and back segments alternate as the camera follows the growing tip.
+- **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 190 --output out`
 - **Reference scene**　A fresh shoot finds a copper rod in a greenhouse. The camera moves close to the point of contact as a bright green tendril passes behind the rod, reappears on the other side, and climbs through two complete coils.
 - **Uses or shot design**　The tip of a climbing vine searches through the air. On touching a support it starts growing around the rod, while older sections stay anchored.
 - **Visual intent**　Draw attention to the growing tip and the new leaves. Contact with the support should visibly change the motion so viewers can point to where the tendril gripped the rod.
@@ -5614,6 +5996,8 @@ Review: If the entire vine slides like a snake, lock the stem sections already i
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/191.mp4) · [HTML](index.en.html#entry-191)
 
+- **In this clip**　A varying arrival time spreads branching crystals through a reflective drop. Roughness changes only in the frozen region.
+- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 191 --output out`
 - **Reference scene**　A droplet on dark glass begins to freeze at a single point on the left. Branching ice crystals grow along an irregular front, while the unfrozen liquid on the right still reflects soft light.
 - **Uses or shot design**　A single freezing point appears in a transparent droplet on a cold stage. The front advances outward until the entire drop loses its original transparency.
 - **Visual intent**　Use sidelight to establish the droplet's curved surface, then focus attention on the single white nucleation point. The unfrozen region should keep its liquid appearance until the ice front reaches it.
@@ -5647,6 +6031,8 @@ Review: If the droplet looks covered in white fog, reduce overall whitening and 
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/192.mp4) · [HTML](index.en.html#entry-192)
 
+- **In this clip**　Staggered peaks share a height field. Moving excitation and delayed relaxation reshape the cyan and magenta strip reflections.
+- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 192 --output out`
 - **Reference scene**　Under a lightbox, a low mound in a pool of black ferrofluid rises into a cluster of peaks. Strip reflections narrow toward their tips, and the peaks sink back toward the oil surface as the magnetic field weakens.
 - **Uses or shot design**　A black droplet settles into a smooth low mound. A nearby magnet pulls its top into a cluster of distinct peaks that subside when the magnet moves away.
 - **Visual intent**　Keep one continuous broad highlight across the liquid as it first bulges and then splits into peaks. The tallest points should shift as the magnetic source moves.
@@ -5680,6 +6066,8 @@ Review: If the spikes jump around like random noise, lock the random seed and co
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/193.mp4) · [HTML](index.en.html#entry-193)
 
+- **In this clip**　A height field accounts for sand on the slope and in flight. Crossing the critical slope triggers three slides.
+- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 193 --output out`
 - **Reference scene**　A sieve releases a thin stream of sand and the pile grows higher. The slope gives way in three small slides. A few grains continue rolling to the bottom after the feed stops.
 - **Uses or shot design**　A thin stream from an hourglass falls on the top of a sand pile. As the peak grows, the slope briefly slides and the base spreads.
 - **Visual intent**　Keep the bulk of the sand pile still. Concentrate movement at the feed point and in the narrow bands of occasional slides. The incoming stream and grains in the pile should share the same material color.
@@ -5713,7 +6101,9 @@ Review: If the sand resembles yellow smoke, reduce the airborne count and streng
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/194.mp4) · [HTML](index.en.html#entry-194)
 
-- **Reference scene**　Honey connects a wooden spoon to the pool below. Lifting the spoon stretches the thick bridge into a glossy neck. At breakup the top recoils, and the lower end falls back and sends out a ring.
+- **In this clip**　The neck narrows and separates. The upper thread retracts, the lower drop falls and three ripples spread from the impact.
+- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 194 --output out`
+- **Reference scene**　A wooden dipper pulls a bridge of honey into a thin neck. After it breaks, the upper end retracts and the lower drop sends three ripples across the surface.
 - **Uses or shot design**　As a spoon lifts away from honey, a thick liquid bridge links the underside to the pool. Its middle narrows, then each end retracts after the bridge breaks.
 - **Visual intent**　Hold several frames while the liquid bridge is still connected. Use light from the rear and side to outline the narrowest neck against a clean patch of background.
 - **Implementation**　Anchor the liquid bridge to both contact points. Derive cross section from length and retained volume. Break the thinnest neck first, then update recoil and falling motion independently for the two ends.
@@ -5729,7 +6119,7 @@ Research references · [Hengmei Laboratory · Honey filaments and rheology](http
 **Adaptable production prompt**
 
 ~~~text
-Create a 142-frame shot at 24 fps (1280 × 720) using Viscous Liquid Bridge Thinning and Breakup. Reference scene: Honey connects a wooden spoon to the pool below. Lifting the spoon stretches the thick bridge into a glossy neck. At breakup the top recoils, and the lower end falls back and sends out a ring.
+Create a 142-frame shot at 24 fps (1280 × 720) using Viscous Liquid Bridge Thinning and Breakup. Reference scene: A wooden dipper pulls a bridge of honey into a thin neck. After it breaks, the upper end retracts and the lower drop sends three ripples across the surface.
 Implementation: Anchor the liquid bridge to both contact points. Derive cross section from length and retained volume. Break the thinnest neck first, then update recoil and falling motion independently for the two ends.
 Timing: Lift the spoon over 0.6–1 second to stretch the bridge. Keep the thinnest neck about 2–3 px wide at delivery size. After breakup, let the top retract and the bottom drop back, offset by 2–4 frames if needed.
 Review: If it behaves like a rubber band, let the middle thin as it stretches and keep thicker menisci at the attachment points. Pause one frame before breakup: the liquid must still connect the spoon to the pool. Deliver runnable code and the rendered MP4.
@@ -5746,8 +6136,10 @@ Review: If it behaves like a rubber band, let the middle thin as it stretches an
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/195.mp4) · [HTML](index.en.html#entry-195)
 
+- **In this clip**　A sound cue at frame 60 opens a hole. Surface distance controls the retreating film and the release of each droplet.
+- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 195 --output out`
 - **Reference scene**　Slanting light catches the hollow shell of a bubble. A small hole at the upper-right rim rapidly sweeps across the whole surface. The iridescent edge retracts, leaving tiny droplets flying radially outward.
-- **Uses or shot design**　A soap bubble touches a fingertip. A pinhole appears in the film and its edge races back across the curved surface, leaving a few droplets in its place.
+- **Uses or shot design**　Leave space around the first opening so slow playback shows both the retreating rim and its spray of fine droplets.
 - **Visual intent**　Make the point of contact and the first stretch of retracting film clearly visible. Keep enough difference in scale between the disappearing membrane and the tiny droplets.
 - **Implementation**　Store the film surface and contact point. Use propagation distance along the surface to determine when the hole reaches each point. Keep a briefly thickened retracting rim and emit droplets where it breaks up.
 - **Timing and parameters**　At normal speed the rupture may occupy only a few frames. For an explainer, stretch retraction to 8–14 frames at 24 fps. Hold the intact bubble for about half a second before showing the rupture and residual droplets.
@@ -5779,6 +6171,8 @@ Review: If the bubble simply fades, pause partway through. The same frame should
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/196.mp4) · [HTML](index.en.html#entry-196)
 
+- **In this clip**　Pressure rises in three stages inside fixed seams and counters. The calculated surface normals shape the foil highlights.
+- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 196 --output out`
 - **Reference scene**　Flat film letters spelling POP gradually inflate. A bright band climbs the sides of the air-filled strokes, while the counters and heat-sealed outer seams stay in place.
 - **Uses or shot design**　Inflate flat festive lettering from within. The strokes thicken first, with the edge seams and counters constraining the shapes into readable balloon letters.
 - **Visual intent**　Convey the increase in volume through the changing curvature of highlights. The middle of each letter stroke can swell higher while the counters and seams keep the outline anchored.
@@ -5812,7 +6206,9 @@ Review: If it looks like a uniform scale change, hold the outline fixed and comp
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/197.mp4) · [HTML](index.en.html#entry-197)
 
-- **Reference scene**　Two dye streams pass a cylinder in a water channel. Vortices detach alternately from its upper and lower sides and travel downstream, while the incoming dye lines remain parallel.
+- **In this clip**　A teaching model offsets counter-rotating vortices by half a cycle. They deform two tracer bands as they travel downstream.
+- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 197 --output out`
+- **Reference scene**　Two bands of dye pass a cylinder in an illustrative flow tank. Alternating vortices travel downstream while the upstream bands stay parallel.
 - **Uses or shot design**　Water flows past a fixed cylinder. Vortices shed successively from opposite sides downstream and form a long, staggered wake.
 - **Visual intent**　Retain straight upstream flow as a baseline. Make the first downstream pair of vortices the largest and clearest. Farther downstream the vortex street should fade while retaining its alternating orientation.
 - **Implementation**　For simulation, bake the velocity field. For an instructional approximation, release vortex cores with alternating rotation and a half-cycle offset. Advect them downstream and decay the tracer concentration.
@@ -5828,7 +6224,7 @@ Research references · [Tanjing Huagong · How a vortex flowmeter works](https:/
 **Adaptable production prompt**
 
 ~~~text
-Create a 154-frame shot at 24 fps (1280 × 720) using Alternating Vortex Shedding (Kármán Vortex Street). Reference scene: Two dye streams pass a cylinder in a water channel. Vortices detach alternately from its upper and lower sides and travel downstream, while the incoming dye lines remain parallel.
+Create a 154-frame shot at 24 fps (1280 × 720) using Alternating Vortex Shedding (Kármán Vortex Street). Reference scene: Two bands of dye pass a cylinder in an illustrative flow tank. Alternating vortices travel downstream while the upstream bands stay parallel.
 Implementation: For simulation, bake the velocity field. For an instructional approximation, release vortex cores with alternating rotation and a half-cycle offset. Advect them downstream and decay the tracer concentration.
 Timing: Offset upper and lower releases by half a period. Check the framing after 3–5 vortex pairs. When flow speed changes, also update downstream spacing so shedding frequency stays consistent with the flow.
 Review: If the two sides resemble synchronized springs, check the shedding phase and direction of rotation. Follow one dye line: it should roll up at the cylinder's side and continue downstream. Deliver runnable code and the rendered MP4.
@@ -5845,7 +6241,9 @@ Review: If the two sides resemble synchronized springs, check the shedding phase
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 151 frames · audio · [MP4](media/198.mp4) · [HTML](index.en.html#entry-198)
 
-- **Reference scene**　Loose sand on a square vibrating plate gathers along a first set of nodal lines. When the pitch changes, grains leave the old lines and regroup into a symmetrical pattern with multiple lobes.
+- **In this clip**　The soundtrack switches between 162 and 245 Hz. Over 10,000 grains move toward two illustrative sets of nodal lines.
+- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 198 --output out`
+- **Reference scene**　Sand on a simulated plate gathers along one set of nodal lines, disperses at the pitch change and reforms in a different symmetric pattern.
 - **Uses or shot design**　Start with loose sand on a vibrating plate. At a steady frequency the grains collect into symmetrical curves. Changing frequency rearranges the pattern.
 - **Visual intent**　Show the loose grains first, then let sparse nodal lines connect into a complete figure. Allow time for the old pattern to disperse and reform after the frequency changes so the cause is legible.
 - **Implementation**　Use a measured plate mode or an explicitly illustrative mode-shape field. Move grains away from strong vibration and retain them near nodes. A frequency change triggers the transition to a new mode.
@@ -5861,7 +6259,7 @@ Research references · [Guilin Chuangfang Education · Chladni figure experiment
 **Adaptable production prompt**
 
 ~~~text
-Create a 151-frame shot at 24 fps (1280 × 720) using Vibrating-Plate Sand Patterns (Chladni Figures). Reference scene: Loose sand on a square vibrating plate gathers along a first set of nodal lines. When the pitch changes, grains leave the old lines and regroup into a symmetrical pattern with multiple lobes.
+Create a 151-frame shot at 24 fps (1280 × 720) using Vibrating-Plate Sand Patterns (Chladni Figures). Reference scene: Sand on a simulated plate gathers along one set of nodal lines, disperses at the pitch change and reforms in a different symmetric pattern.
 Implementation: Use a measured plate mode or an explicitly illustrative mode-shape field. Move grains away from strong vibration and retain them near nodes. A frequency change triggers the transition to a new mode.
 Timing: Hold the first frequency band for about 1–2 seconds, then switch to the second. Let the old nodal lines loosen over roughly 0.3 seconds. Make individual grains visibly smaller than the lines on the target screen.
 Review: If the result resembles a generic particle puzzle, overlay the vibration mode's nodal lines as a check. Once settled, grains should lie near the nodes. For science education, state the boundary conditions and data source. Deliver runnable code and the rendered MP4.
@@ -5878,6 +6276,8 @@ Review: If the result resembles a generic particle puzzle, overlay the vibration
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/199.mp4) · [HTML](index.en.html#entry-199)
 
+- **In this clip**　Nine bands use one scale and a fixed station order. The East Station to Wharf flow stays visible while totals update.
+- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 199 --output out`
 - **Reference scene**　Two periods of passenger flow share one station order. The widths of three bands change continuously, letting viewers trace the increase from East Station to the pier back along its colored band.
 - **Uses or shot design**　Show an energy-use breakdown changing from one quarter to the next. Branch widths follow the values, letting viewers track where a given flow went.
 - **Visual intent**　Put the largest change in one easily tracked band and use the others as references. Keep node order and color meanings fixed. Key values should remain readable after the widths change.
@@ -5911,6 +6311,8 @@ Review: If viewers notice only that lines move, follow one link frame by frame a
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 198 frames · silent · [MP4](media/200.mp4) · [HTML](index.en.html#entry-200)
 
+- **In this clip**　Fifteen suspended balls travel on circular arcs at eight through twenty-two cycles per eight seconds, meeting again in phase.
+- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 200 --output out`
 - **Reference scene**　Fifteen brass pendulum bobs release together, each with a slightly different frequency. The array splits into rows and produces a traveling wave, then comes back into phase after eight seconds.
 - **Uses or shot design**　Release a row of pendulums ordered by length. They start nearly aligned, form a traveling wave, then briefly align again.
 - **Visual intent**　Viewers should first see the individual bobs, then read a large wave running through the array. Keep the pivots and background baseline stationary, and color-code just a few rods for reference.
