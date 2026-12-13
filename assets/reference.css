@@ -11,6 +11,7 @@ body {
   color: #1c1a19;
   font-family: "Avenir Next", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 a {
   color: #9c3926;
@@ -20,37 +21,79 @@ a {
 a:hover {
   color: #9e411d;
 }
-a:focus-visible,
-summary:focus-visible {
+:focus-visible {
   outline: 3px solid #b34b24;
   outline-offset: 3px;
 }
+.skip {
+  position: absolute;
+  left: 5%;
+  top: 0;
+  background: #241e19;
+  color: #fff8e7;
+  padding: 12px 20px;
+  transform: translateY(-120%);
+}
+.skip:focus {
+  transform: none;
+  color: #fff8e7;
+}
 header,
 footer {
-  background: #241e19;
-  color: #f4f3e9;
   padding: 15px max(5%, calc((100vw - 1220px) / 2));
   display: flex;
   align-items: center;
   gap: 12px 24px;
   flex-wrap: wrap;
 }
+header {
+  min-height: 75px;
+  border-bottom: 1px solid #26231e;
+  justify-content: flex-end;
+}
 header a,
+footer a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 550;
+}
+header a {
+  color: #1c1a19;
+}
+header a:hover {
+  color: #b33720;
+}
+header .brand {
+  margin-right: auto;
+  display: inline-flex;
+  min-width: 114px;
+}
+header .brand img {
+  width: 146px;
+  height: auto;
+  display: block;
+}
+footer {
+  background: #241e19;
+  color: #f4f3e9;
+  font-size: 0.94rem;
+}
 footer a {
   color: #fff8e7;
 }
-header a:hover,
 footer a:hover {
   color: #ffe1a3;
 }
-.hero,
-main,
-.contents {
+footer :focus-visible {
+  outline-color: #ffe1a3;
+}
+main {
   width: min(1220px, 90%);
   margin-inline: auto;
+  padding-bottom: 60px;
 }
 .hero {
-  padding: 52px 0 26px;
+  padding: clamp(40px, 5vw, 78px) 0 26px;
 }
 .hero p {
   font-size: 1.13rem;
@@ -58,8 +101,9 @@ main,
 }
 .eyebrow {
   color: #b33720;
-  font-weight: bold;
-  font-size: 0.84rem;
+  font:
+    600 13px/1.4 Menlo,
+    monospace;
   letter-spacing: 0.12em;
 }
 h1,
@@ -69,23 +113,31 @@ h4 {
   line-height: 1.23;
   text-wrap: balance;
 }
+h1,
+h2 {
+  font-family: "Iowan Old Style", Baskerville, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+}
 h1 {
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  max-width: 24ch;
+  max-width: 23em;
+  font-size: clamp(2.3rem, 4.35vw, 4.7rem);
+  letter-spacing: -0.02em;
+  line-height: 1.13;
+  font-weight: 800;
   margin: 0.35em 0;
 }
 .contents {
-  padding: 15px 0 22px;
-  border-block: 1px solid #d8d4c8;
+  padding: 22px 0;
+  margin-bottom: 10px;
+  border-top: 1px solid #292521;
+  border-bottom: 1px solid #d8d4c8;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 20px;
+  gap: 10px 20px;
 }
 .contents strong {
   width: 100%;
-}
-main {
-  padding: 10px 0 60px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 h2 {
   margin: 2.2em 0 0.65em;
@@ -186,11 +238,14 @@ thead th {
 tbody tr:nth-child(even) {
   background: #efebe1;
 }
-figure img,
 img,
 video {
   max-width: 100%;
   height: auto;
+}
+figure img,
+video {
+  border-radius: 3px;
 }
 video {
   display: block;
@@ -201,6 +256,8 @@ video {
   object-fit: contain;
 }
 pre {
+  font-size: 14px;
+  line-height: 1.64;
   padding: 15px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -255,71 +312,8 @@ dd {
 .srnote {
   color: #5a554e;
 }
-footer {
-  font-size: 0.94rem;
-}
 main > article {
   min-width: 0;
-}
-@media (max-width: 600px) {
-  header,
-  footer {
-    gap: 8px 14px;
-  }
-  .hero {
-    padding: 27px 0 12px;
-  }
-  td,
-  th {
-    padding: 7px 9px;
-  }
-  .contents {
-    gap: 4px 13px;
-  }
-  h2 {
-    margin-top: 1.6em;
-  }
-  body {
-    line-height: 1.6;
-  }
-}
-@media print {
-  body {
-    background: white;
-  }
-  .contents,
-  header,
-  footer {
-    display: none;
-  }
-  .hero,
-  main {
-    width: 100%;
-  }
-  article,
-  tr {
-    break-inside: avoid;
-  }
-  a {
-    color: inherit;
-  }
-}
-header {
-  background: #f8f6ef;
-  border-bottom: 1px solid #26231e;
-  justify-content: flex-end;
-}
-header a {
-  color: #1c1a19;
-}
-header .brand {
-  margin-right: auto;
-  display: inline-flex;
-}
-header .brand img {
-  width: 120px;
-  height: auto;
-  display: block;
 }
 .filterbar {
   display: flex;
@@ -330,6 +324,8 @@ header .brand img {
 }
 .filterbar label {
   display: grid;
+  min-width: 0;
+  max-width: 100%;
   gap: 4px;
 }
 .filterbar select,
@@ -339,74 +335,11 @@ header .brand img {
   color: #1c1a19;
   border: 1px solid #bcb5aa;
   font: inherit;
+  min-width: 0;
   max-width: 100%;
 }
 [hidden] {
   display: none !important;
-}
-header a:hover {
-  color: #b33720;
-}
-header a,
-footer a {
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 550;
-}
-header {
-  min-height: 75px;
-}
-header .brand img {
-  width: 146px;
-}
-h1,
-h2 {
-  font-family: "Iowan Old Style", Baskerville, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
-}
-.hero {
-  padding-top: clamp(40px, 5vw, 78px);
-}
-.hero h1 {
-  max-width: 23em;
-  font-size: clamp(2.3rem, 4.35vw, 4.7rem);
-  letter-spacing: -0.02em;
-  line-height: 1.13;
-  font-weight: 800;
-}
-.eyebrow {
-  font:
-    600 13px/1.4 Menlo,
-    monospace;
-}
-.contents strong {
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-.contents {
-  border-top: 1px solid #292521;
-  padding: 22px 0;
-  row-gap: 10px;
-}
-body {
-  overflow-wrap: anywhere;
-}
-pre {
-  font-size: 14px;
-  line-height: 1.64;
-}
-header .brand {
-  min-width: 114px;
-}
-figure img,
-video {
-  border-radius: 3px;
-}
-.filterbar label {
-  min-width: 0;
-  max-width: 100%;
-}
-.filterbar label input {
-  min-width: 0;
 }
 @media (max-width: 680px) {
   .hero h1 {
@@ -428,12 +361,52 @@ video {
     font-size: 1rem;
   }
   .hero {
-    padding-top: 30px;
+    padding: 30px 0 12px;
   }
   .contents {
     font-size: 14px;
   }
   footer {
     font-size: 14px;
+  }
+}
+@media (max-width: 600px) {
+  header,
+  footer {
+    gap: 8px 14px;
+  }
+  td,
+  th {
+    padding: 7px 9px;
+  }
+  .contents {
+    column-gap: 13px;
+  }
+  h2 {
+    margin-top: 1.6em;
+  }
+  body {
+    line-height: 1.6;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  .skip,
+  .contents,
+  header,
+  footer {
+    display: none;
+  }
+  main {
+    width: 100%;
+  }
+  article,
+  tr {
+    break-inside: avoid;
+  }
+  a {
+    color: inherit;
   }
 }

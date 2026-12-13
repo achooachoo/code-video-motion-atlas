@@ -106,6 +106,16 @@ class CatalogTests(unittest.TestCase):
                     bad.append((source.name, url))
         self.assertEqual(bad[:25], [], str(len(bad)) + " bad links")
 
+    def test_translated_reference_anchors(self):
+        # reference.js reuses the fragment verbatim when switching languages.
+        pages = list((ROOT / "references").glob("*.zh.html"))
+        self.assertEqual(len(pages), 4)
+        for zh in pages:
+            en = zh.with_name(zh.name.replace(".zh.html", ".en.html"))
+            self.assertCountEqual(
+                self.pages[zh].targets, self.pages[en].targets, zh.name
+            )
+
     def test_caption_sources(self):
         ids = {"017", "018", "019", "101", "148", "150"}
         cues = json.loads(catalog.captions())

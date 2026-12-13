@@ -254,6 +254,19 @@ test('the eight research pages keep their figures, translation links and site na
     assert.ok(link.endsWith('#route-b'));
     for (const name of ['methods', 'research', 'expansion', 'github']) {
       await page.goto(new URL('references/' + name + '.' + lang + '.html', root).href);
+      assert.equal(await page.locator('main').count(), 1, name);
+      assert.equal(await page.locator('main h1').count(), 1, name);
+      await page.keyboard.press('Tab');
+      assert.equal(await page.locator('a.skip:focus').count(), 1, name);
+      const target = await page.locator('a.skip').getAttribute('href');
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(
+        (hash) =>
+          location.hash === hash &&
+          document.activeElement.id === hash.slice(1) &&
+          document.getElementById('language').hash === hash,
+        target,
+      );
       const report = await page.evaluate(async () => {
         const images = Array.from(document.images);
         for (const img of images) img.loading = 'eager';
