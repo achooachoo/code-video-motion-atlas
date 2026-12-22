@@ -356,6 +356,35 @@
   }
   addEventListener('scroll', showBack, { passive: true });
   showBack();
+  // The marker on the contents bar follows the section being read, as on the front page.
+  const rail = one('.rail'),
+    marker = one('i', rail),
+    stops = all('a', rail).map((link) => [link, one(link.getAttribute('href'))]);
+  let moving = 0,
+    reading = null;
+  function followSection() {
+    moving = 0;
+    const line = innerHeight * 0.35;
+    let stop = stops.filter(([, section]) => section.getBoundingClientRect().top <= line).pop();
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) stop = stops.at(-1);
+    marker.classList.toggle('on', !!stop);
+    const link = stop?.[0] ?? null;
+    if (link !== reading) {
+      reading?.removeAttribute('aria-current');
+      link?.setAttribute('aria-current', 'true');
+      reading = link;
+      if (link && rail.scrollWidth > rail.clientWidth)
+        rail.scrollTo({ left: link.offsetLeft - 60, behavior: reduced.matches ? 'auto' : 'smooth' });
+    }
+    if (!stop) return;
+    const box = stop[1].getBoundingClientRect();
+    const part = Math.max(0, Math.min(1, (line - box.top) / box.height));
+    marker.style.transform =
+      'translateX(' + (link.offsetLeft + 10 + part * (link.offsetWidth - 42)) + 'px)';
+  }
+  addEventListener('scroll', () => (moving ||= requestAnimationFrame(followSection)), { passive: true });
+  addEventListener('resize', followSection);
+  followSection();
 
   function notice(msg) {
     const el = room.open ? one('.notice-box', room) : one('body>.notice-box');

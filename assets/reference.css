@@ -1,3 +1,17 @@
+/* Research pages. Colors, type and header match home.css and atlas.css. */
+:root {
+  --sans:
+    "HarmonyOS Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+    sans-serif;
+  --serif:
+    "Noto Serif SC", "Source Han Serif SC", "Songti SC", STZhongsong, "HarmonyOS Sans SC",
+    "Microsoft YaHei", serif;
+  --side: max(32px, calc((100vw - 1240px) / 2));
+}
+:root:lang(en) {
+  --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
 * {
   box-sizing: border-box;
 }
@@ -7,61 +21,68 @@ html {
 }
 body {
   margin: 0;
-  background: #f8f6ef;
-  color: #1c1a19;
-  font-family: "Avenir Next", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: #edf2ef;
+  color: #182b28;
+  font-family: var(--sans);
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
 a {
-  color: #9c3926;
+  color: #a53019;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 a:hover {
-  color: #9e411d;
+  color: #c8371d;
 }
 :focus-visible {
-  outline: 3px solid #b34b24;
+  outline: 2px solid #c8371d;
   outline-offset: 3px;
 }
 .skip {
   position: absolute;
   left: 5%;
   top: 0;
-  background: #241e19;
-  color: #fff8e7;
+  background: #fbfdfc;
+  color: #182b28;
   padding: 12px 20px;
   transform: translateY(-120%);
 }
 .skip:focus {
   transform: none;
-  color: #fff8e7;
+  color: #182b28;
 }
 header,
 footer {
-  padding: 15px max(5%, calc((100vw - 1220px) / 2));
+  padding: 15px var(--side);
   display: flex;
   align-items: center;
   gap: 12px 24px;
   flex-wrap: wrap;
 }
 header {
-  min-height: 75px;
-  border-bottom: 1px solid #26231e;
+  min-height: 64px;
+  padding-block: 8px;
+  background: #2c2032;
+  color: #f6dcc4;
   justify-content: flex-end;
 }
 header a,
 footer a {
   text-decoration: none;
-  font-size: 14px;
-  font-weight: 550;
+  font-size: 14.5px;
 }
 header a {
-  color: #1c1a19;
+  color: inherit;
+  opacity: 0.78;
 }
-header a:hover {
-  color: #b33720;
+header a:hover,
+header .brand {
+  color: inherit;
+  opacity: 1;
+}
+header :focus-visible {
+  outline-color: #ff6a4a;
 }
 header .brand {
   margin-right: auto;
@@ -72,39 +93,29 @@ header .brand img {
   width: 146px;
   height: auto;
   display: block;
+  filter: invert(1);
 }
 footer {
-  background: #241e19;
-  color: #f4f3e9;
+  background: #dde7e2;
   font-size: 0.94rem;
 }
 footer a {
-  color: #fff8e7;
-}
-footer a:hover {
-  color: #ffe1a3;
-}
-footer :focus-visible {
-  outline-color: #ffe1a3;
+  color: inherit;
 }
 main {
-  width: min(1220px, 90%);
-  margin-inline: auto;
+  margin-inline: var(--side);
   padding-bottom: 60px;
 }
 .hero {
-  padding: clamp(40px, 5vw, 78px) 0 26px;
+  padding: 44px 0 26px;
 }
 .hero p {
   font-size: 1.13rem;
   max-width: 80ch;
 }
 .eyebrow {
-  color: #b33720;
-  font:
-    600 13px/1.4 Menlo,
-    monospace;
-  letter-spacing: 0.12em;
+  color: #4f625d;
+  font-size: 15px;
 }
 h1,
 h2,
@@ -115,35 +126,32 @@ h4 {
 }
 h1,
 h2 {
-  font-family: "Iowan Old Style", Baskerville, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+  font-family: var(--serif);
+  font-weight: 600;
 }
 h1 {
   max-width: 23em;
-  font-size: clamp(2.3rem, 4.35vw, 4.7rem);
-  letter-spacing: -0.02em;
-  line-height: 1.13;
-  font-weight: 800;
-  margin: 0.35em 0;
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.3;
+  margin: 0.2em 0 0.35em;
 }
 .contents {
   padding: 22px 0;
   margin-bottom: 10px;
-  border-top: 1px solid #292521;
-  border-bottom: 1px solid #d8d4c8;
+  border-top: 1px solid #c9d6d0;
+  border-bottom: 1px solid #c9d6d0;
   display: flex;
   flex-wrap: wrap;
   gap: 10px 20px;
 }
 .contents strong {
   width: 100%;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
 }
 h2 {
   margin: 2.2em 0 0.65em;
   padding-top: 0.55em;
-  border-top: 2px solid #251e19;
-  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  border-top: 1px solid #c9d6d0;
+  font-size: clamp(1.5rem, 2.4vw, 1.8rem);
 }
 h3 {
   margin: 1.75em 0 0.55em;
@@ -164,9 +172,9 @@ figure,
 .entry,
 .pair > article,
 .case {
-  background: #fffdf7;
-  border: 1px solid #d8d4c8;
-  border-radius: 5px;
+  background: #fbfdfc;
+  border: 1px solid #c9d6d0;
+  border-radius: 6px;
   padding: clamp(13px, 2vw, 23px);
   margin: 1em 0;
 }
@@ -182,7 +190,7 @@ figure h4 {
 small,
 figcaption {
   font-size: 0.9rem;
-  color: #58554f;
+  color: #4f625d;
 }
 .meta span + span {
   margin-left: 0.7em;
@@ -226,17 +234,16 @@ table {
 }
 td,
 th {
-  border: 1px solid #d8d4c8;
+  border: 1px solid #c9d6d0;
   padding: 10px 12px;
   vertical-align: top;
   text-align: left;
 }
 thead th {
-  background: #272321;
-  color: white;
+  background: #dde7e2;
 }
 tbody tr:nth-child(even) {
-  background: #efebe1;
+  background: #f5f8f6;
 }
 img,
 video {
@@ -249,7 +256,7 @@ video {
 }
 video {
   display: block;
-  background: #1c1a19;
+  background: #16211f;
   margin: 12px 0;
   width: min(100%, 640px);
   aspect-ratio: 16/9;
@@ -261,8 +268,8 @@ pre {
   padding: 15px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  background: #eeeadf;
-  border-left: 3px solid #c34429;
+  background: #dde7e2;
+  border-radius: 6px;
 }
 code {
   overflow-wrap: anywhere;
@@ -276,7 +283,6 @@ summary {
 }
 dt {
   font-weight: bold;
-  color: #822e1f;
 }
 dd {
   margin: 0 0 0.85em;
@@ -310,7 +316,7 @@ dd {
   padding: 2px 4px;
 }
 .srnote {
-  color: #5a554e;
+  color: #4f625d;
 }
 main > article {
   min-width: 0;
@@ -332,8 +338,9 @@ main > article {
 .filterbar input {
   padding: 7px 10px;
   background: #fff;
-  color: #1c1a19;
-  border: 1px solid #bcb5aa;
+  color: inherit;
+  border: 1px solid #a9bbb4;
+  border-radius: 6px;
   font: inherit;
   min-width: 0;
   max-width: 100%;
@@ -341,15 +348,18 @@ main > article {
 [hidden] {
   display: none !important;
 }
-@media (max-width: 680px) {
-  .hero h1 {
-    font-size: 2.12rem;
+@media (max-width: 820px) {
+  :root {
+    --side: 18px;
   }
+}
+@media (max-width: 680px) {
   header .brand {
     width: 100%;
   }
   header {
-    padding: 17px 5%;
+    justify-content: flex-start;
+    padding-block: 12px;
   }
   header a {
     font-size: 13px;
