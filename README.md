@@ -75,9 +75,11 @@ python3 studio/verify.py 编号 --media out
 
 [渲染说明](studio/README.md)里写了 Node.js、Python、FFmpeg 和字体要求，也写了怎样重建全部成片。一部分条目会读取早期版本的画面或音轨，完整克隆可以直接从版本历史里提取。
 
-## 用到的别人的东西
+## 许可证
 
-25 种画法的原文来自 [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)，MIT 许可证，没有改动。出片工具和示例里有几行算法来自 BakingLab、PCG3D 和 hash-prospector。来处和许可证全文列在[第三方来源](guide/第三方来源.md)里。
+[MIT](LICENSE)。代码、文字、图和成片都可以拿去用、改和商用，保留版权声明就行。
+
+用到的别人的东西按各自的许可证。25 种画法的原文来自 [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)，也是 MIT，没有改动。出片工具、示例和动效源码里有几行算法来自 BakingLab、PCG3D、hash-prospector、Dave Hoskins 和 Krzysztof Narkowicz。来处和许可证全文列在[第三方来源](guide/第三方来源.md)里。
 
 [提交问题或勘误](https://github.com/achooachoo/code-video-motion-atlas/issues)，请附编号和时间点。
 
@@ -114,6 +116,6 @@ node guide/kit/kit.mjs render guide/示例/小镇 --force
 
 In the atlas, search by ID, combine filters, save clips locally or shuffle the results for a blind screening. The arrow keys step through frames, J plays the next clip and K the previous one. End a link with `atlas.en.html#entry-` and the three-digit ID to open one study. To browse offline, clone the repository or download the ZIP and open `atlas.en.html`. The Source line of each study names its command: `node guide/kit/kit.mjs render studio/films/ID --force` for studies in `studio/films/`, `python3 studio/make.py ID --output out` for the others. The [rendering guide](studio/README.md) covers dependencies, source footage and tests.
 
-The 25 look descriptions come from [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) under the MIT licence. Other sources and full licences are in [the third-party list](guide/第三方来源.md).
+**License.** [MIT](LICENSE). Use, change and sell the code, text, images and clips, as long as you keep the copyright notice. Work by others stays under its own licence. The 25 look descriptions come from [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills), also MIT. Other sources and full licences are in [the third-party list](guide/第三方来源.md).
 
 [Report an issue](https://github.com/achooachoo/code-video-motion-atlas/issues) with the clip ID and timestamp.
