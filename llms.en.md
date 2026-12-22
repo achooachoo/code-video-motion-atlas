@@ -4772,7 +4772,7 @@ Review: On the alignment frame the outline should be one closed line. Scrub a fe
 - **In this clip**　The joint trajectory is predefined. Each frame measures thumb-to-index distance and finger spread, uses separate enter and exit thresholds for the pinch and switches only after 3 stable frames. All three target layouts for the 6,000 beads are precomputed.
 - **Source**　[films/155/film.js](studio/films/155/film.js) · `node guide/kit/kit.mjs render studio/films/155 --force`
 - **Reference scene**　In a mustard-yellow studio, a wooden artist's hand gestures on the right while a tree of glass beads floats on the left. An open palm turns it into a spherical shell, a pinch assembles a mountain-lake photograph and pushes it forward, and release restores the tree.
-- **Uses or shot design**　Hand gestures control the particle formation and photo selection in an interactive exhibit or album. This clip composites a hand in the foreground and uses predetermined open-palm, pinch, and release cues to change states.
+- **Uses or shot design**　A hand gesture switches a cloud of particles between scattered, spherical and picture states. Suits interactive exhibits, photo albums and launch openers.
 - **Visual intent**　The viewer sees the hand move and the beads respond, and can read from the joint overlay and distance curve exactly when each switch is triggered.
 - **Implementation**　Build a per-frame state sequence and record each switch time. Interpolate every bead from the previous layout to the current one with a slightly staggered start and a curved path, and cross-fade its color toward the matching photo pixel.
 - **Timing and parameters**　Over 6 seconds: open palm at 0.8 s with a 0.45-second move to the shell, pinch at 2.55 s with the photo pushing forward in about 0.35 s and holding, release at 4.15 s with about 0.6 s back to the tree.
@@ -4868,7 +4868,7 @@ Review: No ring should exist on the frame before contact. Pause when the mill is
 - **In this clip**　Trunk and branches are generated once from a fixed seed, with every branch rooted at a trunk node. Leader, main stroke, restrike and afterimage all read the same polylines and change only brightness and visible length, while scene colors shift toward cold white during flashes.
 - **Source**　[films/158/film.js](studio/films/158/film.js) · `node guide/kit/kit.mjs render studio/films/158 --force`
 - **Reference scene**　On a stormy evening, low sun lights a wheat field and a red barn while a forked bolt drops from dark cloud onto the roof rod, spins the weathervane and is followed by a curtain of rain.
-- **Uses or shot design**　The branching silhouette is derived from a physical model. A rapid breakdown, decay, and return flash adapt the connected shape to a thunderstorm above snowy peaks.
+- **Uses or shot design**　A connected main channel strikes first with a few branches, then flickers once or twice and dies. Suits storms, short circuits and bursts of energy.
 - **Visual intent**　The eye catches the thin line probing down from the cloud, sees it connect with the roof, then recognizes the same jagged channel on the restrike.
 - **Implementation**　Fix both ends of the trunk and displace midpoints recursively, grow branches from chosen nodes at about a third of the width, and drive flash, decay and restrike from per-frame brightness tables that also tint the environment.
 - **Timing and parameters**　Over 5.2 seconds: the leader steps down in 11 stages from 0.95 s, the main stroke at 1.5 s holds 2 frames and decays over 5, a one-frame restrike with much dimmer branches follows at 1.92 s, and rain sweeps in from 2.9 s.
@@ -5028,7 +5028,7 @@ Review: Follow one yellow leaf: it should turn, rise and move away from the axis
 - **In this clip**　A fragment shader adds two signed analytic wave heights, then derives refraction, caustics, surface reflection and shading from the combined slope. Lemons and boats are distance fields floating on top, casting shadows on the pool floor.
 - **Source**　[films/163/film.js](studio/films/163/film.js) · `node guide/kit/kit.mjs render studio/films/163 --force`
 - **Reference scene**　A shallow white-tiled pool in midsummer with a white and a red paper boat. Two lemons drop in one after the other, each sending out rings. The two wave trains overlap, rocking the white boat while the red one barely moves.
-- **Uses or shot design**　The source contents list ripples. This clip starts two wave sources at different times and lets them act together to show how waves superimpose when they meet.
+- **Uses or shot design**　Two sets of ripples spread one after the other and add where they meet, some crests growing and others cancelling. Suits wave lessons and quiet water shots.
 - **Visual intent**　Show clean rings around each centre first, then places in the overlap where waves grow and places where they flatten, with one boat marking each kind of spot.
 - **Implementation**　Wave height equals amplitude times a sine of the phase, times an arrival front and a time decay, divided by a distance term; add both sources. Find strong and weak points before placing the boats. Caustics come from the area change given by second derivatives, with a slightly different factor per colour channel.
 - **Timing and parameters**　Six seconds. The impacts land at 0.55 and 1.39 s, exactly two periods apart, so the sources are in phase. Wavelength is 0.5, period 0.42 s and source spacing about 2.6 wavelengths. After 2.5 s both trains cover the viewing area while the camera eases closer.
@@ -5060,7 +5060,7 @@ Review: The first ring arrives later the farther you are from its impact. Motion
 - **In this clip**　The teapot outline is resampled by arc length and turned into complex Fourier coefficients, keeping the 44 largest. Each frame a canvas computes every joint from time and draws the arms, orbit circles, sauce line and shadows.
 - **Source**　[films/164/film.js](studio/films/164/film.js) · `node guide/kit/kit.mjs render studio/films/164 --force`
 - **Reference scene**　A white frosted cake sits on a bright marble counter. A brass stand turns its gears while a chain of linked arms carries a piping bag, drawing a teapot in raspberry sauce in one stroke. The arms swing away and a raspberry drops onto the lid as its knob.
-- **Uses or shot design**　The source contents include Fourier mathematics. This example uses rotating vectors to explain how circular motions can combine to trace a periodic contour.
+- **Uses or shot design**　Rotating arms joined end to end turn at constant rates, and the last tip traces a complex outline in one stroke. Suits Fourier lessons, logo reveals and line art.
 - **Visual intent**　The eye travels from the fixed centre through big and small arms to the nozzle and sees stacked circular motion draw a shape anyone recognises.
 - **Implementation**　Sample 512 points along the outline. Use the constant term as the fixed centre and add the other terms tip to tail, largest first. Precompute 1,440 points of the same sum for the sauce line and cut it at the current progress, so the line always ends at the nozzle. Stack five strokes for a rounded, glossy bead.
 - **Timing and parameters**　6.5 seconds. The nozzle lands at 0.45 s and completes one loop by 5.15 s, easing briefly at both ends. The arms lift away over the next 0.8 s and the raspberry drops at 6.05 s. The camera slowly pushes in toward the drawing.
@@ -5124,7 +5124,7 @@ Review: Glints hold still on a paused frame, the same light angle relights the s
 - **In this clip**　A canvas draws two ripstop flaps whose inner edges open according to the slider height. Teeth are spaced by arc length along both edges and interlock above the slider. The view outside is its own layer and moves more slowly than the fabric.
 - **Source**　[films/166/film.js](studio/films/166/film.js) · `node guide/kit/kit.mjs render studio/films/166 --force`
 - **Reference scene**　Early morning inside a tent, a brass zipper runs up the orange door. A hand in a red mitten pulls the slider, the flaps part from below and the gap shows snow, then a whole peak. Finally the flaps slide away and the mountains fill the frame.
-- **Uses or shot design**　In a travel-packing sequence, the zipper slider cuts an arc across a bag, revealing a street in the next shot between the two rows of teeth.
+- **Uses or shot design**　A slider runs along the teeth, the two rows part behind it and the next picture shows through the gap. Suits travel, clothing, unboxing and chapter changes.
 - **Visual intent**　Follow the slider upward: still meshed ahead, just parted behind, a gap that grows longer and wider until the outside takes over.
 - **Implementation**　Half-width of the opening is a smooth ramp over the distance below the slider plus a late release term, and each flap is clipped to its own edge. Place a tooth every 27 px, angled to the curve, and fan a few stress creases from the slider. Raise the outside view as the door opens so the summit comes into sight.
 - **Timing and parameters**　5.2 seconds. The pull starts at 0.55 s, catches briefly from 1.75 to 2.05 s and leaves the top at 3.05 s. The flaps slide out of frame from 3.15 to 4.85 s while snow blows off the summit and the camera pushes in.
@@ -5160,7 +5160,7 @@ Review: Teeth are closed above the slider and split into two rows below it, the 
 - **In this clip**　One set of 3D points is drawn two ways: filled and lit by surface normal for the real view, jittered pencil strokes and hatching for the drawing. The tear is a multi-scale noise polyline, and the loose half bends by shifting horizontal strips.
 - **Source**　[films/167/film.js](studio/films/167/film.js) · `node guide/kit/kit.mjs render studio/films/167 --force`
 - **Reference scene**　A pencil perspective of a cottage, trees and fence on cream paper. A clip lifts the lower corner and the sheet tears diagonally along the grain, uncovering the built house from the same viewpoint. Both halves are pulled away, smoke rises and the door opens onto warm light.
-- **Uses or shot design**　One corner of an old neighborhood poster lifts, revealing a new photograph along an expanding, irregular edge of torn fibers.
+- **Uses or shot design**　The top sheet tears from one corner along its fibres, leaving a ragged edge as the picture below appears. Suits before-and-after stories, reveals and handmade transitions.
 - **Visual intent**　Believe it is only a drawing, then find halfway through the tear that the finished house sits right behind the lines, matching exactly.
 - **Implementation**　Compute the tear contour once and share it between both halves, painting the white core and stray fibres on each piece. Show the split only up to the current progress and keep the sheet whole above it. Offset strips below the tip by a power of height and add a blurred shadow.
 - **Timing and parameters**　Five seconds. The clip grips at 0.14 s, the tear reaches halfway between 0.42 and 1.05 s, holds until 1.42 s and snaps at 1.82 s. The right half flies off by 2.45 s, the left slides away from 2.25 to 3.25 s, and the door opens at 3.55 s as the camera eases in.
@@ -5196,7 +5196,7 @@ Review: Pause mid-tear: pencil lines meet the real edges, the split stops at its
 - **In this clip**　Two canvases paint the summer and winter versions of one composition and feed a shader. Each pixel gets a burn time from its distance to the sun plus noise, is tinted through the stages, then receives gate, holes, grain, scratches and weave.
 - **Source**　[films/168/film.js](studio/films/168/film.js) · `node guide/kit/kit.mjs render studio/films/168 --force`
 - **Reference scene**　A strip of old film with sprocket holes shows a sunny beach: striped umbrella, deck chair and a rolling ball. The sun reddens, blisters and burns through, and the widening hole reveals the same view in snow, with the red bucket now on a snowman.
-- **Uses or shot design**　An archival performance sequence cuts from a dark stage to backstage. One edge reddens first, then irregular overexposure consumes the image.
+- **Uses or shot design**　The picture reddens, blisters and burns through from one point, and the next shot sits inside the hole. Suits broken memories, jumps in time and sudden changes of mood.
 - **Visual intent**　A warm summer clip suddenly reddens at one spot, as if the film were melting in the projector, and what shows through is already winter.
 - **Implementation**　Arrival time is the start time plus a distance term and two octaves of noise, minus blisters. Pixels turn red then brown before it, and orange, yellow and near white after it, settling into the new shot in about 0.3 s. Jitter the sampling near the edge to wrinkle the emulsion.
 - **Timing and parameters**　5.5 seconds. The sun reddens at 2.15 s, burns through at 2.3 s and the front reaches the lower left about 0.8 s later. Each point takes about 0.3 s from white to snow. The bucket wobbles at 3.9 s.
@@ -5232,7 +5232,7 @@ Review: Step through frames: the hole grows from one point, unburnt areas keep f
 - **In this clip**　A canvas projects the four faces of every slat in perspective, maps each painting column by column onto the front or back, puts wood grain on the sides and shades faces by direction.
 - **Source**　[films/169/film.js](studio/films/169/film.js) · `node guide/kit/kit.mjs render studio/films/169 --force`
 - **Reference scene**　Twelve oak slats in a bright gallery frame show a camel caravan under a noon sun. A brass counterweight drops down the right post and the slats turn one after another, revealing a whale leaping from a turquoise sea. The landing weight shakes the whole row.
-- **Uses or shot design**　Vertical strips in a furniture catalog turn edge-on one after another. Their reverse sides replace a daylight living room with the same view at night.
+- **Uses or shot design**　The picture is cut into vertical slats that turn over in sequence to form another image. Suits two states of one subject and billboard-style transitions.
 - **Visual intent**　Take it for one solid picture, then see the slats stand edge-on with real wooden thickness and find a second picture hiding behind.
 - **Implementation**　Cut both paintings into the same twelve strips and rotate each thick slat 180 degrees about its own vertical axis. Cull back faces and sort by depth every frame. Interpolate texture columns 2 px wide in world space so perspective holds. Share the sun position and horizon curves between the two pictures.
 - **Timing and parameters**　Five seconds. The first slat starts at 1.05 s, neighbours follow three frames apart, each turns in 16 frames with a small rebound, and all have landed by about 3.1 s. The weight hits bottom at 3.55 s as the camera drifts and pushes in.
@@ -5268,7 +5268,7 @@ Review: A middle frame shows fronts, edges and backs at once, and after the turn
 - **In this clip**　A fragment shader ray-marches the pins, blocks and stacking tower and solves the ball analytically. Every pose is computed from scene time, so during the freeze only the camera moves.
 - **Source**　[films/170/film.js](studio/films/170/film.js) · `node guide/kit/kit.mjs render studio/films/170 --force`
 - **Reference scene**　A red ball rolls into ten painted wooden pins on a playroom floor. The instant they fly up with startled mouths the whole room freezes, the camera swings from the front toward the side to reveal their depth, then time resumes and they land, bounce and lie flat.
-- **Uses or shot design**　At the apex of the dancer's leap, move the camera partway around one side. Keep the hem and suspended droplets at the same frozen instant, then let the action continue.
+- **Uses or shot design**　Action freezes at its peak while the camera travels around it, then normal speed resumes. Suits the high point of a jump, collision or splash.
 - **Visual intent**　A burst of impact, a sudden hold that invites a close look at each face and position, then a satisfying fall.
 - **Implementation**　Map clip time to scene time: brake almost to a stop after impact and speed up again after the orbit. Swing the camera azimuth mainly during the hold while radius and height change too. Put blocks near and a window and picture far for reference. Use sphere approximations for soft shadows and occlusion, and push overlapping pins apart beforehand.
 - **Timing and parameters**　Six seconds. Impact at 0.95 s, braking from 1.16 to 1.55 s, an orbit of about 70 degrees from 1.2 to 4.2 s, release from 4.25 s, full speed by 4.6 s, then the camera pulls back.
@@ -5304,7 +5304,7 @@ Review: Pins and ball hold exactly still through the orbit while only the viewpo
 - **In this clip**　The giraffe is built from signed distance fields in a fragment shader, with cellular spots that stick to its body. Every image row keeps its own moment: rows the line has passed show the pose from when it arrived, and the rest show the present. The 1,080 row poses are written to a texture each frame and read back row by row.
 - **Source**　[films/171/film.js](studio/films/171/film.js) · `node guide/kit/kit.mjs render studio/films/171 --force`
 - **Reference scene**　On a sunset savanna a giraffe swings its neck from side to side after a blue butterfly while a bright line climbs from the grass. Everything behind the line freezes, writing the neck into a big S, until the butterfly lands on the giraffe's nose and the cross-eyed, tongue-out pose completes the picture.
-- **Uses or shot design**　A horizontal line scans across a portrait. The recorded area behind it freezes while the person can still move ahead of the line to stretch the brim of a hat.
+- **Uses or shot design**　A line sweeps the frame and freezes each row it passes while the rest keeps moving, so the subject stretches or bends. Suits comic freezes, character entrances and explaining line-by-line exposure.
 - **Visual intent**　You first see a giraffe chasing a butterfly, then notice that its neck has turned into a wave below the line while its head is still moving, and finally laugh at the silly shape it is stuck with.
 - **Implementation**　Write every motion as a function of time and build a lookup for when the scan line reaches row y. Draw row y at T = min(now, arrival time) and evaluate the whole scene at T. A static background leaves no visible seam.
 - **Timing and parameters**　Seven seconds in all. The line leaves the bottom edge at 0.55 s and crosses the neck at about 155 px/s from 1.15 to 4.30 s, while the head swings about 125 px to each side, roughly one second per pass. At 4.2 s the head stops and the butterfly lands; the line crosses the face from 4.30 to 5.45 s, leaves at 5.72 s, and the finished picture holds for about 1.3 seconds.
@@ -5340,7 +5340,7 @@ Review: Pause at 3.3 seconds: above the line are a straight neck and a live head
 - **In this clip**　The whole town is built from signed distance fields in a shader: the tower, striped market umbrellas, little peg figures, a grid of white houses and the sea. The camera moves on an arc centred on the clock face and always looks at it, with a shifted lens holding the horizon. Each frame accumulates sixteen samples for motion blur.
 - **Source**　[films/172/film.js](studio/films/172/film.js) · `node guide/kit/kit.mjs render studio/films/172 --force`
 - **Reference scene**　On a sunny island square the camera strides in an arc around a white clock tower while the clock face stays put. The hands race from eight to noon, and when the bell strikes a flock of pigeons bursts from the square.
-- **Uses or shot design**　Take large steps across a square while keeping the clock-tower face in the same part of the frame. Pedestrians and clouds cross in compressed time.
+- **Uses or shot design**　The camera covers a long path while the subject stays pinned in frame and time runs fast. Suits landmarks, cities and construction progress.
 - **Visual intent**　The eye locks onto the motionless clock face, then notices the whole square spinning around it, and finally lifts with the burst of pigeons.
 - **Implementation**　Pick an anchor point in the world, move the camera on an arc centred on it and keep aiming at it, so the anchor never moves on screen. Ring the near field with slim, evenly spaced objects to sell speed, and run the hands, sun and clouds on accelerated time.
 - **Timing and parameters**　Six and a half seconds. The walk accelerates over the first 0.6 s, covers about 58 degrees of arc until 4.7 s and settles by 5.8 s. The clock runs from 8:05 to 11:43 between 0.35 and 4.55 s, strikes noon at 5.0 s and releases the pigeons. A half-frame shutter.
@@ -5376,7 +5376,7 @@ Review: Step through frames: the centre of the dial should keep the same pixel p
 - **In this clip**　Field, windmill, houses, trees and balloon are signed distance fields in a shader. A pixel at distance q from screen centre looks 2·atan(q/2f) away from the view axis; the axis tilts from straight down to slightly upward while f grows from 0.34 to 1.22.
 - **Source**　[films/173/film.js](studio/films/173/film.js) · `node guide/kit/kit.mjs render studio/films/173 --force`
 - **Reference scene**　On a bright morning a tulip field first appears as a little planet with a windmill on top. The view sinks and flattens into a level shot, a hot-air balloon lands beside the windmill, and petals burst up.
-- **Uses or shot design**　A campus plaza first appears as a little planet rimmed by buildings. As the camera descends, it returns gradually to a recognizable street view.
+- **Uses or shot design**　A panorama starts curled into a tiny planet and unrolls into a normal view. Suits establishing a place, travel openers and venue tours.
 - **Visual intent**　You see a colourful little planet, note the windmill on top, then find yourself standing on a path through the tulips with the windmill straight ahead.
 - **Implementation**　Generate each pixel's ray with a stereographic projection and sample one 3D scene. Animate only pitch, projection focal length and heading. Put the landmark straight ahead in the final view so it starts at the top of the planet.
 - **Timing and parameters**　6.2 seconds. The planet turns about 25 degrees in the first second; pitch rises from 1.0 to 3.35 s and focal length is interpolated logarithmically from 1.15 to 3.45 s; eye height drops from 7.2 to 2.7; the balloon touches down at 3.62 s, petals burst and the windmill speeds up.
@@ -5447,7 +5447,7 @@ Review: If a high-rise looks cut horizontally into a sharp half and a blurred ha
 - **In this clip**　The camera holds still while the body, windows and two wheels are drawn in turn. Soft light reveals the red paint and wet floor, then the car leaves the frame.
 - **Source**　[films/175/film.js](studio/films/175/film.js) · `node guide/kit/kit.mjs render studio/films/175 --force`
 - **Reference scene**　In a black garage a blue light pen traces a vintage car. A softbox then reveals the paint, the headlights come on and the car drives away, leaving its light drawing behind.
-- **Uses or shot design**　In a dark studio, a moving light traces a running shoe's outline. Soft light reveals the shoe upper only after the path is complete.
+- **Uses or shot design**　A moving light leaves its trail wherever it goes, and the subject lights up only after the drawing is complete. Suits product silhouettes and night-time titles.
 - **Visual intent**　Separate the live tip, the thin finished line and the lit object, then let the departing car show that the exposure records the path.
 - **Implementation**　The pen route samples the car profile by arc length, stays on screen and is mirrored into the floor. The car is raymarched and the softbox rises over 0.7 s from 2.11 s.
 - **Timing and parameters**　Tracing runs from 0.22 to 2.05 s, the reveal from 2.11 to 2.8 s, headlights come on at 3.15 s, the car leaves at 3.62 s and the clip ends at 5.15 s.
@@ -5518,7 +5518,7 @@ Review: If the stationary camera still produces a jello wobble, check that each 
 - **In this clip**　Berries and flag first turn together. The berries then drift backward and stand still while the flag keeps racing forward, and one berry finally splats onto the lens.
 - **Source**　[films/177/film.js](studio/films/177/film.js) · `node guide/kit/kit.mjs render studio/films/177 --force`
 - **Reference scene**　In a white-tiled kitchen, twelve identical strawberries and one blue flag ride a cake turntable. As it speeds up the berries seem to creep backward and freeze, then they all fly off.
-- **Uses or shot design**　The red wheel hub continues forward while the equally spaced spokes appear to slow, nearly stop, and then turn backward.
+- **Uses or shot design**　When rotation nears the frame rate, a spinning object seems to slow, stop or run backwards. Suits lessons on sampling and strobing, or a visual joke.
 - **Visual intent**　A single flag shows the true direction, so the reversing and frozen berries read as an illusion, and the fly-off reveals how fast it really spins.
 - **Implementation**　The angle is the integral of the speed. At 24 fps two turns per second moves exactly one berry spacing per frame, the shutter is 0.07 frame and released berries leave along the tangent.
 - **Timing and parameters**　Slow to 0.9 s, 1.88 turns per second from 1.6 to 2.85 s, frozen at 2 turns from 3.25 to 4.15 s, release at 4.62 s, lens splat at 5.06 s, end at 5.75 s.
@@ -5554,7 +5554,7 @@ Review: The flag must keep moving forward while the berries creep back or stop, 
 - **In this clip**　A grey picture split into red and cyan: the netting sits back, the machine lies on the screen plane, and the balls and bat come forward.
 - **Source**　[films/178/film.js](studio/films/178/film.js) · `node guide/kit/kit.mjs render studio/films/178 --force`
 - **Reference scene**　In a sunny batting cage a pitching machine fires three balls at the camera. The batter swings and misses once, and the last ball cracks the lens.
-- **Uses or shot design**　A person walks through a market. Through red–cyan glasses, the foreground awning, person, and distant passage should form three depth layers.
+- **Uses or shot design**　Left and right views are tinted red and cyan and overlaid, so red-cyan glasses reveal depth. Suits retro 3D films and action that leaps out of the frame.
 - **Visual intent**　Incoming balls act out the depth, and cracks fixed on the screen plane make viewers feel there is a pane of glass in front of the camera.
 - **Implementation**　Two parallel cameras 0.05 m apart render grey views, the left into red and the right into cyan. The images are shifted so disparity is zero at 6 m.
 - **Timing and parameters**　Balls launch at 0.3, 1.3 and 2.45 s, the swing misses near 1.8 s, the lens cracks at 3.21 s and the clip ends at 4.4 s.
@@ -5590,7 +5590,7 @@ Review: With red-left, cyan-right glasses three depth layers should separate, wi
 - **In this clip**　Two copies sit across a small table under a locked camera. The ticket stops at the centre, the other hand starts four frames later, and it returns the same way.
 - **Source**　[films/179/film.js](studio/films/179/film.js) · `node guide/kit/kit.mjs render studio/films/179 --force`
 - **Reference scene**　In a train carriage one yellow tin robot plays both passenger and conductor. The passenger slides over a ticket, the conductor punches it and sends it back, and the passenger peers through the hole.
-- **Uses or shot design**　The same person sits on both sides of a counter in conversation. One version reaches out with a ticket and the other takes it.
+- **Uses or shot design**　One character plays two parts in the same frame, with matching eyelines and an object passed between them. Suits dual roles, talking to yourself and contrasting attitudes.
 - **Visual intent**　One face in two outfits, a short delay in the handover and matched eyelines put both roles in the same room, and an eye in the punch hole ends it.
 - **Implementation**　Both roles reuse one robot model mirrored left and right, with elbows solved from shoulder and hand positions. A single ticket path is held by one side and then the other.
 - **Timing and parameters**　The ticket is offered at 0.95 s, the other hand starts at 1.9 s and takes hold at 2.3 s, the punch lands at 3.34 s, the peek starts at 4.9 s and the clip ends at 5.7 s.
@@ -5626,7 +5626,7 @@ Review: Without any text it should be clear who gives and who takes, and only on
 - **In this clip**　A dewy seedling photo fills the frame first. Neighbours appear as the pull-back runs, and their colours gather into seed head, petals, leaves and clouds.
 - **Source**　[films/180/film.js](studio/films/180/film.js) · `node guide/kit/kit.mjs render studio/films/180 --force`
 - **Reference scene**　The view pulls back from one photo of a sprouting seed until more than twelve hundred garden photos form a sunflower against a blue sky, then the seed photo pops out of its centre.
-- **Uses or shot design**　An anniversary film pulls back from a single employee photograph to reveal a wall of small photos forming a portrait of the factory's main gate.
+- **Uses or shot design**　Pulling back from one small picture reveals that hundreds of them form a larger one. Suits anniversaries, community portraits and customer stories.
 - **Visual intent**　The first photo and the final picture explain each other: a whole flower grows from one sowing photo, and the ending points to where it sits.
 - **Implementation**　Sixty-four small photos are rendered from raymarched scenes. Each cell of a 48 by 27 target takes the closest colour not used next to it, with tonal correction rising during the pull-back.
 - **Timing and parameters**　One photo holds until 0.75 s, the logarithmic pull-back runs to 3.55 s, sunlight sweeps from 3.5 s, the seed photo pops out at 4.35 s and the clip ends at 5.6 s.
@@ -5662,7 +5662,7 @@ Review: The start must read as a single photograph, and at thumbnail size the se
 - **In this clip**　The whole set is ray traced in a fragment shader, with direct sun cut by window and leaf shadows, one bounce of indirect light, reflections, depth of field and motion blur. Each digit is built from one moving flap, two static halves and a few spare cards behind, all rounded plates with real thickness.
 - **Source**　[films/181/film.js](studio/films/181/film.js) · `node guide/kit/kit.mjs render studio/films/181 --force`
 - **Reference scene**　An ivory flip clock sits on a walnut table by a sunny window, with a cobalt wall and a potted plant behind it. A ladybug is perched on top of the last 9 card when 09:59 turns to 10:00, and the falling flap tosses it into the air.
-- **Uses or shot design**　A platform clock flips from 09:59 to 10:00. Its flaps settle in sequence around a fixed horizontal hinge.
+- **Uses or shot design**　Split cards fall one by one around a horizontal hinge, and several settle in turn when digits carry over. Suits passing time, countdowns and number changes.
 - **Visual intent**　Viewers read 09:59 and notice the ladybug, watch the last flap swing down with visible thickness as the insect springs away, then see the four digits settle right to left into 10:00 before the ladybug returns and folds its wings.
 - **Implementation**　Split each glyph at the hinge and map the halves onto thin plates. The moving flap carries the old top half on its front and the new bottom half on its back, over a static new top and old bottom. Rotate it from 0 to 180 degrees and pick the texture by which face the ray hits. Anything resting on the flap follows the same angle until the moment it leaves.
 - **Timing and parameters**　Six seconds at 24 fps. The flaps land at 1.90, 2.16, 2.42 and 2.80 s. The first three take 0.46 s each and the last 0.56 s, accelerating as progress to the power of 1.75. Give a 3-degree tap before release and a double rebound of about 11 degrees on impact. The ladybug takes off at 1.62 s, lands at 4.30 s and closes its wings at 4.72 s.
@@ -5698,7 +5698,7 @@ Review: Step through 1.44 to 2.80 s. The hinge must stay fixed, the new top half
 - **In this clip**　The envelope is a teardrop surface of revolution. The banner is a slightly tilted cylinder about a third wider than the waist, with glyphs laid out by their real widths on an unrolled strip. The whole scene is ray traced in a fragment shader, with clouds made from noise.
 - **Source**　[films/182/film.js](studio/films/182/film.js) · `node guide/kit/kit.mjs render studio/films/182 --force`
 - **Reference scene**　A red and white hot air balloon waits on a noon meadow with a cream cloth banner ringing its waist. The burner fires, the tethers drop, and as the balloon rises and turns, a Chinese send-off reading Bon Voyage swings from the back to the front.
-- **Uses or shot design**　A short phrase wraps around the bottle like a label band. The bottle occludes the back of the ring, and the front remains readable.
+- **Uses or shot design**　A ring of words circles an object, hidden behind it and readable in front. Suits product taglines and title shots.
 - **Visual intent**　Viewers meet a bright balloon and half a greeting, sense departure when the flame roars, watch the letters travel behind the envelope, and end on the big phrase facing them.
 - **Implementation**　Draw the whole phrase on a long strip as long as the circumference, using actual glyph widths, and wrap it by azimuth. Test both cylinder intersections so near and far halves occlude correctly, and render the inner face fainter and mirrored. Drive the ring with one angle that ends with the key word centred.
 - **Timing and parameters**　Six seconds at 24 fps. Fire and release at 1.15 s. The banner eases through about 190 degrees, the key phrase reaches the front at 3.85 s, then drifts slowly and stays readable for over two seconds.
@@ -5734,7 +5734,7 @@ Review: Watch the foreshortening and occlusion around 2.5 s, then confirm the ph
 - **In this clip**　A snowball hits the arrow and leaves a splat; discs flip outward from the impact point to spell the Chinese word for “open”, then the stuck snow slides off.
 - **Source**　[films/183/film.js](studio/films/183/film.js) · `node guide/kit/kit.mjs render studio/films/183 --force`
 - **Reference scene**　A 36×18 mechanical flip-dot sign stands on two red posts in a ski field, capped with snow and icicles, with mountains, pines and a slowly moving chairlift behind it.
-- **Uses or shot design**　A station's dot display changes from an arrow to the station name. Only discs whose bright or dark face must change turn over.
+- **Uses or shot design**　Discs flip cell by cell into a new image or word while unchanged cells stay still. Suits stations, scoreboards and retro information displays.
 - **Visual intent**　Show that a flip-dot display is made of physical discs turning over, and that the change of message has a cause and a direction of travel.
 - **Implementation**　Store each cell's old state, new state and flip delay in a data texture, with delay = 0.05 + cells from impact × 0.036 + a little noise. Only discs whose state changes rotate 180° about their own horizontal axis, with a slight overshoot.
 - **Timing and parameters**　Impact at 1.15 s; each disc flips in 0.24 s and the ripple crosses the board in about 1.3 s; snow slides off from 2.35 to 3.75 s; 4.63 s total with a slow push toward a frontal view.
@@ -5770,7 +5770,7 @@ Review: A frame near 1.6 s should show unflipped, edge-on and flipped discs at o
 - **In this clip**　The car rushes in and brakes hard, but its colours keep going: row after row they stream forward into ribbons, tearing the sign lettering apart, then snap back into the body and the sign reassembles.
 - **Source**　[films/184/film.js](studio/films/184/film.js) · `node guide/kit/kit.mjs render studio/films/184 --force`
 - **Reference scene**　A yellow sports car on a sunny seaside road in front of a row of striped beach huts, with a blue road sign with white Chinese lettering on the right.
-- **Uses or shot design**　A sports car passes a neon sign at night. The bright tail lights stretch into colored ribbons in the direction of travel while the front emblem stays sharp.
+- **Uses or shot design**　Pixels above a brightness threshold are reordered along each row into streaks of colour while the rest of the subject stays sharp. Suits speed and glitch accents.
 - **Visual intent**　Use segmented pixel sorting to picture inertia: the car has stopped, the colour has not.
 - **Implementation**　Render a separate mask for body, roundel and sign. Per row, find runs above a brightness threshold, stably sort only the leading part of each run by luminance and stretch it along the direction of travel. Never write over the roundel, and delay each row from top to bottom.
 - **Timing and parameters**　Braking starts at 1.0 s with a nose dip and rebound; ribbons reach full length (under 15% of frame width) at 1.45 s, hold until 2.15 s and retract by 3.45 s; 4 s total.
@@ -5806,7 +5806,7 @@ Review: A frame at 1.7 s should show horizontal ribbons of uneven length with a 
 - **In this clip**　A second sieve flies in spinning and tilted, drops inside the first and bounces; the two fine meshes form large light and dark squares that grow as the spin slows.
 - **Source**　[films/185/film.js](studio/films/185/film.js) · `node guide/kit/kit.mjs render studio/films/185 --force`
 - **Reference scene**　A stainless flour sieve sits on a white tiled counter in a bright kitchen, with a striped towel, two eggs, a blue-rimmed bowl of flour and a wooden spoon.
-- **Uses or shot design**　Two regular mesh screens turn slowly. The meshes themselves are fine, but together they produce a broad wave band across the full frame.
+- **Uses or shot design**　Two fine grids slightly out of line produce wide slow bands, and a small shift of the grid moves the bands a long way. Suits lessons on interference and material close-ups.
 - **Visual intent**　Show that two perfectly regular fine meshes, offset by a small angle, produce a new pattern far larger than either.
 - **Implementation**　Treat both meshes as real surfaces that a ray either hits on a wire or passes through, and rotate and tilt the upper one. The pattern period is roughly the pitch divided by the angle, so the angle alone sets its size; jitter many samples per pixel to stop shimmer.
 - **Timing and parameters**　Lands and rebounds at 1.5 s; the angle falls from about 23° at landing to 11° at 2.6 s and about 4° at the end, growing the pattern from about 50 px to 260 px; 5.5 s with a slow push.
@@ -5842,7 +5842,7 @@ Review: Compare frames at 2.3 s and 5.4 s: the squares should be clearly larger,
 - **In this clip**　Where uncovered, the smoke and wheels are a jumble of overlapping images; under the sheet they become one locomotive whose wheels turn, rods move and smoke drifts back, freezing when the sheet stops and reversing when it is pulled back.
 - **Source**　[films/186/film.js](studio/films/186/film.js) · `node guide/kit/kit.mjs render studio/films/186 --force`
 - **Reference scene**　A thick printed card with a black-and-white steam locomotive lies on a tomato-red table, while a clear sheet ruled with black bars, with a yellow pull tab, is drawn across it from the left.
-- **Uses or shot design**　As a toy box slides open, a little whale beats its tail behind narrow slits. The direction and progress of the slide directly control the tail's motion.
+- **Uses or shot design**　A striped sheet slides over an interleaved print and the still picture comes alive. Suits explaining animation, toys and interactive print.
 - **Visual intent**　Make barrier-grid animation readable at a glance: several poses are already interlaced on the card, and the sheet only chooses which one shows now.
 - **Implementation**　Draw four looping poses and interlace them in 3 px columns; the sheet leaves a 3 px slit every 12 px. During slow pulls, snap its position to multiples of 3 so only one pose shows, and during the fast entry blur it with several samples inside the shutter.
 - **Timing and parameters**　The sheet slides in from 0 to 1 s; pulls right from 1.15 to 2.95 s at 12 poses per second; holds until 3.5 s; pulls back until 4.6 s; 5 s with a locked camera.
@@ -5878,7 +5878,7 @@ Review: Zoomed in, every slit should show the same pose; the held half second is
 - **In this clip**　The cover lifts back and becomes a moonlit sky; mountains with a pagoda, two rows of white houses with black tiles and a stone arch bridge rise in turn and settle, windows light up, and a small boat glides through the arch toward the viewer.
 - **Source**　[films/187/film.js](studio/films/187/film.js) · `node guide/kit/kit.mjs render studio/films/187 --force`
 - **Reference scene**　A red cloth-bound pop-up book about a night in a southern Chinese water town lies on a wooden desk under a lamp, with an ink stick and a brush beside it.
-- **Uses or shot design**　Mountains, rooftops and a foreground street unfold in depth. This makes a useful introduction to a place through a tactile paper model.
+- **Uses or shot design**　As the pages open, paper layers stand up in turn to build a scene. Suits story openers, introducing places and greeting cards.
 - **Visual intent**　Introduce a place with a paper book that builds its own scene, making it clear that one opening motion drives every layer.
 - **Implementation**　Each layer is a die-cut card that rotates from flat to upright on its own fold line, starting later the nearer it is, with its angle always kept below the cover's angle. Real light casts each card's shadow onto the layers and sky page behind.
 - **Timing and parameters**　The cover opens from 0.45 to 2.15 s; layers start at 0.8 s, about 0.18 s apart, overshooting by 5°; lights come on at 2.35 s; the boat crosses from 2.75 to 5.7 s; 6 s total, moving from a high view of the title to a frontal view.
@@ -5914,7 +5914,7 @@ Review: A frame at 1.4 s should show cards upright, half raised and still flat; 
 - **In this clip**　The two top corners fold to the centre one after the other, showing the orange side, fold in again to a point, the sheet closes along the middle and the wings open into a paper plane; a gust sweeps the offcuts away and the plane lifts off.
 - **Source**　[films/188/film.js](studio/films/188/film.js) · `node guide/kit/kit.mjs render studio/films/188 --force`
 - **Reference scene**　An ultramarine cutting mat on a pale wooden desk holds a sheet of paper, white on top and orange underneath, with a pencil, steel ruler, eraser and a few offcuts around it.
-- **Uses or shot design**　A flat sheet becomes a paper boat along two or three visible creases. The boat's shape becomes apparent when the corners close.
+- **Uses or shot design**　A flat sheet folds along its creases step by step until the form is recognisable. Suits craft tutorials, transformations and logo reveals.
 - **Visual intent**　Show which creases a flat sheet folds along and how it becomes a three-dimensional object step by step.
 - **Implementation**　Cut the sheet in flat coordinates along every crease and record which steps each piece takes part in; each step rotates those pieces rigidly about the crease with keyframed angles, leaving a slightly different final angle per layer to avoid overlapping faces.
 - **Timing and parameters**　About 0.4 s per step: corners from 0.2 s, second fold at 0.86 s, centre fold at 1.55 s, wings at 2.12 s with a small rebound; gust at 2.85 s, take-off at 3.2 s; 5 s total.
@@ -5950,7 +5950,7 @@ Review: In any frame each facet is flat and each crease straight; a folded flap 
 - **In this clip**　Seven strips of dough drop onto the filling, then cross strips slide in from the right, over one and under the next, building a lattice; a brush sweeps across and the pale dough turns glossy gold.
 - **Source**　[films/189/film.js](studio/films/189/film.js) · `node guide/kit/kit.mjs render studio/films/189 --force`
 - **Reference scene**　A cherry pie with no top yet sits on a blue-and-white gingham cloth in low afternoon sun, beside a bowl of cherries and a rolling pin.
-- **Uses or shot design**　A bag fabric starts with a few warp threads. A weft thread crosses them and is beaten into place, gradually forming a recognizable check.
+- **Uses or shot design**　Strips pass over and under each other until they form a complete surface. Suits textiles, weaving and craft, or a metaphor for working together.
 - **Visual intent**　Explain weaving with an edible mesh: one strip passes alternately over and under its neighbours.
 - **Implementation**　Each strip is a flat band with thickness whose height follows a sine of the crossing index, with warp and weft in opposite phase; the warp starts making room just ahead of the weft's tip. An edge that travels with the brush switches colour and gloss.
 - **Timing and parameters**　Warp strips drop from 0 to 1.1 s; the first weft takes 0.55 s from 1.05 s, later ones 0.28 s each with a small push into place; egg wash from 3.6 to 4.65 s; 5 s total, close on one crossing before pulling back.
@@ -5986,7 +5986,7 @@ Review: Follow any cross strip: over, under, over; finished cells never move; fr
 - **In this clip**　The hooked tip circles in the air, catches the bar and winds around it a couple of times, then the middle twists into a spring and tugs the stem a little toward the railing.
 - **Source**　[films/190/film.js](studio/films/190/film.js) · `node guide/kit/kit.mjs render studio/films/190 --force`
 - **Reference scene**　Low morning sun lights a cream plaster wall behind a black wrought-iron railing, and a potted vine reaches toward it with one young tendril.
-- **Uses or shot design**　The tip of a climbing vine searches through the air. On touching a support it starts growing around the rod, while older sections stay anchored.
+- **Uses or shot design**　A tendril searches the air, wraps the support it touches, then coils tight and draws the vine closer. Suits plant growth and ideas of connection or attachment.
 - **Visual intent**　Show the three stages of climbing: search, wrap, tighten, with a clear change of behaviour at the moment of contact.
 - **Implementation**　The tendril is a chain of capsules with tapering radius; before contact the tip follows a shrinking circle, afterwards it grows along a helix around the bar whose radius is bar plus tendril, and wound turns stay put. A coil with opposite handedness in its two halves is added to the middle, and stem and leaves follow the node.
 - **Timing and parameters**　Search from 0 to 1.85 s; contact at 1.85 s and the hook becomes a wrap within 0.25 s; about 2.6 turns by 3.6 s; the spring forms from 3.5 to 4.7 s and the stem is drawn in from 3.75 to 4.85 s; 5.5 s total, with a push-in during the wrap.
@@ -6022,7 +6022,7 @@ Review: On the contact frame you can point to the grip; finished turns neither s
 - **In this clip**　The drop is a ray-marched 3D teardrop, and rays refract into it and out again, so the panorama behind it appears inverted. Each surface point gets a freezing order from its spherical distance to the nucleation point plus noise; it switches to ice only after the front passes, with a fern texture mapped in the same angular coordinates.
 - **Source**　[films/191/film.js](studio/films/191/film.js) · `node guide/kit/kit.mjs render studio/films/191 --force`
 - **Reference scene**　A dewdrop hangs from a snowy twig at dawn, holding an upside-down image of a lamp-lit cabin. A snowflake touches it, ice spreads from that point until the cabin is sealed away, and a small icy tip pushes out at the bottom.
-- **Uses or shot design**　A single freezing point appears in a transparent droplet on a cold stage. The front advances outward until the entire drop loses its original transparency.
+- **Uses or shot design**　Ice starts at one point and its front advances until the whole drop is frozen. Suits lessons on freezing, changing seasons and cold close-ups.
 - **Visual intent**　The lit window inside the drop registers first, then the ice chasing in from a single white point. When the last round pocket of water closes over that window, it is clear the drop has frozen solid.
 - **Implementation**　Compute an arrival time for every surface point: distance from the nucleation point, plus low-frequency noise, plus a Gaussian delay wherever you want freezing to finish last. Use it to switch refraction, roughness and fern detail, and draw a thin bright rim along the front.
 - **Timing and parameters**　The snowflake lands at 1.25 s with a white flash of about 4 frames and a ripple across the liquid. The front finishes between 1.25 and 4.34 s, with fern tips running about 0.34 radians ahead. The tip springs out at 4.46 s, and a band of dawn light sweeps the ice from 4.75 to 5.55 s.
@@ -6058,7 +6058,7 @@ Review: Pause at 2.9 s: one side of the front is fern-patterned ice and the othe
 - **In this clip**　The surface is a heightfield: hexagonally spaced cones scaled by an envelope centered under the magnet, baked to a texture each frame and then ray-marched. The black liquid is shaped almost entirely by reflections, with a softbox and two strip lights narrowing into slivers on the peaks.
 - **Source**　[films/192/film.js](studio/films/192/film.js) · `node guide/kit/kit.mjs render studio/films/192 --force`
 - **Reference scene**　A dish of black ferrofluid sits on a sunflower-yellow studio sweep. A red horseshoe magnet comes down, the surface bulges into spikes that chase it, and when the magnet jerks away it drags up two black threads and takes a tuft with it.
-- **Uses or shot design**　A black droplet settles into a smooth low mound. A nearby magnet pulls its top into a cluster of distinct peaks that subside when the magnet moves away.
+- **Uses or shot design**　A magnet draws a cluster of spikes out of a black liquid, leads it around, then lets it fall back. Suits technical close-ups and visuals that follow sound.
 - **Visual intent**　The red magnet and the calm black pool read first, then the surface swells and splits into spikes, so it is obvious the magnet is pulling it. The stretched threads at the lift are the payoff.
 - **Implementation**　Derive each lattice point's peak height from the source position and shift the lattice by about half the source movement, so peaks trade places. Lean the tips slightly toward the source and damp the relaxation separately.
 - **Timing and parameters**　Peaks rise from 0.55 to 1.25 s and the magnet travels sideways from 1.4 to 3.4 s, with the cluster lagging about 0.14 s. It presses lowest by 4.0 s and lifts at 4.3 s; the threads thin and break within about 0.4 s before ripples die out.
@@ -6094,7 +6094,7 @@ Review: Pause at 3.85 s: tips should lean toward the magnet and bases should sti
 - **In this clip**　Sand is stored as two-pixel columns, each grain with a color and shade; when neighboring columns differ by more than the critical slope, the top grain moves downhill. Snapshots are simulated in advance and painted as pixels, with rolling grains drawn on top.
 - **Source**　[films/193/film.js](studio/films/193/film.js) · `node guide/kit/kit.mjs render studio/films/193 --force`
 - **Reference scene**　Sand art in a glass bottle on a sunny windowsill. A funnel lays colored sand in layers, the cone sharpens and slumps three times, then the funnel lifts away and a cork drops in.
-- **Uses or shot design**　A thin stream from an hourglass falls on the top of a sand pile. As the peak grows, the slope briefly slides and the base spreads.
+- **Uses or shot design**　Falling grains build a peak that slides when the slope gets too steep, widening the base each time. Suits passing time, accumulation and craft.
 - **Visual intent**　A thin colored stream and a sharpening cone read first, then the peak suddenly gives way and drags the colors across the slope. Color changes keep each slump visible inside the bottle.
 - **Implementation**　Use a critical slope near 1.14 while building, drop it to 0.28 during a slide and cap the grains moved per step so the collapse takes time. Cut the feed to 4% while sliding.
 - **Timing and parameters**　Sand starts at 0.15 s and slides at 1.55, 2.9 and 4.15 s, each about 0.45 s. Feed stops at 4.45 s, the funnel lifts, the cork falls from 4.6 s and seats at 4.95 s with two small bounces.
@@ -6130,7 +6130,7 @@ Review: Step through 4.15 to 4.4 s: the tip should blunt and the foot should spr
 - **In this clip**　The thread is a surface of revolution: its neck radius shrinks over time, with an exponential meniscus at each fixed attachment point. After the break it becomes two stubs, each growing a bead as it recoils, over a heightfield pool whose reflections bend with the ripples.
 - **Source**　[films/194/film.js](studio/films/194/film.js) · `node guide/kit/kit.mjs render studio/films/194 --force`
 - **Reference scene**　On a cherry-blossom pink dessert table, a gold-rimmed white bowl holds dark chocolate. A strawberry is lifted out on a gold pick, trailing a thread that thins and snaps; the top end retracts into the tip, the bottom drops back and three ripples spread.
-- **Uses or shot design**　As a spoon lifts away from honey, a thick liquid bridge links the underside to the pool. Its middle narrows, then each end retracts after the bridge breaks.
+- **Uses or shot design**　A thick liquid is lifted, its middle thins, and both ends spring back when it breaks. Suits food, skincare and adhesive close-ups.
 - **Visual intent**　The red berry rising from dark liquid reads first, then the thread gets finer against a clean pink wall and holds just short of breaking. The snap and the ripples are the payoff.
 - **Implementation**　Drive the minimum neck radius with its own curve and keep it above zero until the break. Break at 46% of the height above the pool, recoil the upper stub with an eased overshoot and let the lower one free-fall.
 - **Timing and parameters**　Lifting starts at 0.35 s, the tip clears the surface near 1.1 s and the thread stays connected until 3.05 s. The top retracts within 0.36 s, the bottom lands 0.33 s after the break and the three rings follow 0.21 s apart.
@@ -6166,7 +6166,7 @@ Review: Pause at 3.02 s: the thread must run unbroken from berry to pool, and on
 - **In this clip**　The film is a gently breathing sphere shaded with interference colors from its local thickness plus sky and sun reflections. The hole is defined by angular distance from the contact point, with a thickened white rim; each droplet launches when the rim reaches it.
 - **Source**　[films/195/film.js](studio/films/195/film.js) · `node guide/kit/kit.mjs mix studio/films/195 && node guide/kit/kit.mjs render studio/films/195 --force`
 - **Reference scene**　A noon courtyard with a cactus in a yellow pot against a cobalt wall. An iridescent bubble wobbles in, meets a long spine and opens from that point; the rim sweeps across it, the film bursts into droplets and the flower on top shakes.
-- **Uses or shot design**　Leave space around the first opening so slow playback shows both the retreating rim and its spray of fine droplets.
+- **Uses or shot design**　A thin film opens at one point and its rim races back, throwing off tiny drops. Suits slow-motion close-ups and the moment a hope is lost.
 - **Visual intent**　A whole bubble and a spine aimed at it read first, so the viewer waits for the touch. The rupture is slowed until the hole can be seen spreading over a curved surface.
 - **Implementation**　Grow the hole angle from zero past a half turn and test near and far surfaces with their own normals. Give droplets the outward normal plus a tangential velocity pointing away from the contact.
 - **Timing and parameters**　The bubble drifts in and slows until it touches at 2.875 s, and the film is gone 11 frames later. Droplets fall with drag for 0.6 to 1.7 s, the flower settles in about 1 s and the clip ends at 4.6 s.
@@ -6202,7 +6202,7 @@ Review: Pause at 3.05 s: film on the left, empty space on the right, a white rim
 - **In this clip**　A membrane height is solved inside the outline of the eight, with flat heat seals and two fixed counters. That heightfield pushes out a front and back mesh; low pressure deepens wrinkles and bends the top over. Room reflections shape the foil.
 - **Source**　[films/196/film.js](studio/films/196/film.js) · `node guide/kit/kit.mjs render studio/films/196 --force`
 - **Reference scene**　A living room before a birthday, with a tomato-red wall, pale wood floor and a big window. A limp gold foil figure eight sits on an electric pump, swells upright in three pushes, then lets go of the nozzle, floats and pulls its ribbon tight.
-- **Uses or shot design**　Inflate flat festive lettering from within. The strokes thicken first, with the edge seams and counters constraining the shapes into readable balloon letters.
+- **Uses or shot design**　A flat shape inflates while its seams hold a clear outline and pull creases into the surface. Suits celebrations, children's content and titles.
 - **Visual intent**　The pump light tells the viewer what is coming, and the eight stands up push by push as speckled highlights join into long arcs. The float and the taut ribbon finish it.
 - **Implementation**　Raise the solved height to the power 0.42 for steep edges and a full middle. Build pressure in three eased steps with short holds, and let the bottom fill before the top.
 - **Timing and parameters**　The pump starts at 0.45 s, the three pushes peak at 1.0, 1.85 and 2.75 s, then ringing settles in about 0.3 s. It releases at 3.05 s, rises over 0.72 s and sways gently until 5.4 s.
@@ -6238,7 +6238,7 @@ Review: Compare 0.7 s with 2.9 s: both counters and the seam stay crisp, speckle
 - **In this clip**　The wind is a lattice Boltzmann simulation on a 960×540 grid at a Reynolds number near 180. Clouds are not stored as color; only each parcel's upstream coordinate is advected and used to sample cell noise. Dry air off the island and strong rotation thin the deck.
 - **Source**　[films/197/film.js](studio/films/197/film.js) · `node guide/kit/kit.mjs render studio/films/197 --force`
 - **Reference scene**　A noon satellite view: trade-wind cumulus drifts left to right past a brown-green island, and in its lee the cloud deck rolls into vortices, one side then the other, that travel downstream.
-- **Uses or shot design**　Water flows past a fixed cylinder. Vortices shed successively from opposite sides downstream and form a long, staggered wake.
+- **Uses or shot design**　Flow passing an obstacle sheds vortices from alternate sides. Suits lessons on wind, currents and loads on bridges, or a calm background.
 - **Visual intent**　The island and the straight incoming clouds read first; the eye follows the first bend downstream and picks up the alternating rhythm on its own.
 - **Implementation**　Run over twenty thousand steps to establish shedding, then fill the domain with upstream coordinates; advance 32 steps and four advections per frame. Swap over-stretched areas for thin even cloud.
 - **Timing and parameters**　The 6 s clip covers about one and a half shedding periods with the two sides half a period apart. Features move about 5 px per frame while the camera pushes in only 7%.
@@ -6274,7 +6274,7 @@ Review: On any frame the eyes should alternate above and below the axis with opp
 - **In this clip**　Free-boundary Laplacian eigenmodes are solved on the violin outline as an illustrative stand-in for plate modes. Over 13,000 grains hop with the local amplitude and drift toward quiet zones; inside the nodal band they only jitter. Positions are precomputed.
 - **Source**　[films/198/film.js](studio/films/198/film.js) · `node guide/kit/kit.mjs mix studio/films/198 && node guide/kit/kit.mjs render studio/films/198 --force`
 - **Reference scene**　On a walnut violin maker's bench in morning light, an unvarnished spruce top is strewn with black sand. A bow at the waist sounds a low note and the sand gathers into crossed lines; a higher note throws it into curves and an olive-shaped ring.
-- **Uses or shot design**　Start with loose sand on a vibrating plate. At a steady frequency the grains collect into symmetrical curves. Changing frequency rearranges the pattern.
+- **Uses or shot design**　On a vibrating plate, sand leaves the strongly moving areas and gathers into symmetrical lines, with a new figure for each pitch. Suits lessons on sound and music visuals.
 - **Visual intent**　A loose layer of sand reads first; when the bow moves and the note starts, grains flee the shaking areas and the lines join up, then break apart and rebuild at the new pitch.
 - **Implementation**　Scale hop size by normalized amplitude, nearly freeze grains under a threshold, drag them down the amplitude gradient and discard any hop that leaves the plate. Separate each shadow by hop height.
 - **Timing and parameters**　The bow plays 165 Hz from 0.7 to 2.95 s and 298 Hz from 3.35 to 5.55 s. Each figure forms in about 1.5 s and the old lines loosen in about half a second. The sound is synthesized to match.
@@ -6310,7 +6310,7 @@ Review: Pause at 2.6 and 5.0 s: both figures should be left-right symmetric with
 - **In this clip**　Thirty-six strands keep fixed IDs, sources and move times; strand positions, peg lengths and tag numbers are all computed for the current moment. A moving strand lifts off with a longer shadow, leaving one count and then joining the next.
 - **Source**　[films/199/film.js](studio/films/199/film.js) · `node guide/kit/kit.mjs render studio/films/199 --force`
 - **Reference scene**　On a craft wall under overcast light, yellow, blue and green yarn on a white pegboard shows where household power comes from and goes (illustrative data). The card flips to this year and eight solar strands move one by one from heating and cooking to charging.
-- **Uses or shot design**　Show an energy-use breakdown changing from one quarter to the next. Branch widths follow the values, letting viewers track where a given flow went.
+- **Uses or shot design**　Band width stands for quantity and changes with the data, so viewers can follow each flow to its destination. Suits budgets, energy and user journeys.
 - **Visual intent**　Read who supplies whom, follow the yellow yarn leaving heating and cooking, then watch the tracking label go from one solar-to-charging strand to nine.
 - **Implementation**　Use strand count as band width on one scale, restack both ends every frame and interpolate a moving strand between its two slots. Draw yarn as layered strokes with twist marks and fuzz.
 - **Timing and parameters**　Hold last year for 0.85 s, then lift one strand every 0.19 s, each landing after 0.55 s. All moves finish near 2.9 s, the final values hold for over a second and the camera pushes in slowly.
@@ -6346,7 +6346,7 @@ Review: On any frame, the right-hand totals plus strands in the air should equal
 - **In this clip**　Ball i completes 6 to 20 whole swings in 7.4 s, with each angle computed directly from time and longer strings on slower balls. Balls, rig, swim ring, water reflection, refraction and floor shadows are ray traced, with motion blur.
 - **Source**　[films/200/film.js](studio/films/200/film.js) · `node guide/kit/kit.mjs render studio/films/200 --force`
 - **Reference scene**　A white beam spans a shallow pool at noon, fifteen lacquered balls held to one side by a rod. The rod drops into the water, ripples spread and the balls swing free into a snake, then two and three rows, and finally line up again.
-- **Uses or shot design**　Release a row of pendulums ordered by length. They start nearly aligned, form a traveling wave, then briefly align again.
+- **Uses or shot design**　Pendulums of graded length start together, turn into a wave, split into groups and finally line up again. Suits lessons on periods and calm loops.
 - **Visual intent**　Read the row and the rod first, watch the drop release everything, follow the large wave and its shadow on the pool floor, then see the alignment return.
 - **Implementation**　Use frequencies (6+i)/7.4 Hz with equal starting phase and place bobs from a pure function of time. Average fourteen time and pixel jittered samples per frame.
 - **Timing and parameters**　The rod drops and releases at 0.5 s, the row splits in two at 4.2 s and realigns at 7.9 s of an 8 s clip while the camera drifts slowly.
