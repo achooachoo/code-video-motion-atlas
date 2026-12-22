@@ -34,13 +34,13 @@ def dump(path, data):
 
 
 def sources(folder):
-    """film.js and every file of its folder that it names, directly or through another file."""
+    """film.js, the scripts that made its sound, and every file of the folder that these name."""
     files = [
         p
         for p in sorted(folder.rglob("*"))
         if p.is_file() and not PRIVATE & set(p.relative_to(folder).parts)
     ]
-    found = [folder / "film.js"]
+    found = [folder / "film.js", *sorted(folder.glob("*.mjs"))]
     for source in found:
         try:
             text = read(source)
@@ -142,9 +142,7 @@ def rewrite(text, lang, key, note, frames, sound, run, captions):
     for name in TEXT:
         if note.get(name):
             put(name, " ".join(note[name].split()))
-    if note.get("method"):
-        methods = {value[0]: value for value in line("method").findall(text)}
-        put("method", methods[note["method"][0]])
+    # The suggested frame method belongs to the technique, so it stays.
     page = "atlas.html" if zh else "atlas.en.html"
     count = f"{frames} 帧" if zh else f"{frames} frames"
     audio = ("有声" if sound else "静音") if zh else ("audio" if sound else "silent")
@@ -176,7 +174,6 @@ def rewrite(text, lang, key, note, frames, sound, run, captions):
 def replace(key, folder, keep):
     note = json.loads(read(folder / "条目.json"))
     need(note["id"] == key, "条目.json belongs to " + note["id"])
-    need(note["zh"].get("method") == note["en"].get("method"), "Methods differ")
     movie = folder / "out" / "成片.mp4"
     need(movie.is_file(), "Not rendered yet")
     files, left = sources(folder)

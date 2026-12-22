@@ -32,9 +32,9 @@ async function cover(dir) {
     g.restore();
   }
   const { paper, ink, verm, muted } = colors;
-  const mono = 'Menlo, "DejaVu Sans Mono", monospace';
-  const serif = '"Songti SC", "Noto Serif CJK SC", serif';
-  const sans = '"Avenir Next", "Heiti SC", "Noto Sans CJK SC", sans-serif';
+  const mono = 'Menlo, "DejaVu Sans Mono", Consolas, monospace';
+  const serif = '"Songti SC", "Noto Serif CJK SC", "Noto Serif SC", serif';
+  const sans = '"Avenir Next", "Heiti SC", "Noto Sans CJK SC", "Noto Sans SC", sans-serif';
   box(0, 0, 1680, 936, paper);
   const mark = await loadImage(join(assets, 'achooachoo.svg'));
   g.drawImage(mark, 71, 46, 191, 28.4);
@@ -51,7 +51,7 @@ async function cover(dir) {
   text('Motion Atlas', 65, 523, 'italic 103px Baskerville, Georgia, serif');
   text('成片  /  源码  /  提示词', 75, 616, '500 27px ' + sans, muted);
   box(72, 697, 1536, 1, '#aaaa9d');
-  const strip = ['034', '011', '187', '175', '192', '147'];
+  const strip = ['063', '171', '192', '154', '161', '064'];
   for (const [i, id] of strip.entries()) await still(id, 72 + 259 * i, 733, 241);
   writeFileSync(join(dir, 'motion-atlas-cover.jpg'), c.toBuffer('image/jpeg', 93));
 }
@@ -86,7 +86,7 @@ async function build() {
       '+faststart',
       join(temp, 'feature-062.mp4'),
     );
-    const sources = ['034', '187', '192'].flatMap((id) => ['-i', join(media, id + '.mp4')]);
+    const sources = ['071', '192', '161'].flatMap((id) => ['-i', join(media, id + '.mp4')]);
     const rows = [0, 1, 2].map(
       (i) =>
         '[' +

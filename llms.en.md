@@ -129,25 +129,25 @@ Choose a production tool and frame-generation method and explain the choice. Spe
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Captions / Talking heads and interviews / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/001.mp4) · [HTML](atlas.en.html#entry-001)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/001.mp4) · [HTML](atlas.en.html#entry-001)
 
-- **In this clip**　The swallows cross the lake during the hold. The location tag accelerates back out along its entrance path.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 001 --output out`
-- **Reference scene**　A mountain ridge reflects in the lake at dusk. A location label slides in from the left across the dark bank, then slides out after a flock of swallows passes.
+- **In this clip**　Ice, bergs, penguin and fish are all drawn in shaders from a locked camera. The penguin's position is computed per frame: it slows as it arrives, pitches forward and throws snow as it stops, pulls back with raised flippers, then speeds away, leaving a groove of dark blue ice behind it.
+- **Source**　[films/001/film.js](studio/films/001/film.js) · `node guide/kit/kit.mjs render studio/films/001 --force`
+- **Reference scene**　On the ice at dawn, a penguin in a red scarf toboggans in from the left and brakes right in front of a fish. When the fish flips away, the penguin draws back and accelerates out to the right.
 - **Uses or shot design**　An object enters from the edge and slows to a stop. Often used for lower thirds and information straps.
-- **Visual intent**　The wide mountain-and-lake view establishes dusk. The label settles over the dark lower bank, leaving viewers free to look back up at the lake once they have read the place name.
-- **Implementation**　Interpolate the position between the two endpoints. Set separate easing curves for the entrance and exit.
-- **Timing and parameters**　Leave the frame clear for 0.3 seconds, then slide the label in from the left over 0.4 seconds, slowing through the final quarter of the distance. Try a 1.3–1.8 second hold depending on the length of the place name. The exit can be as short as 0.25 seconds.
-- **Troubleshooting**　If the label seems to hit a wall, begin decelerating earlier and leave at least half a character's width between its resting position and the left edge. At normal speed there should be time to read the name. On its final visible frame the trailing edge should still be moving left.
-- **Playback check**　Hold long enough for viewers to read the label. Its trailing edge should remain visible until it passes out of frame.
+- **Visual intent**　A bold black, white and red shape rushes into an empty view and looks as if it might not stop. It does, takes a glance at the camera, then kicks off and takes the eye out of frame with it.
+- **Implementation**　Make position a pure function of time: 1−(1−p)^n for an entrance that slows, t^n for an exit that speeds up. Layer body pitch, lagging attachments and debris on the stop and the launch so the same curve reads as weight. Draw a trail up to the furthest point reached.
+- **Timing and parameters**　Enter at 0.35 s and take 1.35 s to reach the resting point (exponent 2.6). Hold for about 1.7 s with a head turn and a blink; the fish leaves at 3.12 s. Pull back 0.21 m from 3.42 to 3.90 s, then accelerate as 5.4×t^2.4 and clear the frame in about 0.7 s. Total 5.25 s.
+- **Troubleshooting**　If the stop looks like hitting a wall, lengthen the deceleration and let the body, scarf and snow each settle a few frames later. If the exit feels weak, pull further back with a clearer change of pose and make the exit about half as long as the entrance.
+- **Playback check**　From 1.5 to 2.0 s, the motion should slow to a stop while the snow carries on past the body. From 3.9 to 4.6 s, step through frames: the spacing should keep widening, and the subject should still be accelerating on its last visible frame.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Slide In and Slide Out. Reference scene: A mountain ridge reflects in the lake at dusk. A location label slides in from the left across the dark bank, then slides out after a flock of swallows passes.
-Implementation: Interpolate the position between the two endpoints. Set separate easing curves for the entrance and exit.
-Timing: Leave the frame clear for 0.3 seconds, then slide the label in from the left over 0.4 seconds, slowing through the final quarter of the distance. Try a 1.3–1.8 second hold depending on the length of the place name. The exit can be as short as 0.25 seconds.
-Review: Hold long enough for viewers to read the label. Its trailing edge should remain visible until it passes out of frame. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Slide In and Slide Out. Reference scene: On the ice at dawn, a penguin in a red scarf toboggans in from the left and brakes right in front of a fish. When the fish flips away, the penguin draws back and accelerates out to the right.
+Implementation: Make position a pure function of time: 1−(1−p)^n for an entrance that slows, t^n for an exit that speeds up. Layer body pitch, lagging attachments and debris on the stop and the launch so the same curve reads as weight. Draw a trail up to the furthest point reached.
+Timing: Enter at 0.35 s and take 1.35 s to reach the resting point (exponent 2.6). Hold for about 1.7 s with a head turn and a blink; the fish leaves at 3.12 s. Pull back 0.21 m from 3.42 to 3.90 s, then accelerate as 5.4×t^2.4 and clear the frame in about 0.7 s. Total 5.25 s.
+Review: From 1.5 to 2.0 s, the motion should slow to a stop while the snow carries on past the body. From 3.9 to 4.6 s, step through frames: the spacing should keep widening, and the subject should still be accelerating on its last visible frame. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-002"></a>
@@ -159,25 +159,25 @@ Review: Hold long enough for viewers to read the label. Its trailing edge should
 - **Perceptual effect**　Playful / Sudden / Focused
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/002.mp4) · [HTML](atlas.en.html#entry-002)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/002.mp4) · [HTML](atlas.en.html#entry-002)
 
-- **In this clip**　The wheat emblem overshoots once. Paper and ink then move together as the camera eases toward the bag.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 002 --output out`
-- **Reference scene**　A baguette pokes out of a brown paper bag in slanting light on a windowsill. A vermilion wheat-ear stamp pops larger on the bag, then settles.
+- **In this clip**　Pan, tiles, kernels and popcorn are drawn in shaders. Each popcorn is a cluster of fused lumps with a crinkled surface, scaled per frame from small to 113% of its final size and back to 100%, with a small hop and a rocking landing.
+- **Source**　[films/002/film.js](studio/films/002/film.js) · `node guide/kit/kit.mjs render studio/films/002 --force`
+- **Reference scene**　A red enamel pan in a white-tiled kitchen. One kernel rattles and swells in the hot oil, bursts into a big piece of popcorn, and three more pop after it.
 - **Uses or shot design**　An element grows from small to large, briefly overshoots its final scale, then settles.
-- **Visual intent**　The round stamp appears printed in the middle of the bread bag. The design attracts attention first, and its small lettering becomes readable as the stamp settles.
-- **Implementation**　Express the damped spring or piecewise scale curve as a function of frame number. Keep the anchor point fixed.
-- **Timing and parameters**　Start at 70% of final size, overshoot to 108% in 0.16 seconds, then settle back to 100% over 0.18 seconds. Scale about the center of the stamp and keep the paper grain stationary.
-- **Troubleshooting**　If the stamp bounces repeatedly like a floating button, remove the second bounce and reduce the overshoot. Watch the distance from its edge to a fold in the bag. It should stay fixed once the stamp settles.
-- **Playback check**　The final size holds steady, and the overshoot keeps the small lettering inside the frame.
+- **Visual intent**　The eye locks on the kernel as its rattling speeds up. The burst jumps out of the centre, settles at full size, and then the neighbours follow.
+- **Implementation**　Write the scale as a function of frame: shoot past the final value quickly, then ease back to 1 over a short second segment. Pin the scaling point near the base so the shadow grows with the object, and add rattle and swelling beforehand as anticipation.
+- **Timing and parameters**　Rattle from 0 to 0.9 s, getting faster. Pop at 0.9 s: 30% to 113% in 0.16 s, back to 100% over 0.18 s, with the hop and landing lasting about 0.46 s. The other three pop at 1.95, 2.35 and 2.8 s on the same curve. Total 4 s.
+- **Troubleshooting**　If the overshoot is hard to see, keep the peak above 112% and hold the camera still during the pop. If it reads as bouncing, remove the second rebound.
+- **Playback check**　Step through 1.0 to 1.3 s: the size should pass its final value, come back, and then stay put.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 108-frame shot at 24 fps (1280 × 720) using Pop-In Scale. Reference scene: A baguette pokes out of a brown paper bag in slanting light on a windowsill. A vermilion wheat-ear stamp pops larger on the bag, then settles.
-Implementation: Express the damped spring or piecewise scale curve as a function of frame number. Keep the anchor point fixed.
-Timing: Start at 70% of final size, overshoot to 108% in 0.16 seconds, then settle back to 100% over 0.18 seconds. Scale about the center of the stamp and keep the paper grain stationary.
-Review: The final size holds steady, and the overshoot keeps the small lettering inside the frame. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Pop-In Scale. Reference scene: A red enamel pan in a white-tiled kitchen. One kernel rattles and swells in the hot oil, bursts into a big piece of popcorn, and three more pop after it.
+Implementation: Write the scale as a function of frame: shoot past the final value quickly, then ease back to 1 over a short second segment. Pin the scaling point near the base so the shadow grows with the object, and add rattle and swelling beforehand as anticipation.
+Timing: Rattle from 0 to 0.9 s, getting faster. Pop at 0.9 s: 30% to 113% in 0.16 s, back to 100% over 0.18 s, with the hop and landing lasting about 0.46 s. The other three pop at 1.95, 2.35 and 2.8 s on the same curve. Total 4 s.
+Review: Step through 1.0 to 1.3 s: the size should pass its final value, come back, and then stay put. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-003"></a>
@@ -189,25 +189,25 @@ Review: The final size holds steady, and the overshoot keeps the small lettering
 - **Perceptual effect**　Sudden / Fast
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/003.mp4) · [HTML](atlas.en.html#entry-003)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/003.mp4) · [HTML](atlas.en.html#entry-003)
 
-- **In this clip**　The fox crouches, stretches in flight and tucks its feet to land. Loose leaves follow a beat later.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 003 --output out`
-- **Reference scene**　Morning light filters through the firs. A red fox fixes its gaze on the bushes to the right, rocks back on its haunches and springs across the grass.
+- **In this clip**　Car, blocks, floor and window light are drawn in shaders. The car's position is computed per frame: an eased reverse with the rear squatting, then a power-curve launch. After impact the blocks fly on parabolas, spin and settle flat.
+- **Source**　[films/003/film.js](studio/films/003/film.js) · `node guide/kit/kit.mjs render studio/films/003 --force`
+- **Reference scene**　On a sunlit wooden floor a red wind-up car creeps backwards as its key turns, pauses, then shoots forward into a tower of blocks. The top block flips and lands on the roof.
 - **Uses or shot design**　The subject draws back slightly in the opposite direction, then accelerates toward its target.
-- **Visual intent**　The fox points its eyes and muzzle toward the bushes on the right, then rocks back on its haunches. This makes the long forward leap the accented beat.
-- **Implementation**　Set three key poses for anticipation, push-off and braking, and give each its own duration.
-- **Timing and parameters**　Have the fox draw back about a quarter of its body length over 0.3 seconds. Once its hind feet push off, it should pass its original position within 0.15 seconds. Hold the low pose for about 2 frames before launch so the anticipation reads.
-- **Troubleshooting**　If the fox looks as though it slides backward, pin the hind feet at their contact points before lowering the shoulders and back. Play just the anticipation. The viewer should already expect a leap to the right.
-- **Playback check**　The anticipation move is smaller than the main action, and viewers can tell which way the subject will go.
+- **Visual intent**　The turning key and the body rocking back say it is about to go right. The dash smears, the blocks scatter, and one lands neatly on the roof.
+- **Implementation**　Write anticipation, drive and stop as three position curves: a small eased move back, a t^2.2 acceleration, then exponential slow-down after impact. Let pitch follow the winding and the release.
+- **Timing and parameters**　Reverse 0.55 units (a little over a quarter of the car's length) from 0.35 to 1.45 s; hold and tremble until 1.68 s; hit the tower at 2.18 s; stop by 2.75 s; the block lands on the roof at 3.02 s. Total 4 s.
+- **Troubleshooting**　If it looks like simple reversing, squat the rear more and keep the key clearly turning. If the launch feels weak, shorten the dash time rather than lengthening the distance.
+- **Playback check**　Step through 1.4 to 1.9 s: pull-back, hold and launch should read as three beats, with spacing widening after the start.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 110-frame shot at 24 fps (1280 × 720) using Anticipation and Launch. Reference scene: Morning light filters through the firs. A red fox fixes its gaze on the bushes to the right, rocks back on its haunches and springs across the grass.
-Implementation: Set three key poses for anticipation, push-off and braking, and give each its own duration.
-Timing: Have the fox draw back about a quarter of its body length over 0.3 seconds. Once its hind feet push off, it should pass its original position within 0.15 seconds. Hold the low pose for about 2 frames before launch so the anticipation reads.
-Review: The anticipation move is smaller than the main action, and viewers can tell which way the subject will go. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Anticipation and Launch. Reference scene: On a sunlit wooden floor a red wind-up car creeps backwards as its key turns, pauses, then shoots forward into a tower of blocks. The top block flips and lands on the roof.
+Implementation: Write anticipation, drive and stop as three position curves: a small eased move back, a t^2.2 acceleration, then exponential slow-down after impact. Let pitch follow the winding and the release.
+Timing: Reverse 0.55 units (a little over a quarter of the car's length) from 0.35 to 1.45 s; hold and tremble until 1.68 s; hit the tower at 2.18 s; stop by 2.75 s; the block lands on the roof at 3.02 s. Total 4 s.
+Review: Step through 1.4 to 1.9 s: pull-back, hold and launch should read as three beats, with spacing widening after the start. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-004"></a>
@@ -219,25 +219,25 @@ Review: The anticipation move is smaller than the main action, and viewers can t
 - **Perceptual effect**　Smooth / Playful
 - **Use cases**　Opening / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/004.mp4) · [HTML](atlas.en.html#entry-004)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/004.mp4) · [HTML](atlas.en.html#entry-004)
 
-- **In this clip**　The nose follows the tangent to the flight path. The lip of the post box hides it on arrival.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 004 --output out`
-- **Reference scene**　A paper airplane leaves a wooden table, arcs over the city rooftops and comes to rest at the opening of a coral-colored mailbox.
+- **In this clip**　Sky, clouds, grass, sheet, bucket and rocket are drawn in shaders; water drops are particles placed by time. The rocket follows a cubic Bezier arc and its nose angle is the tangent at the current point.
+- **Source**　[films/004/film.js](studio/films/004/film.js) · `node guide/kit/kit.mjs render studio/films/004 --force`
+- **Reference scene**　On a sunny lawn a water rocket trembles on its stand, blasts off, arcs high over a hanging bedsheet and dives into a red bucket with a splash.
 - **Uses or shot design**　An element follows a curved path around a foreground object or into a target.
-- **Visual intent**　The plane leaves the table corner and clears the roofs. At the top of the arc its silhouette has open sky behind it, and the viewer can already pick out the mailbox as its destination.
-- **Implementation**　Evaluate a Bézier curve for position and use its tangent for heading. Sample by arc length for constant speed.
-- **Timing and parameters**　Place the apex about 55% of the way along the path. Near the apex, leave roughly one plane length of clearance above the roof. Ease through the last 20% of the distance, pitching the nose down with the tangent.
-- **Troubleshooting**　If the trajectory kinks at the apex, lengthen the tangent handles on both sides and reduce the change in heading between consecutive frames. Follow the nose through the turn. It should turn smoothly and approach the mailbox without drifting sideways.
-- **Playback check**　Orientation changes continuously around bends, and the element does not accelerate abruptly at the endpoint.
+- **Visual intent**　One complete high arc reads at a glance: take-off at lower left, apex well above the clothesline, the nose tipping from up to down, a clean finish in the bucket.
+- **Implementation**　Define the path as a Bezier and sample it by arc length. Drive speed with its own curve: fast off the stand, slow over the top, a little faster down, easing into the bucket. Derive heading from neighbouring points instead of keyframing it.
+- **Timing and parameters**　Launch at 0.7 s, splash at 2.8 s; apex at about 53% of the way; the sheet billows from 1.45 s; rocket and bucket wobble to rest after impact. Total 4 s.
+- **Troubleshooting**　If the nose disagrees with the path, check the sign of the tangent angle. If the arc is hard to see, let trail drops live longer. If the landing feels abrupt, slow the last fifth.
+- **Playback check**　Step through and confirm the heading never flips or jumps; the still at 2 s should show the whole arc.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Arcing Flight. Reference scene: A paper airplane leaves a wooden table, arcs over the city rooftops and comes to rest at the opening of a coral-colored mailbox.
-Implementation: Evaluate a Bézier curve for position and use its tangent for heading. Sample by arc length for constant speed.
-Timing: Place the apex about 55% of the way along the path. Near the apex, leave roughly one plane length of clearance above the roof. Ease through the last 20% of the distance, pitching the nose down with the tangent.
-Review: Orientation changes continuously around bends, and the element does not accelerate abruptly at the endpoint. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Arcing Flight. Reference scene: On a sunny lawn a water rocket trembles on its stand, blasts off, arcs high over a hanging bedsheet and dives into a red bucket with a splash.
+Implementation: Define the path as a Bezier and sample it by arc length. Drive speed with its own curve: fast off the stand, slow over the top, a little faster down, easing into the bucket. Derive heading from neighbouring points instead of keyframing it.
+Timing: Launch at 0.7 s, splash at 2.8 s; apex at about 53% of the way; the sheet billows from 1.45 s; rocket and bucket wobble to rest after impact. Total 4 s.
+Review: Step through and confirm the heading never flips or jumps; the still at 2 s should show the whole arc. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-005"></a>
@@ -249,25 +249,25 @@ Review: Orientation changes continuously around bends, and the element does not 
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/005.mp4) · [HTML](atlas.en.html#entry-005)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/005.mp4) · [HTML](atlas.en.html#entry-005)
 
-- **In this clip**　Each card narrows as it turns. Staggered rows of arms lift fragments of the sunset into alignment.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 005 --output out`
-- **Reference scene**　Spectators lift placards row by row, their arms carrying a wave through the stands until the cards form a seascape at sunset.
+- **In this clip**　Paving, reflections, ripples, people and umbrellas are drawn in shaders; rain and spray are time-driven particles. Each umbrella's opening and spin are delayed only by its distance from the centre.
+- **Source**　[films/005/film.js](studio/films/005/film.js) · `node guide/kit/kit.mjs render studio/films/005 --force`
+- **Reference scene**　People with folded umbrellas stand on a grey, wet plaza. The first raindrop lands in the middle, a red umbrella opens, and the rest open ring by ring. Then a second wave spins them, flinging water.
 - **Uses or shot design**　Similar objects respond in sequence or progressively outward from the center.
-- **Visual intent**　The cards flip in a wave from left to right. Only when the final column settles do the scattered patches of color resolve into a sunset.
-- **Implementation**　Offset each object's local start frame by its index or its distance from the center.
-- **Timing and parameters**　Try a 0.22-second flip for each column, with adjacent columns starting 0.06–0.09 seconds apart. Hold the complete picture for about 0.6 seconds. If you add columns, shorten the gap between starts first.
-- **Troubleshooting**　If several columns seem to flash at once, increase the gap between adjacent start frames. At thumbnail size, the direction of the wave should read before the outline of the sunset.
-- **Playback check**　Even with more objects, the last one still has time to settle.
+- **Visual intent**　First a few small spots of colour on grey, then, after one drop, colour spreads outward ring after ring until it fills the frame. The direction of spread is obvious on first viewing.
+- **Implementation**　Write opening as one function of time minus start minus distance times step, and let canopy radius and height follow it with a little overshoot. Run the same delay again for the spin.
+- **Timing and parameters**　The drop lands at 0.52 s; opening starts at 0.62 s, each ring 0.125 s later, 0.26 s per umbrella; full by about 1.6 s; the spin wave starts at 2.3 s. Total 4 s.
+- **Troubleshooting**　If they seem to open at once, widen the step or raise the camera to show more rings. If colours blur together, colour by ring and space umbrellas so the ground shows between them.
+- **Playback check**　The still at 1.1 s should show open inner rings and closed outer ones together; the outward direction should read in a thumbnail.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Staggered Motion. Reference scene: Spectators lift placards row by row, their arms carrying a wave through the stands until the cards form a seascape at sunset.
-Implementation: Offset each object's local start frame by its index or its distance from the center.
-Timing: Try a 0.22-second flip for each column, with adjacent columns starting 0.06–0.09 seconds apart. Hold the complete picture for about 0.6 seconds. If you add columns, shorten the gap between starts first.
-Review: Even with more objects, the last one still has time to settle. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Staggered Motion. Reference scene: People with folded umbrellas stand on a grey, wet plaza. The first raindrop lands in the middle, a red umbrella opens, and the rest open ring by ring. Then a second wave spins them, flinging water.
+Implementation: Write opening as one function of time minus start minus distance times step, and let canopy radius and height follow it with a little overshoot. Run the same delay again for the spin.
+Timing: The drop lands at 0.52 s; opening starts at 0.62 s, each ring 0.125 s later, 0.26 s per umbrella; full by about 1.6 s; the spin wave starts at 2.3 s. Total 4 s.
+Review: The still at 1.1 s should show open inner rings and closed outer ones together; the outward direction should read in a thumbnail. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-006"></a>
@@ -279,25 +279,25 @@ Review: Even with more objects, the last one still has time to settle. Deliver r
 - **Perceptual effect**　Playful / Rhythmic
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/006.mp4) · [HTML](atlas.en.html#entry-006)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/006.mp4) · [HTML](atlas.en.html#entry-006)
 
-- **In this clip**　Squash and stretch preserve the silhouette’s area. The cast shadow tightens on contact and the leaf keeps bouncing.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 006 --output out`
-- **Reference scene**　Window light falls across the kitchen tiles. A fresh orange with its leaf attached drops onto a stone countertop, squashes, rebounds, and settles after a second contact.
+- **In this clip**　Balloon, pin, empty balloons, seamless backdrop and softbox reflection are drawn in shaders. Each frame sets one vertical scale; horizontal scale follows from constant volume.
+- **Source**　[films/006/film.js](studio/films/006/film.js) · `node guide/kit/kit.mjs render studio/films/006 --force`
+- **Reference scene**　In a bright yellow studio a cobalt water balloon drops, squashes and bounces lower each time, then lands beside a red push pin, its bulging side stopping just short of the point.
 - **Uses or shot design**　A shape flattens under load and stretches as it leaves the ground, giving it a sense of weight.
-- **Visual intent**　The countertop provides a fixed contact line. The orange's downward motion turns into a squash that spreads it sideways, then it rebounds to a nearly round shape.
-- **Implementation**　Scale along both axes about the contact point. The changes can approximately preserve area.
-- **Timing and parameters**　Make the shape flattest 1–2 frames after contact. Compress its height to about 80% while widening it to about 125%. Restore the original proportions about 0.15 seconds after takeoff.
-- **Troubleshooting**　If the orange seems to sink into the counter, move the squash pivot to the bottom and raise the silhouette on both sides as it flattens. Step through contact: the lowest point should touch the counter, with a gap appearing only on rebound.
-- **Playback check**　The contact edge stays against the supporting surface. Products that need accurate representation retain their true proportions.
+- **Visual intent**　Flat as a dish on impact and pear-shaped on take-off, it reads as full of water. The pin makes every widening a small scare.
+- **Implementation**　Scale height by h and width by 1 over the square root of h, pivoting at the contact point; raise the lowest point only in flight. Squash fast, recover with acceleration, settle with a damped cosine.
+- **Timing and parameters**　Contacts at 0.45, 1.36 and 2.06 s. Flattest at about 54% height and 136% width, leaving the floor about 0.2 s after impact at 124% height; after the third landing it wobbles about 2.5 times a second and fades. Total 4 s.
+- **Troubleshooting**　If it looks like a hard ball, squash further and add wobble. If it seems to change size, check the inverse square root. If the pin goes unnoticed, enlarge it and aim the point at the balloon.
+- **Playback check**　Step through the lowest point: it touches the floor on contact and only gaps in flight; at 2.17 s a visible gap remains before the needle.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 108-frame shot at 24 fps (1280 × 720) using Squash and Stretch. Reference scene: Window light falls across the kitchen tiles. A fresh orange with its leaf attached drops onto a stone countertop, squashes, rebounds, and settles after a second contact.
-Implementation: Scale along both axes about the contact point. The changes can approximately preserve area.
-Timing: Make the shape flattest 1–2 frames after contact. Compress its height to about 80% while widening it to about 125%. Restore the original proportions about 0.15 seconds after takeoff.
-Review: The contact edge stays against the supporting surface. Products that need accurate representation retain their true proportions. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Squash and Stretch. Reference scene: In a bright yellow studio a cobalt water balloon drops, squashes and bounces lower each time, then lands beside a red push pin, its bulging side stopping just short of the point.
+Implementation: Scale height by h and width by 1 over the square root of h, pivoting at the contact point; raise the lowest point only in flight. Squash fast, recover with acceleration, settle with a damped cosine.
+Timing: Contacts at 0.45, 1.36 and 2.06 s. Flattest at about 54% height and 136% width, leaving the floor about 0.2 s after impact at 124% height; after the third landing it wobbles about 2.5 times a second and fades. Total 4 s.
+Review: Step through the lowest point: it touches the floor on contact and only gaps in flight; at 2.17 s a visible gap remains before the needle. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-007"></a>
@@ -309,25 +309,25 @@ Review: The contact edge stays against the supporting surface. Products that nee
 - **Perceptual effect**　Lifelike / Smooth
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/007.mp4) · [HTML](atlas.en.html#entry-007)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/007.mp4) · [HTML](atlas.en.html#entry-007)
 
-- **In this clip**　A sudden stop travels down the ribbon from its attachment to its free end.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 007 --output out`
-- **Reference scene**　A mint-green scooter brakes beside the seaside railing. The red-and-white ribbon at its tail settles from the attachment point out to the tip.
+- **In this clip**　Basin, ripples, caustics, fish, petal and shadows are drawn top-down in one shader. The body follows a curve; each tail segment takes the body's heading from slightly earlier, later toward the tip.
+- **Source**　[films/007/film.js](studio/films/007/film.js) · `node guide/kit/kit.mjs render studio/films/007 --force`
+- **Reference scene**　In a blue-and-white porcelain basin a vermilion goldfish darts after a petal and stops short. Its long veil tail keeps rushing forward and swings back. The fish then nips the petal.
 - **Uses or shot design**　The main subject stops first, with the tail or attachments settling a little later.
-- **Visual intent**　The scooter stops first. The ribbon catches up progressively from its root to its tip, with the loosest movement at the free end.
-- **Implementation**　For each node in the chain, sample the driving trajectory at an earlier time. Increase the delay toward the tip.
-- **Timing and parameters**　Take the frame where the wheels stop as time zero. Let the ribbon root follow the scooter, the middle lag by about 2 frames, and the tip by about 4–6 frames. Start by halving the amplitude on each successive swing.
-- **Troubleshooting**　If the ribbon swings like a rigid wiper blade, reduce the swing at its root and put the widest arc in the final third. On the frame where the wheels stop, the ribbon tip should still be moving forward.
-- **Playback check**　Motion at the tip dies away gradually, and the attachment point stays connected.
+- **Visual intent**　The body halts first; the tail arrives late, flares and settles. The softness reads at once and the frame stays alive after the stop.
+- **Implementation**　Integrate speed for the body. For each tail segment read heading and speed at time minus a lag that grows along the tail, and add a decaying sine at the brake so it flares and returns.
+- **Timing and parameters**　Dart from 0.35 s, stopped by 2.05 s; lag from 0 to 0.24 s root to tip; after the stop one flare, one return and a smaller swing, each about half the last; nip at 3.05 s. Total 4.5 s.
+- **Troubleshooting**　If it looks stiff, increase tip lag and amplitude. If it thrashes, drop the integrated spring chain for a damped swing computed from time. Draw each segment from the previous end so it never detaches.
+- **Playback check**　Step through 1.9 to 2.6 s: on the frames where the head stops, the tip is still travelling forward and the tail stays attached.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Follow-Through and Overlapping Action. Reference scene: A mint-green scooter brakes beside the seaside railing. The red-and-white ribbon at its tail settles from the attachment point out to the tip.
-Implementation: For each node in the chain, sample the driving trajectory at an earlier time. Increase the delay toward the tip.
-Timing: Take the frame where the wheels stop as time zero. Let the ribbon root follow the scooter, the middle lag by about 2 frames, and the tip by about 4–6 frames. Start by halving the amplitude on each successive swing.
-Review: Motion at the tip dies away gradually, and the attachment point stays connected. Deliver runnable code and the rendered MP4.
+Create a 108-frame shot at 24 fps (1280 × 720) using Follow-Through and Overlapping Action. Reference scene: In a blue-and-white porcelain basin a vermilion goldfish darts after a petal and stops short. Its long veil tail keeps rushing forward and swings back. The fish then nips the petal.
+Implementation: Integrate speed for the body. For each tail segment read heading and speed at time minus a lag that grows along the tail, and add a decaying sine at the brake so it flares and returns.
+Timing: Dart from 0.35 s, stopped by 2.05 s; lag from 0 to 0.24 s root to tip; after the stop one flare, one return and a smaller swing, each about half the last; nip at 3.05 s. Total 4.5 s.
+Review: Step through 1.9 to 2.6 s: on the frames where the head stops, the tip is still travelling forward and the tail stays attached. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-008"></a>
@@ -341,23 +341,23 @@ Review: Motion at the tip dies away gradually, and the attachment point stays co
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/008.mp4) · [HTML](atlas.en.html#entry-008)
 
-- **In this clip**　The lantern pivots about the hook. The flame and the pool of light in the grass brighten together.
-- **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 008 --output out`
-- **Reference scene**　A copper kerosene lantern hangs from a pine branch in the blue night. It sways slowly as the flame and its pool of light on the grass brighten and dim together.
+- **In this clip**　Robot, screw, lamp, pegboard and tools are drawn in shaders, the screen face from glowing shapes. Periodic functions drive breath, head and antenna, with the peek and kick layered on top.
+- **Source**　[films/008/film.js](studio/films/008/film.js) · `node guide/kit/kit.mjs render studio/films/008 --force`
+- **Reference scene**　On a night-time workbench a small mint-white robot dozes, its chest rising and falling. A brass screw rolls to its foot; it opens one eye, then the other, looks, kicks the screw away and goes back to sleep.
 - **Uses or shot design**　Add subtle cyclic motion to an otherwise still interface, ornament, or character.
-- **Visual intent**　The lantern's hanging point stays fixed on the pine branch. The body sways gently and the flame brightens and dims slowly, with the surrounding trees visible throughout.
-- **Implementation**　Drive scale or angle with a sine wave, fitting a whole number of cycles to the shot.
-- **Timing and parameters**　For a 4-second loop, try one full swing, about 3° to either side of the suspension point. Vary the halo radius by about 5%, with its peak near the turnaround on one side.
-- **Troubleshooting**　If the glow flashes like an alarm, reduce the brightness swing and broaden its peak. Play two loops back to back. The hanging point should stay on the branch and the brightness should carry smoothly across the seam.
-- **Playback check**　Position and velocity meet at the loop point while the body text stays stationary.
+- **Visual intent**　Even at rest it reads as alive: a slight swell of the body, a slow indicator glow, a swaying antenna. The interruption raises a smile and then everything returns.
+- **Implementation**　Give cyclic motion periods that divide the 6 s exactly so the loop closes. Wrap one-off actions in eases with zero speed at both ends that return to zero. Keep feet and seat anchored.
+- **Timing and parameters**　One breath every 3 s, two in all; the screw touches at 2.25 s, first eye at 2.55 s, second at 3.2 s, kick at 3.95 s, eyes closed by about 4.7 s. Total 6 s.
+- **Troubleshooting**　If the loop jumps, check periods divide the length and one-off moves end at zero. If it looks frozen, widen the chest swell and antenna sway. If the light flickers, narrow the glow range.
+- **Playback check**　Compare first and last frames side by side, then play twice and watch that speed is continuous across the seam.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Idle Breathing and Sway. Reference scene: A copper kerosene lantern hangs from a pine branch in the blue night. It sways slowly as the flame and its pool of light on the grass brighten and dim together.
-Implementation: Drive scale or angle with a sine wave, fitting a whole number of cycles to the shot.
-Timing: For a 4-second loop, try one full swing, about 3° to either side of the suspension point. Vary the halo radius by about 5%, with its peak near the turnaround on one side.
-Review: Position and velocity meet at the loop point while the body text stays stationary. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Idle Breathing and Sway. Reference scene: On a night-time workbench a small mint-white robot dozes, its chest rising and falling. A brass screw rolls to its foot; it opens one eye, then the other, looks, kicks the screw away and goes back to sleep.
+Implementation: Give cyclic motion periods that divide the 6 s exactly so the loop closes. Wrap one-off actions in eases with zero speed at both ends that return to zero. Keep feet and seat anchored.
+Timing: One breath every 3 s, two in all; the screw touches at 2.25 s, first eye at 2.55 s, second at 3.2 s, kick at 3.95 s, eyes closed by about 4.7 s. Total 6 s.
+Review: Compare first and last frames side by side, then play twice and watch that speed is continuous across the seam. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-009"></a>
@@ -429,25 +429,25 @@ Review: The full title reads in the correct order at a glance. Punctuation stays
 - **Perceptual effect**　Handmade / Smooth
 - **Use cases**　Opening / Ending
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/011.mp4) · [HTML](atlas.en.html#entry-011)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/011.mp4) · [HTML](atlas.en.html#entry-011)
 
-- **In this clip**　A gilded nib follows a resampled path. Downstrokes widen, then the pen returns to dot the i and underline the name.
-- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 011 --output out`
-- **Reference scene**　A coastal postcard opens on a wooden table. Blue-black ink traces the connected letters of Mira, dots the i and draws a long underline.
+- **In this clip**　The handwriting is a set of time-stamped centerlines, rasterized into a height field on the GPU every frame, then shaded with refraction, highlights and shadows. A thread of syrup from the spout lands on the current pen point. For the lift, the same height field turns upright as a thin sheet.
+- **Source**　[films/011/film.js](studio/films/011/film.js) · `node guide/kit/kit.mjs render studio/films/011 --force`
+- **Reference scene**　At a sugar-painting stall in a night market, a copper ladle pours amber syrup onto a stone slab, writing Lina in one flowing script, dotting the i and drawing a long underline. A bamboo stick is pressed on, and the whole name is lifted against the lanterns, where it glows.
 - **Uses or shot design**　A pen tip follows the original stroke order to complete a signature or inscription.
-- **Visual intent**　Mira's name appears to flow from the pen in one continuous gesture. The connected letters form first. The dot over the i and the underline finish the signature.
-- **Implementation**　Supply the stroke centerlines and their drawing order. Reveal the ink with a path clip and let pen pressure control stroke width.
-- **Timing and parameters**　As a starting point, spend about 70% of the writing time on the letters, moving more slowly through turns than along straight strokes. Give the dot about 2 frames to land, then draw the underline from left to right in about 0.25 seconds.
-- **Troubleshooting**　If ink appears beside the pen before it reaches a neighboring stroke, clip the two stroke segments separately and narrow the reveal. In slow motion, the second stroke at a crossing should appear only when the pen tip reaches it.
-- **Playback check**　The turns follow the actual writing order, and thick strokes never reveal a neighboring stroke prematurely.
+- **Visual intent**　Viewers first see the thread touch the stone and pull a stroke out of it, then watch the letters join in one gesture. The dot and underline finish the signature, and the written name becomes a glowing object you could hold.
+- **Implementation**　Define the stroke order with Bézier centerlines, sample a point every 2 pixels and store when the pen reaches it. Draw only the segments reached by the current frame, combine them with max blending, thicken downstrokes, slow down on turns, then blur the field slightly and derive normals.
+- **Timing and parameters**　Letters from 0.4 to 3.12 s. The dot lands at 3.46 s and spreads in about 2 frames, a hair-thin tail follows from 3.54 to 3.70 s, and the underline runs left to right from 3.98 to 4.38 s. The stick sticks at 4.8 s, the lift lasts from 4.98 to 5.95 s, and the shot holds until 7 s.
+- **Troubleshooting**　If a second stroke shows up early at a crossing, clip segments by their timestamps instead of masking the whole path. If the writing tool hides the pen point, let it travel slightly ahead of the landing point, toward the side that has not been written yet.
+- **Playback check**　Step through and confirm the landing point always sits at the end of the written line. At the crossing on the lower left of the L, the second stroke should appear only after the thread arrives. Downstrokes should be clearly heavier than upstrokes.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Animated Handwritten Signature. Reference scene: A coastal postcard opens on a wooden table. Blue-black ink traces the connected letters of Mira, dots the i and draws a long underline.
-Implementation: Supply the stroke centerlines and their drawing order. Reveal the ink with a path clip and let pen pressure control stroke width.
-Timing: As a starting point, spend about 70% of the writing time on the letters, moving more slowly through turns than along straight strokes. Give the dot about 2 frames to land, then draw the underline from left to right in about 0.25 seconds.
-Review: The turns follow the actual writing order, and thick strokes never reveal a neighboring stroke prematurely. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Animated Handwritten Signature. Reference scene: At a sugar-painting stall in a night market, a copper ladle pours amber syrup onto a stone slab, writing Lina in one flowing script, dotting the i and drawing a long underline. A bamboo stick is pressed on, and the whole name is lifted against the lanterns, where it glows.
+Implementation: Define the stroke order with Bézier centerlines, sample a point every 2 pixels and store when the pen reaches it. Draw only the segments reached by the current frame, combine them with max blending, thicken downstrokes, slow down on turns, then blur the field slightly and derive normals.
+Timing: Letters from 0.4 to 3.12 s. The dot lands at 3.46 s and spreads in about 2 frames, a hair-thin tail follows from 3.54 to 3.70 s, and the underline runs left to right from 3.98 to 4.38 s. The stick sticks at 4.8 s, the lift lasts from 4.98 to 5.95 s, and the shot holds until 7 s.
+Review: Step through and confirm the landing point always sits at the end of the written line. At the crossing on the lower left of the L, the second stroke should appear only after the thread arrives. Downstrokes should be clearly heavier than upstrokes. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-012"></a>
@@ -459,25 +459,25 @@ Review: The turns follow the actual writing order, and thick strokes never revea
 - **Perceptual effect**　Showy / Rhythmic / Focused
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 113 frames · silent · [MP4](media/012.mp4) · [HTML](atlas.en.html#entry-012)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/012.mp4) · [HTML](atlas.en.html#entry-012)
 
-- **In this clip**　Gold fills the hollow letters from below while concentric sound waves move behind the counters.
-- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 012 --output out`
-- **Reference scene**　On a poster for a late-night show, the four hollow letters of ECHO stand in front of concentric sound waves. After the accented beat, bright gold fills the strokes from the bottom up.
+- **In this clip**　The empty glass letters read as outlines first. On the accent, a foaming liquid line shoots from the bottom to the top; bubbles keep rising and droplets slowly form on the glass. The openings in O, D and A stay clear.
+- **Source**　[films/012/film.js](studio/films/012/film.js) · `node guide/kit/kit.mjs render studio/films/012 --force`
+- **Reference scene**　In a turquoise studio at noon, four hollow glass letters spelling SODA stand on metal sockets on a white counter. A tap lever is pulled, orange soda surges up through the strokes, the bottle caps pop one by one and a striped straw drops into the O.
 - **Uses or shot design**　Letter outlines appear first and fill on the accented beat.
-- **Visual intent**　The ECHO letters first glow like fine metal wire. On the accented beat, gold fills the strokes, while the opening in the O still shows the dark background.
-- **Implementation**　Draw the outline and fill on separate layers. Animate stroke progress and fill opacity frame by frame.
-- **Timing and parameters**　Draw the outer contour in 0.5 seconds and hold the hollow shape for about 0.2 seconds. After the accented beat, bring the fill up over 3–5 frames, then immediately dim the outline.
-- **Troubleshooting**　If the solid letters merge into a gold block, narrow the outline and glow, and confine the brightening to the strokes. At phone-preview size, the hole in the O and the opening in the C should both remain clear.
-- **Playback check**　Narrow counters inside letters stay recognizable at the final delivery size.
+- **Visual intent**　Make outline-to-fill physical: empty, there is only the edge of the glass; filled, the letters are solid.
+- **Implementation**　One fragment shader raymarches rounded extrusions of 2D letter distance fields as glass shells, integrates liquid colour inside them up to an animated surface, and computes sun shadows and counter reflections analytically. Foam spray is drawn on a 2D canvas.
+- **Timing and parameters**　4.5 s. Letters land at 0.26–0.56 s; they stay empty until 1.15 s; the lever winds up and pulls at 0.86–1.15 s; filling runs right to left, 0.065 s apart, 0.4 s each; caps pop at 1.75–2.02 s; the straw settles at 2.85 s.
+- **Troubleshooting**　Lever swing and cap velocities were narrowed to stay inside the frame, and the counter reflection was toned down.
+- **Playback check**　Frames through the fill were inspected: the surface moves continuously with no clipping; motion analysis reports no jumps.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 113-frame shot at 24 fps (1280 × 720) using Outline-to-Fill Reveal. Reference scene: On a poster for a late-night show, the four hollow letters of ECHO stand in front of concentric sound waves. After the accented beat, bright gold fills the strokes from the bottom up.
-Implementation: Draw the outline and fill on separate layers. Animate stroke progress and fill opacity frame by frame.
-Timing: Draw the outer contour in 0.5 seconds and hold the hollow shape for about 0.2 seconds. After the accented beat, bring the fill up over 3–5 frames, then immediately dim the outline.
-Review: Narrow counters inside letters stay recognizable at the final delivery size. Deliver runnable code and the rendered MP4.
+Create a 108-frame shot at 24 fps (1280 × 720) using Outline-to-Fill Reveal. Reference scene: In a turquoise studio at noon, four hollow glass letters spelling SODA stand on metal sockets on a white counter. A tap lever is pulled, orange soda surges up through the strokes, the bottle caps pop one by one and a striped straw drops into the O.
+Implementation: One fragment shader raymarches rounded extrusions of 2D letter distance fields as glass shells, integrates liquid colour inside them up to an animated surface, and computes sun shadows and counter reflections analytically. Foam spray is drawn on a 2D canvas.
+Timing: 4.5 s. Letters land at 0.26–0.56 s; they stay empty until 1.15 s; the lever winds up and pulls at 0.86–1.15 s; filling runs right to left, 0.065 s apart, 0.4 s each; caps pop at 1.75–2.02 s; the straw settles at 2.85 s.
+Review: Frames through the fill were inspected: the surface moves continuously with no clipping; motion analysis reports no jumps. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-013"></a>
@@ -489,25 +489,25 @@ Review: Narrow counters inside letters stay recognizable at the final delivery s
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Opening / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/013.mp4) · [HTML](atlas.en.html#entry-013)
+- **Media**　1280 × 720 · 24 fps · 103 frames · silent · [MP4](media/013.mp4) · [HTML](atlas.en.html#entry-013)
 
-- **In this clip**　Each letter closes its own gap. The coral flowers open as the type draws together.
-- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 013 --output out`
-- **Reference scene**　Five scattered black letterpress characters converge along the same baseline on a spring issue cover. A cluster of coral-red blossoms opens below the type area.
+- **In this clip**　The central O stays put while the others close in, the outer sheep travelling farther than the inner ones, quick to start and easing into place over the last half second. The dog runs across the foreground and lies down, tail wagging.
+- **Source**　[films/013/film.js](studio/films/013/film.js) · `node guide/kit/kit.mjs render studio/films/013 --force`
+- **Reference scene**　A sunny meadow seen from above at noon: five sheep with red letters painted on their backs graze apart. A sheepdog runs in and barks twice, the startled sheep bunch up, and their backs spell FLOCK; the middle one answers with a baa.
 - **Uses or shot design**　Widely spaced letters draw together and lock into the finished title.
-- **Visual intent**　The widely spaced letters of BLOOM draw together into the cover title. The central letter stays pinned in place while the letters on either side move toward it.
-- **Implementation**　Save the final layout first. Give each letter an offset based on its distance from the center, then animate that offset to zero.
-- **Timing and parameters**　Start the outer B and M about 0.7 character widths beyond their final positions. Offset the letters near the center by about half that distance. Settle them all within 0.5 seconds, slowing near the end.
-- **Troubleshooting**　If the title shifts again just after the letters come together, set the final frame with the intended kerning, then work backward to each starting position. The middle O must stay fixed relative to the cover's centerline.
-- **Playback check**　The final kerning matches the approved title.
+- **Visual intent**　Give the tightening of letter spacing a visible cause: a flock being herded together.
+- **Implementation**　An instanced 3D scene: each back is made of about two thousand small wool balls, tinted red where they fall inside a letter mask. Grass, flowers and fence are placed once; sheep and dog are posed every frame, with soft shadows, depth of field and motion blur accumulated over many samples.
+- **Timing and parameters**　4.3 s. Barks at 0.92 and 1.12 s; sheep set off between 1.18 and 1.5 s and are in place around 2.65 s; the middle sheep answers at 3.0 s; the camera pushes in slowly.
+- **Troubleshooting**　Start offsets are about 0.75 of a letter width for the outer sheep and half that for the inner ones; the resting dog was moved clear of the heads and the frame edge.
+- **Playback check**　Frames across the film show no sheep passing through one another; motion analysis reports no jumps.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 110-frame shot at 24 fps (1280 × 720) using Closing Letter Spacing. Reference scene: Five scattered black letterpress characters converge along the same baseline on a spring issue cover. A cluster of coral-red blossoms opens below the type area.
-Implementation: Save the final layout first. Give each letter an offset based on its distance from the center, then animate that offset to zero.
-Timing: Start the outer B and M about 0.7 character widths beyond their final positions. Offset the letters near the center by about half that distance. Settle them all within 0.5 seconds, slowing near the end.
-Review: The final kerning matches the approved title. Deliver runnable code and the rendered MP4.
+Create a 103-frame shot at 24 fps (1280 × 720) using Closing Letter Spacing. Reference scene: A sunny meadow seen from above at noon: five sheep with red letters painted on their backs graze apart. A sheepdog runs in and barks twice, the startled sheep bunch up, and their backs spell FLOCK; the middle one answers with a baa.
+Implementation: An instanced 3D scene: each back is made of about two thousand small wool balls, tinted red where they fall inside a letter mask. Grass, flowers and fence are placed once; sheep and dog are posed every frame, with soft shadows, depth of field and motion blur accumulated over many samples.
+Timing: 4.3 s. Barks at 0.92 and 1.12 s; sheep set off between 1.18 and 1.5 s and are in place around 2.65 s; the middle sheep answers at 3.0 s; the camera pushes in slowly.
+Review: Frames across the film show no sheep passing through one another; motion analysis reports no jumps. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-014"></a>
@@ -519,25 +519,25 @@ Review: The final kerning matches the approved title. Deliver runnable code and 
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Data explanation / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/014.mp4) · [HTML](atlas.en.html#entry-014)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/014.mp4) · [HTML](atlas.en.html#entry-014)
 
-- **In this clip**　The reels brake at different times, with the colon and reflected light held in place.
-- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 014 --output out`
-- **Reference scene**　Under a station canopy, a mechanical time display rolls from 04:18 to 06:42. The orange colon stays fixed as the digit wheels settle one after another.
+- **In this clip**　All four wheels start together and brake from left to right about 0.1 s apart, the right-hand ones travelling farther; the lock jolts at each stop. At rest each window holds exactly one letter at equal width.
+- **Source**　[films/014/film.js](studio/films/014/film.js) · `node guide/kit/kit.mjs render studio/films/014 --force`
+- **Reference scene**　In morning sun before a yellow roller shutter, a brass combination lock holds a chain to a cobalt-blue bicycle. A winding key on the side is twisted and released; four wheels roll from LOCK to OPEN, the shackle springs open and the chain slides away.
 - **Uses or shot design**　A column of characters rolls vertically until the selected digit or word stops within the window.
-- **Visual intent**　Each hour and minute position has its own mechanical wheel. They settle into an aligned 06:42, with the colon providing a stationary reference.
-- **Implementation**　Clip repeated columns of characters to fixed windows and interpolate each vertical offset to an exact cell boundary.
-- **Timing and parameters**　Align the digits on cells of equal height. Let the minutes units wheel roll through more cells than the hours tens wheel. Stagger the stops by 0.08–0.12 seconds, then hold the reading for 0.6 seconds.
-- **Troubleshooting**　If part of a neighboring digit still shows above or below the stopped display, snap the final offset to an integer multiple of the cell height and tighten the crop. Freeze the result and check that 0, 6, 4 and 2 share a baseline.
-- **Playback check**　At rest, no edge of an adjacent cell shows and the digit positions have consistent widths.
+- **Visual intent**　Give rolling type a visible mechanism and a payoff: land on the right word and the lock opens.
+- **Implementation**　One fragment shader raymarches the lock body, bezels, shackle, chain, frame and wheel as distance fields; the letter wheels are cylinders that sample a letter atlas by rotation angle. Several sub-frames are averaged for motion blur.
+- **Timing and parameters**　4 s. The key winds at 0.28–0.66 s; wheels start at 0.72 s and stop with a small detent bounce at 1.86, 1.96, 2.06 and 2.17 s; the shackle pops at 2.40 s and swings at 2.62–3.04 s; the chain drops from 2.66 s; the camera eases back at 2.3–3.05 s.
+- **Troubleshooting**　Divider lines between letter cells were removed so no neighbouring edge shows at rest; the shackle spring and the camera pull-back were softened.
+- **Playback check**　Consecutive frames through the unlocking move continuously; motion analysis reports no jumps.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Rolling Type. Reference scene: Under a station canopy, a mechanical time display rolls from 04:18 to 06:42. The orange colon stays fixed as the digit wheels settle one after another.
-Implementation: Clip repeated columns of characters to fixed windows and interpolate each vertical offset to an exact cell boundary.
-Timing: Align the digits on cells of equal height. Let the minutes units wheel roll through more cells than the hours tens wheel. Stagger the stops by 0.08–0.12 seconds, then hold the reading for 0.6 seconds.
-Review: At rest, no edge of an adjacent cell shows and the digit positions have consistent widths. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Rolling Type. Reference scene: In morning sun before a yellow roller shutter, a brass combination lock holds a chain to a cobalt-blue bicycle. A winding key on the side is twisted and released; four wheels roll from LOCK to OPEN, the shackle springs open and the chain slides away.
+Implementation: One fragment shader raymarches the lock body, bezels, shackle, chain, frame and wheel as distance fields; the letter wheels are cylinders that sample a letter atlas by rotation angle. Several sub-frames are averaged for motion blur.
+Timing: 4 s. The key winds at 0.28–0.66 s; wheels start at 0.72 s and stop with a small detent bounce at 1.86, 1.96, 2.06 and 2.17 s; the shackle pops at 2.40 s and swings at 2.62–3.04 s; the chain drops from 2.66 s; the camera eases back at 2.3–3.05 s.
+Review: Consecutive frames through the unlocking move continuously; motion analysis reports no jumps. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-015"></a>
@@ -579,25 +579,25 @@ Review: The title is legible at the start and the enlarging mask edge remains sh
 - **Perceptual effect**　Smooth / High contrast
 - **Use cases**　Opening / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/016.mp4) · [HTML](atlas.en.html#entry-016)
+- **Media**　1280 × 720 · 24 fps · 101 frames · silent · [MP4](media/016.mp4) · [HTML](atlas.en.html#entry-016)
 
-- **In this clip**　The copper baseline stays fixed while weight, width and slant change in separate phases.
-- **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 016 --output out`
-- **Reference scene**　On a typesetting table, the skeleton of WAVE expands sideways. Its strokes grow heavier and lean right while their feet stay on a brass-colored baseline.
+- **In this clip**　The first stroke only widens the word, the second swells the strokes, the third adds more weight and leans it right. The feet stay on one line on the floor, the counters of P and U stay open, and the latex brightens from dark red as it stretches.
+- **Source**　[films/016/film.js](studio/films/016/film.js) · `node guide/kit/kit.mjs render studio/films/016 --force`
+- **Reference scene**　In a bubble-gum-pink studio, skinny red balloons twisted into PUFF stand on the floor with a hand pump hooked to them. Three strokes of the pump make the letters wider, then heavier, then slanted, and the four knots spurt confetti.
 - **Uses or shot design**　Vary a typeface's width, weight, or slant continuously to emphasize a change of tone.
-- **Visual intent**　The narrow letters of WAVE gradually widen, gain weight and lean forward. The baseline and composing table stay fixed, so the change in weight is easy to see.
-- **Implementation**　Choose a font with the required variation axes. Interpolate the axis values frame by frame while keeping the baseline fixed.
-- **Timing and parameters**　Try a variation lasting about 0.8 seconds. Increase width in the first half, then bring weight and slant to their targets in the second half. Hold each end for about 0.3 seconds so the letterforms can be compared.
-- **Troubleshooting**　If a letter's enclosed space closes up during the transition, reduce the final weight, then fine-tune the width axis. On the heaviest frame, check the opening inside the A, the inner angles of the W and the shared baseline.
-- **Playback check**　Extreme weights preserve the counters, and neighboring text stays in place.
+- **Visual intent**　Turn variable-font axes into a physical action: each pump stroke drives one change.
+- **Implementation**　One fragment shader raymarches the letters as chains of capsules along stroke centrelines: endpoints follow width and slant, and radius is the weight. Soft shadows, latex highlights and the studio reflection are computed live; confetti is projected onto a 2D canvas.
+- **Timing and parameters**　4.2 s. The handle winds up at 0.3–0.75 s; it pushes down at 0.78, 1.20 and 1.62 s, each change arriving 0.07 s later and taking about 0.24 s with overshoot; confetti bursts from 2.42 s, 0.11 s apart; the final form then quivers.
+- **Troubleshooting**　Curved strokes were subdivided further and joined without blending to remove bumps, and finer shadow steps with looser bounds removed blocky patterns on the wall.
+- **Playback check**　Sampled frames of both ends and the middle show a steady baseline and open counters; motion analysis reports no jumps.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Glyph Morph. Reference scene: On a typesetting table, the skeleton of WAVE expands sideways. Its strokes grow heavier and lean right while their feet stay on a brass-colored baseline.
-Implementation: Choose a font with the required variation axes. Interpolate the axis values frame by frame while keeping the baseline fixed.
-Timing: Try a variation lasting about 0.8 seconds. Increase width in the first half, then bring weight and slant to their targets in the second half. Hold each end for about 0.3 seconds so the letterforms can be compared.
-Review: Extreme weights preserve the counters, and neighboring text stays in place. Deliver runnable code and the rendered MP4.
+Create a 101-frame shot at 24 fps (1280 × 720) using Glyph Morph. Reference scene: In a bubble-gum-pink studio, skinny red balloons twisted into PUFF stand on the floor with a hand pump hooked to them. Three strokes of the pump make the letters wider, then heavier, then slanted, and the four knots spurt confetti.
+Implementation: One fragment shader raymarches the letters as chains of capsules along stroke centrelines: endpoints follow width and slant, and radius is the weight. Soft shadows, latex highlights and the studio reflection are computed live; confetti is projected onto a 2D canvas.
+Timing: 4.2 s. The handle winds up at 0.3–0.75 s; it pushes down at 0.78, 1.20 and 1.62 s, each change arriving 0.07 s later and taking about 0.24 s with overshoot; confetti bursts from 2.42 s, 0.11 s apart; the final form then quivers.
+Review: Sampled frames of both ends and the middle show a steady baseline and open counters; motion analysis reports no jumps. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-017"></a>
@@ -610,25 +610,24 @@ Review: Extreme weights preserve the counters, and neighboring text stays in pla
 - **Use cases**　Captions / Talking heads and interviews
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/017.mp4) · [HTML](atlas.en.html#entry-017)
-- **English captions**　[WebVTT](media/captions/017.en.vtt)
 
-- **In this clip**　A word-sized highlight uses the voice timing. The speaker’s pauses clear it without removing the line.
-- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 017 --output out`
-- **Reference scene**　In a podcast studio on a rainy night, a speaker wears headphones beside the microphone. Each word lights up as it is spoken.
+- **In this clip**　The whole line stays readable. The boots land exactly as each word starts, the word turns yellow with a warm rim within a frame or two and returns to white in the pauses; droplets and ripples mark each landing.
+- **Source**　[films/017/film.js](studio/films/017/film.js) · `node guide/kit/kit.mjs render studio/films/017 --force`
+- **Reference scene**　Four wet stepping stones stand in shallow water just after rain, painted with the Chinese line “The rain has stopped, let's set off now”. A pair of red rain boots hops from stone to stone with the voice; the stepped-on word turns yellow, and at the end they splash into the water.
 - **Uses or shot design**　The word being spoken changes color while the surrounding words remain visible for context.
-- **Visual intent**　The complete subtitle line establishes where to read. The highlight follows the speaker from “The rain has stopped” to “set off,” with a breath at the comma.
-- **Implementation**　Find the active word in a table of word-level start and end times. Lay out the whole line first, then change the active word's style.
-- **Timing and parameters**　Mark the actual onset of each spoken word and change color over 1–2 frames around that onset. During the pause at the comma, keep the previous group highlighted or return to the base color. Switch when the speaker starts “we.”
-- **Troubleshooting**　If the highlight leads the speaker's mouth, align the timing to a clearly articulated word onset and then check each word. The full sentence should read with the sound off. With the sound on, each highlight should coincide with the lip movement.
-- **Playback check**　The highlights follow both fast delivery and pauses. Sentence-level SRT files need additional word timing.
+- **Visual intent**　Give the spoken word a visible pointer: wherever the foot lands is where the sentence is.
+- **Implementation**　Word onsets and ends are measured from the energy envelope of the voice track. One fragment shader draws stones, boots, reflective water and ripples, with the words printed from a texture; droplets are projected onto a 2D canvas. Voice and splashes are combined into one audio track.
+- **Timing and parameters**　5 s. Onsets at 0.64, 1.76, 2.44 and 3.12 s; ends at 1.34, 2.20, 2.90 and 3.68 s; each jump starts about 0.3 s before landing; colour in 0.055 s, out 0.12 s; the final splash is at 4.22 s.
+- **Troubleshooting**　The boot tops were opened and the boots enlarged, the ray start raised so they are not clipped mid-air, and the last landing moved to the foreground so it does not cover the final word.
+- **Playback check**　Sampled frames of take-offs and landings show no interpenetration; motion analysis reports no jumps; the film carries a mono AAC track.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Word-by-Word Highlighting. Reference scene: In a podcast studio on a rainy night, a speaker wears headphones beside the microphone. Each word lights up as it is spoken.
-Implementation: Find the active word in a table of word-level start and end times. Lay out the whole line first, then change the active word's style.
-Timing: Mark the actual onset of each spoken word and change color over 1–2 frames around that onset. During the pause at the comma, keep the previous group highlighted or return to the base color. Switch when the speaker starts “we.”
-Review: The highlights follow both fast delivery and pauses. Sentence-level SRT files need additional word timing. Deliver runnable code and the rendered MP4.
+Create a 120-frame shot at 24 fps (1280 × 720) using Word-by-Word Highlighting. Reference scene: Four wet stepping stones stand in shallow water just after rain, painted with the Chinese line “The rain has stopped, let's set off now”. A pair of red rain boots hops from stone to stone with the voice; the stepped-on word turns yellow, and at the end they splash into the water.
+Implementation: Word onsets and ends are measured from the energy envelope of the voice track. One fragment shader draws stones, boots, reflective water and ripples, with the words printed from a texture; droplets are projected onto a 2D canvas. Voice and splashes are combined into one audio track.
+Timing: 5 s. Onsets at 0.64, 1.76, 2.44 and 3.12 s; ends at 1.34, 2.20, 2.90 and 3.68 s; each jump starts about 0.3 s before landing; colour in 0.055 s, out 0.12 s; the final splash is at 4.22 s.
+Review: Sampled frames of take-offs and landings show no interpenetration; motion analysis reports no jumps; the film carries a mono AAC track. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-018"></a>
@@ -732,25 +731,25 @@ Review: Long names remain complete, and the lower third leaves the mouth and imp
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Captions / Product showcase / Tutorial / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/021.mp4) · [HTML](atlas.en.html#entry-021)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/021.mp4) · [HTML](atlas.en.html#entry-021)
 
-- **In this clip**　A ring stays centered on the little pulley. The label trails the moving gear but remains inside the shot.
-- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 021 --output out`
-- **Reference scene**　A bicycle glides past a workshop tool wall. The leader tip stays on the rear derailleur's pulley wheel while the label follows with a slight delay.
+- **In this clip**　White leader lines and rings stay pinned to the kingfisher's eye and the fish's head while the labels spring after them about 0.18 seconds late, and a dotted track trails the tip during the dive. When water and bubbles hide a target, its line retracts, its label moves aside to wait and the green dot turns amber. Both lines snap back as the bird bursts out with the fish.
+- **Source**　[films/021/film.js](studio/films/021/film.js) · `node guide/kit/kit.mjs render studio/films/021 --force`
+- **Reference scene**　A pond at dawn, seen half above and half below the waterline. A kingfisher dives from a dead branch, seizes a small fish and flies to a second perch, with a leader line following each of them.
 - **Uses or shot design**　A text bubble or arrow follows a moving person or component.
-- **Visual intent**　The leader tip stays on the derailleur below the rear wheel. The label follows more slowly beside it, so viewers can read the text and still identify the part.
-- **Implementation**　Supply tracked points or manual keyframes. Lay out the labels to avoid collisions and connect the leader lines to their anchors.
-- **Timing and parameters**　Keep the leader tip on the part frame by frame, and smooth the label box's follow motion over about 0.12 seconds. When the vehicle body hides the part, retract the tip. Reconnect it once the same part reappears.
-- **Troubleshooting**　If the line wanders between the rim and the gears, track a feature fixed to the derailleur housing. Follow only the tip as the bicycle passes the workbench. It should stay on the same part of the housing.
-- **Playback check**　Before and after occlusion the leader points to the same subject. Label jitter should stay smaller than the movement it is tracking.
+- **Visual intent**　Viewers first learn the two targets, then see that the tip holds firm while the label runs half a beat behind. When the lines drop and return to the same bird and the same fish, it is clear the identity was never swapped.
+- **Implementation**　Give each target an anchor for every frame (from tracked points or hand-set keyframes on live footage) and draw the ring and line end directly on it. Run anchor plus offset through a second-order spring to place the label, precomputed at a fixed time step. While a target is lost, freeze the label or move it to a parking spot, and push two labels apart vertically if they come too close.
+- **Timing and parameters**　Lock the bird at 0.26 s and the fish at 1.3 s. Use a 1.35 Hz label spring with damping 0.78. On loss, retract the line in 0.14 s, open four corner brackets and blink the dot 2.2 times a second. On reacquisition, extend the line in 0.13 s and shrink the ring from 2.4 times its size.
+- **Troubleshooting**　If labels shake or ghost, draw them and their lines at whole-frame times and leave them out of motion blur. If two labels collide, give them separate offsets and enforce a minimum gap. If a returning line sweeps across the subject, park the waiting label beside the spot where the target will reappear.
+- **Playback check**　Step through frame by frame and confirm the tip stays on the eye. Between 2.0 and 3.4 seconds, each line should drop and return on the same target. In the dive the label should clearly trail behind, and no label should enter the top right corner.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Tracked Callout and Leader Line. Reference scene: A bicycle glides past a workshop tool wall. The leader tip stays on the rear derailleur's pulley wheel while the label follows with a slight delay.
-Implementation: Supply tracked points or manual keyframes. Lay out the labels to avoid collisions and connect the leader lines to their anchors.
-Timing: Keep the leader tip on the part frame by frame, and smooth the label box's follow motion over about 0.12 seconds. When the vehicle body hides the part, retract the tip. Reconnect it once the same part reappears.
-Review: Before and after occlusion the leader points to the same subject. Label jitter should stay smaller than the movement it is tracking. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Tracked Callout and Leader Line. Reference scene: A pond at dawn, seen half above and half below the waterline. A kingfisher dives from a dead branch, seizes a small fish and flies to a second perch, with a leader line following each of them.
+Implementation: Give each target an anchor for every frame (from tracked points or hand-set keyframes on live footage) and draw the ring and line end directly on it. Run anchor plus offset through a second-order spring to place the label, precomputed at a fixed time step. While a target is lost, freeze the label or move it to a parking spot, and push two labels apart vertically if they come too close.
+Timing: Lock the bird at 0.26 s and the fish at 1.3 s. Use a 1.35 Hz label spring with damping 0.78. On loss, retract the line in 0.14 s, open four corner brackets and blink the dot 2.2 times a second. On reacquisition, extend the line in 0.13 s and shrink the ring from 2.4 times its size.
+Review: Step through frame by frame and confirm the tip stays on the eye. Between 2.0 and 3.4 seconds, each line should drop and return on the same target. In the dive the label should clearly trail behind, and no label should enter the top right corner. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-022"></a>
@@ -762,25 +761,25 @@ Review: Before and after occlusion the leader points to the same subject. Label 
 - **Perceptual effect**　Focused / Handmade
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/022.mp4) · [HTML](atlas.en.html#entry-022)
+- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/022.mp4) · [HTML](atlas.en.html#entry-022)
 
-- **In this clip**　A chisel tip highlights the date. A red pen then follows an open loop around B12 and lifts off the card.
-- **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 022 --output out`
-- **Reference scene**　On a wooden table, a highlight sweeps across the check-in date on a camping reservation. A red pen then circles campsite B12.
+- **In this clip**　A lime chisel tip lands at an angle and brushes across the whole time in 0.34 s, leaving a pool of ink where it starts and ragged top and bottom edges. A red pen follows an open hand-drawn ellipse for 0.42 s and flicks past its own starting point. Both marks multiply onto the ticket, so the lettering stays black.
+- **Source**　[films/022/film.js](studio/films/022/film.js) · `node guide/kit/kit.mjs render studio/films/022 --force`
+- **Reference scene**　A train ticket lies on a blue painted table by a window in the morning. A highlighter sweeps across the 07:40 departure time, a red pen circles platform 3, and the ticket is picked up for a closer look.
 - **Uses or shot design**　A drawn circle, underline, or transparent marker sweeps over a key field.
-- **Visual intent**　The reservation directs the eye to the check-in date first, then to B12. The highlighter sits beneath the lettering, and a rim of white paper separates the campsite number from the red circle.
-- **Implementation**　Construct the path from the target bounds. Reveal the brushstroke up to its current length and draw the body text on a separate layer.
-- **Timing and parameters**　Sweep across the entire date in 0.3 seconds, pause for about 0.2 seconds, then circle B12 in 0.35 seconds. Start with about half a stroke width of clearance between the red circle and the digits.
-- **Troubleshooting**　If the ink turns the digit 1 into a block, put the highlight under the type and enlarge the red circle. Zoom out to the whole page and check that the date and B12 still read in that order.
-- **Playback check**　The order of highlights follows the narration and the marks leave the numbers legible.
+- **Visual intent**　The eye goes to the time first and the platform second, as if someone were marking the two things that matter right in front of you. After both marks the ticket still reads word for word.
+- **Implementation**　Build each mark from the bounds of its target. The highlight is a quadrilateral with noisy edges whose right end advances with progress, and the circle is a list of ellipse points revealed up to the current progress, both blended with multiply. Read the pen tip from the same progress value and let its height above the paper drive the offset and blur of its shadow.
+- **Timing and parameters**　Highlight from 0.82 to 1.16 s, change pens, then circle from 2.02 to 2.44 s. At 3.45 s dip the ticket slightly and lift it over 0.6 s. The camera pushes in on the time, pans to the platform, pulls back to the whole ticket and eases in as it rises.
+- **Troubleshooting**　If the highlight greys out the type, use multiply instead of laying a translucent color over it. If the red loop crowds a nearby label, move its center down and shorten the vertical radius. If pen and mark drift apart, drive both from one progress function.
+- **Playback check**　Step through and confirm the tip stays at the leading end of each mark, the highlighted digits remain crisp and the loop never cuts into the platform label or the number.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Circles and Highlighter Strokes. Reference scene: On a wooden table, a highlight sweeps across the check-in date on a camping reservation. A red pen then circles campsite B12.
-Implementation: Construct the path from the target bounds. Reveal the brushstroke up to its current length and draw the body text on a separate layer.
-Timing: Sweep across the entire date in 0.3 seconds, pause for about 0.2 seconds, then circle B12 in 0.35 seconds. Start with about half a stroke width of clearance between the red circle and the digits.
-Review: The order of highlights follows the narration and the marks leave the numbers legible. Deliver runnable code and the rendered MP4.
+Create a 110-frame shot at 24 fps (1280 × 720) using Circles and Highlighter Strokes. Reference scene: A train ticket lies on a blue painted table by a window in the morning. A highlighter sweeps across the 07:40 departure time, a red pen circles platform 3, and the ticket is picked up for a closer look.
+Implementation: Build each mark from the bounds of its target. The highlight is a quadrilateral with noisy edges whose right end advances with progress, and the circle is a list of ellipse points revealed up to the current progress, both blended with multiply. Read the pen tip from the same progress value and let its height above the paper drive the offset and blur of its shadow.
+Timing: Highlight from 0.82 to 1.16 s, change pens, then circle from 2.02 to 2.44 s. At 3.45 s dip the ticket slightly and lift it over 0.6 s. The camera pushes in on the time, pans to the platform, pulls back to the whole ticket and eases in as it rises.
+Review: Step through and confirm the tip stays at the leading end of each mark, the highlighted digits remain crisp and the loop never cuts into the platform label or the number. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-023"></a>
@@ -792,25 +791,25 @@ Review: The order of highlights follows the narration and the marks leave the nu
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/023.mp4) · [HTML](atlas.en.html#entry-023)
+- **Media**　1280 × 720 · 24 fps · 185 frames · silent · [MP4](media/023.mp4) · [HTML](atlas.en.html#entry-023)
 
-- **In this clip**　Separate strokes build the rocks, tower, lantern room and small window. The beam switches on after the final stroke.
-- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 023 --output out`
-- **Reference scene**　On a lighthouse blueprint, a white stroke runs from the rocks up the tower, around the balcony and into the lantern room. The last stroke closes the outline of a small window.
+- **In this clip**　Five paths advance by arc length, each in its own time window, with the skier always at the leading end and facing along the tangent. Between strokes the skier leaves the ground and turns in the air, which is the pen lift. The grooves are written into a height map that a shader lights from the sun's direction, giving a bright rim and a blue shadow side, with pits and clumps of snow where the skis take off and land.
+- **Source**　[films/023/film.js](studio/films/023/film.js) · `node guide/kit/kit.mjs render studio/films/023 --force`
+- **Reference scene**　A snowfield at noon, seen from above. A skier in a red jacket carves grooves into fresh snow, drawing a spouting whale in five strokes, then hops aside and stops.
 - **Uses or shot design**　A line extends gradually as though it were being drawn.
-- **Visual intent**　The white line first establishes the lighthouse's tall silhouette on the rocks. The lantern room, doors and windows then identify its function. At every point, one advancing stroke is easy to follow.
-- **Implementation**　Measure the total path length and reveal the path from its start using dashoffset or path trimming.
-- **Timing and parameters**　Allow about half the time for the tower's silhouette, a quarter for the lantern room and the rest for the doors and windows. Start a new path after each pen lift and draw the fine window divisions a little faster.
-- **Troubleshooting**　If a stray diagonal joins the roof to the door, separate their paths and disable drawing during the pen lift. Partway through, the tower should already be recognizable before the windowpanes are filled in.
-- **Playback check**　The path segments follow a plausible stroke order, without a stray connecting line at closure.
+- **Visual intent**　At first there is only a handsome curve. As the camera draws back, the tail, mouth, fin, eye and spout arrive one by one until the whale is unmistakable.
+- **Implementation**　Write each stroke as a path string, resample it, accumulate arc length and reveal it up to the current time. Paint the travelled part into a grayscale height map with a raised lip and a sunken center, and derive normals and self-shadowing from height differences in the fragment shader. Write nothing into the map while the pen is lifted.
+- **Timing and parameters**　Body 0 to 3.7 s, mouth 4.15 to 4.62, fin 4.98 to 5.46, eye 5.8 to 6.08, spout 6.34 to 6.95, then a final hop that lands at about 7.4 s. The camera eases from 2.05x out to 0.99x.
+- **Troubleshooting**　If a stray line joins two strokes, build each stroke as its own path and only move the character during a jump. If a groove looks painted on the surface, check that the height map has a raised lip and that the normals share one light direction.
+- **Playback check**　At 3 s a large curve and the tail should already read. No line should cross the snow during a jump. In the last frame all five strokes are complete and the skier stands clear of them.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 134-frame shot at 24 fps (1280 × 720) using Draw-On Linework. Reference scene: On a lighthouse blueprint, a white stroke runs from the rocks up the tower, around the balcony and into the lantern room. The last stroke closes the outline of a small window.
-Implementation: Measure the total path length and reveal the path from its start using dashoffset or path trimming.
-Timing: Allow about half the time for the tower's silhouette, a quarter for the lantern room and the rest for the doors and windows. Start a new path after each pen lift and draw the fine window divisions a little faster.
-Review: The path segments follow a plausible stroke order, without a stray connecting line at closure. Deliver runnable code and the rendered MP4.
+Create a 185-frame shot at 24 fps (1280 × 720) using Draw-On Linework. Reference scene: A snowfield at noon, seen from above. A skier in a red jacket carves grooves into fresh snow, drawing a spouting whale in five strokes, then hops aside and stops.
+Implementation: Write each stroke as a path string, resample it, accumulate arc length and reveal it up to the current time. Paint the travelled part into a grayscale height map with a raised lip and a sunken center, and derive normals and self-shadowing from height differences in the fragment shader. Write nothing into the map while the pen is lifted.
+Timing: Body 0 to 3.7 s, mouth 4.15 to 4.62, fin 4.98 to 5.46, eye 5.8 to 6.08, spout 6.34 to 6.95, then a final hop that lands at about 7.4 s. The camera eases from 2.05x out to 0.99x.
+Review: At 3 s a large curve and the tail should already read. No line should cross the snow during a jump. In the last frame all five strokes are complete and the skier stands clear of them. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-024"></a>
@@ -822,25 +821,25 @@ Review: The path segments follow a plausible stroke order, without a stray conne
 - **Perceptual effect**　Smooth / Lifelike
 - **Use cases**　Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/024.mp4) · [HTML](atlas.en.html#entry-024)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/024.mp4) · [HTML](atlas.en.html#entry-024)
 
-- **In this clip**　Arc length controls travel along the hairpins. The frame and handlebars turn separately as the bike slows into a bend.
-- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 024 --output out`
-- **Reference scene**　On a contour map of a valley, a yellow road bike climbs a series of hairpin bends. The handlebars and front wheel turn with each bend.
+- **In this clip**　Each car takes the track positions of its two axles, and the line between them sets its heading and pitch, so the three cars sit at different angles in a bend and the engine tips up first on the bridge. Speed follows the terrain, slow uphill, quick downhill and checked into the hairpin, after a small backward crouch before starting.
+- **Source**　[films/024/film.js](studio/films/024/film.js) · `node guide/kit/kit.mjs render studio/films/024 --force`
+- **Reference scene**　On a wooden floor in slanting afternoon light, a three-car toy train runs a winding track, passing under an arch, climbing a block bridge, rounding a hairpin and finally knocking over a tower of blocks.
 - **Uses or shot design**　An arrow or small vehicle follows a curved route.
-- **Visual intent**　The yellow bike stays on the valley road, its front wheel steering into each bend. Its route remains legible even where it crosses a dark mountain shadow.
-- **Implementation**　Sample points by arc length and derive heading from the tangent through a sample on either side.
-- **Timing and parameters**　Use equal-distance samples. Estimate heading from two points roughly half a bike length ahead of and behind the bike's center. Ease off before the hairpin and regain speed on the way out.
-- **Troubleshooting**　If the bike suddenly turns 180°, unwrap its heading angles and shorten the tangent-sampling interval at tight bends. Freeze on the tightest turn. The bike's center should be on the road and its front wheel should point toward the exit.
-- **Playback check**　The icon stays upright through tight bends and its center remains on the actual route.
+- **Visual intent**　Viewers follow the engine, watch the cars swing through the curve one after another, and get the crash as a small payoff at the end.
+- **Implementation**　Make the route a spline with accumulated arc length and sample it by distance. Do not orient a vehicle from the tangent at its center. Take the front and rear axle points, put the body at their midpoint and aim it along the line between them, and offset each following car by its length along the arc. Integrate speed from slope and curvature in advance and look it up by time.
+- **Timing and parameters**　Start at 0.22 s and reach cruising speed within 0.6 s. Climb the bridge at about 1.6 s, take the hairpin from 3 to 4.5 s and hit the blocks at 4.95 s. The blocks land over 0.34 to 0.72 s with a small bounce.
+- **Troubleshooting**　If a car cuts across a bend, position it from its two axle points. If the heading suddenly flips 180 degrees, derive it directly from the direction vector instead of interpolating between angles. If cars overlap, space them by more than a car length.
+- **Playback check**　Freeze on the hairpin and confirm every wheel sits in a groove while the three cars point different ways. The bodies should pitch with the bridge, and the tower must not move before the impact.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Motion Path and Auto-Orientation. Reference scene: On a contour map of a valley, a yellow road bike climbs a series of hairpin bends. The handlebars and front wheel turn with each bend.
-Implementation: Sample points by arc length and derive heading from the tangent through a sample on either side.
-Timing: Use equal-distance samples. Estimate heading from two points roughly half a bike length ahead of and behind the bike's center. Ease off before the hairpin and regain speed on the way out.
-Review: The icon stays upright through tight bends and its center remains on the actual route. Deliver runnable code and the rendered MP4.
+Create a 149-frame shot at 24 fps (1280 × 720) using Motion Path and Auto-Orientation. Reference scene: On a wooden floor in slanting afternoon light, a three-car toy train runs a winding track, passing under an arch, climbing a block bridge, rounding a hairpin and finally knocking over a tower of blocks.
+Implementation: Make the route a spline with accumulated arc length and sample it by distance. Do not orient a vehicle from the tangent at its center. Take the front and rear axle points, put the body at their midpoint and aim it along the line between them, and offset each following car by its length along the arc. Integrate speed from slope and curvature in advance and look it up by time.
+Timing: Start at 0.22 s and reach cruising speed within 0.6 s. Climb the bridge at about 1.6 s, take the hairpin from 3 to 4.5 s and hit the blocks at 4.95 s. The blocks land over 0.34 to 0.72 s with a small bounce.
+Review: Freeze on the hairpin and confirm every wheel sits in a groove while the three cars point different ways. The bodies should pitch with the bridge, and the tower must not move before the impact. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-025"></a>
@@ -852,25 +851,25 @@ Review: The icon stays upright through tight bends and its center remains on the
 - **Perceptual effect**　Smooth / Handmade
 - **Use cases**　Opening / Transition
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/025.mp4) · [HTML](atlas.en.html#entry-025)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/025.mp4) · [HTML](atlas.en.html#entry-025)
 
-- **In this clip**　Each petal and notch maps to a star edge. The central opening stays cut through both paper and foil.
-- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 025 --output out`
-- **Reference scene**　On a cutting mat, a five-petaled vermilion paper flower draws in around a fixed center. Five points gradually replace the curved petals while the central cutout remains visible.
+- **In this clip**　The rabbit and teapot outlines are cut at matching landmarks, resampled to 160 points and blended point by point, with the ears shrinking into the lid knob first, the spout reaching out last and the handle hole opening from a single point. The GPU computes a distance field for the changing outline, tears the edge with noise and lights it as a height field.
+- **Source**　[films/025/film.js](studio/films/025/film.js) · `node guide/kit/kit.mjs render studio/films/025 --force`
+- **Reference scene**　Under a blue sky after rain, a rabbit-shaped cloud twitches its ears, turns into a teapot, tips over and pours rain from the spout until a drooping poppy lifts its head and blooms.
 - **Uses or shot design**　One closed silhouette changes continuously into another.
-- **Visual intent**　The petals draw into star points while the paper and the center of the motif stay fixed. Viewers can follow an individual petal as it becomes a point.
-- **Implementation**　Resample both outer contours and align their winding direction and starting points. Pair the holes contour by contour.
-- **Timing and parameters**　Pair each petal tip with a star point, then match the notches. Complete the contraction in about 0.7 seconds. Keep the petal shoulders rounded through the first half and pull them into distinct points in the second.
-- **Troubleshooting**　If the intermediate contours knot up, check both paths' winding directions and starting points, then rematch the neighboring notches. At 50% progress the outer edge should still form a single unbroken silhouette.
-- **Playback check**　Intermediate shapes preserve the holes and avoid self-intersection.
+- **Visual intent**　Viewers recognize the rabbit, watch it become a teapot piece by piece and then see why it changed, which is to water the flower.
+- **Implementation**　Split both outlines at the same landmarks, give each segment the same point count and keep winding and start point identical. Interpolate point by point, staggering segments and smoothing the delays between neighbors. Treat the hole as its own contour that grows from its centroid. Render only from the signed distance field of the current outline, so the material and the morph stay independent.
+- **Timing and parameters**　Ears twitch from 0.1 to 0.75 s, a squash anticipates at 0.8 s, the morph runs from 1.1 to 2.3 s while the cloud rises, the pot tips at 2.55 s, rain falls from 2.95 to 4.9 s, the stem springs up at 3.45 s and the flower opens from 3.7 to 4.55 s.
+- **Troubleshooting**　If in-between frames knot, match the outlines landmark to landmark instead of by total arc length. If the transition looks like something melting, stagger the key features. Too much edge noise eats the silhouette, so keep it near 5% of the shape's width.
+- **Playback check**　Freeze before and after the morph and confirm the rabbit and teapot read without captions. No in-between contour should cross itself, and sky must show through the handle.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Contour Morphing. Reference scene: On a cutting mat, a five-petaled vermilion paper flower draws in around a fixed center. Five points gradually replace the curved petals while the central cutout remains visible.
-Implementation: Resample both outer contours and align their winding direction and starting points. Pair the holes contour by contour.
-Timing: Pair each petal tip with a star point, then match the notches. Complete the contraction in about 0.7 seconds. Keep the petal shoulders rounded through the first half and pull them into distinct points in the second.
-Review: Intermediate shapes preserve the holes and avoid self-intersection. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Contour Morphing. Reference scene: Under a blue sky after rain, a rabbit-shaped cloud twitches its ears, turns into a teapot, tips over and pours rain from the spout until a drooping poppy lifts its head and blooms.
+Implementation: Split both outlines at the same landmarks, give each segment the same point count and keep winding and start point identical. Interpolate point by point, staggering segments and smoothing the delays between neighbors. Treat the hole as its own contour that grows from its centroid. Render only from the signed distance field of the current outline, so the material and the morph stay independent.
+Timing: Ears twitch from 0.1 to 0.75 s, a squash anticipates at 0.8 s, the morph runs from 1.1 to 2.3 s while the cloud rises, the pot tips at 2.55 s, rain falls from 2.95 to 4.9 s, the stem springs up at 3.45 s and the flower opens from 3.7 to 4.55 s.
+Review: Freeze before and after the morph and confirm the rabbit and teapot read without captions. No in-between contour should cross itself, and sky must show through the handle. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-026"></a>
@@ -884,23 +883,23 @@ Review: Intermediate shapes preserve the holes and avoid self-intersection. Deli
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/026.mp4) · [HTML](atlas.en.html#entry-026)
 
-- **In this clip**　A continuous field defines the ink surface. Its normals reflect the window as the necks form, separate and retract.
-- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 026 --output out`
-- **Reference scene**　Under a magnifier on a print bench, a drop of indigo ink stretches into two narrow necks, breaks into three beads, and merges again along the wet tracks.
+- **In this clip**　Three flattened ellipsoids are joined by a smooth union into one distance field, with a neck that thins as they separate and a small tail that retracts after each break. On merging, a jet rises from the center, falls back and wobbles out. The mirror surface reflects softboxes, black flags, the mat and the magnet.
+- **Source**　[films/026/film.js](studio/films/026/film.js) · `node guide/kit/kit.mjs render studio/films/026 --force`
+- **Reference scene**　A pool of silver ferrofluid sits on a vermilion lab mat. A red and blue horseshoe magnet draws a second drop off to the right, swings around to draw a third to the left, then leaves, and the three rush back into one.
 - **Uses or shot design**　One shape splits into several units, or several units merge in reverse.
-- **Visual intent**　A drop of blue ink narrows to a neck and breaks into three beads. After a one-beat hold, the beads merge along the original line of travel. All three should remain countable as they split and reunite.
-- **Implementation**　Specify which subcontours correspond, or reconstruct the isocontour from a distance field with multiple centers.
-- **Timing and parameters**　Stretch the ink drop over 0.35 seconds, then pinch the connecting necks over 2–3 frames. Leave about half a small drop's diameter between neighboring drops. Hold the three drops for 0.3 seconds before merging them back inward.
-- **Troubleshooting**　If tiny blue specks appear at separation, increase sampling precision, smooth the neck contours and spend less time in the nearly pinched-off state. Count frame by frame. There should be exactly three drops for several consecutive frames after the split.
-- **Playback check**　Splitting leaves no stray specks, and the number of parts matches the design.
+- **Visual intent**　Viewers see one drop, watch it become two and then three that can be counted, and finally watch them crash back into one.
+- **Implementation**　Ray march the smooth minimum of a few ellipsoids. Grow each child from inside the parent and shrink the parent so volume is conserved, represent the neck as a capsule whose radius narrows with separation and remove it past a threshold. Color comes from reflecting a procedural studio environment.
+- **Timing and parameters**　Draw out the second drop from 0.9 to 1.55 s and the third from 2.15 to 2.72 s, hold about 0.7 s for counting, start the return at 3.82 s, collide at 4.12 s and let the wobble die out over about a second.
+- **Troubleshooting**　If drops stay joined, reduce the smooth-union radius or spread them farther. If the total amount seems to swell or shrink, assign radii by the cube root of volume. If a neck snaps like a jump cut, thin it almost to nothing before removing it and add retracting tails at both ends.
+- **Playback check**　At 3.3 s there should be exactly three separate drops. Step across each break and confirm no large piece vanishes, and that the merge throws up a single column.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Shape Splitting and Merging. Reference scene: Under a magnifier on a print bench, a drop of indigo ink stretches into two narrow necks, breaks into three beads, and merges again along the wet tracks.
-Implementation: Specify which subcontours correspond, or reconstruct the isocontour from a distance field with multiple centers.
-Timing: Stretch the ink drop over 0.35 seconds, then pinch the connecting necks over 2–3 frames. Leave about half a small drop's diameter between neighboring drops. Hold the three drops for 0.3 seconds before merging them back inward.
-Review: Splitting leaves no stray specks, and the number of parts matches the design. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Shape Splitting and Merging. Reference scene: A pool of silver ferrofluid sits on a vermilion lab mat. A red and blue horseshoe magnet draws a second drop off to the right, swings around to draw a third to the left, then leaves, and the three rush back into one.
+Implementation: Ray march the smooth minimum of a few ellipsoids. Grow each child from inside the parent and shrink the parent so volume is conserved, represent the neck as a capsule whose radius narrows with separation and remove it past a threshold. Color comes from reflecting a procedural studio environment.
+Timing: Draw out the second drop from 0.9 to 1.55 s and the third from 2.15 to 2.72 s, hold about 0.7 s for counting, start the return at 3.82 s, collide at 4.12 s and let the wobble die out over about a second.
+Review: At 3.3 s there should be exactly three separate drops. Step across each break and confirm no large piece vanishes, and that the merge throws up a single column. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-027"></a>
@@ -912,25 +911,25 @@ Review: Splitting leaves no stray specks, and the number of parts matches the de
 - **Perceptual effect**　Shaky / Lifelike
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/027.mp4) · [HTML](atlas.en.html#entry-027)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/027.mp4) · [HTML](atlas.en.html#entry-027)
 
-- **In this clip**　The reflected pulse reverses sign. Colored strands follow the rope and the wall shadow lags behind it.
-- **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 027 --output out`
-- **Reference scene**　Two brass wall hooks hold a braided cord in a practice room. A single arch-shaped wave travels left to right, inverts on reaching the fixed right end, and fades.
+- **In this clip**　Both ends of the line are fixed, and its shape is a sagging curve minus a traveling wave that flips at the far hook and shrinks as it goes. Each garment's top edge is pinned to the line, its hem follows on its own spring and the wall shadows are the same shapes drawn with an offset.
+- **Source**　[films/027/film.js](studio/films/027/film.js) · `node guide/kit/kit.mjs render studio/films/027 --force`
+- **Reference scene**　A clothesline hangs across a white courtyard wall in the afternoon. A broom taps it from below, a hump races along the line, each garment jumps in turn and one sock is flung into a basket.
 - **Uses or shot design**　A thin line transmits a wave like a length of rope.
-- **Visual intent**　A crest travels from the left wall hook to the right and weakens after reflecting from the endpoint. The two hooks provide stationary references for the cord's motion.
-- **Implementation**　Apply phase-shifted normal displacement along the path's arc length and taper it at both ends.
-- **Timing and parameters**　Let the first crest travel the length of the rope in about 0.7 seconds. Try half the incident amplitude for the first reflection. Within one rope thickness of either end, taper the displacement to zero.
-- **Troubleshooting**　If the entire rope seems to bob up and down, delay the crest's arrival according to distance from the left end. Keep an eye on the two fixed ends and the midpoint. The midpoint should receive two distinct pulses, first outbound and then reflected.
-- **Playback check**　The fixed endpoint stays steady, and local displacement does not make the line width pulse.
+- **Visual intent**　The eye follows the hump as it lifts the yellow shirt, then the red dress and the teal towel, and sees it come back as a dip.
+- **Implementation**　Solve a wave on a string with fixed ends by adding mirror images: the outgoing pulse minus its reflection from the other end, each damped exponentially by distance traveled, so both ends stay at zero. Take hanging points from the line and integrate a second-order spring for each hem in advance.
+- **Timing and parameters**　The broom dips at 0.62 s and strikes at 0.82 s. The hump takes about 0.9 s to reach the right end and is back on the left around 2.5 s. The sock leaves the line near 1.7 s and lands a second later.
+- **Troubleshooting**　If the whole line bobs and nothing seems to travel, shorten the pulse or slow the wave until the hump is well under a third of the span. If an end moves, check that the reflection is inverted and damped by path length. If clothes drift off the line, read their top edge straight from it.
+- **Playback check**　Step through and confirm there is a single hump with a clear position, the hooks never move, the reflection points downward and every top edge stays on the line.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Rope and Cord Sway. Reference scene: Two brass wall hooks hold a braided cord in a practice room. A single arch-shaped wave travels left to right, inverts on reaching the fixed right end, and fades.
-Implementation: Apply phase-shifted normal displacement along the path's arc length and taper it at both ends.
-Timing: Let the first crest travel the length of the rope in about 0.7 seconds. Try half the incident amplitude for the first reflection. Within one rope thickness of either end, taper the displacement to zero.
-Review: The fixed endpoint stays steady, and local displacement does not make the line width pulse. Deliver runnable code and the rendered MP4.
+Create a 115-frame shot at 24 fps (1280 × 720) using Rope and Cord Sway. Reference scene: A clothesline hangs across a white courtyard wall in the afternoon. A broom taps it from below, a hump races along the line, each garment jumps in turn and one sock is flung into a basket.
+Implementation: Solve a wave on a string with fixed ends by adding mirror images: the outgoing pulse minus its reflection from the other end, each damped exponentially by distance traveled, so both ends stay at zero. Take hanging points from the line and integrate a second-order spring for each hem in advance.
+Timing: The broom dips at 0.62 s and strikes at 0.82 s. The hump takes about 0.9 s to reach the right end and is back on the left around 2.5 s. The sock leaves the line near 1.7 s and lands a second later.
+Review: Step through and confirm there is a single hump with a clear position, the hooks never move, the reflection points downward and every top edge stays on the line. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-028"></a>
@@ -1032,25 +1031,25 @@ Review: The first and last states are clean, and intermediate tones progress wit
 - **Perceptual effect**　Smooth / Layered reveal
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/031.mp4) · [HTML](atlas.en.html#entry-031)
+- **Media**　1280 × 720 · 24 fps · 162 frames · silent · [MP4](media/031.mp4) · [HTML](atlas.en.html#entry-031)
 
-- **In this clip**　The reveal starts at twelve o’clock. Each sector brings out peel, seeds, membranes and small highlights.
-- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 031 --output out`
-- **Reference scene**　On a botanical print, a citrus cross section is revealed clockwise from twelve o'clock. Membranes and translucent juice sacs appear segment by segment.
+- **In this clip**　A shader renders the world outside, with the deer built as smoothly blended rounded solids and several layers of pines. A separate glass layer tests each pixel's polar angle about the wiper pivot: wiped pixels show the sharp view, the rest show a blurred view under snow flakes. A ridge of snow piles ahead of the blade, arc-shaped water streaks and droplets remain behind it, and the car interior is drawn on top.
+- **Source**　[films/031/film.js](studio/films/031/film.js) · `node guide/kit/kit.mjs render studio/films/031 --force`
+- **Reference scene**　Seen from inside a car on a snowy night, the windshield is caked with snow. The wiper opens a clean fan of glass and there is a stag standing in the road. The car brakes, the stag turns to look, snow settles again, and the return stroke uncovers a fawn beside it. The stag lowers its head to the fawn.
 - **Uses or shot design**　A circular area opens by angle, which can also indicate progress.
-- **Visual intent**　The citrus segments fill in clockwise from twelve o'clock to form a complete cross section. The center and rind stay concentric, and the last segment completes the disc.
-- **Implementation**　Compare each pixel's polar angle about the center with the current sweep angle, accounting for angle wraparound.
-- **Timing and parameters**　Try a 360° sweep in about 0.8 seconds. Move slightly slower through the first and last 30° or so and keep the middle at constant speed. Align the zero angle with the boundary of the first segment, then hold the whole plate for 0.4 seconds.
-- **Troubleshooting**　If a thin dark seam remains at twelve o'clock, use the same angle normalization throughout and display the full circle on the final frame. Watch the center of the fruit on playback. The first and last segments should share one edge.
-- **Playback check**　The sweep starts on the correct line and opens from zero to a full ring without a seam.
+- **Visual intent**　At first nothing can be made out. As the fan opens, antlers and a muzzle suddenly appear behind the blade, so the viewer seems to wipe the stag into view.
+- **Implementation**　Compare each pixel's polar angle about a pivot with the blade's current angle to choose between the clear layer and the covering layer. Invert the angle curve to find when a pixel was swept, and let the covering build up again from that moment. The same approach suits wipers, radar screens, progress rings and wiping fog off glass.
+- **Timing and parameters**　From 0.63 to 0.85 s the blade dips back 3° in anticipation. From 0.85 to 2.10 s it sweeps from −80° to 68°, measured clockwise from straight up, easing over the first and last 22% and running at constant speed between. The car brakes at 1.75 s, and the return stroke runs from 4.05 to 5.15 s back to −77°. Wiped glass stays clear for at least 0.45 s.
+- **Troubleshooting**　If the edge of the sector is hard to read, pile a bright ridge of snow ahead of the blade and leave some behind where the stroke ends. Snow that returns too quickly smears the fan away, so it must build up much more slowly than the blade moves. Average several blade angles within the shutter time to blur the fast stroke.
+- **Playback check**　Between 1.5 and 1.9 s the edge of the clear area should stay a straight ray from the pivot, right against the blade. At 2.4 s the whole fan is open and snow still covers everything outside it.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 108-frame shot at 24 fps (1280 × 720) using Radial Scan and Sector Reveal. Reference scene: On a botanical print, a citrus cross section is revealed clockwise from twelve o'clock. Membranes and translucent juice sacs appear segment by segment.
-Implementation: Compare each pixel's polar angle about the center with the current sweep angle, accounting for angle wraparound.
-Timing: Try a 360° sweep in about 0.8 seconds. Move slightly slower through the first and last 30° or so and keep the middle at constant speed. Align the zero angle with the boundary of the first segment, then hold the whole plate for 0.4 seconds.
-Review: The sweep starts on the correct line and opens from zero to a full ring without a seam. Deliver runnable code and the rendered MP4.
+Create a 162-frame shot at 24 fps (1280 × 720) using Radial Scan and Sector Reveal. Reference scene: Seen from inside a car on a snowy night, the windshield is caked with snow. The wiper opens a clean fan of glass and there is a stag standing in the road. The car brakes, the stag turns to look, snow settles again, and the return stroke uncovers a fawn beside it. The stag lowers its head to the fawn.
+Implementation: Compare each pixel's polar angle about a pivot with the blade's current angle to choose between the clear layer and the covering layer. Invert the angle curve to find when a pixel was swept, and let the covering build up again from that moment. The same approach suits wipers, radar screens, progress rings and wiping fog off glass.
+Timing: From 0.63 to 0.85 s the blade dips back 3° in anticipation. From 0.85 to 2.10 s it sweeps from −80° to 68°, measured clockwise from straight up, easing over the first and last 22% and running at constant speed between. The car brakes at 1.75 s, and the return stroke runs from 4.05 to 5.15 s back to −77°. Wiped glass stays clear for at least 0.45 s.
+Review: Between 1.5 and 1.9 s the edge of the clear area should stay a straight ray from the pivot, right against the blade. At 2.4 s the whole fan is open and snow still covers everything outside it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-032"></a>
@@ -1062,25 +1061,25 @@ Review: The sweep starts on the correct line and opens from zero to a full ring 
 - **Perceptual effect**　Focused / High contrast
 - **Use cases**　Product showcase / Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/032.mp4) · [HTML](atlas.en.html#entry-032)
+- **Media**　1280 × 720 · 24 fps · 153 frames · silent · [MP4](media/032.mp4) · [HTML](atlas.en.html#entry-032)
 
-- **In this clip**　The loupe magnifies a crop of the same frame, keeping the screw slot aligned with the moving brass mechanism.
-- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 032 --output out`
-- **Reference scene**　A watchmaker's loupe moves from the gear train to a slotted screw. The area of the movement directly beneath the glass appears magnified as the loupe moves.
+- **In this clip**　The whole top-down picture is one function of position: rice grains are randomly turned ellipsoids with normals and shadows from neighbours, and the ring is a torus lying under them. Outside the lens the original position is sampled and dimmed; inside, the position lens centre + (pixel − centre) / magnification is sampled instead, then the rim, handle and shadows are drawn.
+- **Source**　[films/032/film.js](studio/films/032/film.js) · `node guide/kit/kit.mjs render studio/films/032 --force`
+- **Reference scene**　A brass magnifier searches a bamboo sieve full of rice for a gold ring, overshoots, comes back, and a pair of chopsticks lifts the ring out while the glass follows.
 - **Uses or shot design**　Darken the surroundings while illuminating or magnifying the important region.
-- **Visual intent**　When the loupe stops over the screw, the watch movement is still recognizable outside the lens. Inside it, the screw slot and the surfaces of the gear teeth are clear.
-- **Implementation**　Draw an inverse mask. Sample a high-resolution region of the original image separately, using the anchor point.
-- **Timing and parameters**　Start with 1.6–2× magnification inside the lens and dim the area outside to about 60% brightness. Move from the gear to the screw in about 0.4 seconds, then hold on the center of the screw slot for about 0.6 seconds.
-- **Troubleshooting**　If the magnified detail is offset from the part beneath it, drive the sampling center and the circular lens center from the same source-image coordinates. Pass the lens center over a screw. The slot should enlarge while its center stays in place.
-- **Playback check**　The magnified window shows the exact area indicated by the leader.
+- **Visual intent**　The surroundings darken so the eye has to follow the round glass. When the ring glints between grains, the viewer finds it at the same moment as the searcher.
+- **Implementation**　Do not stretch a finished image to magnify it. Map each lens pixel back to source coordinates and evaluate the picture again, and multiply everything outside by a dimming factor. This suits map details, circuit boards and pointing out details in screenshots.
+- **Timing and parameters**　The surroundings dim to roughly 70% between 0.4 and 0.9 s. Once centred at 3.25 s the magnification grows from 2× to 2.45× and the outside darkens a little more. From 4.35 s the chopsticks lift the ring over 0.85 s and the glass follows.
+- **Troubleshooting**　A soft magnified view means a finished bitmap was scaled up; recompute it from coordinates instead. If the target drifts inside the glass, drive the sampling centre and the rim from the same point.
+- **Playback check**　As the lens passes over the ring, the ring should only grow without its centre jumping.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Spotlight Window and Magnifier. Reference scene: A watchmaker's loupe moves from the gear train to a slotted screw. The area of the movement directly beneath the glass appears magnified as the loupe moves.
-Implementation: Draw an inverse mask. Sample a high-resolution region of the original image separately, using the anchor point.
-Timing: Start with 1.6–2× magnification inside the lens and dim the area outside to about 60% brightness. Move from the gear to the screw in about 0.4 seconds, then hold on the center of the screw slot for about 0.6 seconds.
-Review: The magnified window shows the exact area indicated by the leader. Deliver runnable code and the rendered MP4.
+Create a 153-frame shot at 24 fps (1280 × 720) using Spotlight Window and Magnifier. Reference scene: A brass magnifier searches a bamboo sieve full of rice for a gold ring, overshoots, comes back, and a pair of chopsticks lifts the ring out while the glass follows.
+Implementation: Do not stretch a finished image to magnify it. Map each lens pixel back to source coordinates and evaluate the picture again, and multiply everything outside by a dimming factor. This suits map details, circuit boards and pointing out details in screenshots.
+Timing: The surroundings dim to roughly 70% between 0.4 and 0.9 s. Once centred at 3.25 s the magnification grows from 2× to 2.45× and the outside darkens a little more. From 4.35 s the chopsticks lift the ring over 0.85 s and the glass follows.
+Review: As the lens passes over the ring, the ring should only grow without its centre jumping. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-033"></a>
@@ -1092,25 +1091,25 @@ Review: The magnified window shows the exact area indicated by the leader. Deliv
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/033.mp4) · [HTML](atlas.en.html#entry-033)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/033.mp4) · [HTML](atlas.en.html#entry-033)
 
-- **In this clip**　Two channel grades share one image. The handle moves over matching edges on the sofa, cushions and window.
-- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 033 --output out`
-- **Reference scene**　A vertical slider moves back and forth across a living room. The sofa, cushions, and window frame stay aligned as the window light changes from cool cyan to warm amber.
+- **In this clip**　The robot is a 3D distance field built from rounded boxes, capsules and rings. With one camera and one pose, each pixel picks one of two material sets depending on whether it is left of the slider: glossy red paint and chrome, or rust, chipped paint and dull metal. The backdrop switches to a faded tone, and the handle and labels sit on top.
+- **Source**　[films/033/film.js](studio/films/033/film.js) · `node guide/kit/kit.mjs render studio/films/033 --force`
+- **Reference scene**　A tin robot stands before a mint paper backdrop. A comparison slider sweeps across to show it rusty and chipped. Its key winds up, it walks left through the divider, turning from new back to old, and the slider finally chases it and makes it new again.
 - **Uses or shot design**　A divider shows two states of the same composition side by side.
-- **Visual intent**　The divider moves across the same sofa and window frame, revealing the warm and cool grades on matching parts of each object. The slider marks the boundary between the two versions.
-- **Implementation**　Register the two images, clip the upper layer at the slider position and draw the ruler in sync.
-- **Timing and parameters**　Sweep from 15% to 85% of the frame width, taking about 0.8 seconds to cross the sofa. Pause for 0.4 seconds, then sweep back. Leave a sliver of the other version visible at both extremes for comparison.
-- **Troubleshooting**　If a line jumps as the slider crosses the window frame, match the crops and scale using the window corners. As the divider passes a window bar, the straight line should stay continuous while the color temperature changes.
-- **Playback check**　Align background features so viewers can attribute the difference to the change being shown.
+- **Visual intent**　A white line first splits one object into two eras; then the robot walks through it and the boundary travels across its own body.
+- **Implementation**　Share one geometry and camera between the two looks and choose per pixel by slider position, so alignment is automatic. This suits restorations, filter comparisons and redesigns.
+- **Timing and parameters**　The slider sweeps to 84% of the width from 0.35 to 1.35 s, pauses 0.3 s and returns to the middle by 2.55 s. The key turns at 2.75 s, the walk runs from 3.35 to 6.5 s, and the slider chases to the left from 5.9 to 6.65 s.
+- **Troubleshooting**　Two separately rendered layers can be off by a pixel; switch materials within one render instead. If the change is hard to see, the old side needs less colour and less gloss.
+- **Playback check**　While the robot straddles the line, its outline, stripe height and shadow should continue across it, with only the material changing.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 122-frame shot at 24 fps (1280 × 720) using Before-and-After Slider. Reference scene: A vertical slider moves back and forth across a living room. The sofa, cushions, and window frame stay aligned as the window light changes from cool cyan to warm amber.
-Implementation: Register the two images, clip the upper layer at the slider position and draw the ruler in sync.
-Timing: Sweep from 15% to 85% of the frame width, taking about 0.8 seconds to cross the sofa. Pause for 0.4 seconds, then sweep back. Leave a sliver of the other version visible at both extremes for comparison.
-Review: Align background features so viewers can attribute the difference to the change being shown. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Before-and-After Slider. Reference scene: A tin robot stands before a mint paper backdrop. A comparison slider sweeps across to show it rusty and chipped. Its key winds up, it walks left through the divider, turning from new back to old, and the slider finally chases it and makes it new again.
+Implementation: Share one geometry and camera between the two looks and choose per pixel by slider position, so alignment is automatic. This suits restorations, filter comparisons and redesigns.
+Timing: The slider sweeps to 84% of the width from 0.35 to 1.35 s, pauses 0.3 s and returns to the middle by 2.55 s. The key turns at 2.75 s, the walk runs from 3.35 to 6.5 s, and the slider chases to the left from 5.9 to 6.65 s.
+Review: While the robot straddles the line, its outline, stripe height and shadow should continue across it, with only the material changing. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-034"></a>
@@ -1122,25 +1121,25 @@ Review: Align background features so viewers can attribute the difference to the
 - **Perceptual effect**　Showy / Dreamlike
 - **Use cases**　Transition / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/034.mp4) · [HTML](atlas.en.html#entry-034)
+- **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/034.mp4) · [HTML](atlas.en.html#entry-034)
 
-- **In this clip**　A fixed noise field erodes the metallic wing veins. Hot edges and flying sparks follow the moving boundary.
-- **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 034 --output out`
-- **Reference scene**　A copper-foil moth on charcoal paper erodes diagonally. Fine amber particles travel along the wing veins as they break apart.
+- **In this clip**　The floss is a shader height field made of overlapping spheres with wound sugar threads around the edge. Each pixel keeps a remaining value: the smaller of the noisy distance to each drop minus that hole's radius, and a fixed noise minus global progress. Below zero it is gone; a narrow band just above zero is drawn as wet syrup. Twenty drop positions and times are written into the code.
+- **Source**　[films/034/film.js](studio/films/034/film.js) · `node guide/kit/kit.mjs render studio/films/034 --force`
+- **Reference scene**　A big pink candy floss stands in a wooden holder at a fairground when a sun shower starts. Each drop melts a hole with a glossy rim; the holes grow and join until only the syrup-streaked paper stick is left and a rainbow appears.
 - **Uses or shot design**　A granular pattern progressively eats away the shape and can leave a narrow rim of afterglow.
-- **Visual intent**　The copper-foil moth starts breaking up at one corner. Amber light travels along the vanishing edge while the intact wing veins stay still.
-- **Implementation**　Compare a fixed spatial noise field with a time-varying threshold. Shade the narrow threshold band separately.
-- **Timing and parameters**　Set the coarse erosion features to about one tenth of the wingspan, then add a little fine grain. Try about 0.9 seconds overall. Confine the bright edge to a narrow 3%–5% band around the current progress threshold.
-- **Troubleshooting**　If the afterglow covers the entire moth, narrow the bright band and immediately dim areas that have disappeared. Watch one wingtip: the bright line should pass it just once, with no isolated flecks on the final frame.
-- **Playback check**　The same texture erodes continuously over time, leaving no stray pixels at the end.
+- **Visual intent**　Watch rain eat the sugar: single holes first, then a lattice, then nothing but the stick.
+- **Implementation**　Let a fixed noise field decide the shape, let time move only the threshold and hole radius, and draw the rim from a narrow band at the threshold. This suits melting, corrosion, burning paper, reveals and disappearing transitions.
+- **Timing and parameters**　Rain starts at 0.6 s, the first drop hits at 1.05 s, holes begin to join after 2.3 s, the floss is gone by about 4.9 s and the rainbow fades in from 4.8 to 5.9 s; 6.25 s in total.
+- **Troubleshooting**　Fading the whole shape does not read as dissolving; compare each pixel with a threshold. Noise resampled every frame flickers, so lock it to the object. A wide rim looks like an outline; keep it to a dozen pixels or so.
+- **Playback check**　In any frame the hole edges should be irregular with a bright rim, and from one frame to the next holes should only grow, never jump.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Textured Dissolve. Reference scene: A copper-foil moth on charcoal paper erodes diagonally. Fine amber particles travel along the wing veins as they break apart.
-Implementation: Compare a fixed spatial noise field with a time-varying threshold. Shade the narrow threshold band separately.
-Timing: Set the coarse erosion features to about one tenth of the wingspan, then add a little fine grain. Try about 0.9 seconds overall. Confine the bright edge to a narrow 3%–5% band around the current progress threshold.
-Review: The same texture erodes continuously over time, leaving no stray pixels at the end. Deliver runnable code and the rendered MP4.
+Create a 150-frame shot at 24 fps (1280 × 720) using Textured Dissolve. Reference scene: A big pink candy floss stands in a wooden holder at a fairground when a sun shower starts. Each drop melts a hole with a glossy rim; the holes grow and join until only the syrup-streaked paper stick is left and a rainbow appears.
+Implementation: Let a fixed noise field decide the shape, let time move only the threshold and hole radius, and draw the rim from a narrow band at the threshold. This suits melting, corrosion, burning paper, reveals and disappearing transitions.
+Timing: Rain starts at 0.6 s, the first drop hits at 1.05 s, holes begin to join after 2.3 s, the floss is gone by about 4.9 s and the rainbow fades in from 4.8 to 5.9 s; 6.25 s in total.
+Review: In any frame the hole edges should be irregular with a bright rim, and from one frame to the next holes should only grow, never jump. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-035"></a>
@@ -1152,25 +1151,25 @@ Review: The same texture erodes continuously over time, leaving no stray pixels 
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Product showcase / Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/035.mp4) · [HTML](atlas.en.html#entry-035)
+- **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/035.mp4) · [HTML](atlas.en.html#entry-035)
 
-- **In this clip**　The same lake image expands from the selected row into a wider crop before the route details arrive.
-- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 035 --output out`
-- **Reference scene**　In a hiking-route list, the Pine Forest Loop card expands upward. Its mountain-lake thumbnail slides into the detail-page header in one continuous move, revealing the distance and route description.
+- **In this clip**　Each tart is rendered once from a shader height field into a large image. During the expansion only the card frame, picture frame and title position are interpolated, and the image is drawn cover-cropped into the current frame, so it never distorts. The other cards fade and drop. Sugar is small shadowed dots that stay where they land.
+- **Source**　[films/035/film.js](studio/films/035/film.js) · `node guide/kit/kit.mjs render studio/films/035 --force`
+- **Reference scene**　Three tart cards sit on a white-tiled dessert counter screen. A tap on the strawberry tart makes its card grow into a full detail page: the picture becomes the left half, the title grows with it, copy, price and button follow, then sugar sifts down and ingredients are labelled.
 - **Uses or shot design**　A list card opens into the detail area while shared elements move continuously between the two layouts.
-- **Visual intent**　The same thumbnail for the Pine Forest Loop moves from its list row to the detail-page header so viewers can identify the route they opened.
-- **Implementation**　Record the initial and final bounds. Apply the inverse position and scale differences, then interpolate those compensating transforms back to identity.
-- **Timing and parameters**　Move the card frame toward its detail-view position over about 0.35 seconds. Keep the image cropped at its original aspect ratio throughout. Once the frame is about 70% of the way there, reveal the body text over 0.15 seconds.
-- **Troubleshooting**　If the heading and trees grow wider, animate frame size, photo crop, and body text independently. Follow a single tree from the thumbnail to the header. Its framing should change while its proportions stay constant.
-- **Playback check**　The thumbnail and detail view refer to the same item, and the body text keeps its horizontal proportions.
+- **Visual intent**　Make it obvious that the detail page grew out of the card just tapped, so the eye never has to search again.
+- **Implementation**　Store a start and end rectangle for each part, interpolate them with one progress value and crop-fit the image instead of stretching it. This suits galleries, product cards and in-app page expansion.
+- **Timing and parameters**　Tap at 1.1 s, expansion from 1.24 to 1.88 s, body copy in three steps from 1.7 to 2.16 s, sugar from 2.3 s and three labels from 3.55 to 4.25 s; 4.75 s in total.
+- **Troubleshooting**　Fading one page out and another in breaks continuity; keep one element changing. Scaling the whole card squashes text and picture, so interpolate frame, picture and type separately.
+- **Playback check**　In a mid-expansion frame the tart is still round, there is only one title and no duplicate picture.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 125-frame shot at 24 fps (1280 × 720) using Card-to-Detail Expansion. Reference scene: In a hiking-route list, the Pine Forest Loop card expands upward. Its mountain-lake thumbnail slides into the detail-page header in one continuous move, revealing the distance and route description.
-Implementation: Record the initial and final bounds. Apply the inverse position and scale differences, then interpolate those compensating transforms back to identity.
-Timing: Move the card frame toward its detail-view position over about 0.35 seconds. Keep the image cropped at its original aspect ratio throughout. Once the frame is about 70% of the way there, reveal the body text over 0.15 seconds.
-Review: The thumbnail and detail view refer to the same item, and the body text keeps its horizontal proportions. Deliver runnable code and the rendered MP4.
+Create a 114-frame shot at 24 fps (1280 × 720) using Card-to-Detail Expansion. Reference scene: Three tart cards sit on a white-tiled dessert counter screen. A tap on the strawberry tart makes its card grow into a full detail page: the picture becomes the left half, the title grows with it, copy, price and button follow, then sugar sifts down and ingredients are labelled.
+Implementation: Store a start and end rectangle for each part, interpolate them with one progress value and crop-fit the image instead of stretching it. This suits galleries, product cards and in-app page expansion.
+Timing: Tap at 1.1 s, expansion from 1.24 to 1.88 s, body copy in three steps from 1.7 to 2.16 s, sugar from 2.3 s and three labels from 3.55 to 4.25 s; 4.75 s in total.
+Review: In a mid-expansion frame the tart is still round, there is only one title and no duplicate picture. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-036"></a>
@@ -1182,25 +1181,25 @@ Review: The thumbnail and detail view refer to the same item, and the body text 
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/036.mp4) · [HTML](atlas.en.html#entry-036)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/036.mp4) · [HTML](atlas.en.html#entry-036)
 
-- **In this clip**　Each race number stays with its name. Two rows make room for 08, then 25 enters the ranking.
-- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 036 --output out`
-- **Reference scene**　On a white cross-country timing board, green number 08 climbs past two runners from third place to first. Number 25 enters from the bottom.
+- **In this clip**　Each row keeps its entry number as a stable ID, and its position depends only on which slot it should occupy at that moment; the rank medal follows the slot. The moving row scales up 6%, casts a longer shadow and draws on top while others dim, then lands with a damped shake. Pumpkins are small shader-rendered 3D sprites sized by weight.
+- **Source**　[films/036/film.js](studio/films/036/film.js) · `node guide/kit/kit.mjs render studio/films/036 --force`
+- **Reference scene**　A pumpkin weigh-off leaderboard hangs on a whitewashed wall. Watered, pumpkin 08 in third place swells from 17.2 to 52.6 kg, lifts its whole row past two others to first and earns a champion rosette. Then number 25 slots into second, the last row drops off and its little pumpkin rolls away.
 - **Uses or shot design**　Existing items change places as new ones enter and old ones leave.
-- **Visual intent**　Watch green number 08 pass two competitors and reach first place before number 25 enters from below. Each number stays attached to its row throughout.
-- **Implementation**　Match the old and new layouts by stable data ID. Handle added, retained and removed items separately.
-- **Timing and parameters**　Move number 08 up over 0.45 seconds while the other two rows make room. Bring in number 25 once a gap of about half a row has opened at the bottom. Keep each number and color attached to the same item through the swap.
-- **Troubleshooting**　If the ranking becomes hard to follow as two rows pass, draw the green row in front and reduce the contrast of the unchanged rows. Pause midway and at the end. Green number 08 should keep the same name and result in both frames.
-- **Playback check**　Items with the same name or rank keep their individual identities.
+- **Visual intent**　Show who moves up and why, how the other rows make room, where the newcomer lands and who is pushed out.
+- **Implementation**　Remember each item's old and new position by stable ID and tween between them instead of redrawing by list index. This suits rankings, sortable to-do lists and filtered results.
+- **Timing and parameters**　The pumpkin grows from 0.5 to 1.5 s, climbs two rows from 1.75 to 2.4 s, and the new row enters from the right as the last one leaves from 3.15 to 3.85 s; 5.25 s in total.
+- **Troubleshooting**　Swapping text in place reads as a flicker; move whole rows with their contents. When several rows move at once, lift the protagonist, dim the rest and stagger the others slightly.
+- **Playback check**　In a mid-move frame every row should still hold its own number, name, weight and pumpkin, with nothing swapped between rows.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Animated List Reordering. Reference scene: On a white cross-country timing board, green number 08 climbs past two runners from third place to first. Number 25 enters from the bottom.
-Implementation: Match the old and new layouts by stable data ID. Handle added, retained and removed items separately.
-Timing: Move number 08 up over 0.45 seconds while the other two rows make room. Bring in number 25 once a gap of about half a row has opened at the bottom. Keep each number and color attached to the same item through the swap.
-Review: Items with the same name or rank keep their individual identities. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Animated List Reordering. Reference scene: A pumpkin weigh-off leaderboard hangs on a whitewashed wall. Watered, pumpkin 08 in third place swells from 17.2 to 52.6 kg, lifts its whole row past two others to first and earns a champion rosette. Then number 25 slots into second, the last row drops off and its little pumpkin rolls away.
+Implementation: Remember each item's old and new position by stable ID and tween between them instead of redrawing by list index. This suits rankings, sortable to-do lists and filtered results.
+Timing: The pumpkin grows from 0.5 to 1.5 s, climbs two rows from 1.75 to 2.4 s, and the new row enters from the right as the last one leaves from 3.15 to 3.85 s; 5.25 s in total.
+Review: In a mid-move frame every row should still hold its own number, name, weight and pumpkin, with nothing swapped between rows. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-037"></a>
@@ -1212,25 +1211,25 @@ Review: Items with the same name or rank keep their individual identities. Deliv
 - **Perceptual effect**　Focused / Playful
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/037.mp4) · [HTML](atlas.en.html#entry-037)
+- **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/037.mp4) · [HTML](atlas.en.html#entry-037)
 
-- **In this clip**　The press changes the icon, level and playback state on one frame. The playhead keeps moving.
-- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 037 --output out`
-- **Reference scene**　In an audio editor, the pointer reaches the speaker button. A press sends out a ripple as the icon changes to mute and the audio preview falls silent.
+- **In this clip**　The pointer follows a keyframed path, and hover and press times drive the button's height, fill, ring and label. The ripple is two expanding rings centred on the fingertip plus a tint clipped inside the button. Gumballs sit in a fixed pile; when the bottom one leaves, its column drops, and the released ball falls, bounces twice and rolls toward the viewer.
+- **Source**　[films/037/film.js](studio/films/037/film.js) · `node guide/kit/kit.mjs render studio/films/037 --force`
+- **Reference scene**　A vermilion gumball machine stands before a sunflower wall. The pointer slides onto the twist button, which lifts and gains a ring as the arrow turns into a hand. On press the button sinks, a ripple spreads from the fingertip, the label changes to dispensing, the crank turns, a blue gumball rolls out and the button settles on ready.
 - **Uses or shot design**　The pointer reaches a control. Pressing it creates a ripple or a change of state.
-- **Visual intent**　The pointer settles on the speaker first. A single press triggers the ripple, and the muted icon remains as the final state.
-- **Implementation**　Bind the pointer path, press frame and state change to the same event.
-- **Timing and parameters**　Pause for about 0.12 seconds before clicking, then change state on the press frame. Over about 0.25 seconds, expand the ripple from the button center to a radius of about 70% of the button width and let it fade out.
-- **Troubleshooting**　If the click seems to land beside the button, move the actual hit anchor to the arrow tip and originate the ripple at those coordinates. In slow motion, the tip should sit exactly at the center of the first expanding ring.
-- **Playback check**　At the click, the pointer is inside the hit area and the feedback events occur in the intended order.
+- **Visual intent**　Make it clear that this one click caused what follows, and always show what state the button is in.
+- **Implementation**　Give hover, pressed and done their own looks, grow the ripple from the real click point and change the state label on the same frame as the press. This suits product demos, tutorials and interaction notes.
+- **Timing and parameters**　The pointer arrives from 0.2 to 1.15 s, presses at 1.55 s, the ripple lasts until 2.2 s, the crank turns from 1.7 to 2.75 s, the gumball appears at 2.8 s and the button says ready at 3.0 s; 4.75 s in total.
+- **Troubleshooting**　A ripple centred on the control looks unrelated to the pointer; use the fingertip. Shrinking the cursor alone is not enough, the button must sink and tighten its shadow. A state change that lags the press by several frames feels unresponsive.
+- **Playback check**　On the press frame the fingertip is inside the button, the ripple is centred on it, and the button's colour and label have already changed.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 115-frame shot at 24 fps (1280 × 720) using Cursor Click Feedback. Reference scene: In an audio editor, the pointer reaches the speaker button. A press sends out a ripple as the icon changes to mute and the audio preview falls silent.
-Implementation: Bind the pointer path, press frame and state change to the same event.
-Timing: Pause for about 0.12 seconds before clicking, then change state on the press frame. Over about 0.25 seconds, expand the ripple from the button center to a radius of about 70% of the button width and let it fade out.
-Review: At the click, the pointer is inside the hit area and the feedback events occur in the intended order. Deliver runnable code and the rendered MP4.
+Create a 114-frame shot at 24 fps (1280 × 720) using Cursor Click Feedback. Reference scene: A vermilion gumball machine stands before a sunflower wall. The pointer slides onto the twist button, which lifts and gains a ring as the arrow turns into a hand. On press the button sinks, a ripple spreads from the fingertip, the label changes to dispensing, the crank turns, a blue gumball rolls out and the button settles on ready.
+Implementation: Give hover, pressed and done their own looks, grow the ripple from the real click point and change the state label on the same frame as the press. This suits product demos, tutorials and interaction notes.
+Timing: The pointer arrives from 0.2 to 1.15 s, presses at 1.55 s, the ripple lasts until 2.2 s, the crank turns from 1.7 to 2.75 s, the gumball appears at 2.8 s and the button says ready at 3.0 s; 4.75 s in total.
+Review: On the press frame the fingertip is inside the button, the ripple is centred on it, and the button's colour and label have already changed. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-038"></a>
@@ -1242,25 +1241,25 @@ Review: At the click, the pointer is inside the hit area and the feedback events
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/038.mp4) · [HTML](atlas.en.html#entry-038)
+- **Media**　1280 × 720 · 24 fps · 135 frames · silent · [MP4](media/038.mp4) · [HTML](atlas.en.html#entry-038)
 
-- **In this clip**　A fixed chapter bar frames the scrolling page. The focus scale and lens drawing settle with their heading.
-- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 038 --output out`
-- **Reference scene**　A camera manual scrolls beneath a fixed contents bar. “Focus Distance” settles at the top of the page, with the near/far focusing diagram and its fields in place.
+- **In this clip**　Each floor is pre-drawn and stacked by one scroll value that accelerates, slows, overshoots slightly and settles on a whole floor. The bar and lift panel stay put while the lit floor button slides with the same value. Sub-frame sampling blurs the fast section, and the party floor redraws people, candles and confetti every frame.
+- **Source**　[films/038/film.js](studio/films/038/film.js) · `node guide/kit/kit.mjs render studio/films/038 --force`
+- **Reference scene**　A cutaway apartment block scrolls under a fixed name bar beside a fixed lift panel. One flick sends the lobby, laundry and study flying past until the page snaps to the seventh floor: its sign rests right under the bar, party poppers burst, the birthday child blows out the candles and everyone cheers.
 - **Uses or shot design**　A long page scrolls to a target field or page boundary.
-- **Visual intent**　The manual scrolls beneath the fixed contents bar until “Focus Distance” comes to rest immediately below it. The reader can tell exactly which section is open.
-- **Implementation**　Translate the content within its container, align the endpoint to the anchor and clip to the viewport.
-- **Timing and parameters**　Scroll continuously through roughly the first 70% of the distance and decelerate over the final 30%. Offset the snap anchor by the table-of-contents height plus half a line of breathing room. Once settled, allow 0.8 seconds to read the heading and value.
-- **Troubleshooting**　If the contents bar hides the target heading, include its height in the final scroll offset. Watch the bar and then the intended reading point. The bar should stay put, and the entire “Focusing distance” heading should be visible.
-- **Playback check**　The target field is readable at the scroll endpoint, and fixed navigation stays still.
+- **Visual intent**　Show that a lot of content went by, exactly which section it stopped at, and let the fixed index say where you are.
+- **Implementation**　Drive content position and index highlight from a single scroll number, overshoot and settle at the end, and align the stop to the bottom of the fixed bar. This suits long-page tours, chapter jumps and paged data.
+- **Timing and parameters**　The flick starts at 0.55 s, the page passes its target at 2.5 s and snaps to floor seven by 2.78 s, the poppers fire at 3.15 s and the candles go out at 4.45 s; 5.6 s in total.
+- **Troubleshooting**　Constant speed with a hard stop looks stuck; go fast, then slow, and overshoot a little. A target hidden under the fixed bar is a common bug, so subtract the bar height. Fast scrolling without motion blur strobes.
+- **Playback check**　Once settled, the target heading sits fully visible just below the fixed bar and the highlighted index matches it.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Scroll and Snap. Reference scene: A camera manual scrolls beneath a fixed contents bar. “Focus Distance” settles at the top of the page, with the near/far focusing diagram and its fields in place.
-Implementation: Translate the content within its container, align the endpoint to the anchor and clip to the viewport.
-Timing: Scroll continuously through roughly the first 70% of the distance and decelerate over the final 30%. Offset the snap anchor by the table-of-contents height plus half a line of breathing room. Once settled, allow 0.8 seconds to read the heading and value.
-Review: The target field is readable at the scroll endpoint, and fixed navigation stays still. Deliver runnable code and the rendered MP4.
+Create a 135-frame shot at 24 fps (1280 × 720) using Scroll and Snap. Reference scene: A cutaway apartment block scrolls under a fixed name bar beside a fixed lift panel. One flick sends the lobby, laundry and study flying past until the page snaps to the seventh floor: its sign rests right under the bar, party poppers burst, the birthday child blows out the candles and everyone cheers.
+Implementation: Drive content position and index highlight from a single scroll number, overshoot and settle at the end, and align the stop to the bottom of the fixed bar. This suits long-page tours, chapter jumps and paged data.
+Timing: The flick starts at 0.55 s, the page passes its target at 2.5 s and snaps to floor seven by 2.78 s, the poppers fire at 3.15 s and the candles go out at 4.45 s; 5.6 s in total.
+Review: Once settled, the target heading sits fully visible just below the fixed bar and the highlighted index matches it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-039"></a>
@@ -1332,25 +1331,25 @@ Review: The displayed value, fill level, and completion state agree. Deliver run
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/041.mp4) · [HTML](atlas.en.html#entry-041)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/041.mp4) · [HTML](atlas.en.html#entry-041)
 
-- **In this clip**　The ticket assembles in reading order, ending with the seat count and purchase button.
-- **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 041 --output out`
-- **Reference scene**　On a coastal backdrop, a ferry booking page opens the route, lists departures and available seats, then enables the booking button.
+- **In this clip**　A frosted base plate, structural frames, content and the primary button are rounded slabs at different depths, seen from an angle, with upper layers casting soft shadows onto lower ones. The gaps then close as the camera swings toward the front. The fireworks are particles computed directly from time, and their color spills onto the water and the glass edges.
+- **Source**　[films/041/film.js](studio/films/041/film.js) · `node guide/kit/kit.mjs render studio/films/041 --force`
+- **Reference scene**　On a riverbank at blue hour, a fireworks control panel assembles in mid-air layer by layer. A press on the ignite button sends a peony, a willow and a star ring up from three barges.
 - **Uses or shot design**　Background, structure, and content appear in sequence, establishing the visual hierarchy.
-- **Visual intent**　The ferry page guides the eye from the route and departure to the booking button and remaining seats, matching the order in which a passenger books a trip.
-- **Implementation**　Sequence the reveals by dependency. Bring in the parent container first and stagger child items by group.
-- **Timing and parameters**　Settle the white panel in 0.2 seconds, then stagger the route and departure listings by about 0.12 seconds. Show the corresponding button after its departure appears and bring in the remaining-ticket count last.
-- **Troubleshooting**　If all the labels seem to jump at once, group them by ferry route and departure, and move only the incoming group. Freeze when the booking button appears. Its route and departure should already be readable.
-- **Playback check**　The main action is legible first, and secondary elements leave it in focus.
+- **Visual intent**　Viewers watch the interface gain depth, reading the base first, then the frame, then the content, and last the orange-red button that asks to be pressed. Each item on the list then comes true in the sky.
+- **Implementation**　Give every part a parent layer, a depth and an arrival time, and drive all layer spacing from one gap value. Bring parents in first and stagger children under an angled camera, then take the gap to zero and turn back to the front.
+- **Timing and parameters**　The base swings up from 0.08 s, the structure lands between 0.6 and 1.15 s and the content between 1.2 and 2.0 s, staggered by about 0.1 to 0.13 s. The button appears at 2.08 s, draws back and lands at 2.62 s. The layers close from 2.78 to 3.34 s, the press is at 3.66 s, and the three shells burst at 4.36, 4.78 and 5.18 s.
+- **Troubleshooting**　If the layers are pulled too far apart, content no longer matches its own frame and looks misaligned. Reduce the gap and the camera angle together, outline each layer with a thin frame, and keep text shadows soft and faint so they do not read as double images.
+- **Playback check**　Freeze at 2.4 s and the base, structure, content and button should read as separate depths. At 3.5 s everything sits flush and the ignite button is read first.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 122-frame shot at 24 fps (1280 × 720) using Progressive Interface Assembly. Reference scene: On a coastal backdrop, a ferry booking page opens the route, lists departures and available seats, then enables the booking button.
-Implementation: Sequence the reveals by dependency. Bring in the parent container first and stagger child items by group.
-Timing: Settle the white panel in 0.2 seconds, then stagger the route and departure listings by about 0.12 seconds. Show the corresponding button after its departure appears and bring in the remaining-ticket count last.
-Review: The main action is legible first, and secondary elements leave it in focus. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Progressive Interface Assembly. Reference scene: On a riverbank at blue hour, a fireworks control panel assembles in mid-air layer by layer. A press on the ignite button sends a peony, a willow and a star ring up from three barges.
+Implementation: Give every part a parent layer, a depth and an arrival time, and drive all layer spacing from one gap value. Bring parents in first and stagger children under an angled camera, then take the gap to zero and turn back to the front.
+Timing: The base swings up from 0.08 s, the structure lands between 0.6 and 1.15 s and the content between 1.2 and 2.0 s, staggered by about 0.1 to 0.13 s. The button appears at 2.08 s, draws back and lands at 2.62 s. The layers close from 2.78 to 3.34 s, the press is at 3.66 s, and the three shells burst at 4.36, 4.78 and 5.18 s.
+Review: Freeze at 2.4 s and the base, structure, content and button should read as separate depths. At 3.5 s everything sits flush and the ignite button is read first. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-042"></a>
@@ -1362,25 +1361,25 @@ Review: The main action is legible first, and secondary elements leave it in foc
 - **Perceptual effect**　High contrast / Rhythmic
 - **Use cases**　Tutorial / Action highlight / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/042.mp4) · [HTML](atlas.en.html#entry-042)
+- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/042.mp4) · [HTML](atlas.en.html#entry-042)
 
-- **In this clip**　Each kayaker has an independent stroke cycle. Paddle depth determines which blade and splash appear in front.
-- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 042 --output out`
-- **Reference scene**　Two kayakers paddle in the same direction, one in a turquoise fjord and the other on a golden mountain lake. The left and right views retain their separate paddle rhythms.
+- **In this clip**　Both panels are rendered with the same camera, height ruler and lighting. The two shell halves, yolk, white and fragments follow paths computed from time, the wrap is translucent so the egg shows through, and one slow-motion stopwatch covers both sides.
+- **Source**　[films/042/film.js](studio/films/042/film.js) · `node guide/kit/kit.mjs render studio/films/042 --force`
+- **Reference scene**　A two-panel studio test: a bare egg clamped over a yellow sweep on the left, an egg in bubble wrap over a blue sweep on the right. Both clamps open together; one egg splatters, the other bounces three times and stands.
 - **Uses or shot design**　Show two sources simultaneously, side by side or stacked, for comparison.
-- **Visual intent**　The two kayaks travel in the same direction. Similar hull sizes on screen and matching horizon levels make it easy to compare when each paddler's blade enters the water.
-- **Implementation**　Calculate cover or contain sizing separately for each window. Align the comparison by time or by a shared action peak.
-- **Timing and parameters**　Align a clear paddle entry from each clip to the same reference frame, then show about one complete stroke cycle in each. Try leaving a quarter of each window's width ahead of the bow.
-- **Troubleshooting**　If one kayak appears much faster, check its on-screen hull size and the movement of the background before adjusting the crop. At each paddle entry, the blade tip, paddler's arm and water surface should all be visible.
-- **Playback check**　The subjects appear at comparable sizes, and cropping preserves what is being compared.
+- **Visual intent**　Viewers see two eggs at the same height and wait for the landing. The opposite outcomes are obvious, and the cross and tick only confirm what the eye already saw.
+- **Implementation**　For a comparison, keep camera, scale, starting point and clock identical and change only the variable under test. Drive both windows from one time function and draw the divider and timer on top.
+- **Timing and parameters**　Release at 0.85 s, impact at 1.95 s (0.45 s of real time stretched to 1.1 s). The wrapped egg squashes by 27% on impact, then 13% and 5% on the two later bounces. The marks appear from 3.55 to 4.05 s.
+- **Troubleshooting**　If the two actions drift apart, check that each side is not using its own start time. If one subject looks bigger, make camera position and focal length identical before touching the crop.
+- **Playback check**　At 1.2 s the two eggs should be at about the same height. At 2.45 s the left one has broken open while the right one is on its way back up.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Side-by-Side Split Screen. Reference scene: Two kayakers paddle in the same direction, one in a turquoise fjord and the other on a golden mountain lake. The left and right views retain their separate paddle rhythms.
-Implementation: Calculate cover or contain sizing separately for each window. Align the comparison by time or by a shared action peak.
-Timing: Align a clear paddle entry from each clip to the same reference frame, then show about one complete stroke cycle in each. Try leaving a quarter of each window's width ahead of the bow.
-Review: The subjects appear at comparable sizes, and cropping preserves what is being compared. Deliver runnable code and the rendered MP4.
+Create a 118-frame shot at 24 fps (1280 × 720) using Side-by-Side Split Screen. Reference scene: A two-panel studio test: a bare egg clamped over a yellow sweep on the left, an egg in bubble wrap over a blue sweep on the right. Both clamps open together; one egg splatters, the other bounces three times and stands.
+Implementation: For a comparison, keep camera, scale, starting point and clock identical and change only the variable under test. Drive both windows from one time function and draw the divider and timer on top.
+Timing: Release at 0.85 s, impact at 1.95 s (0.45 s of real time stretched to 1.1 s). The wrapped egg squashes by 27% on impact, then 13% and 5% on the two later bounces. The marks appear from 3.55 to 4.05 s.
+Review: At 1.2 s the two eggs should be at about the same height. At 2.45 s the left one has broken open while the right one is on its way back up. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-043"></a>
@@ -1392,25 +1391,25 @@ Review: The subjects appear at comparable sizes, and cropping preserves what is 
 - **Perceptual effect**　Spatial depth / Focused
 - **Use cases**　Tutorial / Talking heads and interviews / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/043.mp4) · [HTML](atlas.en.html#entry-043)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/043.mp4) · [HTML](atlas.en.html#entry-043)
 
-- **In this clip**　Two synchronized views retain the original hand motion. A larger inset separates the potter’s face from the wheel.
-- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 043 --output out`
-- **Reference scene**　An overhead view keeps both hands and the wet clay in frame. An inset at the right shows the potter’s face in sync.
+- **In this clip**　The main view is a front-on 3D scene and the inset is the same scene rendered again from directly above, with a white border and shadow. A red reticle in the inset turns green when aligned, and the tag under it changes to match.
+- **Source**　[films/043/film.js](studio/films/043/film.js) · `node guide/kit/kit.mjs render studio/films/043 --force`
+- **Reference scene**　A claw machine in a bright arcade. From the front the claw seems lined up over the yellow duck, but a top-view inset shows it is still short front to back. It moves over, drops and wins the duck.
 - **Uses or shot design**　Keep the main view on screen while a small window carries the speaker or a detail.
-- **Visual intent**　The potter's hands and clay fill the main view. The presenter’s eyes and mouth remain clear in the upper-right inset so viewers can look between the facial reaction and the hand movement.
-- **Implementation**　Scale and position the inset independently. Use keyframes to keep it clear of subtitles and controls.
-- **Timing and parameters**　Start with an inset about 25% of the frame width and an edge margin of about 3% of the frame width. Synchronize the explanation with the hand movements, then check the moments when the hands are farthest apart and highest in the frame.
-- **Troubleshooting**　If the inset covers the shaping action, move it to another corner and crop more tightly around the speaker's face. On the frame where the thumb presses into the clay, both the fingertip and the speaker's mouth should be visible.
-- **Playback check**　Faces or gestures in the inset remain recognizable.
+- **Visual intent**　Viewers first expect a catch, then start worrying when the inset reveals the offset. Aligning, grabbing, releasing and the duck rolling out form one chain of cause and effect.
+- **Implementation**　Give the inset a question the main view cannot answer. Feed both views the same state and clock and change only the camera, and place inset markers by projecting through that camera.
+- **Timing and parameters**　The claw moves sideways from 0.25 to 1.3 s and front to back from 1.55 to 2.35 s, the button is pressed at 2.62 s, the claw closes at 3.45 s, lets go at 5.55 s and the duck appears at about 6 s. The inset is 552×368, about 29% of the width, with a 3% right margin.
+- **Troubleshooting**　If the two views disagree, make sure the motion is not computed twice: both should read one state object. If objects in the inset are too small, tighten its field of view instead of enlarging the window.
+- **Playback check**　At 1.8 s the main view looks aligned while the red reticle in the inset is clearly off. At 6.5 s the duck sits in the prize door.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Picture-in-Picture. Reference scene: An overhead view keeps both hands and the wet clay in frame. An inset at the right shows the potter’s face in sync.
-Implementation: Scale and position the inset independently. Use keyframes to keep it clear of subtitles and controls.
-Timing: Start with an inset about 25% of the frame width and an edge margin of about 3% of the frame width. Synchronize the explanation with the hand movements, then check the moments when the hands are farthest apart and highest in the frame.
-Review: Faces or gestures in the inset remain recognizable. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Picture-in-Picture. Reference scene: A claw machine in a bright arcade. From the front the claw seems lined up over the yellow duck, but a top-view inset shows it is still short front to back. It moves over, drops and wins the duck.
+Implementation: Give the inset a question the main view cannot answer. Feed both views the same state and clock and change only the camera, and place inset markers by projecting through that camera.
+Timing: The claw moves sideways from 0.25 to 1.3 s and front to back from 1.55 to 2.35 s, the button is pressed at 2.62 s, the claw closes at 3.45 s, lets go at 5.55 s and the duck appears at about 6 s. The inset is 552×368, about 29% of the width, with a 3% right margin.
+Review: At 1.8 s the main view looks aligned while the red reticle in the inset is clearly off. At 6.5 s the duck sits in the prize door. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-044"></a>
@@ -1422,25 +1421,25 @@ Review: Faces or gestures in the inset remain recognizable. Deliver runnable cod
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/044.mp4) · [HTML](atlas.en.html#entry-044)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/044.mp4) · [HTML](atlas.en.html#entry-044)
 
-- **In this clip**　Four moving crops reveal the market in different directions while the thin dividing lines stay put.
-- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 044 --output out`
-- **Reference scene**　A morning market opens across four shots. Bread, citrus, bouquets, and fresh fish appear one after another in a four-panel grid, then remain on screen together.
+- **In this clip**　Each panel is its own small 3D scene with its own backdrop and camera, opened by a springy rounded-rectangle mask with cream gutters between. Toast, pancake, liquid levels and pouring streams are computed from time.
+- **Source**　[films/044/film.js](studio/films/044/film.js) · `node guide/kit/kit.mjs render studio/films/044 --force`
+- **Reference scene**　A clay breakfast in four panels: a toaster pops bread, a pan flips a pancake, a jug pours orange juice and a moka pot pours coffee. The panels open one by one on the beat and then play together.
 - **Uses or shot design**　Several sources enter a grid in sequence to create parallel rhythms.
-- **Visual intent**　Give each market panel one recognizable subject. Bread, citrus, bouquets, and fish fill the four panels in sequence, revealing the complete market only at the end.
-- **Implementation**　Calculate cells by row and column. Set each clip's source in point separately from the frame when its cell appears.
-- **Timing and parameters**　Add a cell about every 0.25 seconds, cueing each clip at the onset of a small action. Hold all four cells together for about 0.7 seconds. Keep the fastest cell's action peak clear of the peaks in the other three.
-- **Troubleshooting**　If the completed grid reads as a jumble of colors, reframe each cell so its main subject spans about half the cell width. At phone size, each of the four kinds of merchandise should still be recognizable.
-- **Playback check**　Each cell has an identifiable subject and the adjoining edges have no gaps.
+- **Visual intent**　A new subject arrives every two thirds of a second, so each one is read before the next. Once all four are on screen, their rhythms stack into a busy morning.
+- **Implementation**　In a grid montage give each cell one subject and its own background color, with an action that starts and finishes. Keep each cell's entry time separate from the timing inside it.
+- **Timing and parameters**　The cells open at 0, 0.65, 1.3 and 1.95 s with a 2.6 Hz spring at 0.68 damping. The pancake flips at 1.22 and 3.02 s, the juice fills from 1.85 to 3.55 s and the sugar drops at 4.6 s. Total length 5.6 s.
+- **Troubleshooting**　If the four cells blur together at small size, separate their background colors more and let each subject fill over half the cell height. If something leaves the top of a cell, lower the jump rather than shrinking the scene.
+- **Playback check**　At 3.35 s each of the four cells shows a recognizable action in progress. At 5.5 s all four breakfast items are ready.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 122-frame shot at 24 fps (1280 × 720) using Grid Montage. Reference scene: A morning market opens across four shots. Bread, citrus, bouquets, and fresh fish appear one after another in a four-panel grid, then remain on screen together.
-Implementation: Calculate cells by row and column. Set each clip's source in point separately from the frame when its cell appears.
-Timing: Add a cell about every 0.25 seconds, cueing each clip at the onset of a small action. Hold all four cells together for about 0.7 seconds. Keep the fastest cell's action peak clear of the peaks in the other three.
-Review: Each cell has an identifiable subject and the adjoining edges have no gaps. Deliver runnable code and the rendered MP4.
+Create a 134-frame shot at 24 fps (1280 × 720) using Grid Montage. Reference scene: A clay breakfast in four panels: a toaster pops bread, a pan flips a pancake, a jug pours orange juice and a moka pot pours coffee. The panels open one by one on the beat and then play together.
+Implementation: In a grid montage give each cell one subject and its own background color, with an action that starts and finishes. Keep each cell's entry time separate from the timing inside it.
+Timing: The cells open at 0, 0.65, 1.3 and 1.95 s with a 2.6 Hz spring at 0.68 damping. The pancake flips at 1.22 and 3.02 s, the juice fills from 1.85 to 3.55 s and the sugar drops at 4.6 s. Total length 5.6 s.
+Review: At 3.35 s each of the four cells shows a recognizable action in progress. At 5.5 s all four breakfast items are ready. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-045"></a>
@@ -1482,25 +1481,25 @@ Review: Both videos keep playing through the handoff, with no black flash. Deliv
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Ending / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/046.mp4) · [HTML](atlas.en.html#entry-046)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/046.mp4) · [HTML](atlas.en.html#entry-046)
 
-- **In this clip**　Four scenes snap to the pitch of the film perforations. Trains keep moving inside their frames.
-- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 046 --output out`
-- **Reference scene**　A perforated filmstrip slides sideways, stopping in sequence on a station platform, the suburbs, a railway in a river valley, and snowy mountains as the train leaves the city for the highlands.
+- **In this clip**　The panels sit side by side on one long sheet and the camera jumps from cell to cell, with each panel animating only once it has arrived. Halftone dots, burst lines, sound words and outlines are all drawn in code, and the plant is painted outside the clip in the last two panels.
+- **Source**　[films/046/film.js](studio/films/046/film.js) · `node guide/kit/kit.mjs render studio/films/046 --force`
+- **Reference scene**　A four-panel comic: on Monday a sprout wilts, a robot gives it a little super fertilizer, the plant shoots out of its panel, and on Tuesday a giant sunflower breaks the frame with the robot waving on top.
 - **Uses or shot design**　Arrange shots in one long strip to be read continuously along its length.
-- **Visual intent**　The sprocket holes tie the platform and the mountain views into one strip. Its sideways movement establishes the journey's order, and each stop gives the viewer time to look into the frame.
-- **Implementation**　Build a long offscreen canvas and move a viewport along it by cell index.
-- **Timing and parameters**　Move sideways by one cell pitch in about 0.22 seconds. Hold each cell for about 0.55 seconds and the final mountain view for about 0.25 seconds longer. The horizontal step equals the frame width plus the border between frames.
-- **Troubleshooting**　If the film moves like a constant-speed ticker, confine movement to the transitions and lock each frame's center during the viewing hold. Watch the sprocket holes. They should stay still for the whole hold.
-- **Playback check**　Each frame holds long enough to read, and travel follows the reading direction.
+- **Visual intent**　Viewers read it like a comic, anticipating the next panel at each jump, and the final bloom bursting past its border delivers the surprise.
+- **Implementation**　Move a viewport along a long layout by one cell pitch, with short moves and long holds, and start each panel's clock when it settles. Draw anything that breaks the frame after the clipped contents.
+- **Timing and parameters**　Jumps start at 1.08, 2.36 and 3.62 s, last about 0.22 to 0.24 s and settle with a slight bounce. The last panel holds about 1.7 s while the view eases back to 91.5%. Total length 5.6 s.
+- **Troubleshooting**　If it reads like a ticker, pack the travel into the short jump and lock the hold. If a panel's action runs ahead, count its time from the moment it arrives.
+- **Playback check**　Mid-hold each panel is centered and still with its caption readable. At 4.8 s the sunflower crosses the top and right edges of its frame.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 149-frame shot at 24 fps (1280 × 720) using Filmstrip and Comic Panels. Reference scene: A perforated filmstrip slides sideways, stopping in sequence on a station platform, the suburbs, a railway in a river valley, and snowy mountains as the train leaves the city for the highlands.
-Implementation: Build a long offscreen canvas and move a viewport along it by cell index.
-Timing: Move sideways by one cell pitch in about 0.22 seconds. Hold each cell for about 0.55 seconds and the final mountain view for about 0.25 seconds longer. The horizontal step equals the frame width plus the border between frames.
-Review: Each frame holds long enough to read, and travel follows the reading direction. Deliver runnable code and the rendered MP4.
+Create a 134-frame shot at 24 fps (1280 × 720) using Filmstrip and Comic Panels. Reference scene: A four-panel comic: on Monday a sprout wilts, a robot gives it a little super fertilizer, the plant shoots out of its panel, and on Tuesday a giant sunflower breaks the frame with the robot waving on top.
+Implementation: Move a viewport along a long layout by one cell pitch, with short moves and long holds, and start each panel's clock when it settles. Draw anything that breaks the frame after the clipped contents.
+Timing: Jumps start at 1.08, 2.36 and 3.62 s, last about 0.22 to 0.24 s and settle with a slight bounce. The last panel holds about 1.7 s while the view eases back to 91.5%. Total length 5.6 s.
+Review: Mid-hold each panel is centered and still with its caption readable. At 4.8 s the sunflower crosses the top and right edges of its frame. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-047"></a>
@@ -1512,25 +1511,25 @@ Review: Each frame holds long enough to read, and travel follows the reading dir
 - **Perceptual effect**　Smooth / Layered reveal
 - **Use cases**　Transition / Tutorial / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/047.mp4) · [HTML](atlas.en.html#entry-047)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/047.mp4) · [HTML](atlas.en.html#entry-047)
 
-- **In this clip**　One continuous coordinate carries the parcel past three stations. Rollers and the inspection beam follow its passage.
-- **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 047 --output out`
-- **Reference scene**　An orange-labeled box travels along a conveyor through packing, inspection, and loading stations. Its speed and size stay constant as it crosses panel boundaries.
+- **In this clip**　Each window is rendered with the same camera and world coordinates and only the ground differs, so the plane and its shadow line up across the gaps. After the plane leaves, the third window alone pushes in on the delivery.
+- **Source**　[films/047/film.js](studio/films/047/film.js) · `node guide/kit/kit.mjs render studio/films/047 --force`
+- **Reference scene**　Three top-down windows side by side: sea, farmland and snowy mountains. A red biplane crosses all three, drops a parcel on a parachute over the snow, and someone comes out of the cabin to collect it.
 - **Uses or shot design**　One object exits one side of a panel and continues into the adjoining panel.
-- **Visual intent**　The viewer follows the same orange sticker through all three workstations. A panel edge marks a change of location while the conveyor keeps moving continuously.
-- **Implementation**　Define the trajectory on one shared canvas. Clip it into panels and synchronize the exit and entry frames.
-- **Timing and parameters**　Try a speed of about one window width per second. Match the conveyor height across adjacent panels. Use the same corner of the parcel to determine the consecutive frames on which it leaves one panel and enters the next.
-- **Troubleshooting**　If a second parcel seems to appear at a seam, clip both panels from the same full-canvas parcel position. In slow motion, the leading edge should enter the new panel before the trailing edge leaves the old one, with width and travel speed continuous.
-- **Playback check**　Speed, size, and direction remain continuous across the seam.
+- **Visual intent**　Viewers keep their eyes on one plane while the gutters only change the place. The shadow falling on different ground makes both the height and the continuity believable.
+- **Implementation**　Compute a single path for the travelling object and clip it per window in full-frame coordinates. Do not give each window its own entrance animation.
+- **Timing and parameters**　The plane flies at a constant 570 px per second, close to one window width. The parcel drops at 2.97 s and lands at 4.55 s, and the third window pushes in 1.6× from 4.1 to 5.3 s. Gutters are 8 px white lines.
+- **Troubleshooting**　If the plane seems doubled or jumps at a seam, check whether the windows use different projections. Render with one camera and cut by rectangle and the mismatch disappears.
+- **Playback check**　Freeze on a frame where the plane straddles a gap, around 1.55 s: fuselage and wings should meet at the same size on both sides.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Cross-Panel Handoff. Reference scene: An orange-labeled box travels along a conveyor through packing, inspection, and loading stations. Its speed and size stay constant as it crosses panel boundaries.
-Implementation: Define the trajectory on one shared canvas. Clip it into panels and synchronize the exit and entry frames.
-Timing: Try a speed of about one window width per second. Match the conveyor height across adjacent panels. Use the same corner of the parcel to determine the consecutive frames on which it leaves one panel and enters the next.
-Review: Speed, size, and direction remain continuous across the seam. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Cross-Panel Handoff. Reference scene: Three top-down windows side by side: sea, farmland and snowy mountains. A red biplane crosses all three, drops a parcel on a parachute over the snow, and someone comes out of the cabin to collect it.
+Implementation: Compute a single path for the travelling object and clip it per window in full-frame coordinates. Do not give each window its own entrance animation.
+Timing: The plane flies at a constant 570 px per second, close to one window width. The parcel drops at 2.97 s and lands at 4.55 s, and the third window pushes in 1.6× from 4.1 to 5.3 s. Gutters are 8 px white lines.
+Review: Freeze on a frame where the plane straddles a gap, around 1.55 s: fuselage and wings should meet at the same size on both sides. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-048"></a>
@@ -1542,25 +1541,25 @@ Review: Speed, size, and direction remain continuous across the seam. Deliver ru
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Data explanation
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/048.mp4) · [HTML](atlas.en.html#entry-048)
+- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/048.mp4) · [HTML](atlas.en.html#entry-048)
 
-- **In this clip**　Book spines form bars on one baseline. Lengths and counts share a value, with ranks exchanged at the crossover.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 048 --output out`
-- **Reference scene**　Three shelves in a fictional library show cumulative book loans from a shared zero baseline. Popular science draws level with literature and then overtakes it. Viewers can check the ranking against the axis.
+- **In this clip**　Tubes, brass fittings and juice are rendered in 3D, with the liquid end set by the interpolated cup count. Names, counts and scale marks are text placed by projecting through the same camera, and a rising tube swings forward to pass the one above.
+- **Source**　[films/048/film.js](studio/films/048/film.js) · `node guide/kit/kit.mjs render studio/films/048 --force`
+- **Reference scene**　Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first.
 - **Uses or shot design**　Values determine bar lengths, and labels exchange rank when the values cross.
-- **Visual intent**　The three lending bars share a zero baseline and scale. Viewers first see two lengths become equal, then see the corresponding shelves exchange rank.
-- **Implementation**　Map values on a common scale and preserve identity with entity IDs. Interpolate rank separately.
-- **Timing and parameters**　Start a rank change of about 0.35 seconds when two values cross. Let the bar lengths continue to track the book counts through the move. Each shelf name and color travels with its own bar.
-- **Troubleshooting**　If a shorter bar inexplicably moves above a longer one, rank the bars using their interpolated values at the same instant. Preserve the previous order at a tie. Just after the crossing, the two endpoints should be nearly level.
-- **Playback check**　Use the correct baseline and units, and explicitly handle ties, negative values, and missing observations.
+- **Visual intent**　Viewers compare lengths, notice the heat rising and understand why watermelon is catching up. At every swap the two tubes are visibly almost equal.
+- **Implementation**　Map all values to length on one scale, rank them at the same instant with ties keeping the previous order, and interpolate the swap separately from the growth.
+- **Timing and parameters**　The clock goes from 10:00 to 14:00 between 0.55 and 5.1 s, with hourly data interpolated linearly. A swap takes 0.36 s, the rising tube moving 1.35 units forward and the other 0.28 back. A rosette drops in at 5.18 s. Total length 6.1 s.
+- **Troubleshooting**　If tubes pass through each other, separate them in depth by more than one diameter at mid-swap. If ranks flicker, compare rounded values and keep the previous order.
+- **Playback check**　Just after a swap the two liquid ends should be nearly level. The final readings are 53, 45, 40 and 31 cups and match the scale.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Growing Bars and Bar Chart Race. Reference scene: Three shelves in a fictional library show cumulative book loans from a shared zero baseline. Popular science draws level with literature and then overtakes it. Viewers can check the ranking against the axis.
-Implementation: Map values on a common scale and preserve identity with entity IDs. Interpolate rank separately.
-Timing: Start a rank change of about 0.35 seconds when two values cross. Let the bar lengths continue to track the book counts through the move. Each shelf name and color travels with its own bar.
-Review: Use the correct baseline and units, and explicitly handle ties, negative values, and missing observations. Deliver runnable code and the rendered MP4.
+Create a 146-frame shot at 24 fps (1280 × 720) using Growing Bars and Bar Chart Race. Reference scene: Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first.
+Implementation: Map all values to length on one scale, rank them at the same instant with ties keeping the previous order, and interpolate the swap separately from the growth.
+Timing: The clock goes from 10:00 to 14:00 between 0.55 and 5.1 s, with hourly data interpolated linearly. A swap takes 0.36 s, the rising tube moving 1.35 units forward and the other 0.28 back. A rosette drops in at 5.18 s. Total length 6.1 s.
+Review: Just after a swap the two liquid ends should be nearly level. The final readings are 53, 45, 40 and 31 cups and match the scale. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-049"></a>
@@ -1572,25 +1571,25 @@ Review: Use the correct baseline and units, and explicitly handle ties, negative
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/049.mp4) · [HTML](atlas.en.html#entry-049)
+- **Media**　1280 × 720 · 24 fps · 151 frames · silent · [MP4](media/049.mp4) · [HTML](atlas.en.html#entry-049)
 
-- **In this clip**　A time cursor crosses a hatched gap between 10:30 and 14:00. The line resumes at the next observation.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 049 --output out`
-- **Reference scene**　The coastal tide record extends to the right with spacing proportional to elapsed hours. The plot stays blank from 10:30 to 14:00, and the line resumes at the afternoon observation.
+- **In this clip**　Linen, frame, thread, needle and tailor's chalk are drawn on a 2D canvas, with 80 px per hour on the x axis. The needle tip marks the current value, stitches appear one by one along the path, and the view starts close and pulls back.
+- **Source**　[films/049/film.js](studio/films/049/film.js) · `node guide/kit/kit.mjs render studio/films/049 --force`
+- **Reference scene**　A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00.
 - **Uses or shot design**　A curve advances on the actual time scale, showing the current value at its endpoint.
-- **Visual intent**　Grow the tide trace toward later times and leave a visible gap around midday. Viewers should be able to distinguish a tide change from a missing instrument reading.
-- **Implementation**　Filter by timestamp and interpolate the current endpoint as needed. Leave a break wherever data is missing.
-- **Timing and parameters**　Advance the horizontal axis according to the actual time intervals. Interpolate the endpoint only between adjacent valid observations. Across a gap, keep the time indicator moving and resume the line at the next measured point.
-- **Troubleshooting**　If the gap resembles a sharp drop, remove the two segments leading to zero and mark missing data at the gap edges. Pause at midday: the time axis should be continuous while the trace has a blank interval.
-- **Playback check**　Unequal time intervals remain visible, and missing values never appear as observations.
+- **Visual intent**　Viewers read along with the needle and see knots spaced unevenly. A ridge travelling under the cloth across the gap says nothing was measured there, not that the temperature fell.
+- **Implementation**　Set x from timestamps and draw only between neighboring valid readings, marking the gap in a different visual language. Let the pen tip carry the current value and call out the last and highest values at the end.
+- **Timing and parameters**　Morning stitches run from 0.35 to 2.05 s, the needle is under the cloth from 2.16 to 2.92 s, the afternoon runs from 3.0 to 4.9 s, the end tag appears at 4.95 s and the peak knot at 5.3 s. Stitches are 24 px apart; total length 6.3 s.
+- **Troubleshooting**　If the gap reads as a sharp drop, remove any segment crossing it and keep knots at both edges. If the spacing looks even, check that x comes from hours rather than sample index.
+- **Playback check**　On the last frame the hour ticks from 6 to 22 are evenly spaced, the knots are not, and no thread lies between 10:30 and 14:00.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Progressive Line Chart. Reference scene: The coastal tide record extends to the right with spacing proportional to elapsed hours. The plot stays blank from 10:30 to 14:00, and the line resumes at the afternoon observation.
-Implementation: Filter by timestamp and interpolate the current endpoint as needed. Leave a break wherever data is missing.
-Timing: Advance the horizontal axis according to the actual time intervals. Interpolate the endpoint only between adjacent valid observations. Across a gap, keep the time indicator moving and resume the line at the next measured point.
-Review: Unequal time intervals remain visible, and missing values never appear as observations. Deliver runnable code and the rendered MP4.
+Create a 151-frame shot at 24 fps (1280 × 720) using Progressive Line Chart. Reference scene: A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00.
+Implementation: Set x from timestamps and draw only between neighboring valid readings, marking the gap in a different visual language. Let the pen tip carry the current value and call out the last and highest values at the end.
+Timing: Morning stitches run from 0.35 to 2.05 s, the needle is under the cloth from 2.16 to 2.92 s, the afternoon runs from 3.0 to 4.9 s, the end tag appears at 4.95 s and the peak knot at 5.3 s. Stitches are 24 px apart; total length 6.3 s.
+Review: On the last frame the hour ticks from 6 to 22 are evenly spaced, the knots are not, and no thread lies between 10:30 and 14:00. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-050"></a>
@@ -1602,25 +1601,25 @@ Review: Unequal time intervals remain visible, and missing values never appear a
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Product showcase / Data explanation / Action highlight
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/050.mp4) · [HTML](atlas.en.html#entry-050)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/050.mp4) · [HTML](atlas.en.html#entry-050)
 
-- **In this clip**　The needle, numerical readout, peak mark and history curve all sample the same power trace.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 050 --output out`
-- **Reference scene**　A power meter's needle and central wattage display follow the same pedaling power curve, reaching 330 W before falling back to 184 W.
+- **In this clip**　Tower, bell, dial, drums and tents are rendered in 3D. The puck height is the only reading: the red needle follows it with smoothing, while a dark marker and three odometer-style drums keep the maximum.
+- **Source**　[films/050/film.js](studio/films/050/film.js) · `node guide/kit/kit.mjs render studio/films/050 --force`
+- **Reference scene**　A strongman tower at a noon fair. The first swing sends the puck to 420 and back; a full swing drives it to the top, rings the bell, throws confetti and leaves the drums at 999.
 - **Uses or shot design**　Digits roll or a needle sweeps to a target value.
-- **Visual intent**　The same wattage drives the needle as it rises and falls. The digits give an exact reading, while the needle shows when the rider is working hardest.
-- **Implementation**　Establish the units and range first. Format the displayed number and drive the needle from the same raw value.
-- **Timing and parameters**　Set the actual power range and scale markings, then place one rise, peak and fall on a common timeline. If easing is needed, drive both needle and digits from the same value, smoothed over about 0.12 seconds.
-- **Troubleshooting**　If the number starts falling while the needle still climbs, remove the needle's independent spring or align its sample times. Freeze at the peak and again halfway through the fall. At both points the wattage on the dial should agree with the digits.
-- **Playback check**　Rounding, percentages, and final values agree with the source table.
+- **Visual intent**　A weak first hit teaches viewers how to read the rig before the big swing. The needle sweeping into the red, the bell and the stopped digits then report one result at once.
+- **Implementation**　Drive needle and digits from the same raw value and, if easing is needed, smooth that value once for both. Store the peak separately rather than relying on a needle spring.
+- **Timing and parameters**　First hit at 0.78 s reaching 420 at 1.33 s; second hit at 2.72 s reaching 999 and the bell at 3.14 s. The reading is averaged over the previous 0.1 s and the puck is back down by about 4.1 s. Total length 5.6 s.
+- **Troubleshooting**　If needle and digits disagree, check that neither has its own easing. If a drum stops between digits, turn the higher drums only while the lower one rolls from 9 to 0.
+- **Playback check**　At 2.2 s and 5.4 s the dark marker and drums should read 420 and 999, while the red needle and puck are back at zero.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 127-frame shot at 24 fps (1280 × 720) using Counters and Gauges. Reference scene: A power meter's needle and central wattage display follow the same pedaling power curve, reaching 330 W before falling back to 184 W.
-Implementation: Establish the units and range first. Format the displayed number and drive the needle from the same raw value.
-Timing: Set the actual power range and scale markings, then place one rise, peak and fall on a common timeline. If easing is needed, drive both needle and digits from the same value, smoothed over about 0.12 seconds.
-Review: Rounding, percentages, and final values agree with the source table. Deliver runnable code and the rendered MP4.
+Create a 134-frame shot at 24 fps (1280 × 720) using Counters and Gauges. Reference scene: A strongman tower at a noon fair. The first swing sends the puck to 420 and back; a full swing drives it to the top, rings the bell, throws confetti and leaves the drums at 999.
+Implementation: Drive needle and digits from the same raw value and, if easing is needed, smooth that value once for both. Store the peak separately rather than relying on a needle spring.
+Timing: First hit at 0.78 s reaching 420 at 1.33 s; second hit at 2.72 s reaching 999 and the bell at 3.14 s. The reading is averaged over the previous 0.1 s and the puck is back down by about 4.1 s. Total length 5.6 s.
+Review: At 2.2 s and 5.4 s the dark marker and drums should read 420 and 999, while the red needle and puck are back at zero. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-051"></a>
@@ -1632,25 +1631,25 @@ Review: Rounding, percentages, and final values agree with the source table. Del
 - **Perceptual effect**　High contrast / Smooth / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/051.mp4) · [HTML](atlas.en.html#entry-051)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/051.mp4) · [HTML](atlas.en.html#entry-051)
 
-- **In this clip**　The identification ring stays with B08 as the bird samples move onto the scale and settles at 302 mm.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 051 --output out`
-- **Reference scene**　Twelve bird specimens move from their collection locations onto a wing-length scale. The selection ring and egret specimen B08 arrive together at 302 mm.
+- **In this clip**　Each of 88 stars holds two positions, one scattered across the sky and one in the chart, and travels a quadratic Bézier between them with a tapered 0.4-second trail. The sky and Milky Way are a shader drawn once; hills, trees, village lights and silhouettes are canvas paths.
+- **Source**　[films/051/film.js](studio/films/051/film.js) · `node guide/kit/kit.mjs render studio/films/051 --force`
+- **Reference scene**　On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant.
 - **Uses or shot design**　Remap the same sample population from one dimension to another.
-- **Visual intent**　The same ring follows the egret from its collection point to its place in the wing-length ordering. Viewers can see that the same birds have simply been rearranged.
-- **Implementation**　Pair start and end positions by record ID, interpolate the positions and retain the selection highlight.
-- **Timing and parameters**　Hold the initial arrangement for about 0.4 seconds, then move the points to their new positions over about 0.7 seconds. Stagger crowded crossings slightly. Sample the same trajectory for the selection ring and the egret.
-- **Troubleshooting**　If the eye follows the wrong bird at a crossing, dim the other points and leave a little space around the egret. Step through the crossing and check that the marker stays paired with the same specimen ID on both sides.
-- **Playback check**　Points retain their identities, and observations entering or leaving the set are marked.
+- **Visual intent**　The eye goes first to the pointer and the ringed star, then the whole sky moves and the loose lights settle into a diagonal band, revealing that an ordinary-looking bright star is a giant.
+- **Implementation**　Pair start and end positions by a fixed index and push every control point to the same side by 20% of the travel distance, so the flight reads as one swirl. Keep size and colour unchanged, build trails from the position at t − k × 0.018 s, and have the selection ring read the same position function.
+- **Timing and parameters**　The laser sweeps up from 0.12 to 0.82 s and the ring lands at 0.8 s. From 1.55 s stars leave hottest first over a 0.52 s stagger and fly 1.22–1.5 s each; the chosen star leaves at 1.97 s and arrives last after 1.72 s. Axes draw from 2.35 to 3.35 s, then the giant springs up to a 50 px radius and the frame holds for about 1.7 s.
+- **Troubleshooting**　The chosen star is easy to lose in the crossing, so dim the others by a third, draw it last and give it a thicker, brighter trail. Trails stroked segment by segment pile up into beads; fill one tapered polygon with a gradient instead.
+- **Playback check**　Step through 2.3 to 3.0 s and confirm the ring stays on the same orange-red star, no star appears or vanishes, and none but the chosen one changes colour or size. Once the axes are in, blue should sit on the left and red on the right.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Scatterplot Rearrangement. Reference scene: Twelve bird specimens move from their collection locations onto a wing-length scale. The selection ring and egret specimen B08 arrive together at 302 mm.
-Implementation: Pair start and end positions by record ID, interpolate the positions and retain the selection highlight.
-Timing: Hold the initial arrangement for about 0.4 seconds, then move the points to their new positions over about 0.7 seconds. Stagger crowded crossings slightly. Sample the same trajectory for the selection ring and the egret.
-Review: Points retain their identities, and observations entering or leaving the set are marked. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Scatterplot Rearrangement. Reference scene: On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant.
+Implementation: Pair start and end positions by a fixed index and push every control point to the same side by 20% of the travel distance, so the flight reads as one swirl. Keep size and colour unchanged, build trails from the position at t − k × 0.018 s, and have the selection ring read the same position function.
+Timing: The laser sweeps up from 0.12 to 0.82 s and the ring lands at 0.8 s. From 1.55 s stars leave hottest first over a 0.52 s stagger and fly 1.22–1.5 s each; the chosen star leaves at 1.97 s and arrives last after 1.72 s. Axes draw from 2.35 to 3.35 s, then the giant springs up to a 50 px radius and the frame holds for about 1.7 s.
+Review: Step through 2.3 to 3.0 s and confirm the ring stays on the same orange-red star, no star appears or vanishes, and none but the chosen one changes colour or size. Once the axes are in, blue should sit on the left and red on the right. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-052"></a>
@@ -1662,25 +1661,25 @@ Review: Points retain their identities, and observations entering or leaving the
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/052.mp4) · [HTML](atlas.en.html#entry-052)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/052.mp4) · [HTML](atlas.en.html#entry-052)
 
-- **In this clip**　Each envelope follows its own route. A branch forwards the notice only after receiving it.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 052 --output out`
-- **Reference scene**　An interlibrary transfer notice reaches the North and South branches first. After receipt, each branch forwards it to two local libraries.
+- **In this clip**　Nodes and edges are laid out in advance, each edge being dominoes spaced 0.46 units along a Bézier curve. Every fall time is the parent arrival plus path length divided by speed, and the houses, flags and floor are real-time 3D blocks.
+- **Source**　[films/052/film.js](studio/films/052/film.js) · `node guide/kit/kit.mjs render studio/films/052 --force`
+- **Reference scene**　A domino network on a wooden floor: a red marble sets off the first row beside the yellow house, two lines topple towards the red and blue branch houses, and each branch splits again towards two more once its flag is up.
 - **Uses or shot design**　Nodes and edges light in sequence to reveal a route or the order in which a signal spreads.
-- **Visual intent**　The main library sends the notice first. Each branch forwards it to the next level only after receiving it. A stationary network layout makes the sender and recipient of each transfer clear.
-- **Implementation**　Lay out nodes in advance and reveal edges and nodes from an event list. Cache a force-directed layout before playback.
-- **Timing and parameters**　Let the first tier of lines reach the branch libraries in about 0.3 seconds. Once those nodes light up, wait about 0.12 seconds before starting the second tier. Dim traversed lines and leave unreached nodes as outlines.
-- **Troubleshooting**　If the whole network lights up at once and the sequence gets lost, start each outgoing edge on the frame when the notice reaches its parent node. Freeze halfway. It should be possible to distinguish branches that have received the notice, those receiving it and those still waiting.
-- **Playback check**　Edges connect the correct entities, and the layout remains steady enough to follow.
+- **Visual intent**　Following the toppling shows who receives first and who forwards to whom: dominoes not yet reached still stand, and houses not yet reached have no flag.
+- **Implementation**　Make each outgoing edge start only from its parent's arrival time, and let the flag, window lights and bounce read that same value so cause never runs ahead.
+- **Timing and parameters**　The marble hits at 0.55 s, both branches raise flags at about 1.5 s and wait about 0.25 s before forwarding, and the four end houses follow from 2.8 to 3.0 s. The camera pulls back from 0.5 to 2.6 s; the clip runs 4.5 s.
+- **Troubleshooting**　If the whole net falls at once, tie child edges to the parent's arrival. A pale floor swallows white dominoes, so darken the wood and band each route with its own colour.
+- **Playback check**　Freeze halfway: the root and branches have flags, the end houses do not, and dominoes have fallen only up to the moving front.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 125-frame shot at 24 fps (1280 × 720) using Network Propagation. Reference scene: An interlibrary transfer notice reaches the North and South branches first. After receipt, each branch forwards it to two local libraries.
-Implementation: Lay out nodes in advance and reveal edges and nodes from an event list. Cache a force-directed layout before playback.
-Timing: Let the first tier of lines reach the branch libraries in about 0.3 seconds. Once those nodes light up, wait about 0.12 seconds before starting the second tier. Dim traversed lines and leave unreached nodes as outlines.
-Review: Edges connect the correct entities, and the layout remains steady enough to follow. Deliver runnable code and the rendered MP4.
+Create a 108-frame shot at 24 fps (1280 × 720) using Network Propagation. Reference scene: A domino network on a wooden floor: a red marble sets off the first row beside the yellow house, two lines topple towards the red and blue branch houses, and each branch splits again towards two more once its flag is up.
+Implementation: Make each outgoing edge start only from its parent's arrival time, and let the flag, window lights and bounce read that same value so cause never runs ahead.
+Timing: The marble hits at 0.55 s, both branches raise flags at about 1.5 s and wait about 0.25 s before forwarding, and the four end houses follow from 2.8 to 3.0 s. The camera pulls back from 0.5 to 2.6 s; the clip runs 4.5 s.
+Review: Freeze halfway: the root and branches have flags, the end houses do not, and dominoes have fallen only up to the moving front. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-053"></a>
@@ -1692,25 +1691,25 @@ Review: Edges connect the correct entities, and the layout remains steady enough
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/053.mp4) · [HTML](atlas.en.html#entry-053)
+- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/053.mp4) · [HTML](atlas.en.html#entry-053)
 
-- **In this clip**　The flow slows inside layers of gravel. Water starts to rise in the glass tank only after it reaches the inlet.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 053 --output out`
-- **Reference scene**　Rainwater runs down a sloping roof into a sand-and-gravel filter. Only after it passes through the filter bed and outlet pipe does the level in the tank on the right start to rise.
+- **In this clip**　Drawn frame by frame on canvas. Water level is a function of time, the float position is solved from that level and the arm length, and chain, flapper, inlet jet and drain flow read the same event times.
+- **Source**　[films/053/film.js](studio/films/053/film.js) · `node guide/kit/kit.mjs render studio/films/053 --force`
+- **Reference scene**　A toilet tank cut open on a white tiled wall: a cat paw presses the button, the flapper lifts and drains the water, the float drops and opens the fill valve, the rising water lifts the float to shut it, and the cat peeks over the lid.
 - **Uses or shot design**　Completion of one step triggers the next, making the causal relationship visible.
-- **Visual intent**　Rain gathers on the roof, passes through the filter, and reaches the tank. Its route connects the three components, with the filter bed as the visual focus.
-- **Implementation**　Represent the steps as a directed graph. Trigger each node and connecting animation when its prerequisites are met.
-- **Timing and parameters**　Slow the leading edge of the water by about one third at the filter inlet. Begin raising the tank level only after the water emerges from the bottom. Keep inactive pipe sections dim.
-- **Troubleshooting**　If the tank starts filling too early, trigger its water level from the event when water leaves the filter. Follow the first flow from the roof through the sand and gravel, then out of the same outlet into the tank.
-- **Playback check**　At each step in the narration, emphasize only the corresponding change on screen.
+- **Visual intent**　Each step triggers the next: watching the water level explains why the float falls, why the valve opens and why it finally stops.
+- **Implementation**　Animate only the water level over time and derive float, valve pin and jet from it. Highlight one step label at a time and keep finished ones in white.
+- **Timing and parameters**　Press at 0.6 s, flapper open at 0.82 s, float starts down at 1.25 s, fill valve opens at 1.5 s, flapper closes at 2.45 s and the float shuts the valve at 4.85 s; 6.4 s in all.
+- **Troubleshooting**　A float animated separately drifts off the water, so take its height from the level and limit the arm angle. Five lit labels hide the order, so keep only one orange.
+- **Playback check**　Step through it: the float always rides the surface or hangs at the lowest arm position, and the inlet jet exists only while the valve is open.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 139-frame shot at 24 fps (1280 × 720) using Process and Mechanism Animation. Reference scene: Rainwater runs down a sloping roof into a sand-and-gravel filter. Only after it passes through the filter bed and outlet pipe does the level in the tank on the right start to rise.
-Implementation: Represent the steps as a directed graph. Trigger each node and connecting animation when its prerequisites are met.
-Timing: Slow the leading edge of the water by about one third at the filter inlet. Begin raising the tank level only after the water emerges from the bottom. Keep inactive pipe sections dim.
-Review: At each step in the narration, emphasize only the corresponding change on screen. Deliver runnable code and the rendered MP4.
+Create a 154-frame shot at 24 fps (1280 × 720) using Process and Mechanism Animation. Reference scene: A toilet tank cut open on a white tiled wall: a cat paw presses the button, the flapper lifts and drains the water, the float drops and opens the fill valve, the rising water lifts the float to shut it, and the cat peeks over the lid.
+Implementation: Animate only the water level over time and derive float, valve pin and jet from it. Highlight one step label at a time and keep finished ones in white.
+Timing: Press at 0.6 s, flapper open at 0.82 s, float starts down at 1.25 s, fill valve opens at 1.5 s, flapper closes at 2.45 s and the float shuts the valve at 4.85 s; 6.4 s in all.
+Review: Step through it: the float always rides the surface or hangs at the lowest arm position, and the inlet jet exists only while the valve is open. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-054"></a>
@@ -1722,25 +1721,25 @@ Review: At each step in the narration, emphasize only the corresponding change o
 - **Perceptual effect**　Layered reveal / High contrast
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/054.mp4) · [HTML](atlas.en.html#entry-054)
+- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/054.mp4) · [HTML](atlas.en.html#entry-054)
 
-- **In this clip**　A copy rotates about a visible pin at the midpoint of the hypotenuse. The equation follows the completed rectangle.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 054 --output out`
-- **Reference scene**　A vermilion right triangle keeps its base and height. A teal copy makes a half-turn about the midpoint of the hypotenuse and joins the original to form a rectangle. The area formula appears last.
+- **In this clip**　The pizza is painted once and each slice is a sector clip of that image. A fixed index moves every slice from its angle on the circle to its place and heading in the strip, with dimension lines and equation drawn per frame.
+- **Source**　[films/054/film.js](studio/films/054/film.js) · `node guide/kit/kit.mjs render studio/films/054 --force`
+- **Reference scene**　A pizza on a wooden board over cobalt cloth: the radius and circumference are marked, a cutter makes sixteen slices, they interlock into a near rectangle, and πr and r fly up to form area equals πr².
 - **Uses or shot design**　Matching terms move to their corresponding places in the equation, and new terms appear at the appropriate steps.
-- **Visual intent**　Two congruent triangles meet along their hypotenuse to form a rectangle. Different colors distinguish the original and copy, showing why one triangle has half the rectangle's area.
-- **Implementation**　Give mathematical terms or geometric points stable identifiers. Connect consecutive steps with transforms between matched elements.
-- **Timing and parameters**　Allow about 0.4 seconds to read the base and height. Rotate the copy 180° around the midpoint of the hypotenuse, taking about 0.6 seconds. After the pieces meet, highlight the rectangle's edges and then show the area relationship.
-- **Troubleshooting**　If the formula leaves the division by two unclear, retain the interior diagonal and give the triangles different fills. Pause on the assembled rectangle and identify both equal-area triangles, its base, and its height.
-- **Playback check**　Verify symbol meanings, proportions, and correspondences one step at a time.
+- **Visual intent**　Rearranging the same slices keeps the area: the length is half the crust and the height is the radius, so the formula needs no memorising.
+- **Implementation**　Give each slice a stable identity with start and end poses, sending each half circle to one long edge. Fly the equation terms from the labels on the object so the correspondence holds.
+- **Timing and parameters**　Radius and circumference draw from 0.12 to 0.7 s, cutting runs from 0.75 to 1.55 s, slices move from 1.82 s and settle by about 3.2 s, dimensions follow from 3.3 s, and the equation builds from 4.0 to 5.4 s with πr² popping at 5.3 s.
+- **Troubleshooting**　If flying terms don't match their labels, start them at the label coordinates. The highlight behind the result can cover the equals sign, so leave a gap.
+- **Playback check**　Freeze on the assembled strip: each long edge is eight crust arcs, the height equals the radius and there are still sixteen slices.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Equation and Geometry Derivations. Reference scene: A vermilion right triangle keeps its base and height. A teal copy makes a half-turn about the midpoint of the hypotenuse and joins the original to form a rectangle. The area formula appears last.
-Implementation: Give mathematical terms or geometric points stable identifiers. Connect consecutive steps with transforms between matched elements.
-Timing: Allow about 0.4 seconds to read the base and height. Rotate the copy 180° around the midpoint of the hypotenuse, taking about 0.6 seconds. After the pieces meet, highlight the rectangle's edges and then show the area relationship.
-Review: Verify symbol meanings, proportions, and correspondences one step at a time. Deliver runnable code and the rendered MP4.
+Create a 154-frame shot at 24 fps (1280 × 720) using Equation and Geometry Derivations. Reference scene: A pizza on a wooden board over cobalt cloth: the radius and circumference are marked, a cutter makes sixteen slices, they interlock into a near rectangle, and πr and r fly up to form area equals πr².
+Implementation: Give each slice a stable identity with start and end poses, sending each half circle to one long edge. Fly the equation terms from the labels on the object so the correspondence holds.
+Timing: Radius and circumference draw from 0.12 to 0.7 s, cutting runs from 0.75 to 1.55 s, slices move from 1.82 s and settle by about 3.2 s, dimensions follow from 3.3 s, and the equation builds from 4.0 to 5.4 s with πr² popping at 5.3 s.
+Review: Freeze on the assembled strip: each long edge is eight crust arcs, the height equals the radius and there are still sixteen slices. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-055"></a>
@@ -1752,25 +1751,25 @@ Review: Verify symbol meanings, proportions, and correspondences one step at a t
 - **Perceptual effect**　High contrast / Focused
 - **Use cases**　Data explanation / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/055.mp4) · [HTML](atlas.en.html#entry-055)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/055.mp4) · [HTML](atlas.en.html#entry-055)
 
-- **In this clip**　Five samples use one 15 × 7 grid and one color key. A change in color always means a change in density.
-- **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 055 --output out`
-- **Reference scene**　Five timed observations track pedestrian traffic in a plaza over twenty minutes. A fixed color scale shows the hotspot shifting from the western entrance to the eastern stage.
+- **In this clip**　The paths of 200 ants are fixed by index. At load, ants per cell are counted at eight sample times, and playback colours the grid only from those discrete counts.
+- **Source**　[films/055/film.js](studio/films/055/film.js) · `node guide/kit/kit.mjs render studio/films/055 --force`
+- **Reference scene**　On pale blue gingham, ants crowd a cookie until a rolling orange knocks over a jam jar; they migrate to the jam while a grid heatmap underneath updates at set times.
 - **Uses or shot design**　Changing color or density traces the migration of a hotspot over time.
-- **Visual intent**　Keep the plaza fixed as warmer colors shift over time from the west entrance to the eastern stage. The legend should let viewers judge how the concentration changes.
-- **Implementation**　Fix the color scale and the grid or bin boundaries. Update the display with the actual data for each time interval.
-- **Timing and parameters**　Advance in steps at the original observation interval, initially holding each observation for about 0.35 seconds. Keep the same color range and grid. Separate successive discrete samples with a brief crossfade.
-- **Troubleshooting**　If different areas take turns turning red regardless of their counts, check for per-frame normalization and apply one upper bound to the whole time span. Use the legend to compare the same shade in two frames. It must represent the same pedestrian count in both.
-- **Playback check**　Color changes reflect the data, and the legend range stays fixed.
+- **Visual intent**　The hotspot is first seen on the left, then its cause, and finally it moves right on the same colour scale.
+- **Implementation**　Count the heatmap from the ants actually on screen, keep the grid and the class breaks at 1, 3, 6 and 10, crossfade between samples and never normalise per frame.
+- **Timing and parameters**　Samples fall at 0.35, 1.15 and 2.0 s, then every 0.6 s until 5.0 s, with a 0.18 s crossfade and a clock running from 14:00 to 14:14. The jar is hit at 1.2 s; the clip lasts 6.2 s.
+- **Troubleshooting**　If the swarm hides whole cells, use fewer ants and spread them wider. Flickering colours usually mean counting every frame, so switch to timed samples.
+- **Playback check**　At any sample, count the ants in a few cells: the class should match the legend, and the legend never changes.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 134-frame shot at 24 fps (1280 × 720) using Distribution and Heatmap Changes. Reference scene: Five timed observations track pedestrian traffic in a plaza over twenty minutes. A fixed color scale shows the hotspot shifting from the western entrance to the eastern stage.
-Implementation: Fix the color scale and the grid or bin boundaries. Update the display with the actual data for each time interval.
-Timing: Advance in steps at the original observation interval, initially holding each observation for about 0.35 seconds. Keep the same color range and grid. Separate successive discrete samples with a brief crossfade.
-Review: Color changes reflect the data, and the legend range stays fixed. Deliver runnable code and the rendered MP4.
+Create a 149-frame shot at 24 fps (1280 × 720) using Distribution and Heatmap Changes. Reference scene: On pale blue gingham, ants crowd a cookie until a rolling orange knocks over a jam jar; they migrate to the jam while a grid heatmap underneath updates at set times.
+Implementation: Count the heatmap from the ants actually on screen, keep the grid and the class breaks at 1, 3, 6 and 10, crossfade between samples and never normalise per frame.
+Timing: Samples fall at 0.35, 1.15 and 2.0 s, then every 0.6 s until 5.0 s, with a 0.18 s crossfade and a clock running from 14:00 to 14:14. The jar is hit at 1.2 s; the clip lasts 6.2 s.
+Review: At any sample, count the ants in a few cells: the class should match the legend, and the legend never changes. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-056"></a>
@@ -1782,25 +1781,25 @@ Review: Color changes reflect the data, and the legend range stays fixed. Delive
 - **Perceptual effect**　Layered reveal / Smooth
 - **Use cases**　Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/056.mp4) · [HTML](atlas.en.html#entry-056)
+- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/056.mp4) · [HTML](atlas.en.html#entry-056)
 
-- **In this clip**　Arc length advances the route past four landmarks. Each place receives its label as the line arrives.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 056 --output out`
-- **Reference scene**　A white line advances along the coastal trail on a map of Fog Cape. Old Fishing Harbor, White Stone Steps, Wind Fir Slope and Fog Cape Lighthouse are marked in the order the route reaches them.
+- **In this clip**　The route is a spline sampled by cumulative length, with stitches cut to a fixed length and drawn each frame. Sea, land and hoop are painted once, and each landmark and name patch appears on arrival.
+- **Source**　[films/056/film.js](studio/films/056/film.js) · `node guide/kit/kit.mjs render studio/films/056 --force`
+- **Reference scene**　A coastal map embroidered on indigo denim in a hoop: a needle trailing yellow thread leaves the old fishing harbour, passes White Stone Steps and Wind Fir Slope, and reaches Fog Cape Lighthouse, which throws golden rays.
 - **Uses or shot design**　The endpoint advances along a road or route, revealing places in order.
-- **Visual intent**　The tip of the line guides the eye along the Fog Cape coast. Each of the four locations gains a name on arrival, while the base map keeps land and sea in view.
-- **Implementation**　Project the route, then sample by cumulative distance and attach the labels to the waypoints.
-- **Timing and parameters**　Advance at constant speed along the accumulated route distance. Prepare to reveal each label when the tip is half a marker diameter from the next stop. Pause for about 0.25 seconds on arrival. Where stops are close together, alternate the labels to make room.
-- **Troubleshooting**　If a name lights up ahead of the route, trigger it when cumulative path distance reaches that waypoint. Pause on the first frame of any new label. The line tip should already be close to the corresponding marker.
-- **Playback check**　Show each label when the endpoint reaches its location. At the international date line the route should continue on the correct side.
+- **Visual intent**　The eye follows the needle: stitched means travelled, chalk dots mean not yet, and each place is learned as it is reached.
+- **Implementation**　Advance by arc length for constant speed, convert each waypoint to a distance, and let its arrival time drive the pause, dot, embroidery and name.
+- **Timing and parameters**　Travel takes 3.7 s with a 0.25 s pause at the start and 0.3 s at each middle stop; the needle reaches the lighthouse at about 5.1 s and the rays stitch out from 5.45 to 5.95 s of 6.4 s.
+- **Troubleshooting**　If a name shows before the needle arrives, trigger it by distance. A trailing thread can cross the labels, so let it swing off frame.
+- **Playback check**　On the first frame of each patch, the needle tip should be touching the matching red dot.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 139-frame shot at 24 fps (1280 × 720) using Route Draw-On. Reference scene: A white line advances along the coastal trail on a map of Fog Cape. Old Fishing Harbor, White Stone Steps, Wind Fir Slope and Fog Cape Lighthouse are marked in the order the route reaches them.
-Implementation: Project the route, then sample by cumulative distance and attach the labels to the waypoints.
-Timing: Advance at constant speed along the accumulated route distance. Prepare to reveal each label when the tip is half a marker diameter from the next stop. Pause for about 0.25 seconds on arrival. Where stops are close together, alternate the labels to make room.
-Review: Show each label when the endpoint reaches its location. At the international date line the route should continue on the correct side. Deliver runnable code and the rendered MP4.
+Create a 154-frame shot at 24 fps (1280 × 720) using Route Draw-On. Reference scene: A coastal map embroidered on indigo denim in a hoop: a needle trailing yellow thread leaves the old fishing harbour, passes White Stone Steps and Wind Fir Slope, and reaches Fog Cape Lighthouse, which throws golden rays.
+Implementation: Advance by arc length for constant speed, convert each waypoint to a distance, and let its arrival time drive the pause, dot, embroidery and name.
+Timing: Travel takes 3.7 s with a 0.25 s pause at the start and 0.3 s at each middle stop; the needle reaches the lighthouse at about 5.1 s and the rays stitch out from 5.45 to 5.95 s of 6.4 s.
+Review: On the first frame of each patch, the needle tip should be touching the matching red dot. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-057"></a>
@@ -1812,25 +1811,25 @@ Review: Show each label when the endpoint reaches its location. At the internati
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Data explanation / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/057.mp4) · [HTML](atlas.en.html#entry-057)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/057.mp4) · [HTML](atlas.en.html#entry-057)
 
-- **In this clip**　Five fixed rainfall bands cover all three years. Hatching consistently marks the missing southwest region.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 057 --output out`
-- **Reference scene**　A map of a fictional watershed shows three years of rainfall using the same set of intervals in millimeters. Gray hatching marks the unmeasured area in the southwest in all three years.
+- **In this clip**　Regions come from noise-warped seed points and never move. Each brick takes its colour from region and year and flips according to its horizontal position; bricks, cloud and rain are rendered in 3D with year card and legend on top.
+- **Source**　[films/057/film.js](studio/films/057/film.js) · `node guide/kit/kit.mjs render studio/films/057 --force`
+- **Reference scene**　A fictional watershed with illustrative rainfall data, built from toy bricks on a coral table; a cloud with rain sweeps across twice, flipping bricks to the next year’s rainfall class while the unmeasured southwest stays striped.
 - **Uses or shot design**　Regional colors update with the selected indicator or year.
-- **Visual intent**　Use one color scale to compare rainfall across years. Gray hatching consistently means missing data in the southwest, and boundaries stay in place as the year changes.
-- **Implementation**　Join data to boundaries by administrative area ID. Keep the class breaks and legend fixed.
-- **Timing and parameters**　Allow about 0.7 seconds to read each year's map. When switching years, update the year and data together, then transition the fill colors over about 0.15 seconds. Keep class boundaries, the legend and the no-data pattern fixed.
-- **Troubleshooting**　If missing data looks like the lowest rainfall class, increase the difference in brightness or texture between the hatching and that class. Cover the year labels and compare two frames. Each class should still match its legend entry, and the no-data pattern should remain distinct.
-- **Playback check**　Distinguish a region with no reported data from one with a reported value of zero.
+- **Visual intent**　Borders and legend stay put while only colours turn over, so three years are read on one scale.
+- **Implementation**　Join a data table to fixed bricks by region id, with five classes and a separate no-data pattern, and time the flips from the same sweep line that moves the cloud.
+- **Timing and parameters**　The change to 2020 runs from 1.05 to 2.15 s and to 2022 from 3.0 to 4.1 s, each brick flipping in 0.34 s. The year card turns at mid-sweep and the last state holds about 1.7 s.
+- **Troubleshooting**　If missing data looks like low rainfall, use a high-contrast stripe. An instant recolour hides the change, so let bricks flip along the cloud front.
+- **Playback check**　Compare the three settled frames: white borders coincide, the striped area is unchanged and every colour matches one of the five legend classes.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Choropleth Map. Reference scene: A map of a fictional watershed shows three years of rainfall using the same set of intervals in millimeters. Gray hatching marks the unmeasured area in the southwest in all three years.
-Implementation: Join data to boundaries by administrative area ID. Keep the class breaks and legend fixed.
-Timing: Allow about 0.7 seconds to read each year's map. When switching years, update the year and data together, then transition the fill colors over about 0.15 seconds. Keep class boundaries, the legend and the no-data pattern fixed.
-Review: Distinguish a region with no reported data from one with a reported value of zero. Deliver runnable code and the rendered MP4.
+Create a 139-frame shot at 24 fps (1280 × 720) using Choropleth Map. Reference scene: A fictional watershed with illustrative rainfall data, built from toy bricks on a coral table; a cloud with rain sweeps across twice, flipping bricks to the next year’s rainfall class while the unmeasured southwest stays striped.
+Implementation: Join a data table to fixed bricks by region id, with five classes and a separate no-data pattern, and time the flips from the same sweep line that moves the cloud.
+Timing: The change to 2020 runs from 1.05 to 2.15 s and to 2022 from 3.0 to 4.1 s, each brick flipping in 0.34 s. The year card turns at mid-sweep and the last state holds about 1.7 s.
+Review: Compare the three settled frames: white borders coincide, the striped area is unchanged and every colour matches one of the five legend classes. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-058"></a>
@@ -1844,23 +1843,23 @@ Review: Distinguish a region with no reported data from one with a reported valu
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/058.mp4) · [HTML](atlas.en.html#entry-058)
 
-- **In this clip**　Three clusters separate into groups of four, five and three. Numbers appear after the markers spread out.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 058 --output out`
-- **Reference scene**　Three count bubbles on a wetland birdwatching map represent 4, 5 and 3 stations. They expand in turn to reveal all twelve individually numbered stations.
+- **In this clip**　Sea and sand are a real-time shader, with umbrellas, ball and towels drawn on canvas. Each small umbrella stores its parent centre and target station and interpolates from the moment of the hit.
+- **Source**　[films/058/film.js](studio/films/058/film.js) · `node guide/kit/kit.mjs render studio/films/058 --force`
+- **Reference scene**　On a midday beach, three big umbrellas read 4, 5 and 3; a beach ball bounces onto each in turn and they burst into twelve numbered umbrellas at their stations.
 - **Uses or shot design**　Individual points merge into counts at a wider zoom and spread apart again when the map moves closer.
-- **Visual intent**　Each count bubble breaks out into the observation stations in its region. Station IDs spread from their parent cluster to their final sites, showing where all twelve came from.
-- **Implementation**　Precompute the hierarchical clusters and their parent–child relationships. Interpolate centroids and counts.
-- **Timing and parameters**　Expand from the parent cluster's center to the constituent station coordinates over about 0.45 seconds. Show the IDs when the move is about 70% complete. Fade the parent bubble before the viewer reads the final station numbers.
-- **Troubleshooting**　If the expansion looks as though it adds stations, give members of each cluster the same starting position and time. Delay IDs that would overlap. Count the stations coming from each bubble and check that the total equals its original label.
-- **Playback check**　The total count is conserved through clustering, and markers stay at their correct locations.
+- **Visual intent**　Three totals are read first, then each splits from its own spot; once still, twelve can be counted and colour shows where each came from.
+- **Implementation**　Give a cluster one start point and start time, show numbers only after 70% of the move, close the parent within 0.2 s and end each arc of the ball on a parent centre.
+- **Timing and parameters**　Hits land at 0.95, 2.0 and 3.05 s and the small umbrellas slide out in 0.45 s. The camera eases from 0.86× to 1× over 4.2 s; 5.4 s in all.
+- **Troubleshooting**　If umbrellas seem to appear from nowhere, start them together from the parent centre. Overlaps hide numbers, so keep stations more than two radii apart.
+- **Playback check**　Count cluster by cluster: each matches its original figure, numbers 1 to 12 appear once each and the total on screen stays 12.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Marker Clustering and Expansion. Reference scene: Three count bubbles on a wetland birdwatching map represent 4, 5 and 3 stations. They expand in turn to reveal all twelve individually numbered stations.
-Implementation: Precompute the hierarchical clusters and their parent–child relationships. Interpolate centroids and counts.
-Timing: Expand from the parent cluster's center to the constituent station coordinates over about 0.45 seconds. Show the IDs when the move is about 70% complete. Fade the parent bubble before the viewer reads the final station numbers.
-Review: The total count is conserved through clustering, and markers stay at their correct locations. Deliver runnable code and the rendered MP4.
+Create a 130-frame shot at 24 fps (1280 × 720) using Marker Clustering and Expansion. Reference scene: On a midday beach, three big umbrellas read 4, 5 and 3; a beach ball bounces onto each in turn and they burst into twelve numbered umbrellas at their stations.
+Implementation: Give a cluster one start point and start time, show numbers only after 70% of the move, close the parent within 0.2 s and end each arc of the ball on a parent centre.
+Timing: Hits land at 0.95, 2.0 and 3.05 s and the small umbrellas slide out in 0.45 s. The camera eases from 0.86× to 1× over 4.2 s; 5.4 s in all.
+Review: Count cluster by cluster: each matches its original figure, numbers 1 to 12 appear once each and the total on screen stays 12. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-059"></a>
@@ -1872,25 +1871,25 @@ Review: The total count is conserved through clustering, and markers stay at the
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/059.mp4) · [HTML](atlas.en.html#entry-059)
+- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/059.mp4) · [HTML](atlas.en.html#entry-059)
 
-- **In this clip**　A moving viewpoint follows the tangent of the ship’s course. Nearby buoys travel faster than the distant coastline.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 059 --output out`
-- **Reference scene**　From low overhead, the map moves beneath a mail boat and turns with its heading. The bow holds its forward-facing position low in frame as buoys and sandbars pass on either side.
+- **In this clip**　The route is a spline sampled by arc length. Houses, trees, river and plane are real-time 3D blocks, and the camera sits behind and above the plane, looking along a smoothed heading.
+- **Source**　[films/059/film.js](studio/films/059/film.js) · `node guide/kit/kit.mjs render studio/films/059 --force`
+- **Reference scene**　A paper plane leaves the clock tower, follows an orange dashed line through a red-roofed town and over a stone bridge, then slows into the yard of River Bend Primary where children raise their arms.
 - **Uses or shot design**　Move, tilt, or raise the camera along a route to establish location.
-- **Visual intent**　Leave the channel visible ahead of the mail boat while the coastline passes on either side. Through turns, the bow and direction of travel should remain easy to identify.
-- **Implementation**　Specify center, zoom, bearing and pitch with geographic keyframes. Cache the required map data in advance.
-- **Timing and parameters**　Place the boat about 10% of the frame height below the horizontal centerline, leaving open water ahead. Interpolate turns along the shortest angular path. Try about 0.25 seconds of smoothing on map bearing and slow before reaching shore.
-- **Troubleshooting**　If a small turn makes the whole map spin, unwrap heading angles across 0° before interpolating. Follow the boat's bow and check that the channel ahead stays visible through the bend and the place name is readable on arrival.
-- **Playback check**　Crossing a heading of zero degrees should not make the camera swing the long way around. Place names should be legible when it stops.
+- **Visual intent**　Name cards mark departure and destination, and in between the plane’s heading and the dashes ahead show the way.
+- **Implementation**　Average tangent vectors over about 0.3 s either side so turns never take the long way round, bank by the rate of turn and paint the route dashes onto the street.
+- **Timing and parameters**　The plane accelerates until 0.7 s and slows from 3.9 to 5.5 s. The tower card leaves at 1.3 s and the school card pops at 4.3 s of 6.4 s.
+- **Troubleshooting**　If turns jitter, average the heading as vectors. A trail in the air blocks the view from behind, so lay the dashes on the ground.
+- **Playback check**　Through each bend the dashes ahead stay visible, the nose points along travel and the final name is readable at rest.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 139-frame shot at 24 fps (1280 × 720) using Map Flyover and Follow. Reference scene: From low overhead, the map moves beneath a mail boat and turns with its heading. The bow holds its forward-facing position low in frame as buoys and sandbars pass on either side.
-Implementation: Specify center, zoom, bearing and pitch with geographic keyframes. Cache the required map data in advance.
-Timing: Place the boat about 10% of the frame height below the horizontal centerline, leaving open water ahead. Interpolate turns along the shortest angular path. Try about 0.25 seconds of smoothing on map bearing and slow before reaching shore.
-Review: Crossing a heading of zero degrees should not make the camera swing the long way around. Place names should be legible when it stops. Deliver runnable code and the rendered MP4.
+Create a 154-frame shot at 24 fps (1280 × 720) using Map Flyover and Follow. Reference scene: A paper plane leaves the clock tower, follows an orange dashed line through a red-roofed town and over a stone bridge, then slows into the yard of River Bend Primary where children raise their arms.
+Implementation: Average tangent vectors over about 0.3 s either side so turns never take the long way round, bank by the rate of turn and paint the route dashes onto the street.
+Timing: The plane accelerates until 0.7 s and slows from 3.9 to 5.5 s. The tower card leaves at 1.3 s and the school card pops at 4.3 s of 6.4 s.
+Review: Through each bend the dashes ahead stay visible, the nose points along travel and the final name is readable at rest. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-060"></a>
@@ -1902,25 +1901,25 @@ Review: Crossing a heading of zero degrees should not make the camera swing the 
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Data explanation / Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/060.mp4) · [HTML](atlas.en.html#entry-060)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/060.mp4) · [HTML](atlas.en.html#entry-060)
 
-- **In this clip**　Each year highlights the newly protected salt pans while retaining the boundaries of the earlier reserve.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 060 --output out`
-- **Reference scene**　A saltworks conservation archive switches between records for 1994, 2008 and 2022. Previously protected areas stay light, while newly included salt ponds darken one by one.
+- **In this clip**　Terrain, ice and old outlines are raymarched in a shader each frame. Terminus, width and thickness for the three years are invented for illustration, with only a 0.22 s transition at each switch.
+- **Source**　[films/060/film.js](studio/films/060/film.js) · `node guide/kit/kit.mjs render studio/films/060 --force`
+- **Reference scene**　An illustrative valley glacier under a midday alpine sun switches between 1994, 2008 and 2022; the tongue retreats, yellow and orange dashed lines keep the old extents and a meltwater lake appears.
 - **Uses or shot design**　Boundaries expand, change, or contract as historical time advances.
-- **Visual intent**　Three archival years show the known protected-area boundaries. Pale existing boundaries contrast with the salt pans newly included in each year.
-- **Implementation**　Use dated boundaries as input. Where topology changes, reveal the affected regions separately or crossfade.
-- **Timing and parameters**　Hold each year for about 0.7 seconds. At a change, fade in the difference between the old and new boundaries over about 0.2 seconds, then fade the old lines one beat later. Change the year with the source record. Assign the new year only to the documented boundary.
-- **Troubleshooting**　If the boundary seems to expand continuously from day to day, stop extrapolating its vertices between frames. Switch at the documented dates and briefly retain the old outline. Pause at each year and check the drawn area against that year's record.
-- **Playback check**　Dates and sources are traceable. Distinguish interpolated outlines from actual historical measurements.
+- **Visual intent**　Year tags are pinned to their own termini, so the viewer can say where the ice reached each year and which stretch was lost.
+- **Implementation**　Feed fixed dated extents, tint the difference and let it fade, keep old lines dashed and never interpolate new shapes between years.
+- **Timing and parameters**　It switches to 2008 at 1.55 s and to 2022 at 3.15 s, 0.22 s each. Newly bared ground starts dark and lightens while the camera eases forward; 5.6 s in all.
+- **Troubleshooting**　If the ice seems to melt continuously, switch at the record dates. Fade old lines with distance when they climb the far slopes.
+- **Playback check**　Pause on each year: the ice sits inside that year's outline and each tag is pinned to its terminus.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 139-frame shot at 24 fps (1280 × 720) using Territorial and Boundary Changes. Reference scene: A saltworks conservation archive switches between records for 1994, 2008 and 2022. Previously protected areas stay light, while newly included salt ponds darken one by one.
-Implementation: Use dated boundaries as input. Where topology changes, reveal the affected regions separately or crossfade.
-Timing: Hold each year for about 0.7 seconds. At a change, fade in the difference between the old and new boundaries over about 0.2 seconds, then fade the old lines one beat later. Change the year with the source record. Assign the new year only to the documented boundary.
-Review: Dates and sources are traceable. Distinguish interpolated outlines from actual historical measurements. Deliver runnable code and the rendered MP4.
+Create a 134-frame shot at 24 fps (1280 × 720) using Territorial and Boundary Changes. Reference scene: An illustrative valley glacier under a midday alpine sun switches between 1994, 2008 and 2022; the tongue retreats, yellow and orange dashed lines keep the old extents and a meltwater lake appears.
+Implementation: Feed fixed dated extents, tint the difference and let it fade, keep old lines dashed and never interpolate new shapes between years.
+Timing: It switches to 2008 at 1.55 s and to 2022 at 3.15 s, 0.22 s each. Newly bared ground starts dark and lightens while the camera eases forward; 5.6 s in all.
+Review: Pause on each year: the ice sits inside that year's outline and each tag is pinned to its terminus. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-061"></a>
@@ -1932,25 +1931,25 @@ Review: Dates and sources are traceable. Distinguish interpolated outlines from 
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Data explanation / Tutorial / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/061.mp4) · [HTML](atlas.en.html#entry-061)
+- **Media**　1280 × 720 · 24 fps · 192 frames · silent · [MP4](media/061.mp4) · [HTML](atlas.en.html#entry-061)
 
-- **In this clip**　Six contours lift in stages. Shading distinguishes exposed rock faces from the recessed crater.
-- **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 061 --output out`
-- **Reference scene**　A volcanic island rises in layers from a blue-green seabed on a nautical chart, revealing the sides of the layers and an ochre-red crater.
+- **In this clip**　The mountain is a 2048-square height field drawn by ray marching, with rock, grass, shadows and lake water. The water climbs in seven 100 m steps, each leaving a colored line at the shoreline that stays visible below the surface. After the water drains, the camera rises overhead and the rock texture gives way to height-banded colors and ink lines.
+- **Source**　[films/061/film.js](studio/films/061/film.js) · `node guide/kit/kit.mjs render studio/films/061 --force`
+- **Reference scene**　A rocky mountain stands in a lake at dusk beside a color-banded water gauge, with a small sailboat floating at its foot. Rising water slices the peak level by level, leaves the boat stranded on the summit as it drains, and the view ends as a layered contour map.
 - **Uses or shot design**　Reveal slices through the elevation surface and show contour lines by height.
-- **Visual intent**　Stack six terrain layers from the dark green foot to the ocher summit. The visible sides show the thickness of the layers, while the contours seen from above describe the relief.
-- **Implementation**　Generate contours or a mesh from an elevation raster. Slice and shade the terrain at the specified elevations.
-- **Timing and parameters**　Add a layer at a fixed elevation increment every 0.18 seconds. Reveal each new contour once its layer settles on the one below. Use a slight downward camera angle and enough visible layer thickness to distinguish at least one light and one dark edge in the final video.
-- **Troubleshooting**　If the mountain resembles six plates of equal width, recompute the contours from the cross section at each elevation. Preserve the close spacing between contours on steep slopes. Once the summit is visible, the legend should let viewers read all six levels from low to high.
-- **Playback check**　Equal elevations use the same legend values, and the vertical exaggeration factor is explainable.
+- **Visual intent**　Viewers first watch the water take the mountain one step at a time, adding a line at every pause, then see the whole peak wrapped in rings, and finally understand that from directly above these rings are the contours on a map.
+- **Implementation**　Drive both terrain and contours from one height field: divide the gap between a pixel's height and a target height by the slope to get distance along the ground, and paint a line where it is under about three pixels. The water is a plane that moves in time, with absorption and reflection based on depth. For the overhead view change only color and lighting, never the geometry or lines.
+- **Timing and parameters**　The rise starts at 0.72 s with one step every 0.40 s, seven in all, each settling on a spring (2.5 Hz, damping 0.72). A line begins 0.1 s after its step and closes its ring in 0.28 s. At 3.62 s only the summit remains, draining starts at 4.38 s and takes 0.72 s, and from 5.55 s the camera cranes overhead in 1.35 s as the legend builds from the bottom up.
+- **Troubleshooting**　If line width swells and pinches, you are testing raw height difference; divide by slope to get ground distance. If the mountain looks like stacked plates, add radial gullies and a second small peak so every ring differs. If lines vanish underwater, attenuate them less than the terrain.
+- **Playback check**　At 5.3 s the seven lines match the seven gauge colors one for one, ordered low to high, crowded on steep ground and spread on gentle ground. In the overhead view the legend matches the color bands. Vertical scale is about twice the horizontal.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Terrain Layers and Contours. Reference scene: A volcanic island rises in layers from a blue-green seabed on a nautical chart, revealing the sides of the layers and an ochre-red crater.
-Implementation: Generate contours or a mesh from an elevation raster. Slice and shade the terrain at the specified elevations.
-Timing: Add a layer at a fixed elevation increment every 0.18 seconds. Reveal each new contour once its layer settles on the one below. Use a slight downward camera angle and enough visible layer thickness to distinguish at least one light and one dark edge in the final video.
-Review: Equal elevations use the same legend values, and the vertical exaggeration factor is explainable. Deliver runnable code and the rendered MP4.
+Create a 192-frame shot at 24 fps (1280 × 720) using Terrain Layers and Contours. Reference scene: A rocky mountain stands in a lake at dusk beside a color-banded water gauge, with a small sailboat floating at its foot. Rising water slices the peak level by level, leaves the boat stranded on the summit as it drains, and the view ends as a layered contour map.
+Implementation: Drive both terrain and contours from one height field: divide the gap between a pixel's height and a target height by the slope to get distance along the ground, and paint a line where it is under about three pixels. The water is a plane that moves in time, with absorption and reflection based on depth. For the overhead view change only color and lighting, never the geometry or lines.
+Timing: The rise starts at 0.72 s with one step every 0.40 s, seven in all, each settling on a spring (2.5 Hz, damping 0.72). A line begins 0.1 s after its step and closes its ring in 0.28 s. At 3.62 s only the summit remains, draining starts at 4.38 s and takes 0.72 s, and from 5.55 s the camera cranes overhead in 1.35 s as the legend builds from the bottom up.
+Review: At 5.3 s the seven lines match the seven gauge colors one for one, ordered low to high, crowded on steep ground and spread on gentle ground. In the overhead view the legend matches the color bands. Vertical scale is about twice the horizontal. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-062"></a>
@@ -1962,25 +1961,25 @@ Review: Equal elevations use the same legend values, and the vertical exaggerati
 - **Perceptual effect**　Handmade / Spatial depth
 - **Use cases**　Opening / Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/062.mp4) · [HTML](atlas.en.html#entry-062)
+- **Media**　1280 × 720 · 24 fps · 162 frames · silent · [MP4](media/062.mp4) · [HTML](atlas.en.html#entry-062)
 
-- **In this clip**　The crane changes wing pose every two frames. Cut-paper shadows grow longer as the folded wings lift.
-- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 062 --output out`
-- **Reference scene**　A red-crowned crane glides over a reed bed made of layered paper. Its folded-paper wings and the foreground reed plumes each cast a shadow to one side.
+- **In this clip**　Sky, snowy peaks, yellow and orange hills, arched bridge, water strips and flowers are cut as separate paper layers with white torn cores. Each casts a shadow set by its height above the backing, slides up into place, then pans at its own speed. The falling span's shadow offset and blur shrink with its height.
+- **Source**　[films/062/film.js](studio/films/062/film.js) · `node guide/kit/kit.mjs render studio/films/062 --force`
+- **Reference scene**　In a torn-paper valley at noon, a little red train heads for a broken paper bridge; the missing span drops from above just in time and the train rolls across.
 - **Uses or shot design**　Move paper cutouts in separate layers. Torn edges and cast shadows reveal how the layers overlap.
-- **Visual intent**　A crane flies in front of layered paper reeds. Red on its neck catches the eye first, and each turning paper wing casts a short shadow that moves with it.
-- **Implementation**　Separate the silhouettes, paper grain and cast shadows. Update the cutout poses at a lower rate and draw captions independently.
-- **Timing and parameters**　On a 24 fps timeline, change the wing pose every 2 frames. Let the grain rotate with the cutout, and offset the shadow consistently for the same light direction. Increase the shadow gap slightly as the wingtip rises.
-- **Troubleshooting**　If the paper crane looks like a plastic decal, narrow the highlights, retain the cut edges, and keep a soft shadow close to the paper. Freeze halfway through a wingbeat. The grain should follow the wing, and the joint at its root should remain visible.
-- **Playback check**　The object edges retain the appearance of paper, and the typography stays steady.
+- **Visual intent**　Viewers first read depth from stacked paper, then watch the shadow close in on the falling span and snap tight as it lands, after which the train passes.
+- **Implementation**　Draw each cutout's outline, grain and shadow together, and keep one number for its height that drives both shadow offset and blur. Cache static layers as images so grain and torn edges stay put while the whole layer pans.
+- **Timing and parameters**　From 0.06 to 1 s the layers spring up one after another (1.2 Hz, damping 0.7). The span appears at 2.15 s and accelerates down from 2.45 to 3.55 s as its height goes from 95 to 10, then bounces and throws paper scraps. One orange hops out and drops back as the train crosses. 6.75 s in total.
+- **Troubleshooting**　If the cutouts look like plastic decals, harden the shadows, keep an uneven white core on torn edges and let the grain travel with the paper. If height does not read, scale the shadow offset with height, not just the blur.
+- **Playback check**　At 3.0 s the span's shadow is clearly offset and soft; at 3.7 s it almost hugs the edge. Grain and torn edges do not shimmer during the pan.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Cut-Paper Collage. Reference scene: A red-crowned crane glides over a reed bed made of layered paper. Its folded-paper wings and the foreground reed plumes each cast a shadow to one side.
-Implementation: Separate the silhouettes, paper grain and cast shadows. Update the cutout poses at a lower rate and draw captions independently.
-Timing: On a 24 fps timeline, change the wing pose every 2 frames. Let the grain rotate with the cutout, and offset the shadow consistently for the same light direction. Increase the shadow gap slightly as the wingtip rises.
-Review: The object edges retain the appearance of paper, and the typography stays steady. Deliver runnable code and the rendered MP4.
+Create a 162-frame shot at 24 fps (1280 × 720) using Cut-Paper Collage. Reference scene: In a torn-paper valley at noon, a little red train heads for a broken paper bridge; the missing span drops from above just in time and the train rolls across.
+Implementation: Draw each cutout's outline, grain and shadow together, and keep one number for its height that drives both shadow offset and blur. Cache static layers as images so grain and torn edges stay put while the whole layer pans.
+Timing: From 0.06 to 1 s the layers spring up one after another (1.2 Hz, damping 0.7). The span appears at 2.15 s and accelerates down from 2.45 to 3.55 s as its height goes from 95 to 10, then bounces and throws paper scraps. One orange hops out and drops back as the train crosses. 6.75 s in total.
+Review: At 3.0 s the span's shadow is clearly offset and soft; at 3.7 s it almost hugs the edge. Grain and torn edges do not shimmer during the pan. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-063"></a>
@@ -1992,25 +1991,25 @@ Review: The object edges retain the appearance of paper, and the typography stay
 - **Perceptual effect**　Handmade / Calm
 - **Use cases**　Opening / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/063.mp4) · [HTML](atlas.en.html#entry-063)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/063.mp4) · [HTML](atlas.en.html#entry-063)
 
-- **In this clip**　The stems appear first. Irregular wet edges, washes and veins build three irises one petal at a time.
-- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 063 --output out`
-- **Reference scene**　Gray-green stems and leaves appear first on a paper painting of irises. Wet indigo edges and golden centers develop in sequence on three blossoms.
+- **In this clip**　A pale sky and distant buildings soak in first, then six umbrella panels are washed in one by one with white seams, followed by the raincoat, boots, blue puddle and reflections. Edges dry darker, pigment settles into the paper grain, raindrops push color outward into frilled rings, and the stomp throws a splash.
+- **Source**　[films/063/film.js](studio/films/063/film.js) · `node guide/kit/kit.mjs render studio/films/063 --force`
+- **Reference scene**　On cool white watercolor paper, a big red umbrella and a child in a yellow raincoat appear on a rainy street; raindrops push blooms into the umbrella's paint, then the child stomps a puddle.
 - **Uses or shot design**　Build from pale to dark as pigment spreads locally, leaving some paper white.
-- **Visual intent**　An ochre wash first establishes the branching stems. Indigo bleeds into petals on the wet paper, and strips of bare paper between them separate the iris from the pale background.
-- **Implementation**　Fix the strokes and random seed. Build up translucent color over time and use a controlled mask to limit bleeding.
-- **Timing and parameters**　Take about 0.35 seconds to paint a petal with the broad brush, then allow its edge to bleed outward over about 0.25 seconds. Initially leave about a brush-tip width of bare paper between neighboring petals. Narrow the gap in selected places.
-- **Troubleshooting**　If the two colors mix into a uniform gray mass, reduce their overlap and the opacity of each wash. Reserve white paper between petals. The flower head should read at a small size, and a close view should show pigment bleeding into a fixed paper texture.
-- **Playback check**　The highlights retain the paper's own color, and the pigment pattern stays coherent from frame to frame.
+- **Visual intent**　Viewers watch color build from pale to deep, then see drops push the settled paint aside, and finally get the snap of a foot landing in water.
+- **Implementation**　Precompute a distance field for each shape; jitter its edge with noise, advance it along the brush direction, mix by adding absorbance and pile pigment at the rim as it dries. A bloom only multiplies existing absorbance, lower in the middle and higher on the rim, so bare paper stays untouched.
+- **Timing and parameters**　Sky, buildings and ground from 0 to 1.4 s; from 1.05 s one umbrella panel every 0.34 s; child and puddle from 3.3 to 4.4 s; blooms open from 4.25 s; the foot lifts at 4.9 s and stomps at 5.35 s. 7 s in total.
+- **Troubleshooting**　If blooms look like stickers, have them only change the depth of existing color instead of painting white spots. If overlapping colors turn muddy, cut the later shape out of the earlier one. If washes look flat, raise the density noise and edge buildup.
+- **Playback check**　At 2.3 s the panels have dark edges, uneven interiors and white seams; at 6.4 s the blooms on the umbrella have frilled rims and stay inside it.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Watercolor Wash. Reference scene: Gray-green stems and leaves appear first on a paper painting of irises. Wet indigo edges and golden centers develop in sequence on three blossoms.
-Implementation: Fix the strokes and random seed. Build up translucent color over time and use a controlled mask to limit bleeding.
-Timing: Take about 0.35 seconds to paint a petal with the broad brush, then allow its edge to bleed outward over about 0.25 seconds. Initially leave about a brush-tip width of bare paper between neighboring petals. Narrow the gap in selected places.
-Review: The highlights retain the paper's own color, and the pigment pattern stays coherent from frame to frame. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Watercolor Wash. Reference scene: On cool white watercolor paper, a big red umbrella and a child in a yellow raincoat appear on a rainy street; raindrops push blooms into the umbrella's paint, then the child stomps a puddle.
+Implementation: Precompute a distance field for each shape; jitter its edge with noise, advance it along the brush direction, mix by adding absorbance and pile pigment at the rim as it dries. A bloom only multiplies existing absorbance, lower in the middle and higher on the rim, so bare paper stays untouched.
+Timing: Sky, buildings and ground from 0 to 1.4 s; from 1.05 s one umbrella panel every 0.34 s; child and puddle from 3.3 to 4.4 s; blooms open from 4.25 s; the foot lifts at 4.9 s and stomps at 5.35 s. 7 s in total.
+Review: At 2.3 s the panels have dark edges, uneven interiors and white seams; at 6.4 s the blooms on the umbrella have frilled rims and stay inside it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-064"></a>
@@ -2022,25 +2021,25 @@ Review: The highlights retain the paper's own color, and the pigment pattern sta
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Ending / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/064.mp4) · [HTML](atlas.en.html#entry-064)
+- **Media**　1280 × 720 · 24 fps · 180 frames · silent · [MP4](media/064.mp4) · [HTML](atlas.en.html#entry-064)
 
-- **In this clip**　Pressure changes along the bamboo stems. Split brush tips leave streaks of paper among the darker leaves.
-- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 064 --output out`
-- **Reference scene**　Three bamboo stems take shape one joint at a time on bare, unsized xuan paper. Sweeps made with the side of the brush form dark leaves, streaked with the white paper showing through the dry ink.
+- **In this clip**　Pale washes go down first, then broad side-brush strokes for haunch and shoulder, firmer lines for back, belly, head and legs, and dry sweeps for mane and tail with wall showing between the hairs. The camera pushes in to the head for the eye, then pulls back and follows the run as tiled eaves, paving and leaf shadows slide past.
+- **Source**　[films/064/film.js](studio/films/064/film.js) · `node guide/kit/kit.mjs render studio/films/064 --force`
+- **Reference scene**　On a whitewashed wall in morning light, an ink horse is painted stroke by stroke; the last dot gives it an eye, it blinks, lifts its head and gallops along the wall, flicking ink from its hooves.
 - **Uses or shot design**　Ink marks grow in the direction of the brushwork, varying in density with broken strokes and dry-brush streaks.
-- **Visual intent**　The bamboo joints appear before the leaves. The broad base of each stroke carries the ink, and the leaf tapers as the brush lifts. Dry-brush streaks follow the stroke and convey its speed.
-- **Implementation**　Drive stroke width and ink load from pen pressure. Modulate coverage with a fixed texture.
-- **Timing and parameters**　Finish one bamboo internode, then pause for about 2 frames. Draw each leaf from base to tip in a single 0.1–0.2 second stroke. Gradually release pressure over the last third of the stroke to leave a fine point.
-- **Troubleshooting**　If the leaves look like black capsules, increase the width difference between the base and tip of each stroke. Elongate the dry-brush streaks in the direction of travel. Step through the finish. The taper should follow the brush tip, and the finished leaf tip should stay still.
-- **Playback check**　The dry-brush gaps follow the strokes, and the unpainted paper remains part of the composition.
+- **Visual intent**　Viewers watch each stroke grow along the anatomy, get close for the dot that completes the eye, then see the painting come alive with its strokes moving through a gallop.
+- **Implementation**　Each stroke is a guide curve whose width follows brush pressure, split into many bristles that break where noise fixed to arc length says so. Guide points are computed from the horse's joints, so the gait changes only joint angles and the streaks travel with the strokes without shimmering.
+- **Timing and parameters**　Strokes land from 0.1 to 3.4 s, 0.06 to 0.3 s each; the push-in starts at 2.95 s, the eye is dotted at 3.74 s and blinks at 4.1 s; the run starts at 4.2 s, reaches full speed in 0.55 s and takes 0.56 s per stride. 7.5 s in total.
+- **Troubleshooting**　If it looks like an outlined silhouette, widen the taper and mix fewer broad strokes with more fine ones. If dry-brush gaps look like noise, stretch them along the stroke. Shimmering bristles during the run mean the noise is in screen space; key it to arc length.
+- **Playback check**　At 3.3 s the mane and tail show streaks following the stroke; at 4.0 s the eye has a highlight; between neighbouring gallop frames the bristle gaps move with the stroke without jumping.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Ink Wash and Dry Brush. Reference scene: Three bamboo stems take shape one joint at a time on bare, unsized xuan paper. Sweeps made with the side of the brush form dark leaves, streaked with the white paper showing through the dry ink.
-Implementation: Drive stroke width and ink load from pen pressure. Modulate coverage with a fixed texture.
-Timing: Finish one bamboo internode, then pause for about 2 frames. Draw each leaf from base to tip in a single 0.1–0.2 second stroke. Gradually release pressure over the last third of the stroke to leave a fine point.
-Review: The dry-brush gaps follow the strokes, and the unpainted paper remains part of the composition. Deliver runnable code and the rendered MP4.
+Create a 180-frame shot at 24 fps (1280 × 720) using Ink Wash and Dry Brush. Reference scene: On a whitewashed wall in morning light, an ink horse is painted stroke by stroke; the last dot gives it an eye, it blinks, lifts its head and gallops along the wall, flicking ink from its hooves.
+Implementation: Each stroke is a guide curve whose width follows brush pressure, split into many bristles that break where noise fixed to arc length says so. Guide points are computed from the horse's joints, so the gait changes only joint angles and the streaks travel with the strokes without shimmering.
+Timing: Strokes land from 0.1 to 3.4 s, 0.06 to 0.3 s each; the push-in starts at 2.95 s, the eye is dotted at 3.74 s and blinks at 4.1 s; the run starts at 4.2 s, reaches full speed in 0.55 s and takes 0.56 s per stride. 7.5 s in total.
+Review: At 3.3 s the mane and tail show streaks following the stroke; at 4.0 s the eye has a highlight; between neighbouring gallop frames the bristle gaps move with the stroke without jumping. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-065"></a>
@@ -2052,25 +2051,25 @@ Review: The dry-brush gaps follow the strokes, and the unpainted paper remains p
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/065.mp4) · [HTML](atlas.en.html#entry-065)
+- **Media**　1280 × 720 · 24 fps · 192 frames · silent · [MP4](media/065.mp4) · [HTML](atlas.en.html#entry-065)
 
-- **In this clip**　Carved belly lines, short scales, fin rays and tail marks reveal the paper in separate passes.
-- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 065 --output out`
-- **Reference scene**　On a woodblock, a mackerel's black outline fills in section by section with scale marks, fin rays, and patterns along the tail. The belly retains the bright paper.
+- **In this clip**　The block starts solid black: outlines first, then curved lines around the tower, angled facets on the rock, flow lines and foam on the wave, sea and wind lines, and finally rays bursting from the lantern. Cuts expose pale wood with a shadowed lip on the lamp side. Shavings land on the bench, the paper drops, a baren circles over it and it flips to a mirrored black-and-white print.
+- **Source**　[films/065/film.js](studio/films/065/film.js) · `node guide/kit/kit.mjs render studio/films/065 --force`
+- **Reference scene**　On an inked block under a desk lamp, a gouge engraves a lighthouse in a breaking wave region by region; paper goes on, gets rubbed, then lifts and flips to show the finished print.
 - **Uses or shot design**　Carve light lines into broad areas of black in sequence, using the direction of the hatching to describe volume.
-- **Visual intent**　The mackerel first reads as a black silhouette. Pale cuts reveal the belly contour, scales and tail fin in turn. The direction of the hatching gives the fish its volume.
-- **Implementation**　Generate families of lines following the surface. Set their spacing by luminance and use a mask to reveal the engraved marks.
-- **Timing and parameters**　Show the belly contour alone for about 0.3 seconds, then reveal scales by region. Try spacing the lines on the light side about half as far apart as those on the dark side. Let the tail lines converge along the fin rays and leave one solid black area at the finish.
-- **Troubleshooting**　If the scales become gray noise at a smaller size, reduce the line count and widen the main belly contour. In a full-frame view, the dark back and light belly should still read separately, and the direction of the tail fin should be clear.
-- **Playback check**　The light and shadow structure remains clear when the image is reduced.
+- **Visual intent**　Viewers watch batches of lines build form and light out of black, see the lamp come on, then confirm the whole design in the print.
+- **Implementation**　Each cut is a polyline with a width that tapers at both ends; families are generated per region, clipped by polygons, and brightness sets the width until the line breaks off. Progress trims each line and the gouge follows one of them. The print reuses the same lines as holes, mirrored.
+- **Timing and parameters**　Outlines from 0.3 to 1.5 s, tower and rock from 1.5 to 2.4 s, wave and sea from 2.6 to 4.5 s, the rays at 4.6 s; paper at 5.65 s, then a 0.82 s flip from 6.72 s. 8 s in total.
+- **Troubleshooting**　If lines clot into grey, use fewer of them, widen the main contour and let the dark side thin to nothing. If it looks like pattern stickers, make the lines follow each surface instead of sharing one direction.
+- **Playback check**　At phone size the wave, lighthouse and two beams still separate and a solid black area remains; the print frame is a mirror image of the block.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Engraved Hatching. Reference scene: On a woodblock, a mackerel's black outline fills in section by section with scale marks, fin rays, and patterns along the tail. The belly retains the bright paper.
-Implementation: Generate families of lines following the surface. Set their spacing by luminance and use a mask to reveal the engraved marks.
-Timing: Show the belly contour alone for about 0.3 seconds, then reveal scales by region. Try spacing the lines on the light side about half as far apart as those on the dark side. Let the tail lines converge along the fin rays and leave one solid black area at the finish.
-Review: The light and shadow structure remains clear when the image is reduced. Deliver runnable code and the rendered MP4.
+Create a 192-frame shot at 24 fps (1280 × 720) using Engraved Hatching. Reference scene: On an inked block under a desk lamp, a gouge engraves a lighthouse in a breaking wave region by region; paper goes on, gets rubbed, then lifts and flips to show the finished print.
+Implementation: Each cut is a polyline with a width that tapers at both ends; families are generated per region, clipped by polygons, and brightness sets the width until the line breaks off. Progress trims each line and the gouge follows one of them. The print reuses the same lines as holes, mirrored.
+Timing: Outlines from 0.3 to 1.5 s, tower and rock from 1.5 to 2.4 s, wave and sea from 2.6 to 4.5 s, the rays at 4.6 s; paper at 5.65 s, then a 0.82 s flip from 6.72 s. 8 s in total.
+Review: At phone size the wave, lighthouse and two beams still separate and a solid black area remains; the print frame is a mirror image of the block. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-066"></a>
@@ -2082,25 +2081,25 @@ Review: The light and shadow structure remains clear when the image is reduced. 
 - **Perceptual effect**　Retro / Playful / Rhythmic
 - **Use cases**　Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/066.mp4) · [HTML](atlas.en.html#entry-066)
+- **Media**　1280 × 720 · 24 fps · 192 frames · silent · [MP4](media/066.mp4) · [HTML](atlas.en.html#entry-066)
 
-- **In this clip**　Four pixel poses drive the fox. The firs, moon and bridge scroll in distinct whole-pixel steps.
-- **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 066 --output out`
-- **Reference scene**　A red fox cycles through four poses as it crosses a brick bridge. The distant moon and firs and the foreground grass slide past in separate parallax layers, moving in whole pixels.
+- **In this clip**　Sky, mountains, pines, snow slope and the child are drawn pixel by pixel into a 320×180 buffer, and its centre is enlarged 8 times with nearest-neighbor sampling. Four walk poses hold 3 frames each and advance the body 4 pixels; running poses hold 2. The ball leaves a track and the feet leave prints.
+- **Source**　[films/066/film.js](studio/films/066/film.js) · `node guide/kit/kit.mjs render studio/films/066 --force`
+- **Reference scene**　On a bright day after snow, a child in a red hat and scarf pushes a growing snowball uphill; it slips over the crest, hits a pine, and a load of snow buries the child, who then pops out.
 - **Uses or shot design**　Switch between discrete character poses while retaining a pixel-grid silhouette.
-- **Visual intent**　The fox walks over the night-forest tiles in a four-pose cycle. Each planted foot provides a clear point of support and the pixel silhouette stays crisp.
-- **Implementation**　Read cells from a sprite sheet according to the action state. Use integer coordinates and nearest-neighbor scaling.
-- **Timing and parameters**　Hold each leg pose for 3 frames. Derive the displacement per cycle from the pixel distance between foot contact and liftoff. Enlarge the final image by an integer factor using nearest-neighbor sampling and keep the soles on the same row of ground tiles.
-- **Troubleshooting**　If the paws skid, measure how far the supporting paw moves backward between its two poses, then use that distance to adjust the character's forward step. Watch one ground tile. The paw on it should hold briefly in place.
-- **Playback check**　The walk loop maintains foot contact, and the enlarged sprite edges remain crisp.
+- **Visual intent**　Viewers see each foot plant while the ball grows, chase it down the slope, and get the joke when the snow drops and a head pops out.
+- **Implementation**　Build the character from circles, segments and rectangles, then add a one-pixel dark outline, keeping every coordinate an integer. The planted foot moves back relative to the body by exactly the distance the body advances, so it stays put.
+- **Timing and parameters**　Pushing uphill until 3.55 s; the ball wobbles on the crest until 4 s; it rolls and accelerates until 5.3 s; snow slides off the branches at 5.55 s and buries the child at 5.95 s; the head appears at 6.75 s. 8 s in total.
+- **Troubleshooting**　If the feet skate, make the body's advance per pose equal the planted foot's step back. If edges blur, turn image smoothing off and scale by a whole number.
+- **Playback check**　Stepping through, a planted foot does not move for three frames; zoomed in, edges are square pixels with no soft blending.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Pixel Art Sprites. Reference scene: A red fox cycles through four poses as it crosses a brick bridge. The distant moon and firs and the foreground grass slide past in separate parallax layers, moving in whole pixels.
-Implementation: Read cells from a sprite sheet according to the action state. Use integer coordinates and nearest-neighbor scaling.
-Timing: Hold each leg pose for 3 frames. Derive the displacement per cycle from the pixel distance between foot contact and liftoff. Enlarge the final image by an integer factor using nearest-neighbor sampling and keep the soles on the same row of ground tiles.
-Review: The walk loop maintains foot contact, and the enlarged sprite edges remain crisp. Deliver runnable code and the rendered MP4.
+Create a 192-frame shot at 24 fps (1280 × 720) using Pixel Art Sprites. Reference scene: On a bright day after snow, a child in a red hat and scarf pushes a growing snowball uphill; it slips over the crest, hits a pine, and a load of snow buries the child, who then pops out.
+Implementation: Build the character from circles, segments and rectangles, then add a one-pixel dark outline, keeping every coordinate an integer. The planted foot moves back relative to the body by exactly the distance the body advances, so it stays put.
+Timing: Pushing uphill until 3.55 s; the ball wobbles on the crest until 4 s; it rolls and accelerates until 5.3 s; snow slides off the branches at 5.55 s and buries the child at 5.95 s; the head appears at 6.75 s. 8 s in total.
+Review: Stepping through, a planted foot does not move for three frames; zoomed in, edges are square pixels with no soft blending. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-067"></a>
@@ -2232,25 +2231,25 @@ Review: When the design calls for a circle it should stay circular, with its cen
 - **Perceptual effect**　Smooth / Spatial depth
 - **Use cases**　Transition / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/071.mp4) · [HTML](atlas.en.html#entry-071)
+- **Media**　1280 × 720 · 24 fps · 180 frames · silent · [MP4](media/071.mp4) · [HTML](atlas.en.html#entry-071)
 
-- **In this clip**　The train’s leading and trailing edges determine when the station can give way to the headland behind the carriage.
-- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 071 --output out`
-- **Reference scene**　A train's side passes close to the camera in front of the station-hall glass. Once the rear of the train clears the view, the window looks out on a headland.
+- **In this clip**　Each season is painted in separate layers (sky, clouds, mountains, fields, trees, road, foreground grass) that scroll at speeds set by depth. The rider's knees are solved from the pedal positions on every frame. A fragment shader builds the bark, with large plates and knots, for a trunk 2120 pixels wide, 1.1 times the frame, rimmed with sky light on both sides, and the whole background is swapped on the frame where it covers everything.
+- **Source**　[films/071/film.js](studio/films/071/film.js) · `node guide/kit/kit.mjs render studio/films/071 --force`
+- **Reference scene**　A girl in a small yellow cap and a red scarf rides steadily to the right along a country road. Three old trees sweep past right in front of the lens. Each one changes the season and makes her older, until on a winter night the child on her back seat holds up the pinwheel she carried as a little girl.
 - **Uses or shot design**　Cut when a foreground object fills the frame so the movement appears continuous.
-- **Visual intent**　The train side sweeps across the viewer's sightline like a curtain. The scene changes once the platform is hidden, and the continuing movement uncovers the coastal lighthouse.
-- **Implementation**　Find the frames with the greatest occlusion, then switch the background behind a local mask.
-- **Timing and parameters**　Step through the footage to find where the same dark side wall fills the frame. Switch backgrounds during the 1–2 frames of deepest occlusion. Compare the horizontal travel of the window frame or wall texture on either side of the cut.
-- **Troubleshooting**　If a sliver of lighthouse appears too early beside the train, move the cut later or fill the gap in the foreground mask. Check all four corners frame by frame. There should be complete occlusion between the old platform disappearing and the new shore appearing.
-- **Playback check**　Match the foreground object's direction and speed on either side of the cut.
+- **Visual intent**　The viewer first locks on to the girl and her red scarf. A trunk whips past, and she is still there, pedaling in the same spot, but the world and her age have changed, as if half a lifetime went by in one ride.
+- **Implementation**　Track the subject sideways so it holds its place on screen. Sweep a foreground sprite wider than the frame across at constant speed, pick the scene from the whole-frame time only, and switch on a frame where the sprite covers all four corners. Keep the subject's speed, facing and one signature item the same in every scene.
+- **Timing and parameters**　24 fps, 7.5 seconds. The scene changes at 1.83, 3.71 and 5.58 s. Each trunk crosses at a constant speed in 0.75 s, about 6000 px per second against 520 px per second for the road. From 6 s the bike eases off, and the child raises the pinwheel between 6.2 and 6.8 s.
+- **Troubleshooting**　Any gap gives the cut away, so make the occluder wider than the frame by more than one frame of travel, counting its ragged edges. Decide the scene on whole frames, never on motion-blur subframes, or two worlds ghost together. Draw the bark large with deep furrows and cut the blur to about a fifth of the usual length, or it turns to mud up close.
+- **Playback check**　Step through 1.83, 3.71 and 5.58 s and the frame before each: all four corners should be bark. The trunk keeps its direction and speed across the change, and the rider does not jump.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Foreground Occlusion Cut. Reference scene: A train's side passes close to the camera in front of the station-hall glass. Once the rear of the train clears the view, the window looks out on a headland.
-Implementation: Find the frames with the greatest occlusion, then switch the background behind a local mask.
-Timing: Step through the footage to find where the same dark side wall fills the frame. Switch backgrounds during the 1–2 frames of deepest occlusion. Compare the horizontal travel of the window frame or wall texture on either side of the cut.
-Review: Match the foreground object's direction and speed on either side of the cut. Deliver runnable code and the rendered MP4.
+Create a 180-frame shot at 24 fps (1280 × 720) using Foreground Occlusion Cut. Reference scene: A girl in a small yellow cap and a red scarf rides steadily to the right along a country road. Three old trees sweep past right in front of the lens. Each one changes the season and makes her older, until on a winter night the child on her back seat holds up the pinwheel she carried as a little girl.
+Implementation: Track the subject sideways so it holds its place on screen. Sweep a foreground sprite wider than the frame across at constant speed, pick the scene from the whole-frame time only, and switch on a frame where the sprite covers all four corners. Keep the subject's speed, facing and one signature item the same in every scene.
+Timing: 24 fps, 7.5 seconds. The scene changes at 1.83, 3.71 and 5.58 s. Each trunk crosses at a constant speed in 0.75 s, about 6000 px per second against 520 px per second for the road. From 6 s the bike eases off, and the child raises the pinwheel between 6.2 and 6.8 s.
+Review: Step through 1.83, 3.71 and 5.58 s and the frame before each: all four corners should be bark. The trunk keeps its direction and speed across the change, and the rider does not jump. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-072"></a>
@@ -2262,25 +2261,25 @@ Review: Match the foreground object's direction and speed on either side of the 
 - **Perceptual effect**　Handmade / Spatial depth
 - **Use cases**　Transition / Tutorial / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/072.mp4) · [HTML](atlas.en.html#entry-072)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/072.mp4) · [HTML](atlas.en.html#entry-072)
 
-- **In this clip**　Each column of the ginkgo page follows the curling sheet. The reverse print and cast shadow bend with it.
-- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 072 --output out`
-- **Reference scene**　The binding and paper stack stay on the table. The ginkgo illustration curls up, catching light on the back of the sheet and uncovering an illustration of a stream fish on the next page.
+- **In this clip**　The front of the paper, its back and the drawn wall are three full-frame textures. A shader rolls the front into a cylinder along a slanted fold line: beyond the line the wall shows, on the cylinder there are two layers, and the flipped part lies over the paper still stuck and casts a shadow. The frame then pushes in slightly on the drawing.
+- **Source**　[films/072/film.js](studio/films/072/film.js) · `node guide/kit/kit.mjs render studio/films/072 --force`
+- **Reference scene**　During a renovation a scraper lifts one corner, and a whole wall of mustard floral paper curls down on the diagonal, paste streaks on its back, uncovering a child's crayon family portrait and height marks on the white plaster.
 - **Uses or shot design**　A page or curtain folds up to show its reverse side and reveal the next page.
-- **Visual intent**　The ginkgo page curls from one corner. Its crease, reverse side and cast shadow show the paper's thickness as the fish illustration emerges underneath.
-- **Implementation**　Drive the mesh, texture, shadow and revealed region from a single fold parameter.
-- **Timing and parameters**　Lift the page corner over about 0.2 seconds and push it past the spine over 0.55 seconds. Make the shadow widest around the midpoint of the turn. Once the page lies flat, draw back the contact shadow over about 0.1 seconds.
-- **Troubleshooting**　If the reverse side looks like a detached gray sheet, drive the crease, reverse-side crop and cast shadow from the same bend position. Freeze halfway through the turn. The shadow on the next page should follow the curled sheet's projected outline.
-- **Playback check**　Halfway through the turn, the reverse face, fold line, and cast shadow agree spatially.
+- **Visual intent**　The viewer sees a sunlit old wallpaper. Once a corner gives, its own weight drags it down faster and faster, each bit revealing one more thing, until the eye settles on the family portrait.
+- **Implementation**　Let one fold position drive the bend of the front, the crop of the back, the cast shadow and the revealed area. Point the fold normal at the corner being lifted and grow the radius as more rolls up. Lay the window light over the finished composite so both layers sit in the same room.
+- **Timing and parameters**　24 fps, 5.2 seconds. The scraper pries the corner at 0.6 s. The sheet comes down from 1.1 to 3.85 s, slow then fast, while the roll radius grows from 26 to 110 px. A slow push to 1.13x starts at 3.4 s.
+- **Troubleshooting**　If the reverse side looks like a separate gray patch, sample it in the same coordinates as the front and cast the shadow from the same fold line. Strong light bleaches crayon, so add the bright pass at very low opacity.
+- **Playback check**　Freeze at 2.3 s: the reverse side, the highlight on the roll and the shadow on the wall should follow one slanted line, with no misalignment in the revealed drawing.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Page Turn and Folding Curtain. Reference scene: The binding and paper stack stay on the table. The ginkgo illustration curls up, catching light on the back of the sheet and uncovering an illustration of a stream fish on the next page.
-Implementation: Drive the mesh, texture, shadow and revealed region from a single fold parameter.
-Timing: Lift the page corner over about 0.2 seconds and push it past the spine over 0.55 seconds. Make the shadow widest around the midpoint of the turn. Once the page lies flat, draw back the contact shadow over about 0.1 seconds.
-Review: Halfway through the turn, the reverse face, fold line, and cast shadow agree spatially. Deliver runnable code and the rendered MP4.
+Create a 125-frame shot at 24 fps (1280 × 720) using Page Turn and Folding Curtain. Reference scene: During a renovation a scraper lifts one corner, and a whole wall of mustard floral paper curls down on the diagonal, paste streaks on its back, uncovering a child's crayon family portrait and height marks on the white plaster.
+Implementation: Let one fold position drive the bend of the front, the crop of the back, the cast shadow and the revealed area. Point the fold normal at the corner being lifted and grow the radius as more rolls up. Lay the window light over the finished composite so both layers sit in the same room.
+Timing: 24 fps, 5.2 seconds. The scraper pries the corner at 0.6 s. The sheet comes down from 1.1 to 3.85 s, slow then fast, while the roll radius grows from 26 to 110 px. A slow push to 1.13x starts at 3.4 s.
+Review: Freeze at 2.3 s: the reverse side, the highlight on the roll and the shadow on the wall should follow one slanted line, with no misalignment in the revealed drawing. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-073"></a>
@@ -2292,25 +2291,25 @@ Review: Halfway through the turn, the reverse face, fold line, and cast shadow a
 - **Perceptual effect**　Sudden / High contrast
 - **Use cases**　Transition / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/073.mp4) · [HTML](atlas.en.html#entry-073)
+- **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/073.mp4) · [HTML](atlas.en.html#entry-073)
 
-- **In this clip**　Record and clock share a center and radius at the hard cut. The pickup arm points in the direction of the clock hand.
-- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 073 --output out`
-- **Reference scene**　A record spins under a shaft of slanting light. A hard cut matches its circular rim to the face of a station clock.
+- **In this clip**　The match cut lands on frame 63: on both sides the circle sits at frame center with a 420-pixel radius, ten segments, and a rotation angle from the same function of time.
+- **Source**　[films/073/film.js](studio/films/073/film.js) · `node guide/kit/kit.mjs render studio/films/073 --force`
+- **Reference scene**　An orange is sliced on a white-tiled counter and the cut face turns slowly. On the next frame the same circle is a beach umbrella; the view pulls back to sea and towel, the wind carries the umbrella off, and a sliced orange is waiting on a plate underneath.
 - **Uses or shot design**　A similar subject in the second shot picks up a shape or action established in the first.
-- **Visual intent**　A hard cut carries the rim of the vinyl record into the rim of a clock. The eye holds on the same circle for an instant before recognizing the hands.
-- **Implementation**　Record the center, scale, orientation and speed at the edit point. Align both sides before making the cut.
-- **Timing and parameters**　Choose a cut where the record and the clock are each fully visible. Match their centers and diameters, then allow about 0.4 seconds for the hands to reveal the clock. The record label and the dial numerals give the viewer a second visual clue.
-- **Troubleshooting**　If the cut looks like a sudden camera shift, superimpose the adjoining frames and match the circle centers and outer diameters. Toggle between frames. The rim should stay almost fixed while its contents clearly change.
-- **Playback check**　Viewers should immediately find the matching subject in the second shot.
+- **Visual intent**　Two unrelated places are joined by one shape, so the eye knows where to rest without any transition effect.
+- **Implementation**　The fruit slice and the umbrella are drawn differently but share center, radius, segment count and spin(t)=0.35+max(0,t−0.8)×0.85; the kitchen is drawn before the cut and the beach after it, with no dissolve.
+- **Timing and parameters**　The orange rolls into place by 0.8 s, the knife passes at 0.86 s, the slice settles at center by 2 s and holds about 0.6 s, the cut is at 2.625 s, the umbrella flies off from 4.15 to 5.35 s, then a one-second push-in finds the plate.
+- **Troubleshooting**　Let the circle sit alone at center for half a second before cutting; if center, radius, segment angle or spin speed disagree across the cut, it reads as an ordinary hard cut.
+- **Playback check**　Overlay the frames on either side of the cut at half opacity: the rim and ten dividers should nearly coincide, and your gaze should not need to move.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Shape Match Cut. Reference scene: A record spins under a shaft of slanting light. A hard cut matches its circular rim to the face of a station clock.
-Implementation: Record the center, scale, orientation and speed at the edit point. Align both sides before making the cut.
-Timing: Choose a cut where the record and the clock are each fully visible. Match their centers and diameters, then allow about 0.4 seconds for the hands to reveal the clock. The record label and the dial numerals give the viewer a second visual clue.
-Review: Viewers should immediately find the matching subject in the second shot. Deliver runnable code and the rendered MP4.
+Create a 150-frame shot at 24 fps (1280 × 720) using Shape Match Cut. Reference scene: An orange is sliced on a white-tiled counter and the cut face turns slowly. On the next frame the same circle is a beach umbrella; the view pulls back to sea and towel, the wind carries the umbrella off, and a sliced orange is waiting on a plate underneath.
+Implementation: The fruit slice and the umbrella are drawn differently but share center, radius, segment count and spin(t)=0.35+max(0,t−0.8)×0.85; the kitchen is drawn before the cut and the beach after it, with no dissolve.
+Timing: The orange rolls into place by 0.8 s, the knife passes at 0.86 s, the slice settles at center by 2 s and holds about 0.6 s, the cut is at 2.625 s, the umbrella flies off from 4.15 to 5.35 s, then a one-second push-in finds the plate.
+Review: Overlay the frames on either side of the cut at half opacity: the rim and ten dividers should nearly coincide, and your gaze should not need to move. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-074"></a>
@@ -2322,25 +2321,25 @@ Review: Viewers should immediately find the matching subject in the second shot.
 - **Perceptual effect**　Fast / Sudden / Showy
 - **Use cases**　Transition / Action highlight / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/074.mp4) · [HTML](atlas.en.html#entry-074)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/074.mp4) · [HTML](atlas.en.html#entry-074)
 
-- **In this clip**　Multiple camera samples stretch the bus and roofs in the direction of the pan. The motion settles on the lighthouse.
-- **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 074 --output out`
-- **Reference scene**　The camera whips right from a street corner with a bus, stretching the eaves into horizontal streaks. Blur moving in the same direction carries the cut to a headland. The surf resolves as the camera slows.
+- **In this clip**　The two cuts fall on frames 30 and 85 with matched background speed on both sides; the snowball is positioned in screen space, so it stays sharp while the scenery smears.
+- **Source**　[films/074/film.js](studio/films/074/film.js) · `node guide/kit/kit.mjs render studio/films/074 --force`
+- **Reference scene**　In a snowy village a child winds up and throws a snowball; the view whips right with it and stops on a snowman by a frozen pond, knocking off its hat. The snowman packs a huge one, throws back, and the view whips left to splat the child in the face.
 - **Uses or shot design**　Blur from a fast horizontal whip-pan carries the cut into a new scene moving in the same direction.
-- **Visual intent**　A rightward whip pan turns the street and bus into horizontal bands of color. The coastal shot decelerates out of the same movement and settles on a clear horizon.
-- **Implementation**　Match the two shots' peak speed and direction, then cut where motion blur is strongest.
-- **Timing and parameters**　Accelerate for about 0.18 seconds. Cut within the peak-speed section where both shots move in the same direction and their pixel displacements per frame are closest. Decelerate the incoming shot over about 0.25 seconds.
-- **Troubleshooting**　If the whip seems to reverse, check the actual screen direction on both sides of the cut, then match the blur length. At normal speed the sequence should feel like one rightward whip, ending on a steady horizon.
-- **Playback check**　The subject in the second shot resolves as the pan stops, and the horizon never jumps in the opposite direction.
+- **Visual intent**　A whip-pan should feel like one turn of the head: same direction, speed carried across the cut, and the thrown object always visible.
+- **Implementation**　Camera offset is 1600×u³ on the way out and 2222×(1−s)³ while braking, over 0.1875 s and 0.25 s so the speeds match at the cut; 48 sub-frames are averaged during each whip.
+- **Timing and parameters**　Accelerate for 0.19 s, hard cut at peak speed, decelerate for 0.25 s; about 0.8 s from release to impact, then 0.8 s for the hat to tumble and land back.
+- **Troubleshooting**　Use one speed on both sides and scale each travel distance by its duration; keep both horizons at the same height and never let the camera bounce back.
+- **Playback check**　Step through the four frames around the cut: smear direction agrees, the snowball position is continuous, the horizon holds, and the new subject reads at once after braking.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Whip-Pan Transition. Reference scene: The camera whips right from a street corner with a bus, stretching the eaves into horizontal streaks. Blur moving in the same direction carries the cut to a headland. The surf resolves as the camera slows.
-Implementation: Match the two shots' peak speed and direction, then cut where motion blur is strongest.
-Timing: Accelerate for about 0.18 seconds. Cut within the peak-speed section where both shots move in the same direction and their pixel displacements per frame are closest. Decelerate the incoming shot over about 0.25 seconds.
-Review: The subject in the second shot resolves as the pan stops, and the horizon never jumps in the opposite direction. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Whip-Pan Transition. Reference scene: In a snowy village a child winds up and throws a snowball; the view whips right with it and stops on a snowman by a frozen pond, knocking off its hat. The snowman packs a huge one, throws back, and the view whips left to splat the child in the face.
+Implementation: Camera offset is 1600×u³ on the way out and 2222×(1−s)³ while braking, over 0.1875 s and 0.25 s so the speeds match at the cut; 48 sub-frames are averaged during each whip.
+Timing: Accelerate for 0.19 s, hard cut at peak speed, decelerate for 0.25 s; about 0.8 s from release to impact, then 0.8 s for the hat to tumble and land back.
+Review: Step through the four frames around the cut: smear direction agrees, the snowball position is continuous, the horizon holds, and the new subject reads at once after braking. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-075"></a>
@@ -2532,25 +2531,25 @@ Review: The join adds no duplicate hold, and the meaning of cause-and-effect mom
 - **Perceptual effect**　Sudden / Rhythmic
 - **Use cases**　Tutorial / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/081.mp4) · [HTML](atlas.en.html#entry-081)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/081.mp4) · [HTML](atlas.en.html#entry-081)
 
-- **In this clip**　Six pottery profiles share a base and turntable. Hard cuts interrupt the shape while highlights follow the clay.
-- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 081 --output out`
-- **Reference scene**　From one fixed camera position in a pottery workshop, five hard cuts turn a low lump of clay into a vase, first building up the belly, then narrowing the neck and turning out a thin rim.
+- **In this clip**　The whole riverbank is raymarched. A single depth value pinches the trunk into an hourglass and grows the pile of wood chips. Seven hard cuts change only the sky, the notch depth and the beaver's pose, while the stump, rocks and distant pines stay exactly where they are.
+- **Source**　[films/081/film.js](studio/films/081/film.js) · `node guide/kit/kit.mjs render studio/films/081 --force`
+- **Reference scene**　On a riverbank, a beaver can't reach an apple, so it starts gnawing through the tree. From one locked camera, time jumps from dawn to noon, sunset, moonlight and the next daybreak. The tree topples into the river, the apple bounces into the beaver's paws, and soon only the core is left.
 - **Uses or shot design**　Use successive cuts at one location to remove waiting or repeated actions.
-- **Visual intent**　The potter's wheel stays fixed in the composition. Five cuts advance the vase's silhouette, so viewers can see the clay being drawn taller and the waist being narrowed.
-- **Implementation**　Use events or silent intervals to propose cut points, then refine them against the action and meaning.
-- **Timing and parameters**　Lock the turntable center and the bottle base. Cut on frames where the hands obscure the changing shape or where the gestures match closely. Try holding about 0.3 seconds after each change of shape, with about 0.5 seconds extra for the finished piece.
-- **Troubleshooting**　If the vase seems to jump to a different wheel, reframe the shots on either side of the cut around the wheel's axis. Then adjust the cut to connect the hand gestures. Squint through the five cuts. The base should stay fixed as the vase changes shape.
-- **Playback check**　The edited sentence keeps its meaning, with no unintended jump in the subject's size or position.
+- **Visual intent**　Viewers first see a beaver straining for an apple. Then each cut brings a new sky and a thinner trunk, so they understand that a whole night of work has been skipped. Only the fall plays out in full.
+- **Implementation**　Use one fixed camera and a cut table that gives each segment its sky, progress value and pose, looked up by frame number. Clamp motion-blur sub-frame times to the current segment so that hard cuts never blend into one another.
+- **Timing and parameters**　6 seconds at 24 fps. Cut at frames 26, 38, 50, 62, 74, 114 and 130, with notch depths of 0, 0.34, 0.54, 0.73, 0.87, 0.955 and 1. The middle segments last 12 frames each and the falling segment 40. The tree falls from frame 87 to 103, with its angle accelerating as time to the power of 2.5.
+- **Troubleshooting**　If a cut doesn't feel like time has passed, push neighbouring skies further apart in warmth and shadow direction. If it feels like a change of place, make sure the camera and every fixed object are completely still and that motion blur never crosses a cut.
+- **Playback check**　Step through the two frames on either side of each cut. The tree roots, rocks and pines should line up exactly, with changes only in the sky, notch, chips and beaver.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Jump Cuts and Time Compression. Reference scene: From one fixed camera position in a pottery workshop, five hard cuts turn a low lump of clay into a vase, first building up the belly, then narrowing the neck and turning out a thin rim.
-Implementation: Use events or silent intervals to propose cut points, then refine them against the action and meaning.
-Timing: Lock the turntable center and the bottle base. Cut on frames where the hands obscure the changing shape or where the gestures match closely. Try holding about 0.3 seconds after each change of shape, with about 0.5 seconds extra for the finished piece.
-Review: The edited sentence keeps its meaning, with no unintended jump in the subject's size or position. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Jump Cuts and Time Compression. Reference scene: On a riverbank, a beaver can't reach an apple, so it starts gnawing through the tree. From one locked camera, time jumps from dawn to noon, sunset, moonlight and the next daybreak. The tree topples into the river, the apple bounces into the beaver's paws, and soon only the core is left.
+Implementation: Use one fixed camera and a cut table that gives each segment its sky, progress value and pose, looked up by frame number. Clamp motion-blur sub-frame times to the current segment so that hard cuts never blend into one another.
+Timing: 6 seconds at 24 fps. Cut at frames 26, 38, 50, 62, 74, 114 and 130, with notch depths of 0, 0.34, 0.54, 0.73, 0.87, 0.955 and 1. The middle segments last 12 frames each and the falling segment 40. The tree falls from frame 87 to 103, with its angle accelerating as time to the power of 2.5.
+Review: Step through the two frames on either side of each cut. The tree roots, rocks and pines should line up exactly, with changes only in the sky, notch, chips and beaver. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-082"></a>
@@ -2562,25 +2561,25 @@ Review: The edited sentence keeps its meaning, with no unintended jump in the su
 - **Perceptual effect**　Smooth / Calm
 - **Use cases**　Ending / Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/082.mp4) · [HTML](atlas.en.html#entry-082)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/082.mp4) · [HTML](atlas.en.html#entry-082)
 
-- **In this clip**　Six cabins stay upright. The wheel, lights and reflected water complete whole cycles across the loop.
-- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 082 --output out`
-- **Reference scene**　A Ferris wheel at a seaside amusement park turns once through the dusk. Its six gondolas stay vertical and distant lights gently brighten and dim.
+- **In this clip**　The marble's position is a piecewise function with a 6-second period: a circular lift, a uniformly accelerating slope, parabolic hops and an accelerating return. The wheel makes exactly two turns per loop, the marble's swirl turns a whole number of times and the gentle camera follow shares the same period.
+- **Source**　[films/082/film.js](studio/films/082/film.js) · `node guide/kit/kit.mjs render studio/films/082 --force`
+- **Reference scene**　A wooden marble machine against a warm white wall. A red glass marble is scooped to the top by a paddle wheel, rolls down a long rail, strikes six coloured bars in turn and returns along the lower track to the foot of the wheel.
 - **Uses or shot design**　Match the end of the action naturally to its beginning for a repeating background.
-- **Visual intent**　The six gondolas orbit the axle repeatedly. Both the wheel rim and each gondola continue moving across the join, making the loop's starting point hard to spot.
-- **Implementation**　Evaluate the periodic function using the frame index modulo the loop length. Output a half-open interval and check both position and its first derivative, velocity.
-- **Timing and parameters**　For a 4-second loop at 24 fps, use 96 frames and advance by 360°/96 per frame. The last frame sits one increment short of a complete revolution. Fit the gondolas' additional sway to a whole number of cycles as well.
-- **Troubleshooting**　If the loop feels as if it taps the brakes at the join, check for a final frame that duplicates the first. Compare the shadow and swing phase as well. Follow the same gondola for three loops and check that its spacing from frame to frame stays even.
-- **Playback check**　Watch three cycles. The join should introduce neither a single-frame hold nor a flash.
+- **Visual intent**　Viewers follow the red marble all the way round, watch the wheel pick it up again and can't tell where the loop began.
+- **Implementation**　Drive every motion from t modulo the period. Use whole numbers for wheel turns, pattern turns and sway cycles, and compute decaying reactions from the time since their last trigger so that everything returns to its starting state.
+- **Timing and parameters**　144 frames at 24 fps, output as a half-open interval. The wheel lifts the marble from 0 to 1.5 seconds, it leaves the long rail at 2.45 seconds, strikes a bar every 0.45 seconds from 2.7 to 4.95 seconds and is back at the pickup point at 6 seconds.
+- **Troubleshooting**　If the join hesitates, check that the last frame doesn't repeat the first, that the marble enters and leaves the wheel at matching speeds and that extras such as the pinwheel and ringing bars settle within one period.
+- **Playback check**　Loop it three times and watch only the marble at the foot of the wheel. Its step between the last three frames and the first three should be the same.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Seamless Loop. Reference scene: A Ferris wheel at a seaside amusement park turns once through the dusk. Its six gondolas stay vertical and distant lights gently brighten and dim.
-Implementation: Evaluate the periodic function using the frame index modulo the loop length. Output a half-open interval and check both position and its first derivative, velocity.
-Timing: For a 4-second loop at 24 fps, use 96 frames and advance by 360°/96 per frame. The last frame sits one increment short of a complete revolution. Fit the gondolas' additional sway to a whole number of cycles as well.
-Review: Watch three cycles. The join should introduce neither a single-frame hold nor a flash. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Seamless Loop. Reference scene: A wooden marble machine against a warm white wall. A red glass marble is scooped to the top by a paddle wheel, rolls down a long rail, strikes six coloured bars in turn and returns along the lower track to the foot of the wheel.
+Implementation: Drive every motion from t modulo the period. Use whole numbers for wheel turns, pattern turns and sway cycles, and compute decaying reactions from the time since their last trigger so that everything returns to its starting state.
+Timing: 144 frames at 24 fps, output as a half-open interval. The wheel lifts the marble from 0 to 1.5 seconds, it leaves the long rail at 2.45 seconds, strikes a bar every 0.45 seconds from 2.7 to 4.95 seconds and is back at the pickup point at 6 seconds.
+Review: Loop it three times and watch only the marble at the foot of the wheel. Its step between the last three frames and the first three should be the same. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-083"></a>
@@ -2592,25 +2591,25 @@ Review: Watch three cycles. The join should introduce neither a single-frame hol
 - **Perceptual effect**　Smooth / Rhythmic
 - **Use cases**　Transition / Talking heads and interviews / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/083.mp4) · [HTML](atlas.en.html#entry-083)
+- **Media**　1280 × 720 · 24 fps · 156 frames · audio · [MP4](media/083.mp4) · [HTML](atlas.en.html#entry-083)
 
-- **In this clip**　The picture cuts at frames 42 and 81. The original bell sound bridges the greenhouse, clock and coast.
-- **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 083 --output out`
-- **Reference scene**　A clock chimes while the greenhouse is still on screen. The picture cuts to the clock face, then to the shore, where the last strike continues to decay.
+- **In this clip**　The picture cuts at 2 and 4 seconds. The train sound runs from 1.15 to 6.25 seconds, entering 0.85 seconds before the train is seen and leaving 2.25 seconds after its shot ends. For half a second after the cut back the train is heard but not seen. A two-track strip at the bottom shows both overlaps.
+- **Source**　[films/083/film.js](studio/films/083/film.js) · `node guide/kit/kit.mjs mix studio/films/083 && node guide/kit/kit.mjs render studio/films/083 --force`
+- **Reference scene**　A child in a yellow coat is giving a snowman its carrot nose when a train whistle sounds from off screen. The picture cuts to the approaching steam train, then back to the child while the train is still heard, until it passes behind and its wind tosses the snowman's hat onto the child's head.
 - **Uses or shot design**　Let sound from the next scene arrive before its picture, or carry the previous scene's sound into the next shot.
-- **Visual intent**　The chime prepares the viewer to see the clock before the greenhouse shot ends. Its resonance continues after the cut to the shore, linking three locations with one complete striking sequence.
-- **Implementation**　Set the audio and video in and out points separately. Leave enough ambient sound for a crossfade.
-- **Timing and parameters**　Try starting the first bell strike about 0.35 seconds before the clock face appears. After the cut to the shore, retain about 0.6 seconds of its natural decay. Overlap the ambient tracks briefly while keeping the attack of the bell clear.
-- **Troubleshooting**　If the change of scene sounds like a second strike, carry one continuous chime track across both picture cuts and adjust only the underlying ambience. With eyes closed, it should sound like one complete striking sequence. With eyes open, the early entrance and the lingering tail should each be easy to locate.
-- **Playback check**　The sound source is identifiable, and the edit introduces no clicks or clipped words.
+- **Visual intent**　Viewers wonder with the child where the sound is coming from and get the answer in the next shot. After the cut back, the sound tells them the train is on its way.
+- **Implementation**　Keep picture cut points and audio in and out points separately. The cuts choose which shot to draw, while the sound is synthesised on its own clock and plays without a break. Draw the track strip from the same times so the playhead and waveform match the audio.
+- **Timing and parameters**　6.5 seconds at 24 fps. A short whistle at 1.15 seconds, a long one on the cut at 2 seconds, the cut back at 4, the train enters at 4.5, the hat lifts at 5.14 and lands at 5.66.
+- **Troubleshooting**　If it sounds like two clips joined together, carry one sound across the cut without restarting it. If the early entrance goes unnoticed, have someone on screen react to it.
+- **Playback check**　With eyes closed it should be one train coming closer without a break. With eyes open, the child turns before the first cut, and after the second cut the train is heard before it enters the frame.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Split Edits (J-Cut and L-Cut). Reference scene: A clock chimes while the greenhouse is still on screen. The picture cuts to the clock face, then to the shore, where the last strike continues to decay.
-Implementation: Set the audio and video in and out points separately. Leave enough ambient sound for a crossfade.
-Timing: Try starting the first bell strike about 0.35 seconds before the clock face appears. After the cut to the shore, retain about 0.6 seconds of its natural decay. Overlap the ambient tracks briefly while keeping the attack of the bell clear.
-Review: The sound source is identifiable, and the edit introduces no clicks or clipped words. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Split Edits (J-Cut and L-Cut). Reference scene: A child in a yellow coat is giving a snowman its carrot nose when a train whistle sounds from off screen. The picture cuts to the approaching steam train, then back to the child while the train is still heard, until it passes behind and its wind tosses the snowman's hat onto the child's head.
+Implementation: Keep picture cut points and audio in and out points separately. The cuts choose which shot to draw, while the sound is synthesised on its own clock and plays without a break. Draw the track strip from the same times so the playhead and waveform match the audio.
+Timing: 6.5 seconds at 24 fps. A short whistle at 1.15 seconds, a long one on the cut at 2 seconds, the cut back at 4, the train enters at 4.5, the hat lifts at 5.14 and lands at 5.66.
+Review: With eyes closed it should be one train coming closer without a break. With eyes open, the child turns before the first cut, and after the second cut the train is heard before it enters the frame. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-084"></a>
@@ -2832,25 +2831,25 @@ Review: The movement avoids random single-frame jolts and exposes no empty borde
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Narrative shot / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/091.mp4) · [HTML](atlas.en.html#entry-091)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/091.mp4) · [HTML](atlas.en.html#entry-091)
 
-- **In this clip**　The camera rises beside the mountain tram. Bridge piers pass faster than the village and lake below.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 091 --output out`
-- **Reference scene**　A red mountain tram runs along the hillside. The camera tracks beside it, then cranes above the guardrail to reveal a distant village on the valley floor.
+- **In this clip**　The dragon is built from ellipsoids, scales and cone-shaped fins strung along one path, with a wave travelling from head to tail. Boxes and tubes form the wall, houses, pagoda and bridge, and a mirrored render of the scene supplies the water reflections. It is a single 7-second take with camera and look-at point computed from time.
+- **Source**　[films/091/film.js](studio/films/091/film.js) · `node guide/kit/kit.mjs render studio/films/091 --force`
+- **Reference scene**　On Lantern Festival night, a dragon dance troupe chases a glowing pearl along a street under an old city wall. The pearl is flung up, the dragon rears after it, and the camera cranes over the wall to a river full of floating lanterns, a stone arch bridge, a tall pagoda and fireworks.
 - **Uses or shot design**　Track alongside the subject, or rise above a foreground obstruction to reveal the scene.
-- **Visual intent**　The red tram establishes the travel direction. Only when the camera rises above the railing does the village appear beyond the tram, motivating the reveal.
-- **Implementation**　Give the camera and its look-at point separate paths. Leave lead room and limit acceleration.
-- **Timing and parameters**　Track the tram for 0.7 seconds, leaving about 1/3 of the frame width ahead of it. Rise smoothly over the next 1.5 seconds. Once the railing drops below the windows, hold another half second to take in the village.
-- **Troubleshooting**　If the tram seems pinned to the center of the screen, let its front travel right by about 5% of the frame width at the start of the tracking move. During the rise, check that the railing does not cut across the tram windows for too long.
-- **Playback check**　Leave lead room in the direction of travel, and stop the camera without residual drift.
+- **Visual intent**　A glowing red dragon sweeps across the frame while lanterns and heads in the foreground rush past. When the pearl flies up, the eye follows it, the top of the wall sinks, and a whole city in celebration appears behind it.
+- **Implementation**　Pan: lock the camera position and move only the look-at point with the subject. Track: translate camera and look-at at the subject's speed, keeping the subject a third of the way in from the right with its goal in the space ahead. Crane: ease camera height, look-at and field of view together so that a wall blocking the view drops from the top of the frame to the bottom. Near, middle and far layers must move at visibly different speeds.
+- **Timing and parameters**　Pan in place from 0 to 1 second, then blend into side-by-side tracking from 1 to 2.3 seconds while the dragon advances 4.5 meters per second. Throw the pearl at 2.85 seconds, a quarter second before the dragon rears. From 3.1 to 5.55 seconds, crane from 2.3 to 10.6 meters and widen the vertical field of view from 35° to 45°. Fireworks open in turn from 4.35 seconds, and the camera is completely still after 5.55.
+- **Troubleshooting**　If the subject looks pinned to the center, move it to the right third and give it a target ahead. If the chaser covers the thrown object, define the object's position on screen and convert that back to world space so it always leads by a head. If the crane reveals nothing, compare camera height with the top of the wall: the camera must finish well above it. If surface noise crawls on moving parts, stop seeding it from their world positions.
+- **Playback check**　At 2.4 seconds, compare how fast the foreground lanterns and the wall move. At 3.3 seconds, the pearl should be clear of its pole and above the dragon's jaws. At 4.5 seconds, the wall top drops to show the river and bridge. After 5.6 seconds, the camera must not drift.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Pan, Tracking Shot, and Crane Move. Reference scene: A red mountain tram runs along the hillside. The camera tracks beside it, then cranes above the guardrail to reveal a distant village on the valley floor.
-Implementation: Give the camera and its look-at point separate paths. Leave lead room and limit acceleration.
-Timing: Track the tram for 0.7 seconds, leaving about 1/3 of the frame width ahead of it. Rise smoothly over the next 1.5 seconds. Once the railing drops below the windows, hold another half second to take in the village.
-Review: Leave lead room in the direction of travel, and stop the camera without residual drift. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Pan, Tracking Shot, and Crane Move. Reference scene: On Lantern Festival night, a dragon dance troupe chases a glowing pearl along a street under an old city wall. The pearl is flung up, the dragon rears after it, and the camera cranes over the wall to a river full of floating lanterns, a stone arch bridge, a tall pagoda and fireworks.
+Implementation: Pan: lock the camera position and move only the look-at point with the subject. Track: translate camera and look-at at the subject's speed, keeping the subject a third of the way in from the right with its goal in the space ahead. Crane: ease camera height, look-at and field of view together so that a wall blocking the view drops from the top of the frame to the bottom. Near, middle and far layers must move at visibly different speeds.
+Timing: Pan in place from 0 to 1 second, then blend into side-by-side tracking from 1 to 2.3 seconds while the dragon advances 4.5 meters per second. Throw the pearl at 2.85 seconds, a quarter second before the dragon rears. From 3.1 to 5.55 seconds, crane from 2.3 to 10.6 meters and widen the vertical field of view from 35° to 45°. Fireworks open in turn from 4.35 seconds, and the camera is completely still after 5.55.
+Review: At 2.4 seconds, compare how fast the foreground lanterns and the wall move. At 3.3 seconds, the pearl should be clear of its pole and above the dragon's jaws. At 4.5 seconds, the wall top drops to show the river and bridge. After 5.6 seconds, the camera must not drift. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-092"></a>
@@ -2862,25 +2861,25 @@ Review: Leave lead room in the direction of travel, and stop the camera without 
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/092.mp4) · [HTML](atlas.en.html#entry-092)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/092.mp4) · [HTML](atlas.en.html#entry-092)
 
-- **In this clip**　A depth buffer handles the radio’s case, grille, handle and controls. Brief holds show both front and back.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 092 --output out`
-- **Reference scene**　A portable walnut radio rotates on a short-pile turntable. Its woven speaker grille, tuning scale, brass handle, and rear panel come into view in turn.
+- **In this clip**　The front holds 0.35 s, eases round to show two faces, speeds past the side and settles on the open back for 1.5 s; the bedside lamp lights, a peg doll sits up and waves, lies down, and the house turns home.
+- **Source**　[films/092/film.js](studio/films/092/film.js) · `node guide/kit/kit.mjs render studio/films/092 --force`
+- **Reference scene**　A morning kids' room: a dollhouse on a wooden turntable rotates from its front to its open back.
 - **Uses or shot design**　Rotate an object about a fixed axis to reveal its surfaces in sequence.
-- **Visual intent**　The rotating portable radio reveals its speaker, body thickness and back cover in turn. Highlights from a fixed light source help the viewer read its corners and materials.
-- **Implementation**　Fix the object's center and the light source. Rotate the model about its own axis while keeping its scale constant.
-- **Timing and parameters**　Hold the front view for 8 frames to read the markings. Turn slowly through 45° toward the front three-quarter view, then accelerate past the narrow side. Hold for at least 0.5 seconds when the back panel faces the camera.
-- **Troubleshooting**　If the radio wobbles off-center, run the vertical axis through the geometric center of its base and lock the camera. As the front turns away and the back comes into view, the base center should stay over the same mark.
-- **Playback check**　The model turns on its intended axis without orbiting an offset point in the scene. Hold on important surfaces.
+- **Visual intent**　Use a fixed-axis turntable to present every side of an object in order, and let one small thing happen on the side that holds the most information.
+- **Implementation**　The house rotates about the vertical axis only: yaw keyframes start at 0.35 s, reach π at 2.95 s, hold until 4.45 s and return to nearly 2π at 6 s; the turntable ticks use the same angle while camera and lights stay fixed.
+- **Timing and parameters**　6 s total: 0–0.35 front hold, 0.35–1.45 slow turn, 1.45–2.95 accelerate to the back, 2.95–4.45 hold, 4.45–6 return.
+- **Troubleshooting**　Keep the axis through the centre of the base so it never drifts; hold the back long enough and start the interior action only after it has settled.
+- **Playback check**　Step through frames: the turntable centre stays put, the narrow side passes quickly, and the back view stays still for at least 0.5 s.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Turntable Presentation. Reference scene: A portable walnut radio rotates on a short-pile turntable. Its woven speaker grille, tuning scale, brass handle, and rear panel come into view in turn.
-Implementation: Fix the object's center and the light source. Rotate the model about its own axis while keeping its scale constant.
-Timing: Hold the front view for 8 frames to read the markings. Turn slowly through 45° toward the front three-quarter view, then accelerate past the narrow side. Hold for at least 0.5 seconds when the back panel faces the camera.
-Review: The model turns on its intended axis without orbiting an offset point in the scene. Hold on important surfaces. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Turntable Presentation. Reference scene: A morning kids' room: a dollhouse on a wooden turntable rotates from its front to its open back.
+Implementation: The house rotates about the vertical axis only: yaw keyframes start at 0.35 s, reach π at 2.95 s, hold until 4.45 s and return to nearly 2π at 6 s; the turntable ticks use the same angle while camera and lights stay fixed.
+Timing: 6 s total: 0–0.35 front hold, 0.35–1.45 slow turn, 1.45–2.95 accelerate to the back, 2.95–4.45 hold, 4.45–6 return.
+Review: Step through frames: the turntable centre stays put, the narrow side passes quickly, and the back view stays still for at least 0.5 s. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-093"></a>
@@ -2892,25 +2891,25 @@ Review: The model turns on its intended axis without orbiting an offset point in
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/093.mp4) · [HTML](atlas.en.html#entry-093)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/093.mp4) · [HTML](atlas.en.html#entry-093)
 
-- **In this clip**　The cap, plunger, tapered spring and base separate along one axis and settle back in reverse order.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 093 --output out`
-- **Reference scene**　A ruby-red industrial push button separates along its assembly axis to reveal the cap, plunger, conical spring and base. The parts then return to their original arrangement.
+- **In this clip**　The burger compresses, springs apart into seven layers from the top bun down and holds; the layers then slam back from the bottom up, the lid knocks a few sesame seeds loose, and a checked toothpick flag stabs in.
+- **Source**　[films/093/film.js](studio/films/093/film.js) · `node guide/kit/kit.mjs render studio/films/093 --force`
+- **Reference scene**　A burger sits on a round wooden board in a cobalt-blue studio.
 - **Uses or shot design**　Separate parts along their assembly directions, then return them in the original sequence.
-- **Visual intent**　Align the button cap, plunger, spring and base along one clear assembly axis. The spaces between the parts let viewers see how the button springs back after a press.
-- **Implementation**　Load the separate parts, pivots and assembly order. Store each part's original local transform.
-- **Timing and parameters**　Fix the base in place. Move the cap first, followed by the plunger and then the spring at 3-frame intervals. At full separation, leave at least half a spring-coil diameter between adjacent parts. Hold for 0.7 seconds, then reassemble in reverse order.
-- **Troubleshooting**　If the parts seem to drift apart at random, limit sideways movement and place the spring's lower end on the centerline of its socket in the base. Before reassembly, a line through each part should pass through its matching mounting point.
-- **Playback check**　Base the motion on the actual structure. Reassembled parts should align without intersecting.
+- **Visual intent**　Move parts only along the assembly axis so each layer and its stacking order read clearly when apart, and return them along the same path.
+- **Implementation**　Each layer changes only height, squash and a small spin about the axis: separation uses an overshooting ease-out staggered by 0.11 s; the return is a 0.34 s ease-in, lower layers first, followed by a damped squash.
+- **Timing and parameters**　5.5 s total: 0.3–0.6 anticipation, 0.62–1.8 separate, hold to 2.85, 2.85–3.75 reassemble, 4.2–4.5 flag drops in.
+- **Troubleshooting**　Upper layers must land later than lower ones to avoid intersections; keep visible gaps while apart and pull the camera back to fit the whole axis.
+- **Playback check**　In the held frame all seven layers are visible without overlapping; during the return no upper layer passes through a lower one.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Exploded View. Reference scene: A ruby-red industrial push button separates along its assembly axis to reveal the cap, plunger, conical spring and base. The parts then return to their original arrangement.
-Implementation: Load the separate parts, pivots and assembly order. Store each part's original local transform.
-Timing: Fix the base in place. Move the cap first, followed by the plunger and then the spring at 3-frame intervals. At full separation, leave at least half a spring-coil diameter between adjacent parts. Hold for 0.7 seconds, then reassemble in reverse order.
-Review: Base the motion on the actual structure. Reassembled parts should align without intersecting. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Exploded View. Reference scene: A burger sits on a round wooden board in a cobalt-blue studio.
+Implementation: Each layer changes only height, squash and a small spin about the axis: separation uses an overshooting ease-out staggered by 0.11 s; the return is a 0.34 s ease-in, lower layers first, followed by a damped squash.
+Timing: 5.5 s total: 0.3–0.6 anticipation, 0.62–1.8 separate, hold to 2.85, 2.85–3.75 reassemble, 4.2–4.5 flag drops in.
+Review: In the held frame all seven layers are visible without overlapping; during the return no upper layer passes through a lower one. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-094"></a>
@@ -2922,25 +2921,25 @@ Review: Base the motion on the actual structure. Reassembled parts should align 
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/094.mp4) · [HTML](atlas.en.html#entry-094)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/094.mp4) · [HTML](atlas.en.html#entry-094)
 
-- **In this clip**　The cut plane exposes changing rock boundaries and a continuous gold vein beneath the terrain mesh.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 094 --output out`
-- **Reference scene**　A cut advances from the far edge of a geological specimen. Beneath the opened ridge, folded sedimentary layers and a gold-colored mineral vein running from top to bottom are revealed.
+- **In this clip**　A rectangular cutting plane travels from the front of the shell to its middle, removing that half to reveal chambers, septa and a hermit crab curled inside; it stops at the full section, and the crab raises its eyes, walks out and waves its claws.
+- **Source**　[films/094/film.js](studio/films/094/film.js) · `node guide/kit/kit.mjs render studio/films/094 --force`
+- **Reference scene**　A nautilus shell stands upright on a noon beach with shallow sea and blue sky behind it.
 - **Uses or shot design**　Pass a clipping plane through a solid to reveal its interior outlines or structure.
-- **Visual intent**　Use the mountain's outline to establish scale. Reveal the sedimentary layers on the cut face, then the mineral vein crossing them, so viewers can distinguish the exposed interior from the original slope.
-- **Implementation**　Use a clipping plane to discard fragments on one side. Generate a cap over the exposed cross section if needed.
-- **Timing and parameters**　Advance the cutting plane through 60% of the mountain's thickness over about 2 seconds. At the first complete cross section of the ore vein, reduce speed by about half and hold for 0.5 seconds to read the strata.
-- **Troubleshooting**　If half the mountain looks as though it has been erased, cap the cut surface and give it a distinct brightness. Pause at the ore vein. The strata should run continuously to the cut edge with no gaps showing through.
-- **Playback check**　Keep the cut direction steady and assign a cross-section material that agrees with the internal structure.
+- **Visual intent**　Explain the inside of a solid with a clipping plane: cap the cut in its own colour and stop at the first complete section.
+- **Implementation**　The shell is a distance field of a hollow logarithmic-spiral tube with curved septa; clipping takes the maximum with z − zc, cut points are shaded ivory with dark edge lines, and zc eases from 0.66 to 0.
+- **Timing and parameters**　6 s total: 0.75–2.75 cut, decelerating to the midplane; crab wakes at 3.15, walks out 3.85–5.15, then waves.
+- **Troubleshooting**　Keep the cut direction constant, make the cap distinct from the outer surface, and never let hidden contents poke through the wall before the cut.
+- **Playback check**　The held section is fully capped with continuous septa, and no surfaces flicker or break while the plane moves.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Cutaway and Cross Section. Reference scene: A cut advances from the far edge of a geological specimen. Beneath the opened ridge, folded sedimentary layers and a gold-colored mineral vein running from top to bottom are revealed.
-Implementation: Use a clipping plane to discard fragments on one side. Generate a cap over the exposed cross section if needed.
-Timing: Advance the cutting plane through 60% of the mountain's thickness over about 2 seconds. At the first complete cross section of the ore vein, reduce speed by about half and hold for 0.5 seconds to read the strata.
-Review: Keep the cut direction steady and assign a cross-section material that agrees with the internal structure. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Cutaway and Cross Section. Reference scene: A nautilus shell stands upright on a noon beach with shallow sea and blue sky behind it.
+Implementation: The shell is a distance field of a hollow logarithmic-spiral tube with curved septa; clipping takes the maximum with z − zc, cut points are shaded ivory with dark edge lines, and zc eases from 0.66 to 0.
+Timing: 6 s total: 0.75–2.75 cut, decelerating to the midplane; crab wakes at 3.15, walks out 3.85–5.15, then waves.
+Review: The held section is fully capped with continuous septa, and no surfaces flicker or break while the plane moves. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-095"></a>
@@ -2952,25 +2951,25 @@ Review: Keep the cut direction steady and assign a cross-section material that a
 - **Perceptual effect**　Showy / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/095.mp4) · [HTML](atlas.en.html#entry-095)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/095.mp4) · [HTML](atlas.en.html#entry-095)
 
-- **In this clip**　A single rotating profile defines the wire grid, rim and glazed vessel as the reveal travels up its surface.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 095 --output out`
-- **Reference scene**　A horizontal sweep of light transforms the bottle's wireframe grid into peacock-blue glaze. The reflection on the shoulder and the thickness of the lip become visible.
+- **In this clip**　It starts as a complete dark-blue wireframe, basket and sandbags included; a ring of light scans from the ground to the crown, turning what it passes into striped fabric and wicker; then the burner fires, the sandbags drop and the balloon lifts off with the camera tilting after it.
+- **Source**　[films/095/film.js](studio/films/095/film.js) · `node guide/kit/kit.mjs render studio/films/095 --force`
+- **Reference scene**　A hot-air balloon rests on a sunny meadow with hills, trees and white clouds behind.
 - **Uses or shot design**　Structural lines progressively resolve into a complete, shadeable model.
-- **Visual intent**　As the scan line crosses the vase, glazed ceramic gradually replaces the corresponding wireframe. The outlines of the shoulder and lip stay continuous across the transition.
-- **Implementation**　Render wireframe and solid passes from the same geometry and switch between them using a spatial threshold.
-- **Timing and parameters**　Show the full wireframe for 0.4 seconds. Move a horizontal scan line along the entire bottle height over 1.6 seconds, using a transition band 3%–5% of the bottle height. Leave the final interval for reflections on the glaze.
-- **Troubleshooting**　If the effect resembles a dissolve between two different bottles, use the same vertices and camera for the wireframe and shaded surface. Freeze with the scan line halfway across the shoulder. The left and right outlines should join exactly above and below the line.
-- **Playback check**　The two passes share coordinates and do not flicker from depth conflicts.
+- **Visual intent**　Carry one set of geometry from wireframe to solid with a clear sweeping boundary, so structure maps visibly onto surface.
+- **Implementation**　Solid and wireframe come from the same distance fields: solid below the scan height, wire above, never overlapping; a warm band about 4% of the height glows under the boundary, which rises from 0.6 to 2.2 s.
+- **Timing and parameters**　5.75 s total: 0–0.6 wireframe, 0.6–2.2 scan, 2.35 ignition, 2.75 lift-off, then a steady climb.
+- **Troubleshooting**　Never draw wire and solid in the same place, and measure the scan height in the object's own coordinates so no wireframe returns once it moves.
+- **Playback check**　During the scan there is one level boundary with a single transition band, and no wireframe remains after lift-off.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Wireframe-to-Solid Reveal. Reference scene: A horizontal sweep of light transforms the bottle's wireframe grid into peacock-blue glaze. The reflection on the shoulder and the thickness of the lip become visible.
-Implementation: Render wireframe and solid passes from the same geometry and switch between them using a spatial threshold.
-Timing: Show the full wireframe for 0.4 seconds. Move a horizontal scan line along the entire bottle height over 1.6 seconds, using a transition band 3%–5% of the bottle height. Leave the final interval for reflections on the glaze.
-Review: The two passes share coordinates and do not flicker from depth conflicts. Deliver runnable code and the rendered MP4.
+Create a 138-frame shot at 24 fps (1280 × 720) using Wireframe-to-Solid Reveal. Reference scene: A hot-air balloon rests on a sunny meadow with hills, trees and white clouds behind.
+Implementation: Solid and wireframe come from the same distance fields: solid below the scan height, wire above, never overlapping; a warm band about 4% of the height glows under the boundary, which rises from 0.6 to 2.2 s.
+Timing: 5.75 s total: 0–0.6 wireframe, 0.6–2.2 scan, 2.35 ignition, 2.75 lift-off, then a steady climb.
+Review: During the scan there is one level boundary with a single transition band, and no wireframe remains after lift-off. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-096"></a>
@@ -2982,25 +2981,25 @@ Review: The two passes share coordinates and do not flicker from depth conflicts
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/096.mp4) · [HTML](atlas.en.html#entry-096)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/096.mp4) · [HTML](atlas.en.html#entry-096)
 
-- **In this clip**　Wedges of seating descend ring by ring. Lighting separates the treads from their risers and keeps three aisles clear.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 096 --output out`
-- **Reference scene**　Wedge-shaped seating sections settle into a semicircular theater, tier by tier from the inner ring outward. Together they form an open-air auditorium with three stairways.
+- **In this clip**　Snow blocks drop ring by ring from the back towards both sides, the entrance arch assembles separately, the cap thuds in and throws up chips; the sky dims and a lamp inside spills warm light through the door and joints.
+- **Source**　[films/096/film.js](studio/films/096/film.js) · `node guide/kit/kit.mjs render studio/films/096 --force`
+- **Reference scene**　An igloo goes up on an overcast snowfield beside spare blocks and a small wooden sled, with pines and snowy hills behind.
 - **Uses or shot design**　Assemble a building, set of blocks, or equipment modules in order.
-- **Visual intent**　Each lower row settles into place as a support for the one above. From the stage, the seating rises in tiers toward the back, with the center aisle providing a fixed direction reference.
-- **Implementation**　Generate positions and delays from instance IDs and submit the mesh transforms in batches.
-- **Timing and parameters**　Start each module half a seat height above its destination and let it settle in 5 frames. Start adjacent modules in the same row 1 frame apart. Start the first module of the upper row once the row below has settled.
-- **Troubleshooting**　If the whole seating area seems to flash into existence, increase the time between rows and reduce the bounce as each section lands. Pause anywhere during assembly. The highest installed row should have continuous support all the way down.
-- **Playback check**　The hierarchy and load-bearing relationships make sense, with no parts floating without support.
+- **Visual intent**　Build a structure from repeated instances in an order that respects load: a course starts only after the one below has settled.
+- **Implementation**　The dome is split into 6 rings by elevation and each ring into azimuth blocks; every block eases in from 0.5 units above over 5 frames, neighbours are 1 frame apart, and each ring starts after the previous one lands.
+- **Timing and parameters**　5.25 s total: 0.25–3.05 six rings, arch from 1.45, cap 3.3–3.5, lamp at 3.85.
+- **Troubleshooting**　Never show an upper course before its support, keep drop height and duration identical for every block, and leave joints wide enough to carry the warm light.
+- **Playback check**　No frame has an unsupported upper block, and falling blocks never cut through settled ones.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Assembly from Instanced Elements. Reference scene: Wedge-shaped seating sections settle into a semicircular theater, tier by tier from the inner ring outward. Together they form an open-air auditorium with three stairways.
-Implementation: Generate positions and delays from instance IDs and submit the mesh transforms in batches.
-Timing: Start each module half a seat height above its destination and let it settle in 5 frames. Start adjacent modules in the same row 1 frame apart. Start the first module of the upper row once the row below has settled.
-Review: The hierarchy and load-bearing relationships make sense, with no parts floating without support. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Assembly from Instanced Elements. Reference scene: An igloo goes up on an overcast snowfield beside spare blocks and a small wooden sled, with pines and snowy hills behind.
+Implementation: The dome is split into 6 rings by elevation and each ring into azimuth blocks; every block eases in from 0.5 units above over 5 frames, neighbours are 1 frame apart, and each ring starts after the previous one lands.
+Timing: 5.25 s total: 0.25–3.05 six rings, arch from 1.45, cap 3.3–3.5, lamp at 3.85.
+Review: No frame has an unsupported upper block, and falling blocks never cut through settled ones. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-097"></a>
@@ -3012,25 +3011,25 @@ Review: The hierarchy and load-bearing relationships make sense, with no parts f
 - **Perceptual effect**　Showy / Layered reveal / Spatial depth
 - **Use cases**　Data explanation / Tutorial / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/097.mp4) · [HTML](atlas.en.html#entry-097)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/097.mp4) · [HTML](atlas.en.html#entry-097)
 
-- **In this clip**　The point cloud and triangles share one terrain grid. The advancing scan fills successive rows using surface normals.
-- **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 097 --output out`
-- **Reference scene**　Bright points scattered across a survey table assemble into triangular faces on a shared sampling grid of a mountain ridge. The shaded and illuminated slopes appear behind the advancing scan front.
+- **In this clip**　A sonar pulse spreads from the vehicle and dots trace a wreck, rocks and floor; after a beat, solid surfaces fill in row by row from near to far while the dots linger and fade, then the searchlight flickers on and a chest lid swings open with a gold glow.
+- **Source**　[films/097/film.js](studio/films/097/film.js) · `node guide/kit/kit.mjs render studio/films/097 --force`
+- **Reference scene**　On the deep seabed a small yellow remotely operated vehicle pings something that has been lying there for a long time.
 - **Uses or shot design**　Scan points gradually reveal solid terrain or the surface of an object.
-- **Visual intent**　Let the measured points first describe the ridgeline, then fill in triangular faces on that same sampling grid. Viewers can follow the summit as it changes from a set of points to a surface.
-- **Implementation**　Put the sample points and target surface in the same coordinate system. Use a moving scan plane to control visibility.
-- **Timing and parameters**　Show the points alone for about 0.6 seconds. Add one row of faces every 2 frames, working from the nearest row to the farthest. Keep the measurement points visible for 4 frames after adding the faces, then dim them.
-- **Troubleshooting**　If a large triangle suddenly bridges a valley and flattens the ridge, connect only adjacent grid samples and lock the measurement positions. Compare the same peak at the start and end. It should stay on its original survey point.
-- **Playback check**　Surface and point samples agree spatially. Keep the limits of sparse data visible.
+- **Visual intent**　Show only points first so the eye guesses the form, then lay surfaces onto exactly those positions to make the correspondence clear.
+- **Implementation**　Dots are small discs where the object distance field meets a 3D lattice, sharing coordinates with the solid; the solid region advances one depth row every 2 frames, and dots behind it stay 4 frames before fading.
+- **Timing and parameters**　5.5 s total: 0.12–1.15 ping, hold to 1.45, 1.45–2.6 surfacing, 2.75–3.25 light on, chest opens from 3.55.
+- **Troubleshooting**　Points must lie on the final surface and never shift when faces arrive; give the fill a clear direction and grade dot brightness by depth.
+- **Playback check**　In a half-filled frame dots and faces align, and the point-only frame already reads as a ship.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Point Cloud to Surface. Reference scene: Bright points scattered across a survey table assemble into triangular faces on a shared sampling grid of a mountain ridge. The shaded and illuminated slopes appear behind the advancing scan front.
-Implementation: Put the sample points and target surface in the same coordinate system. Use a moving scan plane to control visibility.
-Timing: Show the points alone for about 0.6 seconds. Add one row of faces every 2 frames, working from the nearest row to the farthest. Keep the measurement points visible for 4 frames after adding the faces, then dim them.
-Review: Surface and point samples agree spatially. Keep the limits of sparse data visible. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Point Cloud to Surface. Reference scene: On the deep seabed a small yellow remotely operated vehicle pings something that has been lying there for a long time.
+Implementation: Dots are small discs where the object distance field meets a 3D lattice, sharing coordinates with the solid; the solid region advances one depth row every 2 frames, and dots behind it stay 4 frames before fading.
+Timing: 5.5 s total: 0.12–1.15 ping, hold to 1.45, 1.45–2.6 surfacing, 2.75–3.25 light on, chest opens from 3.55.
+Review: In a half-filled frame dots and faces align, and the point-only frame already reads as a ship. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-098"></a>
@@ -3042,25 +3041,25 @@ Review: Surface and point samples agree spatially. Keep the limits of sparse dat
 - **Perceptual effect**　Lifelike / Rhythmic
 - **Use cases**　Tutorial / Character performance
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/098.mp4) · [HTML](atlas.en.html#entry-098)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/098.mp4) · [HTML](atlas.en.html#entry-098)
 
-- **In this clip**　Shoulder, elbow and wrist curves are offset by a few frames. The tip of the baton finishes the rebound.
-- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 098 --output out`
-- **Reference scene**　In side light, a conductor lifts the shoulder and elbow first. The forearm and wrist follow in sequence to drive a slender white baton, with the score in the foreground.
+- **In this clip**　The first toss turns the pancake once back into the pan; the second sends it higher through two turns onto the stack, which squashes, and the chef grins and gives a thumbs-up.
+- **Source**　[films/098/film.js](studio/films/098/film.js) · `node guide/kit/kit.mjs render studio/films/098 --force`
+- **Reference scene**　A chef holds a copper pan behind the counter of a white-tiled morning kitchen, a window to the right and a stack of pancakes nearby.
 - **Uses or shot design**　Movement passes down the hierarchy from upper arm to forearm to hand.
-- **Visual intent**　Let shoulder, elbow, and wrist act in sequence to draw the conductor's baton through an arc. The tip should mark the beat distinctly as the joints follow through.
-- **Implementation**　Bind skinning weights to the mesh, interpolate each joint's local rotation and compute world-space poses along the hierarchy.
-- **Timing and parameters**　On the preparatory beat, raise the upper arm first. The forearm follows 2 frames later, and the wrist another 1 frame later. Accelerate into the downbeat over about 4 frames. Give the baton tip 2 frames of rebound after it hits the beat.
-- **Troubleshooting**　If the baton handle slides in the palm, bind the grip point in the hand bone's local coordinates and put the rotation pivots at the shoulder, elbow and wrist. In slow motion, the tip should trace an arc while the handle stays seated in the hand.
-- **Playback check**　Elbows and knees bend in the intended direction, and the shape retains its volume at the joints.
+- **Visual intent**　Pass force down the joint chain one segment at a time so the move looks driven by a person rather than a rigid swinging arm.
+- **Implementation**　Shoulder, elbow and wrist angles are keyed separately, the elbow 2 frames after the shoulder and the wrist 1 frame later; each toss dips first, accelerates over 4 frames to the beat and rebounds over 2, with the elbow kept bending one way.
+- **Timing and parameters**　5.5 s total: first toss 0.92, catch 1.75, second toss 2.55, landing 3.7, thumbs-up 4.05–4.5.
+- **Troubleshooting**　No joint may bend backwards and limb lengths stay constant; pan and pancake follow the hand, and the pancake flies a parabola once released.
+- **Playback check**　Frame by frame the shoulder starts first and the wrist last, and the pancake sits in the pan without clipping before release.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Skeletal Joint Animation. Reference scene: In side light, a conductor lifts the shoulder and elbow first. The forearm and wrist follow in sequence to drive a slender white baton, with the score in the foreground.
-Implementation: Bind skinning weights to the mesh, interpolate each joint's local rotation and compute world-space poses along the hierarchy.
-Timing: On the preparatory beat, raise the upper arm first. The forearm follows 2 frames later, and the wrist another 1 frame later. Accelerate into the downbeat over about 4 frames. Give the baton tip 2 frames of rebound after it hits the beat.
-Review: Elbows and knees bend in the intended direction, and the shape retains its volume at the joints. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Skeletal Joint Animation. Reference scene: A chef holds a copper pan behind the counter of a white-tiled morning kitchen, a window to the right and a stack of pancakes nearby.
+Implementation: Shoulder, elbow and wrist angles are keyed separately, the elbow 2 frames after the shoulder and the wrist 1 frame later; each toss dips first, accelerates over 4 frames to the beat and rebounds over 2, with the elbow kept bending one way.
+Timing: 5.5 s total: first toss 0.92, catch 1.75, second toss 2.55, landing 3.7, thumbs-up 4.05–4.5.
+Review: Frame by frame the shoulder starts first and the wrist last, and the pancake sits in the pan without clipping before release. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-099"></a>
@@ -3072,25 +3071,25 @@ Review: Elbows and knees bend in the intended direction, and the shape retains i
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/099.mp4) · [HTML](atlas.en.html#entry-099)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/099.mp4) · [HTML](atlas.en.html#entry-099)
 
-- **In this clip**　A planted shoe holds a fixed position on the platform. The knee bends to connect it to the moving hip.
-- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 099 --output out`
-- **Reference scene**　A worker crosses the marked floor of an old station platform. The swinging foot clears the supporting leg, and each heel in turn plants and holds its spot on the ground.
+- **In this clip**　It steps out leaving a blue print with every footfall, speeds into a flapping run, pulls up, looks back at the trail and quacks.
+- **Source**　[films/099/film.js](studio/films/099/film.js) · `node guide/kit/kit.mjs render studio/films/099 --force`
+- **Reference scene**　In an afternoon art studio a small yellow duckling stands in a tray of blue paint at the start of a long strip of paper.
 - **Uses or shot design**　The body advances while the support foot stays briefly fixed on the ground.
-- **Visual intent**　Let the soles plant alternately on the marked floor. As each supporting foot holds steady, the hips pass over it so the contact conveys body weight.
-- **Implementation**　Build the cycle from contact, down, passing and up poses. Lock the planted foot during the stance phase.
-- **Timing and parameters**　Try a complete left–right gait cycle of 24 frames. Keep each foot planted for about 13–15 frames during stance and roll from heel to toe before push-off.
-- **Troubleshooting**　If the walker seems to slide on a treadmill, recalculate the root's speed from the actual distance covered in one cycle. Align the floor markings and overlay several midstance frames. The contact points under the shoe should nearly coincide.
-- **Playback check**　The soles maintain traction, and cadence matches forward speed.
+- **Visual intent**　Match the gait cycle to forward speed: a foot that lands stays put while the body travels over it.
+- **Implementation**　Each footfall position is computed from the speed at that moment; stance holds the coordinate fixed and swing follows an arc; walking cycles in 24 frames with 14 on the ground, running in 13 frames with 5 and a flight phase; prints are drawn at the landing points.
+- **Timing and parameters**　6 s total: first step 0.55, walk until 2.75, run 3.2–3.95, stop 4.55, head turns from 4.65, quack at 5.4.
+- **Troubleshooting**　Planted feet must never slide, stride length has to follow speed through acceleration and braking, and the feet come together at the stop.
+- **Playback check**　Step through frames: the grounded foot and its print stay still, and the run has frames with both feet off the ground.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Walk and Run Cycles with Foot Plants. Reference scene: A worker crosses the marked floor of an old station platform. The swinging foot clears the supporting leg, and each heel in turn plants and holds its spot on the ground.
-Implementation: Build the cycle from contact, down, passing and up poses. Lock the planted foot during the stance phase.
-Timing: Try a complete left–right gait cycle of 24 frames. Keep each foot planted for about 13–15 frames during stance and roll from heel to toe before push-off.
-Review: The soles maintain traction, and cadence matches forward speed. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Walk and Run Cycles with Foot Plants. Reference scene: In an afternoon art studio a small yellow duckling stands in a tray of blue paint at the start of a long strip of paper.
+Implementation: Each footfall position is computed from the speed at that moment; stance holds the coordinate fixed and swing follows an arc; walking cycles in 24 frames with 14 on the ground, running in 13 frames with 5 and a flight phase; prints are drawn at the landing points.
+Timing: 6 s total: first step 0.55, walk until 2.75, run 3.2–3.95, stop 4.55, head turns from 4.65, quack at 5.4.
+Review: Step through frames: the grounded foot and its print stay still, and the run has frames with both feet off the ground. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-100"></a>
@@ -3132,26 +3131,25 @@ Review: The elbow should retain its bend direction at the edge of the reachable 
 - **Perceptual effect**　Lifelike / Rhythmic
 - **Use cases**　Talking heads and interviews / Character performance
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/101.mp4) · [HTML](atlas.en.html#entry-101)
-- **English captions**　[WebVTT](media/captions/101.en.vtt)
+- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/101.mp4) · [HTML](atlas.en.html#entry-101)
 
-- **In this clip**　Three syllable onsets cue closures, opening, spreading and rounding. The mouth relaxes between sounds.
-- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 101 --output out`
-- **Reference scene**　In close-up, a speaker articulates three separate syllables: a closed-lip stop followed by release, spread lips, and rounded lips. The mouth returns naturally toward rest during pauses.
+- **In this clip**　A distance field in a fragment shader builds the character. Each lip is a volume swept along an eight-point centerline, and a timed track blends twelve values such as width, opening, protrusion, lip thickness, teeth and cheek puff. Seeds, foreground grass and a labelled waveform are drawn on a 2D canvas.
+- **Source**　[films/101/film.js](studio/films/101/film.js) · `node guide/kit/kit.mjs mix studio/films/101 && node guide/kit/kit.mjs render studio/films/101 --force`
+- **Reference scene**　In close-up on a grassy slope, an orange clay creature holds a dandelion and says “ba”, “yi”, “wu”. The lip burst shakes a few seeds loose, the spread lips bare both rows of teeth, the rounded lips blow the head apart, and one seed drifts back to land on its nose.
 - **Uses or shot design**　Mouth shapes change with phonemes or visemes, as in digital presenters and dubbed animation.
-- **Visual intent**　Give each syllable a visibly distinct mouth shape: start “ba” with closed lips that release, spread the lips sideways for “yi,” and round them for “wu.” Viewers should be able to tell the syllables apart from the face alone.
-- **Implementation**　Use a time-aligned phoneme track, map phonemes to viseme weights and smooth the transitions between adjacent mouth shapes.
-- **Timing and parameters**　Use the original syllable onsets. Close the lips 1–2 frames before bā and open them on the release. Hold the spread shape for yī and the rounded shape for wū through the steady part of each vowel.
-- **Troubleshooting**　If every syllable produces the same open mouth, adjust mouth width, opening height, and lip rounding separately. With sound muted, “yi” should be the widest mouth shape and “wu” the narrowest. Restore sound and check when the lips part for “ba.”
-- **Playback check**　The lips meet on closed-lip sounds and return to an appropriate resting pose in silence.
+- **Visual intent**　Viewers see a big face making clearly different mouth shapes and can tell the three syllables apart with the sound off. The dandelion reacts to each shape, which ties mouth to voice.
+- **Implementation**　Keep a viseme table in which every shape is a list of the same numbers. The track only says which shape to reach and when; ease between neighbors and let loudness nudge the opening during vowels. Generate the mouth geometry from those numbers.
+- **Timing and parameters**　Six seconds at 24 fps. The lips close and the cheeks puff at 1.00 s and burst open on the release at 1.25 s. “Yi” is in place at 2.36 s and held to 2.86; “wu” at 3.47 s and held to 4.12. The seed lands at 5.20 s while the camera pushes in from 4.6 to 5.45 s.
+- **Troubleshooting**　Closed lips must still stand proud of the face with a seam between them, or they look like a sticker. If every syllable reads as the same open mouth, tune width, opening and protrusion separately; muted, “yi” should be widest and “wu” narrowest.
+- **Playback check**　At 1.05 s the lips are sealed and the cheeks bulge. The mouths at 1.42, 2.60 and 3.95 s should be unmistakably different. Each cluster on the waveform coincides with a mouth opening, and the mouth relaxes in the gaps.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Lip Sync. Reference scene: In close-up, a speaker articulates three separate syllables: a closed-lip stop followed by release, spread lips, and rounded lips. The mouth returns naturally toward rest during pauses.
-Implementation: Use a time-aligned phoneme track, map phonemes to viseme weights and smooth the transitions between adjacent mouth shapes.
-Timing: Use the original syllable onsets. Close the lips 1–2 frames before bā and open them on the release. Hold the spread shape for yī and the rounded shape for wū through the steady part of each vowel.
-Review: The lips meet on closed-lip sounds and return to an appropriate resting pose in silence. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Lip Sync. Reference scene: In close-up on a grassy slope, an orange clay creature holds a dandelion and says “ba”, “yi”, “wu”. The lip burst shakes a few seeds loose, the spread lips bare both rows of teeth, the rounded lips blow the head apart, and one seed drifts back to land on its nose.
+Implementation: Keep a viseme table in which every shape is a list of the same numbers. The track only says which shape to reach and when; ease between neighbors and let loudness nudge the opening during vowels. Generate the mouth geometry from those numbers.
+Timing: Six seconds at 24 fps. The lips close and the cheeks puff at 1.00 s and burst open on the release at 1.25 s. “Yi” is in place at 2.36 s and held to 2.86; “wu” at 3.47 s and held to 4.12. The seed lands at 5.20 s while the camera pushes in from 4.6 to 5.45 s.
+Review: At 1.05 s the lips are sealed and the cheeks bulge. The mouths at 1.42, 2.60 and 3.95 s should be unmistakably different. Each cluster on the waveform coincides with a mouth opening, and the mouth relaxes in the gaps. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-102"></a>
@@ -3163,25 +3161,25 @@ Review: The lips meet on closed-lip sounds and return to an appropriate resting 
 - **Perceptual effect**　Lifelike / Playful
 - **Use cases**　Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/102.mp4) · [HTML](atlas.en.html#entry-102)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/102.mp4) · [HTML](atlas.en.html#entry-102)
 
-- **In this clip**　The eyes follow the butterfly first. The brows rise three frames later, followed by the corners of the mouth.
-- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 102 --output out`
-- **Reference scene**　A golden butterfly flies from beside the character to the upper right. The eyes follow first, with a raised brow and the lift of a mouth corner following slightly later.
+- **In this clip**　The mailbox, eyes, slot, paper plane and yard are distance fields rendered together in a fragment shader, so hard shadows move with the plane. Gaze, eyelids, brows, mouth curve and mouth opening each follow their own timed curve.
+- **Source**　[films/102/film.js](studio/films/102/film.js) · `node guide/kit/kit.mjs render studio/films/102 --force`
+- **Reference scene**　Against a whitewashed wall at noon, a dozing green cast-iron mailbox is woken by a passing paper plane. Its eyes chase the plane first, the iron brows lift, and the mail slot curves into a smile. The plane pauses at upper right, dives into its mouth, and a little red flag pops up.
 - **Uses or shot design**　The eyes find the target first. The brows, eyelids, and corners of the mouth follow.
-- **Visual intent**　Have the pupils find the butterfly in the upper right first. The eyebrows lift and a slight smile follows, making the character look as though they have just spotted something.
-- **Implementation**　Drive gaze, blinks and facial blend shapes independently. Limit the sum of overlapping weights.
-- **Timing and parameters**　Once the butterfly enters the field of view, turn both eyes toward it over 2–3 frames. Raise the brows 3 frames later, lift the mouth corners over another 6–8 frames and hold the final gaze for half a second.
-- **Troubleshooting**　If the gaze seems to pass beyond the butterfly, aim from the center of each eye at the same target and limit pupil travel within the lids. Pause to check that both lines of sight converge on the butterfly.
-- **Playback check**　The changing expression preserves the character's identity, and both eyes share a point of focus.
+- **Visual intent**　Viewers see the eyes move, then the brows, then the corners of the mouth, and read it as noticing and then taking an interest. Both eyes stay locked on one thing and the face remains the same character throughout.
+- **Implementation**　Drive gaze, lids, brows and mouth separately. Aim each eye from its own center at the plane and cap the rotation, start the brows a few frames later on a spring, ease the mouth curve on its own, and let the body lean after them.
+- **Timing and parameters**　Six seconds at 24 fps. The eyes turn over 3 frames from frame 20, the brows rise at frame 23, and the mouth corners lift from frame 26 to 34. The plane hangs at upper right from about 2.6 to 3.3 s, enters the slot at 4.4 s, and the flag flips at 4.6 s.
+- **Troubleshooting**　If the gaze seems to pass through the target, aim each eye from its own center instead of sharing one direction, and cap the angle so the irises stay inside the sockets. If everything moves at once and looks like a swapped picture, stagger the start frames.
+- **Playback check**　Step through frames 20, 23 and 26 to see the order of the starts. Pause at 3.0 s to compare both eyes, the brows, the smile and the plane. As the plane dives close, the two eyes should turn inward.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Facial Blending and Eye Gaze. Reference scene: A golden butterfly flies from beside the character to the upper right. The eyes follow first, with a raised brow and the lift of a mouth corner following slightly later.
-Implementation: Drive gaze, blinks and facial blend shapes independently. Limit the sum of overlapping weights.
-Timing: Once the butterfly enters the field of view, turn both eyes toward it over 2–3 frames. Raise the brows 3 frames later, lift the mouth corners over another 6–8 frames and hold the final gaze for half a second.
-Review: The changing expression preserves the character's identity, and both eyes share a point of focus. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Facial Blending and Eye Gaze. Reference scene: Against a whitewashed wall at noon, a dozing green cast-iron mailbox is woken by a passing paper plane. Its eyes chase the plane first, the iron brows lift, and the mail slot curves into a smile. The plane pauses at upper right, dives into its mouth, and a little red flag pops up.
+Implementation: Drive gaze, lids, brows and mouth separately. Aim each eye from its own center at the plane and cap the rotation, start the brows a few frames later on a spring, ease the mouth curve on its own, and let the body lean after them.
+Timing: Six seconds at 24 fps. The eyes turn over 3 frames from frame 20, the brows rise at frame 23, and the mouth corners lift from frame 26 to 34. The plane hangs at upper right from about 2.6 to 3.3 s, enters the slot at 4.4 s, and the flag flips at 4.6 s.
+Review: Step through frames 20, 23 and 26 to see the order of the starts. Pause at 3.0 s to compare both eyes, the brows, the smile and the plane. As the plane dives close, the two eyes should turn inward. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-103"></a>
@@ -3193,25 +3191,25 @@ Review: The changing expression preserves the character's identity, and both eye
 - **Perceptual effect**　High contrast / Rhythmic
 - **Use cases**　Tutorial / Character performance
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/103.mp4) · [HTML](atlas.en.html#entry-103)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/103.mp4) · [HTML](atlas.en.html#entry-103)
 
-- **In this clip**　One sequence of joint angles drives both figures. The two sets of arm lengths produce different paths at the hands.
-- **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 103 --output out`
-- **Reference scene**　The same shoulder and elbow curves drive a teal reference skeleton and a long-armed puppet. Their different proportions produce separate hand trajectories.
+- **In this clip**　One timed table holds only shoulder, elbow, knee and turn angles. Forward kinematics applies it to two skeletons with different bone lengths, and hip height comes from each figure's own legs so the feet stay planted. The figures are distance-field volumes; trails, readouts and ring lines are drawn on a 2D layer.
+- **Source**　[films/103/film.js](studio/films/103/film.js) · `node guide/kit/kit.mjs render studio/films/103 --force`
+- **Reference scene**　In a mustard-yellow studio, a wooden mannequin with white dots on its joints and a long-armed cobalt robot go through the same flex, punch, swing and cheer. At the top of the punch the robot rings the brass bell above it, while the mannequin falls well short of its own.
 - **Uses or shot design**　Transfer a live performer's motion to a character with different proportions.
-- **Visual intent**　Show the reference skeleton and the long-armed puppet side by side performing the same arm lift and turn. Their shared action beats let viewers see how proportions affect the hand paths.
-- **Implementation**　Map the joints from the pose data. Correct rest poses and scale, then lock contact points.
-- **Timing and parameters**　Show both rest poses for 8 frames. Transfer the local shoulder and elbow angles on the same time curve while retaining each skeleton’s bone lengths. Hold the raised arm for 4 frames for comparison.
-- **Troubleshooting**　If the puppet's shoulder twists behind its back, calibrate the rest pose and the joints' local axes before transferring rotations. Overlay the elbow angles. Both elbows should bend in the same direction and reach their peaks on the same frame.
-- **Playback check**　The ground height is correct, and differences in bone length between source and target do not make the limbs drift.
+- **Visual intent**　Viewers first see two identical poses, then notice that the hands end up in very different places, and understand that retargeting transfers joint angles, not hand positions.
+- **Implementation**　Store only local joint angles in the motion data. Give each character its own bone lengths, solve joints outward from the hips every frame, and derive hip height from leg length when crouching. Recompute the last second of hand positions to draw tapering trails.
+- **Timing and parameters**　Six seconds at 24 fps. The rest pose holds for 10 frames, both flex at frame 42, the punch peaks at frame 54 and holds for 10 frames as the bell rings, the swing and turn run from frame 62 to 96, and both arms go up at frame 112 to ring it again.
+- **Troubleshooting**　If the feet float or sink after changing proportions, do not copy the hip height; recompute it from the target's legs. If a shoulder twists behind the back, align the rest poses and joint axes before transferring angles.
+- **Playback check**　Pause anywhere: the two readouts match and the elbows bend the same way. At 2.6 s compare the gap between each hand and its bell. Neither pair of feet moves during a crouch.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Motion Capture and Retargeting. Reference scene: The same shoulder and elbow curves drive a teal reference skeleton and a long-armed puppet. Their different proportions produce separate hand trajectories.
-Implementation: Map the joints from the pose data. Correct rest poses and scale, then lock contact points.
-Timing: Show both rest poses for 8 frames. Transfer the local shoulder and elbow angles on the same time curve while retaining each skeleton’s bone lengths. Hold the raised arm for 4 frames for comparison.
-Review: The ground height is correct, and differences in bone length between source and target do not make the limbs drift. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Motion Capture and Retargeting. Reference scene: In a mustard-yellow studio, a wooden mannequin with white dots on its joints and a long-armed cobalt robot go through the same flex, punch, swing and cheer. At the top of the punch the robot rings the brass bell above it, while the mannequin falls well short of its own.
+Implementation: Store only local joint angles in the motion data. Give each character its own bone lengths, solve joints outward from the hips every frame, and derive hip height from leg length when crouching. Recompute the last second of hand positions to draw tapering trails.
+Timing: Six seconds at 24 fps. The rest pose holds for 10 frames, both flex at frame 42, the punch peaks at frame 54 and holds for 10 frames as the bell rings, the swing and turn run from frame 62 to 96, and both arms go up at frame 112 to ring it again.
+Review: Pause anywhere: the two readouts match and the elbows bend the same way. At 2.6 s compare the gap between each hand and its bell. Neither pair of feet moves during a crouch. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-104"></a>
@@ -3439,25 +3437,25 @@ Review: Viewers see edges as well as faces. Falling debris turns through differe
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Tutorial / Action highlight
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/111.mp4) · [HTML](atlas.en.html#entry-111)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/111.mp4) · [HTML](atlas.en.html#entry-111)
 
-- **In this clip**　Contact angles constrain successive dominoes. The moving camera shows how the fallen tiles rest on one another.
-- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 111 --output out`
-- **Reference scene**　A wooden ball rolls onto a long table. Dominoes fall from the near end to the far end and finish resting against their neighbors.
+- **In this clip**　Nineteen cans, the ball and the hanging bell are simulated as 3D rigid bodies and cached in advance. Cans collide as twelve-sided prisms and are drawn as true cylinders. A GPU ray tracer layers 48 samples per frame for soft shadows, depth of field and motion blur. The sound arcs beside the bell are a drawn overlay.
+- **Source**　[films/111/film.js](studio/films/111/film.js) · `node guide/kit/kit.mjs render studio/films/111 --force`
+- **Reference scene**　A night-fair can stall: a red leather ball clips the top can of the first stack. The yellow can flies into the blue stack, which brings down the red pyramid, and the gold can from the top sails off and rings a brass bell. The bulbs over the stall light up one by one.
 - **Uses or shot design**　A ball strikes blocks, transmitting motion from one contact to the next.
-- **Visual intent**　Clearly show the wooden ball contacting the first domino. Each subsequent fall should be traceable to the preceding collision, establishing the direction of the chain reaction.
-- **Implementation**　Match collision geometry, masses and restitution to the scene scale. Use a fixed time step and cache poses.
-- **Timing and parameters**　Space the dominoes about 0.5–0.7 domino heights apart. Give the wooden ball about 0.5 seconds to roll in before the first falls. Start with 4 physics substeps per frame during contact.
-- **Troubleshooting**　If a domino falls early or its neighbor passes through it, reduce the simulation step and check the collision shapes. Advance through any pair in the middle frame by frame: contact must precede the second domino's rotation.
-- **Playback check**　Contact shows no obvious interpenetration. Rendering the shot in separate sections reproduces the same collision sequence.
+- **Visual intent**　Show exactly which can the ball touches, let the impact pass from stack to stack, then isolate the gold can on its way to the bell, so the lights coming on read as a win.
+- **Implementation**　Step at a fixed 1/600 s, find contacts with the separating axis test and face clipping, and solve accumulated impulses. Keep each stack asleep until something moving touches it. Try many random throws and stack gaps, keep a run where each stack is woken by the one before it, and hang the bell on the gold can's flight path. Cache poses at 300 Hz and interpolate when rendering.
+- **Timing and parameters**　The ball lands at 0.7 s, the hit reaches the blue stack at about 1.2 s and the red pyramid at 1.5 s, the cans scatter from 2 to 3.7 s, and the gold can strikes the bell at about 4 s. Bulbs switch on 0.05 s apart. Run the cascade at about 0.1× speed and return to 0.85× after the bell. The camera tracks right with the chain, then pulls back and settles.
+- **Troubleshooting**　If the ball shoves every stack itself, make it lighter or widen the gaps and search again. If cans slide without tipping, raise the friction between can and counter. Sleeping stacks must not drift before contact, and scenery that is drawn but not simulated has to sit behind the flight paths.
+- **Playback check**　Step through and confirm that something touches each stack before it first moves. Watch in slow motion for cans passing into each other or into the counter. Re-rendering separate sections must reproduce the same collisions.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Rigid-Body Collisions and Chain Reactions. Reference scene: A wooden ball rolls onto a long table. Dominoes fall from the near end to the far end and finish resting against their neighbors.
-Implementation: Match collision geometry, masses and restitution to the scene scale. Use a fixed time step and cache poses.
-Timing: Space the dominoes about 0.5–0.7 domino heights apart. Give the wooden ball about 0.5 seconds to roll in before the first falls. Start with 4 physics substeps per frame during contact.
-Review: Contact shows no obvious interpenetration. Rendering the shot in separate sections reproduces the same collision sequence. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Rigid-Body Collisions and Chain Reactions. Reference scene: A night-fair can stall: a red leather ball clips the top can of the first stack. The yellow can flies into the blue stack, which brings down the red pyramid, and the gold can from the top sails off and rings a brass bell. The bulbs over the stall light up one by one.
+Implementation: Step at a fixed 1/600 s, find contacts with the separating axis test and face clipping, and solve accumulated impulses. Keep each stack asleep until something moving touches it. Try many random throws and stack gaps, keep a run where each stack is woken by the one before it, and hang the bell on the gold can's flight path. Cache poses at 300 Hz and interpolate when rendering.
+Timing: The ball lands at 0.7 s, the hit reaches the blue stack at about 1.2 s and the red pyramid at 1.5 s, the cans scatter from 2 to 3.7 s, and the gold can strikes the bell at about 4 s. Bulbs switch on 0.05 s apart. Run the cascade at about 0.1× speed and return to 0.85× after the bell. The camera tracks right with the chain, then pulls back and settles.
+Review: Step through and confirm that something touches each stack before it first moves. Watch in slow motion for cans passing into each other or into the counter. Re-rendering separate sections must reproduce the same collisions. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-112"></a>
@@ -3469,25 +3467,25 @@ Review: Contact shows no obvious interpenetration. Rendering the shot in separat
 - **Perceptual effect**　Shaky / Rhythmic
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/112.mp4) · [HTML](atlas.en.html#entry-112)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/112.mp4) · [HTML](atlas.en.html#entry-112)
 
-- **In this clip**　A damped oscillator drives the spring spacing, brass weight and pointer against one red reference line.
-- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 112 --output out`
-- **Reference scene**　A brass weight drops beside a ruler and crosses a red reference line several times. The changes in coil spacing diminish with the oscillation amplitude.
+- **In this clip**　The height follows a damped cosine and the coil pitch stretches with it. The ink line is reconstructed from where the orange was at earlier moments, and the frame is ray traced on the GPU.
+- **Source**　[films/112/film.js](studio/films/112/film.js) · `node guide/kit/kit.mjs render studio/films/112 --force`
+- **Reference scene**　Against a sunlit white wall, an orange with a brush hangs from a red spring. A wooden catch drops away, the orange bobs, and a moving paper strip records a wave that shrinks until it rests on a red line.
 - **Uses or shot design**　A displaced, suspended object oscillates vertically with gradually diminishing amplitude.
-- **Visual intent**　The released weight crosses a fixed scale mark. Its first reversal has the largest amplitude, and it finally settles at that mark, showing the spring's equilibrium position.
-- **Implementation**　For a simple oscillation, evaluate an analytical damped curve. For a system with multiple joints, solve its constraints and cache the result.
-- **Timing and parameters**　Start with a 0.75-second round trip. On the same side, the next peak should be about 50–65% of the previous one. Show at least two crossings of the reference line so the damping reads.
-- **Troubleshooting**　If the weight always stops on the same side, check the spring force's direction and the equilibrium length. Mark successive peaks on the same side of the scale. They should approach zero while the period stays roughly constant.
-- **Playback check**　The attachment point stays fixed and the oscillation decays according to the chosen damping.
+- **Visual intent**　Show the compressed spring and supported orange first. After release the first drop is the deepest, and every swing after it is shorter, so the whole decay reads from the paper.
+- **Implementation**　height = rest + amplitude · e^(-0.75t) · cos(2πt / 0.8). Each step back along the paper corresponds to an earlier time; plot the height at that time. Build the spring as a helical distance field with a fixed number of turns and a variable length.
+- **Timing and parameters**　The catch opens at 0.7 s. The period is 0.8 s and each peak keeps about 55% of the previous one. The paper moves 0.155 m per second, and the motion has all but stopped by 5 s. The camera pulls back over the first 2.4 s.
+- **Troubleshooting**　If the wave bunches into a zigzag, run the paper faster. If coils pass through each other when compressed, use fewer turns or thinner wire. The ink line must meet the brush tip.
+- **Playback check**　The anchor never moves, each peak is smaller than the last, and the brush ends on the red line.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Springs and Suspended Objects. Reference scene: A brass weight drops beside a ruler and crosses a red reference line several times. The changes in coil spacing diminish with the oscillation amplitude.
-Implementation: For a simple oscillation, evaluate an analytical damped curve. For a system with multiple joints, solve its constraints and cache the result.
-Timing: Start with a 0.75-second round trip. On the same side, the next peak should be about 50–65% of the previous one. Show at least two crossings of the reference line so the damping reads.
-Review: The attachment point stays fixed and the oscillation decays according to the chosen damping. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Springs and Suspended Objects. Reference scene: Against a sunlit white wall, an orange with a brush hangs from a red spring. A wooden catch drops away, the orange bobs, and a moving paper strip records a wave that shrinks until it rests on a red line.
+Implementation: height = rest + amplitude · e^(-0.75t) · cos(2πt / 0.8). Each step back along the paper corresponds to an earlier time; plot the height at that time. Build the spring as a helical distance field with a fixed number of turns and a variable length.
+Timing: The catch opens at 0.7 s. The period is 0.8 s and each peak keeps about 55% of the previous one. The paper moves 0.155 m per second, and the motion has all but stopped by 5 s. The camera pulls back over the first 2.4 s.
+Review: The anchor never moves, each peak is smaller than the last, and the brush ends on the red line. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-113"></a>
@@ -3499,25 +3497,25 @@ Review: The attachment point stays fixed and the oscillation decays according to
 - **Perceptual effect**　Lifelike / Smooth
 - **Use cases**　Product showcase / Character performance / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/113.mp4) · [HTML](atlas.en.html#entry-113)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/113.mp4) · [HTML](atlas.en.html#entry-113)
 
-- **In this clip**　A traveling delay carries wind from the fixed edge to the free one. Cloth and checks share the same shaded mesh.
-- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 113 --output out`
-- **Reference scene**　A checkered flag is fastened to a brass pole at a mountain camp. Crosswinds carry folds in waves toward the free edge, bending the checks with the cloth.
+- **In this clip**　The flag is one surface deformed over time, with each column catching the wind slightly later than the one before it. The checks are fixed to the cloth coordinates, and the frame is ray traced on the GPU.
+- **Source**　[films/113/film.js](studio/films/113/film.js) · `node guide/kit/kit.mjs render studio/films/113 --force`
+- **Reference scene**　At noon on a beach, a blue and yellow checked flag hangs limp above a sandcastle. A pinwheel starts to spin, the gust reaches the pole, and the flag snaps open column by column before settling into a steady flutter.
 - **Uses or shot design**　Soft material folds under the combined effects of anchors, gravity, and wind.
-- **Visual intent**　Keep the checks near the flagpole nearly straight and let folds develop toward the free edge. Viewers should be able to follow a single line in the pattern and see which way the wind wave travels.
-- **Implementation**　Pin boundary points, define collision bodies and simulate mesh or strand positions in advance. Interpolate the cached frames.
-- **Timing and parameters**　Pin the leftmost column of vertices. Let the main wave travel from pole to tip in about 0.45 seconds. Start with tip displacement at 10% of flag height and add a finer wave.
-- **Troubleshooting**　If the flag swings like a sheet of rubber around the pole, reduce mesh stretch and increase the phase offset between columns. Step through the motion: checks near the pole should stay the same width, and crests should reach the tip in turn.
-- **Playback check**　Attachment points stay in contact, the cloth clears the body, and the silhouette is continuous at the cut.
+- **Visual intent**　Make it clear that the wind arrives from the pole side. Checks near the pole barely move, folds deepen toward the free edge, and once the flag is open the crests travel outward one after another.
+- **Implementation**　Let u be the distance from the pole, from 0 to 1. Each column starts opening at 0.85 + 0.62u seconds and takes 0.42 s. Offset = amplitude · u^0.9 · sin(2π(1.35u − 1.9t)), plus a finer wave. At the pole u = 0, so it never moves.
+- **Timing and parameters**　The pinwheel starts at 0.73 s, the cloth lifts at the pole at 0.85 s and the whole flag is open by about 1.9 s. Roughly two crests pass per second after that. The camera pulls out to the right during the gust.
+- **Troubleshooting**　If the flag swings like one sheet of rubber, stagger the start time of each column. If the checks stretch into strips, shorten the horizontal span while limp and let the lower edge drop instead of just rotating the cloth.
+- **Playback check**　The first column stays on the pole, crests reach the tip in order, and the cloth never passes through the castle.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Cloth, Flags, and Hair. Reference scene: A checkered flag is fastened to a brass pole at a mountain camp. Crosswinds carry folds in waves toward the free edge, bending the checks with the cloth.
-Implementation: Pin boundary points, define collision bodies and simulate mesh or strand positions in advance. Interpolate the cached frames.
-Timing: Pin the leftmost column of vertices. Let the main wave travel from pole to tip in about 0.45 seconds. Start with tip displacement at 10% of flag height and add a finer wave.
-Review: Attachment points stay in contact, the cloth clears the body, and the silhouette is continuous at the cut. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Cloth, Flags, and Hair. Reference scene: At noon on a beach, a blue and yellow checked flag hangs limp above a sandcastle. A pinwheel starts to spin, the gust reaches the pole, and the flag snaps open column by column before settling into a steady flutter.
+Implementation: Let u be the distance from the pole, from 0 to 1. Each column starts opening at 0.85 + 0.62u seconds and takes 0.42 s. Offset = amplitude · u^0.9 · sin(2π(1.35u − 1.9t)), plus a finer wave. At the pole u = 0, so it never moves.
+Timing: The pinwheel starts at 0.73 s, the cloth lifts at the pole at 0.85 s and the whole flag is open by about 1.9 s. Roughly two crests pass per second after that. The camera pulls out to the right during the gust.
+Review: The first column stays on the pole, crests reach the tip in order, and the cloth never passes through the castle. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-114"></a>
@@ -3531,23 +3529,23 @@ Review: Attachment points stay in contact, the cloth clears the body, and the si
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/114.mp4) · [HTML](atlas.en.html#entry-114)
 
-- **In this clip**　The gel changes width and height together to approximate constant volume. Bubbles and reflections deform with it.
-- **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 114 --output out`
-- **Reference scene**　A bubble-filled emerald gel drops onto a glass plate. On contact it bulges sideways, and waves from the edges travel back toward the center.
+- **In this clip**　Height and sway are damped cosines, and the sides widen as the height drops so the volume stays roughly constant. The base deforms first and the top follows, all ray traced on the GPU.
+- **Source**　[films/114/film.js](studio/films/114/film.js) · `node guide/kit/kit.mjs render studio/films/114 --force`
+- **Reference scene**　In a bright white-tiled kitchen, a caramel custard slips out of its mold onto a blue-rimmed plate, squashes wide and springs back. A cherry drops on top, then a small spoon taps its side and it wobbles again.
 - **Uses or shot design**　An elastic object deforms locally on contact with a plane, then rebounds.
-- **Visual intent**　Flatten the gel's bottom edge against the glass before the sides bulge. As the gel rebounds, its top keeps swaying, showing weight transferring through the soft body.
-- **Implementation**　Use a volume-constrained soft body or deformation cage. Save the deformed vertices.
-- **Timing and parameters**　Within 2–3 frames after contact, compress the object to about 72% of its original height and spread it sideways to approximately conserve volume. Follow with two diminishing oscillations of roughly 0.35 seconds each.
-- **Troubleshooting**　If the whole image seems to stretch sideways, fix the contact point and deform the bottom first, delaying the top. At maximum compression the gel must stay above the tabletop and retain full, rounded flanks.
-- **Playback check**　The contact zone deforms first. The object's overall volume agrees with the chosen material.
+- **Visual intent**　Make it feel soft and heavy: the base spreads and the waist bulges on contact, the top is still swaying during the rebound, and every touch starts a new wobble that dies away.
+- **Implementation**　Height scale s(t) reaches 0.72 about 0.12 s after contact, then follows 1 − 0.28·e^(-3t)·cos(2πt/0.36). Widen horizontally by about 1/√s, more at the waist. Make the sideways offset grow with the square of the height.
+- **Timing and parameters**　It leaves the mold at 0.55 s, lands at 0.9 s and is flattest at 1.02 s. The cherry lands at 2.55 s and hops once, and the spoon taps at 3.85 s. Each sway takes about 0.4 s.
+- **Troubleshooting**　If it looks like a stretched picture, delay the deformation of the higher parts by a few frames. If it looks like a balloon, bulge less and damp faster. The cherry should follow the top surface a little late.
+- **Playback check**　At maximum squash the base rests on the plate without sinking in, height and width change in opposite directions, and each swing is smaller than the last.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Soft Bodies and Elastic Compression. Reference scene: A bubble-filled emerald gel drops onto a glass plate. On contact it bulges sideways, and waves from the edges travel back toward the center.
-Implementation: Use a volume-constrained soft body or deformation cage. Save the deformed vertices.
-Timing: Within 2–3 frames after contact, compress the object to about 72% of its original height and spread it sideways to approximately conserve volume. Follow with two diminishing oscillations of roughly 0.35 seconds each.
-Review: The contact zone deforms first. The object's overall volume agrees with the chosen material. Deliver runnable code and the rendered MP4.
+Create a 120-frame shot at 24 fps (1280 × 720) using Soft Bodies and Elastic Compression. Reference scene: In a bright white-tiled kitchen, a caramel custard slips out of its mold onto a blue-rimmed plate, squashes wide and springs back. A cherry drops on top, then a small spoon taps its side and it wobbles again.
+Implementation: Height scale s(t) reaches 0.72 about 0.12 s after contact, then follows 1 − 0.28·e^(-3t)·cos(2πt/0.36). Widen horizontally by about 1/√s, more at the waist. Make the sideways offset grow with the square of the height.
+Timing: It leaves the mold at 0.55 s, lands at 0.9 s and is flattest at 1.02 s. The cherry lands at 2.55 s and hops once, and the spoon taps at 3.85 s. Each sway takes about 0.4 s.
+Review: At maximum squash the base rests on the plate without sinking in, height and width change in opposite directions, and each swing is smaller than the last. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-115"></a>
@@ -3739,25 +3737,25 @@ Review: Motion is continuous over time. The random seed stays stable, avoiding f
 - **Perceptual effect**　Showy / Dreamlike
 - **Use cases**　Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/121.mp4) · [HTML](atlas.en.html#entry-121)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/121.mp4) · [HTML](atlas.en.html#entry-121)
 
-- **In this clip**　Alternate sectors reflect their polar angle. The rings slide independently while the glass borders meet at the seams.
-- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 121 --output out`
-- **Reference scene**　Eight mirrored sectors combine peacock-green leaf veins, burgundy glass, and amber diamonds into a circular rosette. The patterns slide slowly within each sector and meet their reflected borders at the seams.
+- **In this clip**　A full-screen fragment shader folds the polar angle every 60° into twelve mirrored 30° sectors. One full circle of glass pieces turns in counter-rotating layers, and only half of a butterfly is drawn, closing against a mirror seam.
+- **Source**　[films/121/film.js](studio/films/121/film.js) · `node guide/kit/kit.mjs render studio/films/121 --force`
+- **Reference scene**　A view into a brass kaleidoscope: red, violet and amber glass lies on a warm light panel. The brass ring turns, blue half wings slide onto the mirror seams, join their own reflections as six butterflies, and beat their wings to push the shards aside.
 - **Uses or shot design**　Repeat, rotate, or mirror a design around a central point.
-- **Visual intent**　Arrange eight mirrored petals around a fixed center. When a diamond reaches a sector boundary, it should share an outline with the neighboring sector, making the rosette read as one design.
-- **Implementation**　Convert sample coordinates to radius and polar angle. Reduce the angle modulo a sector, mirror alternating sectors and resample.
-- **Timing and parameters**　Use eight 45° sectors. Reverse the angular coordinate in alternating sectors. Move the petals radially about 15% of the disk radius in 2 seconds and taper displacement toward the center.
-- **Troubleshooting**　If the seams open up during rotation, make adjoining sectors sample identical pattern coordinates at their shared edge. Pause when a leaf tip meets a seam. The two sides should make a complete, symmetrical point.
-- **Playback check**　The center holds steady, with no visible lines at the sector boundaries.
+- **Visual intent**　Viewers first see blue wings that do not yet fit, and when they lock into butterflies they realize the other half of everything is a reflection.
+- **Implementation**　Convert each pixel to radius and angle, reduce the angle modulo the sector, take its absolute value and sample a single copy of the artwork with the folded coordinates. To make two halves become one shape, draw one half and drive its distance from the seam to zero.
+- **Timing and parameters**　Seven seconds. Turn the ring from 0.62 to 1.55 s with a short backward anticipation. From 2.53 to 2.70 s pull the halves apart, then snap them shut, flash the seam and pop in the body. Beat the wings at 3.2 and 4.15 s, 0.78 s each, folding up to 70°.
+- **Troubleshooting**　Visible or split seams usually mean the two sides were drawn separately, so sample the artwork once in folded coordinates. For rotation, turn the whole circle of pieces and view only the slice inside the sector; folding each piece's center instead makes it jump as it crosses a seam.
+- **Playback check**　Pause around 2.70 s: the two halves should meet exactly, with no double edge or gap. During rotation no line should show between sectors, and the gold bead at the center should stay still.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Kaleidoscopes and Polar Patterns. Reference scene: Eight mirrored sectors combine peacock-green leaf veins, burgundy glass, and amber diamonds into a circular rosette. The patterns slide slowly within each sector and meet their reflected borders at the seams.
-Implementation: Convert sample coordinates to radius and polar angle. Reduce the angle modulo a sector, mirror alternating sectors and resample.
-Timing: Use eight 45° sectors. Reverse the angular coordinate in alternating sectors. Move the petals radially about 15% of the disk radius in 2 seconds and taper displacement toward the center.
-Review: The center holds steady, with no visible lines at the sector boundaries. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Kaleidoscopes and Polar Patterns. Reference scene: A view into a brass kaleidoscope: red, violet and amber glass lies on a warm light panel. The brass ring turns, blue half wings slide onto the mirror seams, join their own reflections as six butterflies, and beat their wings to push the shards aside.
+Implementation: Convert each pixel to radius and angle, reduce the angle modulo the sector, take its absolute value and sample a single copy of the artwork with the folded coordinates. To make two halves become one shape, draw one half and drive its distance from the seam to zero.
+Timing: Seven seconds. Turn the ring from 0.62 to 1.55 s with a short backward anticipation. From 2.53 to 2.70 s pull the halves apart, then snap them shut, flash the seam and pop in the body. Beat the wings at 3.2 and 4.15 s, 0.78 s each, folding up to 70°.
+Review: Pause around 2.70 s: the two halves should meet exactly, with no double edge or gap. During rotation no line should show between sectors, and the gold bead at the center should stay still. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-122"></a>
@@ -3769,25 +3767,25 @@ Review: The center holds steady, with no visible lines at the sector boundaries.
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/122.mp4) · [HTML](atlas.en.html#entry-122)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/122.mp4) · [HTML](atlas.en.html#entry-122)
 
-- **In this clip**　Sphere normals place the reflected window, floor and light box. Their highlights tighten as wood gives way to silver.
-- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 122 --output out`
-- **Reference scene**　A turned wooden sphere on a ceramic base gradually loses its grain. Reflections of a window grid and narrow lightbox sharpen on the same surface until it resembles cool silver.
+- **In this clip**　The duck and tubs are signed distance fields rendered by path tracing. A height line in the duck's own coordinates chooses wood, lacquer or metal, and it remembers the deepest point reached.
+- **Source**　[films/122/film.js](studio/films/122/film.js) · `node guide/kit/kit.mjs render studio/films/122 --force`
+- **Reference scene**　In front of a sky-blue paper sweep, a turned wooden duck hangs over a tub. It is dipped in red lacquer up to the neck, comes out half red and half wood, then plunges into liquid gold and rises as a mirror-finished duck.
 - **Uses or shot design**　A single surface changes between finishes such as matte, gloss, wood, and metal.
-- **Visual intent**　Keep the sphere's silhouette fixed. As the wood grain fades, reflected light should change from broad and soft to narrow and bright. The same light reveals the transition to metal.
-- **Implementation**　Align UVs and lighting. Interpolate material parameters or blend two shaders through a mask.
-- **Timing and parameters**　Over roughly 1.5 seconds, decrease roughness from 0.7 to 0.18, fade the wood grain and increase metalness. Hold for 0.6 seconds so the environment reflected in the sphere can be read.
-- **Troubleshooting**　If only the color changes from brown to silver-gray, add a bright window and a dark wall to the environment and turn off autoexposure. On the final frame the window's shape should be visible in the sphere and its ground contact should match the first frame.
-- **Playback check**　Changes come from the material properties. The model's silhouette and texture scale stay consistent throughout.
+- **Visual intent**　Viewers read the matte grain first, then see gloss and wood side by side on one object, and finally a gridded softbox reflected in gold.
+- **Implementation**　Record an immersion line on the surface as the object moves, and switch roughness, metalness and base color together below it while the shape stays put.
+- **Timing and parameters**　Seven seconds. Dip from 0.7 to 1.1 s, lift from 1.3 to 2.05 s, swap tubs from 2.45 to 3.15 s, submerge from 3.5 to 3.95 s, lift from 4.3 to 5.2 s, then turn slowly. Roughness is 0.62 for wood, 0.05 for lacquer and 0.045 for gold.
+- **Troubleshooting**　Gold that looks green or gray is reflecting the blue backdrop, so color the visible backdrop and the reflected environment separately. Include a bright gridded window and a dark flag, or the surface will not read as a mirror.
+- **Playback check**　Pause at 2.2 s: the edge between lacquer and wood should be crisp and slightly uneven. On the last frame the window grid is recognizable and the silhouette matches the opening.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Material Blending and Replacement. Reference scene: A turned wooden sphere on a ceramic base gradually loses its grain. Reflections of a window grid and narrow lightbox sharpen on the same surface until it resembles cool silver.
-Implementation: Align UVs and lighting. Interpolate material parameters or blend two shaders through a mask.
-Timing: Over roughly 1.5 seconds, decrease roughness from 0.7 to 0.18, fade the wood grain and increase metalness. Hold for 0.6 seconds so the environment reflected in the sphere can be read.
-Review: Changes come from the material properties. The model's silhouette and texture scale stay consistent throughout. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Material Blending and Replacement. Reference scene: In front of a sky-blue paper sweep, a turned wooden duck hangs over a tub. It is dipped in red lacquer up to the neck, comes out half red and half wood, then plunges into liquid gold and rises as a mirror-finished duck.
+Implementation: Record an immersion line on the surface as the object moves, and switch roughness, metalness and base color together below it while the shape stays put.
+Timing: Seven seconds. Dip from 0.7 to 1.1 s, lift from 1.3 to 2.05 s, swap tubs from 2.45 to 3.15 s, submerge from 3.5 to 3.95 s, lift from 4.3 to 5.2 s, then turn slowly. Roughness is 0.62 for wood, 0.05 for lacquer and 0.045 for gold.
+Review: Pause at 2.2 s: the edge between lacquer and wood should be crisp and slightly uneven. On the last frame the window grid is recognizable and the silhouette matches the opening. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-123"></a>
@@ -3799,25 +3797,25 @@ Review: Changes come from the material properties. The model's silhouette and te
 - **Perceptual effect**　Dreamlike / Layered reveal
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/123.mp4) · [HTML](atlas.en.html#entry-123)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/123.mp4) · [HTML](atlas.en.html#entry-123)
 
-- **In this clip**　A seeded reaction–diffusion pattern evolves in two alternating buffers. Local concentration changes light the ridges.
-- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 123 --output out`
-- **Reference scene**　A glass Petri dish is seen from above in slanting light. Scattered jade-green spots lengthen, their edges split, and a connected maze grows from the original patches.
+- **In this clip**　A Gray–Scott reaction-diffusion run on a 232×232 grid is computed in advance and stored frame by frame. The cookie, dropper and tiles are path-traced distance fields, and the concentration map sets the color and height of the red lines.
+- **Source**　[films/123/film.js](studio/films/123/film.js) · `node guide/kit/kit.mjs render studio/films/123 --force`
+- **Reference scene**　An iced cookie sits on white tiles under a noon sun. A dropper places five raspberry dots, each dot pushes out branches that press against one another, and together they fill the icing with a maze.
 - **Uses or shot design**　Local spots gradually grow into stripes, branches, and mazes.
-- **Visual intent**　Let seed spots in the dish form short streaks and then branch into a maze. Viewers should be able to follow an established colony-like line into a new branch.
-- **Implementation**　Initialize two concentration fields, iterate reaction and diffusion, and cache the texture sequence offline.
-- **Timing and parameters**　Fix the initial seed. For Gray–Scott, start with a feed rate of 0.035 and a kill rate of 0.062. Adjust iteration count for grid spacing so that a branch takes at least 6 frames to grow.
-- **Troubleshooting**　If the result looks like a cross dissolve between two patterns, maintain and evolve the same concentration field for the entire shot. Track one seed frame by frame and check that branches extend from existing edges.
-- **Playback check**　The same seed reproduces the pattern. The boundary handling and time step keep the numerical solution stable.
+- **Visual intent**　Viewers first count five seeds, then follow one branch as it splits, and finally see that the whole pattern grew from those dots.
+- **Implementation**　Let two concentrations that feed and consume each other draw the pattern, then render from one map: above a threshold the surface becomes raised red syrup with real highlights and shadows.
+- **Timing and parameters**　5.25 seconds. Five drops land from 0.34 to 1.36 s, branching starts around 2.2 s, the icing is full near 4.3 s, and the last second holds. F is 0.037, k is 0.06, the diffusion rates are 0.21 and 0.105, and steps per frame rise from 3 to 70.
+- **Troubleshooting**　Dots that only swell into rings usually need more steps or different F and k. Use a nine-point Laplacian, or branches line up with the grid in cross shapes.
+- **Playback check**　At 1.6 s there should be five distinct small rings. On the last frame the lines have even width without jagged edges and stop at the rim of the icing.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Reaction–Diffusion Patterns. Reference scene: A glass Petri dish is seen from above in slanting light. Scattered jade-green spots lengthen, their edges split, and a connected maze grows from the original patches.
-Implementation: Initialize two concentration fields, iterate reaction and diffusion, and cache the texture sequence offline.
-Timing: Fix the initial seed. For Gray–Scott, start with a feed rate of 0.035 and a kill rate of 0.062. Adjust iteration count for grid spacing so that a branch takes at least 6 frames to grow.
-Review: The same seed reproduces the pattern. The boundary handling and time step keep the numerical solution stable. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Reaction–Diffusion Patterns. Reference scene: An iced cookie sits on white tiles under a noon sun. A dropper places five raspberry dots, each dot pushes out branches that press against one another, and together they fill the icing with a maze.
+Implementation: Let two concentrations that feed and consume each other draw the pattern, then render from one map: above a threshold the surface becomes raised red syrup with real highlights and shadows.
+Timing: 5.25 seconds. Five drops land from 0.34 to 1.36 s, branching starts around 2.2 s, the icing is full near 4.3 s, and the last second holds. F is 0.037, k is 0.06, the diffusion rates are 0.21 and 0.105, and steps per frame rise from 3 to 70.
+Review: At 1.6 s there should be five distinct small rings. On the last frame the lines have even width without jagged edges and stop at the rim of the icing. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-124"></a>
@@ -3829,25 +3827,25 @@ Review: The same seed reproduces the pattern. The boundary handling and time ste
 - **Perceptual effect**　Showy / Retro / Layered reveal
 - **Use cases**　Opening / Transition / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/124.mp4) · [HTML](atlas.en.html#entry-124)
+- **Media**　1280 × 720 · 24 fps · 158 frames · silent · [MP4](media/124.mp4) · [HTML](atlas.en.html#entry-124)
 
-- **In this clip**　Mean brightness within each cell chooses a glyph and weight. Cool and warm tones keep the moon’s terminator readable.
-- **Source**　[material.js](studio/material.js) · `python3 studio/make.py 124 --output out`
-- **Reference scene**　The half-lit moon hangs in a deep blue sky. Characters with different ink coverage appear along the conversion boundary while its craters and terminator remain recognizable.
+- **In this clip**　Canvas draws 44×23 flap tiles, each with its own flip schedule. The cat is first painted in grayscale, and each tile picks a character and background color from the average brightness under it.
+- **Source**　[films/124/film.js](studio/films/124/film.js) · `node guide/kit/kit.mjs render studio/films/124 --force`
+- **Reference scene**　A brass-framed split-flap departure board hangs in a station hall. A few characters flicker, then the whole board clatters over as the camera pulls back, and the black and white tiles form a sleeping black cat that opens yellow eyes.
 - **Uses or shot design**　Individual characters or blocks are visible up close, while the original image remains recognizable from a distance.
-- **Visual intent**　Use the ink coverage of monospaced glyphs to distinguish the lit lunar surface, crater shadows, and the dark side. The terminator should form one continuous arc across the conversion boundary.
-- **Implementation**　Sample luminance in blocks. Choose monospaced glyphs or color cells with appropriate ink coverage and keep the grid stable.
-- **Timing and parameters**　At 640 px wide, try 6 × 10 px character cells with 6–8 glyph densities selected by average cell luminance. Sweep across columns over about 1.5 seconds without moving the grid.
-- **Troubleshooting**　If every crater becomes the same character, measure ink coverage with the actual font and rerank the glyphs. At thumbnail size the large craters and lunar limb should still correspond to the source.
-- **Playback check**　Check both viewing scales: the silhouette reads from a distance, and the characters resolve up close.
+- **Visual intent**　Viewers first take it for a timetable, recognize a cat face as the view widens, and see it come alive when the eyes open.
+- **Implementation**　Reduce the picture to one brightness value per cell and map it to how much ink a character has. Draw each flap in two halves, showing the old lower half until the flap passes the middle.
+- **Timing and parameters**　6.6 seconds. Tiles flip diagonally from 0.85 to 2.7 s while the camera pulls back until 3.05 s. Eyes open at 3.45 s, an ear twitches at 4.25 s, one eye winks at 4.95 s and a yawn follows at 5.95 s. Each flap takes about 0.085 s.
+- **Troubleshooting**　If the picture is unreadable when zoomed out, raise the contrast to a white ground and a black subject, and give key features such as eyes their own tile color, since glyph shapes alone carry too little contrast.
+- **Playback check**　At 0.3 s the train numbers and place names are readable. At 4 s the cat is recognizable without explanation, and mid-flip tiles show two halves.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using ASCII Art and Luminance Mosaics. Reference scene: The half-lit moon hangs in a deep blue sky. Characters with different ink coverage appear along the conversion boundary while its craters and terminator remain recognizable.
-Implementation: Sample luminance in blocks. Choose monospaced glyphs or color cells with appropriate ink coverage and keep the grid stable.
-Timing: At 640 px wide, try 6 × 10 px character cells with 6–8 glyph densities selected by average cell luminance. Sweep across columns over about 1.5 seconds without moving the grid.
-Review: Check both viewing scales: the silhouette reads from a distance, and the characters resolve up close. Deliver runnable code and the rendered MP4.
+Create a 158-frame shot at 24 fps (1280 × 720) using ASCII Art and Luminance Mosaics. Reference scene: A brass-framed split-flap departure board hangs in a station hall. A few characters flicker, then the whole board clatters over as the camera pulls back, and the black and white tiles form a sleeping black cat that opens yellow eyes.
+Implementation: Reduce the picture to one brightness value per cell and map it to how much ink a character has. Draw each flap in two halves, showing the old lower half until the flap passes the middle.
+Timing: 6.6 seconds. Tiles flip diagonally from 0.85 to 2.7 s while the camera pulls back until 3.05 s. Eyes open at 3.45 s, an ear twitches at 4.25 s, one eye winks at 4.95 s and a yawn follows at 5.95 s. Each flap takes about 0.085 s.
+Review: At 0.3 s the train numbers and place names are readable. At 4 s the cat is recognizable without explanation, and mid-flip tiles show two halves. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-125"></a>
@@ -3859,25 +3857,25 @@ Review: Check both viewing scales: the silhouette reads from a distance, and the
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/125.mp4) · [HTML](atlas.en.html#entry-125)
+- **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/125.mp4) · [HTML](atlas.en.html#entry-125)
 
-- **In this clip**　Different responses on the brushed face, bevel and knurled rim split the strip light into successive highlights.
-- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 125 --output out`
-- **Reference scene**　A brass level knob on a studio mixing console fills the foreground. A strip light sweeps in turn across the machining rings, bevel, and knurled teeth.
+- **In this clip**　Rock and fossil are one 3200×1920 height map. Each pixel intersects the height field and marches toward the light for self-shadowing, while iridescent color changes with small flake normals and view angle.
+- **Source**　[films/125/film.js](studio/films/125/film.js) · `node guide/kit/kit.mjs render studio/films/125 --force`
+- **Reference scene**　A slab of sandstone under moonlight looks almost flat. A flashlight held low pushes a narrow band from left to right and the ribs of an ammonite rise out of the dark, then a second band crosses the shell and its mother-of-pearl flashes color.
 - **Uses or shot design**　A narrow band of light travels across the material, picking out curvature or relief.
-- **Visual intent**　Use the stationary edge and slots of the brass knob as reference points. As the strip light's highlight crosses the concentric machining marks, they light up ring by ring and describe the curvature.
-- **Implementation**　Move an area light or calculate a highlight band from the surface normal and view direction. Restrict it to the intended material.
-- **Timing and parameters**　Sweep the strip light across in about 1.4 seconds. Start with a band 8–12% of the knob diameter, brightest at the center and falling off at both sides. Let the machined grooves modulate brightness only slightly.
-- **Troubleshooting**　If the highlight looks like a white stripe laid over the knob, drive it from the surface normals and lower its peak until the dark groove lines are visible again. Across successive frames the grooves should stay fixed while only their brightness changes.
-- **Playback check**　The highlight follows the surface, and lettering on flat areas remains legible.
+- **Visual intent**　Viewers first see only a rock, recognize a fossil as the shadows stretch, and remember the curve of the shell when the colors sweep across it.
+- **Implementation**　Let long low-angle shadows describe the relief: keep the light under about ten degrees and move a narrow mask across the surface, then raise it and sweep a second bright band for the highlights.
+- **Timing and parameters**　6.25 seconds. The light switches on at 0.55 s and the narrow band crosses from 0.6 to 3.1 s at 7 to 9 degrees. It widens from 2.75 to 3.55 s while rising to 27 degrees, and a second band sweeps from 3.45 to 5.6 s.
+- **Troubleshooting**　Relief that looks flat usually means the light is too high or too close to the view direction. Lower it, move it to the side, and keep a faint cool ambient so the dark areas do not turn solid black.
+- **Playback check**　At 1.8 s every rib inside the band shows a lit face and a long shadow while only outlines remain outside. The last frame shows the whole spiral and the brush.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Raking Light and Sweeping Highlights. Reference scene: A brass level knob on a studio mixing console fills the foreground. A strip light sweeps in turn across the machining rings, bevel, and knurled teeth.
-Implementation: Move an area light or calculate a highlight band from the surface normal and view direction. Restrict it to the intended material.
-Timing: Sweep the strip light across in about 1.4 seconds. Start with a band 8–12% of the knob diameter, brightest at the center and falling off at both sides. Let the machined grooves modulate brightness only slightly.
-Review: The highlight follows the surface, and lettering on flat areas remains legible. Deliver runnable code and the rendered MP4.
+Create a 150-frame shot at 24 fps (1280 × 720) using Raking Light and Sweeping Highlights. Reference scene: A slab of sandstone under moonlight looks almost flat. A flashlight held low pushes a narrow band from left to right and the ribs of an ammonite rise out of the dark, then a second band crosses the shell and its mother-of-pearl flashes color.
+Implementation: Let long low-angle shadows describe the relief: keep the light under about ten degrees and move a narrow mask across the surface, then raise it and sweep a second bright band for the highlights.
+Timing: 6.25 seconds. The light switches on at 0.55 s and the narrow band crosses from 0.6 to 3.1 s at 7 to 9 degrees. It widens from 2.75 to 3.55 s while rising to 27 degrees, and a second band sweeps from 3.45 to 5.6 s.
+Review: At 1.8 s every rib inside the band shows a lit face and a long shadow while only outlines remain outside. The last frame shows the whole spiral and the brush. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-126"></a>
@@ -3889,25 +3887,25 @@ Review: The highlight follows the surface, and lettering on flat areas remains l
 - **Perceptual effect**　Spatial depth / Lifelike
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/126.mp4) · [HTML](atlas.en.html#entry-126)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/126.mp4) · [HTML](atlas.en.html#entry-126)
 
-- **In this clip**　Light and ball positions determine the long shadow. As the ball rises the penumbra spreads and contact shading fades.
-- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 126 --output out`
-- **Reference scene**　In a pale gallery a warm lamp on a swing arm moves past a terracotta sphere. A long shadow slides in the opposite direction across the tabletop. The contact shadow softens as the sphere rises and tightens as it descends.
+- **In this clip**　Snow, ball, fence and pine trees are signed distance fields rendered by path tracing. The sun is a small disc with an angular size, so the penumbra widens as the ball rises and tightens at the contact point when it lands.
+- **Source**　[films/126/film.js](studio/films/126/film.js) · `node guide/kit/kit.mjs render studio/films/126 --force`
+- **Reference scene**　A red rubber ball bounces into a snowy yard, punches three craters and comes to rest. The low sun then travels behind the fence from left to right, and the shadows of the ball and pickets sweep across the snow like clock hands.
 - **Uses or shot design**　A cast shadow lies on the receiving surface and moves as the object's height or the light position changes.
-- **Visual intent**　As the display lamp swings to one side, the sphere's cast shadow extends across the tabletop in the opposite direction. Raising the sphere softens the shadow edge, allowing viewers to distinguish the two movements.
-- **Implementation**　Render a shadow map or project the shadow onto the support plane. Change softness with the object’s distance above the surface.
-- **Timing and parameters**　Hold the ball at a fixed height and swing the light for about 0.7 seconds. Raise the ball by half a diameter and lower it again. Widen the penumbra with height and tighten the darkest contact shadow directly beneath the ball when it touches.
-- **Troubleshooting**　If the sphere appears to drag a fixed ellipse, find the shadow center by intersecting the lamp-to-sphere ray with the tabletop, then add a narrow contact shadow. Step through the lamp's crossing of the centerline: its cast shadow should change sides too.
-- **Playback check**　The contact shadow closes the gap when the object touches down, and the shadow direction stays consistent with the light.
+- **Visual intent**　Viewers first read height from the gap between ball and shadow, then see that the light is moving once the ball has stopped.
+- **Implementation**　Do not draw shadows separately; light real geometry with one sun that has an angular size. To keep two motions readable, move the object first and move the light only after it settles.
+- **Timing and parameters**　6.5 seconds. The ball lands at 0.72, 1.62 and 2.27 s and stops at 3.0 s. From 3.0 to 6.2 s the sun turns from -158 to -18 degrees and drops from 31 to 17 degrees. Ball radius is 0.78 and the sun's angular size 0.038.
+- **Troubleshooting**　If the ball seems to float, check that its underside really sinks into the snow on contact frames. Adjust the sun's angular size for shadow softness instead of adding blur.
+- **Playback check**　At 0.45 s the shadow is clearly apart from the ball and soft. At 3 s it starts at the base with a firm edge, and on the last frame it points in a clearly different direction.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Moving Cast Shadows and Contact Shadows. Reference scene: In a pale gallery a warm lamp on a swing arm moves past a terracotta sphere. A long shadow slides in the opposite direction across the tabletop. The contact shadow softens as the sphere rises and tightens as it descends.
-Implementation: Render a shadow map or project the shadow onto the support plane. Change softness with the object’s distance above the surface.
-Timing: Hold the ball at a fixed height and swing the light for about 0.7 seconds. Raise the ball by half a diameter and lower it again. Widen the penumbra with height and tighten the darkest contact shadow directly beneath the ball when it touches.
-Review: The contact shadow closes the gap when the object touches down, and the shadow direction stays consistent with the light. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Moving Cast Shadows and Contact Shadows. Reference scene: A red rubber ball bounces into a snowy yard, punches three craters and comes to rest. The low sun then travels behind the fence from left to right, and the shadows of the ball and pickets sweep across the snow like clock hands.
+Implementation: Do not draw shadows separately; light real geometry with one sun that has an angular size. To keep two motions readable, move the object first and move the light only after it settles.
+Timing: 6.5 seconds. The ball lands at 0.72, 1.62 and 2.27 s and stops at 3.0 s. From 3.0 to 6.2 s the sun turns from -158 to -18 degrees and drops from 31 to 17 degrees. Ball radius is 0.78 and the sun's angular size 0.038.
+Review: At 0.45 s the shadow is clearly apart from the ball and soft. At 3 s it starts at the base with a firm edge, and on the last frame it points in a clearly different direction. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-127"></a>
@@ -3919,25 +3917,25 @@ Review: The contact shadow closes the gap when the object touches down, and the 
 - **Perceptual effect**　Dreamlike / Calm
 - **Use cases**　Opening / Product showcase / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/127.mp4) · [HTML](atlas.en.html#entry-127)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/127.mp4) · [HTML](atlas.en.html#entry-127)
 
-- **In this clip**　Separate circuits light the beacon, tower and waves. Brick reflections sit underneath halos and bright tube cores.
-- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 127 --output out`
-- **Reference scene**　A lighthouse-shaped neon sign lights up on a brick wall in a night harbor. The yellow-green lamp, red tower, and cyan waves light in succession. Reflected light spreads across mortar lines and fixed tube mounts.
+- **In this clip**　Cabinet, tubes and dial window are signed distance fields rendered by path tracing. Glass reflects or passes each ray by Fresnel, filaments emit above 1.0, and the part above a threshold is blurred at two scales and added back.
+- **Source**　[films/127/film.js](studio/films/127/film.js) · `node guide/kit/kit.mjs render studio/films/127 --force`
+- **Reference scene**　In a study at night, the filament of a vacuum tube heats from dull red to orange white and a halo spreads. The view pulls back to a walnut radio whose dial lights up, a red needle hunts for a station and a green magic eye closes.
 - **Uses or shot design**　Bright image regions bloom outward, as on illuminated signs and glowing lines.
-- **Visual intent**　Show the narrow cores of the lighthouse sign's tubes first. As they brighten, let soft light spread onto the nearby brickwork so viewers can read both the tubes' shape and their distance from the wall.
-- **Implementation**　Threshold bright regions, blur them and add the result back. Control the extraction threshold and blur radius independently.
-- **Timing and parameters**　Bring the light up over about 0.5 seconds and extract highlights from its bright core. At 640 px wide, try soft layers with radii around 3 and 12 px. Let the outer halo recede first as the light dims.
-- **Troubleshooting**　If the whole wall looks fogged over, feed only the tube cores into the glow pass and reduce the outer glow. At peak brightness the core outlines should still be traceable and mortar lines on the distant dark wall should remain visible.
-- **Playback check**　Dark subjects retain their contrast, and small lettering remains readable.
+- **Visual intent**　Viewers see one thin filament first, then watch its light reach glass and wood, and learn from the closing eye that the station has come in.
+- **Implementation**　Let bloom grow only from what passes a brightness threshold: drive the thin cores far above 1.0, keep other surfaces below it, then add a tight blur and a wide blur of the bright part.
+- **Timing and parameters**　Six seconds. The filaments warm from 0.35 to 1.9 s, the camera pulls back from 1.55 to 3.25 s, the dial lamp flickers on at 1.85 s, the needle hunts from 2.3 to 4.65 s and the eye closes at 4.65 s. Bloom threshold is 0.95 and strength 0.55.
+- **Troubleshooting**　A hazy frame usually means the threshold is too low. If the filament loses its shape, make the core thinner and then lower the bloom strength.
+- **Playback check**　At 0.8 s the filament is a crisp dull red line with no halo. After 2 s the core is still sharp inside a warm glow and the dark areas stay near black.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Glow and Bloom. Reference scene: A lighthouse-shaped neon sign lights up on a brick wall in a night harbor. The yellow-green lamp, red tower, and cyan waves light in succession. Reflected light spreads across mortar lines and fixed tube mounts.
-Implementation: Threshold bright regions, blur them and add the result back. Control the extraction threshold and blur radius independently.
-Timing: Bring the light up over about 0.5 seconds and extract highlights from its bright core. At 640 px wide, try soft layers with radii around 3 and 12 px. Let the outer halo recede first as the light dims.
-Review: Dark subjects retain their contrast, and small lettering remains readable. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Glow and Bloom. Reference scene: In a study at night, the filament of a vacuum tube heats from dull red to orange white and a halo spreads. The view pulls back to a walnut radio whose dial lights up, a red needle hunts for a station and a green magic eye closes.
+Implementation: Let bloom grow only from what passes a brightness threshold: drive the thin cores far above 1.0, keep other surfaces below it, then add a tight blur and a wide blur of the bright part.
+Timing: Six seconds. The filaments warm from 0.35 to 1.9 s, the camera pulls back from 1.55 to 3.25 s, the dial lamp flickers on at 1.85 s, the needle hunts from 2.3 to 4.65 s and the eye closes at 4.65 s. Bloom threshold is 0.95 and strength 0.55.
+Review: At 0.8 s the filament is a crisp dull red line with no halo. After 2 s the core is still sharp inside a warm glow and the dark areas stay near black. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-128"></a>
@@ -3951,23 +3949,23 @@ Review: Dark subjects retain their contrast, and small lettering remains readabl
 - **Frame method**　K · Assets or keyframes
 - **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/128.mp4) · [HTML](atlas.en.html#entry-128)
 
-- **In this clip**　The tower blocks the sun. Five groups of flare elements on the optical axis fade and return with the visible solar area.
-- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 128 --output out`
-- **Reference scene**　The camera tracks along a cliffside path as a nearby lookout tower moves in front of the setting sun. Amber and teal hexagonal flare ghosts fade on both sides of the image center, returning once the sun reappears.
+- **In this clip**　Ball, net, backboard and sky are path-traced distance fields. Glare, sun rays and ghosts are a 2D layer on top whose strength equals the share of the sun disc not covered by the ball.
+- **Source**　[films/128/film.js](studio/films/128/film.js) · `node guide/kit/kit.mjs render studio/films/128 --force`
+- **Reference scene**　A low view of a basketball hoop under a noon sky, facing the sun, with a chain of hexagonal ghosts running down to the right. The ball crosses the sun and every ghost goes out, they return once it passes, and the shot drops cleanly through the net.
 - **Uses or shot design**　A light near the lens can produce flare ghosts, a soft wash across the frame, or a burned edge.
-- **Visual intent**　Keep the setting sun, image center, and hexagonal flare ghosts on a straight line that moves with the camera. When the tower blocks the sun, the ghosts should lose their light source.
-- **Implementation**　Drive the flare elements from the projected light position. Attenuate them under occlusion and control peak brightness.
-- **Timing and parameters**　Place ghosts on the line through the light and the frame center, using 2–3 distance multipliers. Drive intensity from the visible fraction of the sun’s disk. Start with 2–4 frames for the occlusion transition.
-- **Troubleshooting**　If colored flare spots remain after the tower blocks the sun, attenuate all flare ghosts by the visible fraction of the sun. At full occlusion, only the tower's dark silhouette should remain. Bring the ghosts back when the sun reappears.
-- **Playback check**　Flare ghosts respond consistently to the light source, and the subject remains visible for a meaningful part of the shot.
+- **Visual intent**　Viewers notice that the ghosts all point at the sun, then see one ball switch them off together and understand they are the sun inside the lens.
+- **Implementation**　Place each ghost at a fixed multiple along the line from the sun to the frame center. Every frame, sample points on the sun disc and multiply all flare opacity by the fraction left uncovered.
+- **Timing and parameters**　5.5 seconds. The ball flies in from 0.3 to 1.5 s, hides the sun from about 1.7 to 2.4 s, reaches the rim at 3.0 s, and the net flares and settles from 3.2 to 5 s while the camera pans slowly right.
+- **Troubleshooting**　Ghosts that look like stickers are usually off the sun-to-center line or ignore occlusion. On a pale sky screen blending disappears, so draw ghosts with plain translucent blending.
+- **Playback check**　At 2.0 s no ghost or sun ray should remain. At 1.0 s the sun, the ghosts and the frame center lie on one straight line.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Lens Flare and Light Leaks. Reference scene: The camera tracks along a cliffside path as a nearby lookout tower moves in front of the setting sun. Amber and teal hexagonal flare ghosts fade on both sides of the image center, returning once the sun reappears.
-Implementation: Drive the flare elements from the projected light position. Attenuate them under occlusion and control peak brightness.
-Timing: Place ghosts on the line through the light and the frame center, using 2–3 distance multipliers. Drive intensity from the visible fraction of the sun’s disk. Start with 2–4 frames for the occlusion transition.
-Review: Flare ghosts respond consistently to the light source, and the subject remains visible for a meaningful part of the shot. Deliver runnable code and the rendered MP4.
+Create a 132-frame shot at 24 fps (1280 × 720) using Lens Flare and Light Leaks. Reference scene: A low view of a basketball hoop under a noon sky, facing the sun, with a chain of hexagonal ghosts running down to the right. The ball crosses the sun and every ghost goes out, they return once it passes, and the shot drops cleanly through the net.
+Implementation: Place each ghost at a fixed multiple along the line from the sun to the frame center. Every frame, sample points on the sun disc and multiply all flare opacity by the fraction left uncovered.
+Timing: 5.5 seconds. The ball flies in from 0.3 to 1.5 s, hides the sun from about 1.7 to 2.4 s, reaches the rim at 3.0 s, and the net flares and settles from 3.2 to 5 s while the camera pans slowly right.
+Review: At 2.0 s no ghost or sun ray should remain. At 1.0 s the sun, the ghosts and the frame center lie on one straight line. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-129"></a>
@@ -4039,25 +4037,25 @@ Review: When the object blocks the source, the corresponding part of the beam vi
 - **Perceptual effect**　Dreamlike / Spatial depth
 - **Use cases**　Product showcase / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/131.mp4) · [HTML](atlas.en.html#entry-131)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/131.mp4) · [HTML](atlas.en.html#entry-131)
 
-- **In this clip**　Surface curvature bends the inverted village view inside the glass. Window reflections strengthen toward the rim.
-- **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 131 --output out`
-- **Reference scene**　A glass sphere moves slowly in front of a mountain village. Cabins and mountains remain sharp outside it. Inside it, roofs appear upside down and bend with the curvature, while a small window reflection lies on the glass surface.
+- **In this clip**　Rays are traced per pixel through air, glass (index 1.5) and water (1.333), with a glass of 4 cm outer radius and 13.5 cm height and the wall 12.5 cm behind its axis. A cylinder of water inverts only sideways, so the fish mirrors and looks about twice as wide while its height barely changes; 40 samples per frame give antialiasing, depth of field and motion blur.
+- **Source**　[films/131/film.js](studio/films/131/film.js) · `node guide/kit/kit.mjs render studio/films/131 --force`
+- **Reference scene**　A school of painted goldfish swims left across a cobalt tile wall, and an empty drinking glass on a wooden counter stands right in front of one of them. A brass tap fills the glass, and the fish behind it turns to face right, from the bottom up, as the water rises.
 - **Uses or shot design**　Water or glass bends the view of its surroundings, and reflected highlights change with the viewing angle.
-- **Visual intent**　Make the inverted village recognizable through the glass sphere. The stationary roofline outside the sphere and the reflection at its rim show that the transparent object is moving.
-- **Implementation**　Offset sampling coordinates using surface normals and the refractive index, or trace refracted rays. Include both scene color and depth.
-- **Timing and parameters**　Move the sphere horizontally by one diameter in about 2 seconds. Start with a refractive index near 1.5. Increase the environmental reflection at the rim as the angle of incidence grows.
-- **Troubleshooting**　If the sphere looks like a circular window pasted onto the photograph, compare one pointed roof outside the sphere, at its center, and near its edge. Inside it should be inverted and displaced by the curvature. Outside, the original image should stay still.
-- **Playback check**　Edge sampling leaves no black holes, and the amount of distortion is consistent with the material's thickness.
+- **Visual intent**　The viewer first sees every fish heading the same way, then watches the one behind the glass flip from the bottom up and understands that the water is bending the view. At half full, the top and bottom of one fish point in opposite directions.
+- **Implementation**　In a fragment shader, intersect the cylinder and water surface analytically, split off reflection by Fresnel and continue along the Snell refraction, with a canvas-painted backdrop on a fixed plane. The backdrop must sit beyond the water cylinder's focal length, about twice the inner radius, to mirror, and a few same-facing objects beside it make the reversal obvious.
+- **Timing and parameters**　The tap opens at 0.45 s and water reaches the bottom at 0.83 s; the level climbs from 1.1 to 10.7 cm between 0.82 and 4.6 s, slowing from 2.3 to 3.0 s as it crosses the fish. The tap shuts at 4.42 s, drops fall at 4.82 and 5.78 s, three bubbles rise after 5 s, and the camera drifts sideways and pushes in throughout.
+- **Troubleshooting**　If no mirrored image appears, the backdrop is probably too close to the glass; if the enlarged fish spills past the rim, paint it narrower. A steep camera lets the elliptical water surface hide the split, so keep the camera only a few degrees above the water.
+- **Playback check**　Pause at 2.3 s and confirm the two halves of the fish face opposite ways, with grout lines and painted waves steady outside the glass and displaced inside it. At the end, compare the fish in the glass with the school around it.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Reflection and Refraction Distortion. Reference scene: A glass sphere moves slowly in front of a mountain village. Cabins and mountains remain sharp outside it. Inside it, roofs appear upside down and bend with the curvature, while a small window reflection lies on the glass surface.
-Implementation: Offset sampling coordinates using surface normals and the refractive index, or trace refracted rays. Include both scene color and depth.
-Timing: Move the sphere horizontally by one diameter in about 2 seconds. Start with a refractive index near 1.5. Increase the environmental reflection at the rim as the angle of incidence grows.
-Review: Edge sampling leaves no black holes, and the amount of distortion is consistent with the material's thickness. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Reflection and Refraction Distortion. Reference scene: A school of painted goldfish swims left across a cobalt tile wall, and an empty drinking glass on a wooden counter stands right in front of one of them. A brass tap fills the glass, and the fish behind it turns to face right, from the bottom up, as the water rises.
+Implementation: In a fragment shader, intersect the cylinder and water surface analytically, split off reflection by Fresnel and continue along the Snell refraction, with a canvas-painted backdrop on a fixed plane. The backdrop must sit beyond the water cylinder's focal length, about twice the inner radius, to mirror, and a few same-facing objects beside it make the reversal obvious.
+Timing: The tap opens at 0.45 s and water reaches the bottom at 0.83 s; the level climbs from 1.1 to 10.7 cm between 0.82 and 4.6 s, slowing from 2.3 to 3.0 s as it crosses the fish. The tap shuts at 4.42 s, drops fall at 4.82 and 5.78 s, three bubbles rise after 5 s, and the camera drifts sideways and pushes in throughout.
+Review: Pause at 2.3 s and confirm the two halves of the fish face opposite ways, with grout lines and painted waves steady outside the glass and displaced inside it. At the end, compare the fish in the glass with the school around it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-132"></a>
@@ -4069,25 +4067,25 @@ Review: Edge sampling leaves no black holes, and the amount of distortion is con
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Tutorial / Atmospheric background / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/132.mp4) · [HTML](atlas.en.html#entry-132)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/132.mp4) · [HTML](atlas.en.html#entry-132)
 
-- **In this clip**　One source frame blends into a grade with cool shadows and warm highlights. A readout tracks the strength.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 132 --output out`
-- **Reference scene**　At twilight, a rocket and launch tower stand among ground work lights. The original plate shifts smoothly into teal shadows and warm highlights while retaining tonal separation in the sky.
+- **In this clip**　The scene is drawn to a canvas every frame and a shader picks a curve per pixel: left of the line it gets an S-shaped contrast curve, teal shadows, warm highlights and more saturation; right of it, low contrast and low saturation. The 5×5×5 color dots in the corner run through the same formulas and travel from the flat positions to the graded ones.
+- **Source**　[films/132/film.js](studio/films/132/film.js) · `node guide/kit/kit.mjs render studio/films/132 --force`
+- **Reference scene**　A Mediterranean doorway at noon: white plaster, a blue plank door, magenta bougainvillea, pots of geraniums and an orange cat dozing on the step. The whole picture starts out grey until a white line wipes across and turns it into a sunny day.
 - **Uses or shot design**　A single shot transitions between two color moods.
-- **Visual intent**　Shift the dark launchpad structure gradually toward teal and warm the highlights in the sky. Change the mood of dusk while preserving detail in the clouds and the tower.
-- **Implementation**　Convert inputs to a common color space, blend the two grades and keep the output transform fixed.
-- **Timing and parameters**　Use the same photograph and exposure. Blend from 0% to 100% of the new grade over 1.5 seconds. Pause at 50% to check the highlight roll-off.
-- **Troubleshooting**　If the sky turns into a uniform orange-white patch, bring down the highlights or reduce the LUT blend. Compare the first and last frames side by side: the two brightest cloud tones should remain distinct, and crossbeams should still be visible in the tower shadows.
-- **Playback check**　Preserve tonal detail in skin and highlights. Apply the display transform only once.
+- **Visual intent**　The viewer sees a lifeless picture, watches it come alive as the line passes, then gets a side-by-side as the line returns halfway. The dots spreading from a tight cluster to the corners of the cube show that grading moves colors to new places.
+- **Implementation**　Write the flat look and the graded look as two pure functions shared by the picture and the color cube, drive the divider position with a function of time, and compare each pixel's x with it in the shader. Derive the flat version by lowering saturation and lifting blacks instead of drawing a second set of art.
+- **Timing and parameters**　The wipe starts at 0.7 s and fills the frame at 2.35 s; from 3.55 to 4.3 s the line returns to the middle, holds until 4.95 s for comparison and finishes at 5.55 s. The cat raises its head at 2.7 s and yawns from 3.45 to 4.25 s while petals keep falling.
+- **Troubleshooting**　If the grade looks fluorescent, ease back the contrast curve and saturation; if the difference is hard to see, check that the flat version really lifts the blacks. Park the divider across the subject, not across empty wall.
+- **Playback check**　Pause at 4.6 s and confirm that both sides show the same door and flowers differing only in color, and that the spread of the dots and the percentage follow the line.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Color Grade Transitions and LUT Blending. Reference scene: At twilight, a rocket and launch tower stand among ground work lights. The original plate shifts smoothly into teal shadows and warm highlights while retaining tonal separation in the sky.
-Implementation: Convert inputs to a common color space, blend the two grades and keep the output transform fixed.
-Timing: Use the same photograph and exposure. Blend from 0% to 100% of the new grade over 1.5 seconds. Pause at 50% to check the highlight roll-off.
-Review: Preserve tonal detail in skin and highlights. Apply the display transform only once. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Color Grade Transitions and LUT Blending. Reference scene: A Mediterranean doorway at noon: white plaster, a blue plank door, magenta bougainvillea, pots of geraniums and an orange cat dozing on the step. The whole picture starts out grey until a white line wipes across and turns it into a sunny day.
+Implementation: Write the flat look and the graded look as two pure functions shared by the picture and the color cube, drive the divider position with a function of time, and compare each pixel's x with it in the shader. Derive the flat version by lowering saturation and lifting blacks instead of drawing a second set of art.
+Timing: The wipe starts at 0.7 s and fills the frame at 2.35 s; from 3.55 to 4.3 s the line returns to the middle, holds until 4.95 s for comparison and finishes at 5.55 s. The cat raises its head at 2.7 s and yawns from 3.45 to 4.25 s while petals keep falling.
+Review: Pause at 4.6 s and confirm that both sides show the same door and flowers differing only in color, and that the spread of the dots and the percentage follow the line. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-133"></a>
@@ -4099,25 +4097,25 @@ Review: Preserve tonal detail in skin and highlights. Apply the display transfor
 - **Perceptual effect**　Showy / Sudden
 - **Use cases**　Opening / Transition / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/133.mp4) · [HTML](atlas.en.html#entry-133)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/133.mp4) · [HTML](atlas.en.html#entry-133)
 
-- **In this clip**　Green stays aligned while red and blue shift and settle around the route sign. The rest of the street stays still.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 133 --output out`
-- **Reference scene**　A last-service sign for the riverside pier hangs over a street at night. A power fluctuation briefly pulls red and cyan edges from the route number and glowing letters, then brings them back into alignment. The streetlights stay steady in the rain.
+- **In this clip**　Gong, frame and mallet are ray-marched 3D shapes, with a raised boss, two ridges and hammer marks on the face, a ripple that runs across it and a backward swing after each strike. In post, green stays put while red and blue are sampled with opposite radial offsets around the impact point plus a small sideways shift, holding briefly and then oscillating out.
+- **Source**　[films/133/film.js](studio/films/133/film.js) · `node guide/kit/kit.mjs render studio/films/133 --force`
+- **Reference scene**　A bronze gong hangs on red cords in a black lacquer frame against a pure white studio, and a red-headed mallet swings in from the right. At the moment of impact the colors of the whole picture split apart and snap back; the second, bigger swing splits them much further.
 - **Uses or shot design**　Separated colored edges, often red and cyan, appear along contours to punctuate a brief impact.
-- **Visual intent**　Limit the impact to brief red and cyan edges on the bright lettering of the night-service sign. Keep the sign readable and let the channels snap back into alignment for a clear ending.
-- **Implementation**　Apply different texture-coordinate offsets to the color channels as a function of radius or speed.
-- **Timing and parameters**　At a reference width of 640 px, start with 2–4 px of offset on each side. Anchor the green channel. Hold the peak for 1 frame and return to zero over the next 4–6 frames.
-- **Troubleshooting**　If the letters look permanently misregistered, make all three channels sample the same coordinates on the final frame. Compare frames before and after the impact. The edges of the white letters should be equally clean.
-- **Playback check**　The channels realign at the end, leaving the body text free of a persistent double image.
+- **Visual intent**　The viewer first reads a heavy object clearly, then sees the clang as a visible shock. The colors drifting apart and settling again stand in for the aftershock.
+- **Implementation**　Render the clean frame to a float texture, then sample red and blue at offset coordinates and green at the original one; make the offset a function of time since impact: a few frames of hold, times exponential decay and a cosine rebound. Let it grow with distance from the impact so outer edges show distinct layers.
+- **Timing and parameters**　The mallet winds up until 0.62 s and strikes at 0.96 s with a peak offset near 46 px that settles in about 0.3 s. A higher swing from 1.5 to 2.36 s lands at 2.75 s with a 92 px peak, camera shake and a small punch-in, back in register after about 0.8 s.
+- **Troubleshooting**　If the split is hard to see, the background is too dark or the frame lacks hard edges, so use a light backdrop and give the subject dark outlines. If the screen turns into rainbow mush, the offset is too large or held too long; cut the peak frames first.
+- **Playback check**　Compare 0.9 s with 1.0 s: before the hit all three channels line up, and on impact the black frame shows three differently colored edges. After 3.5 s the picture should be clean again.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Color Channel Separation. Reference scene: A last-service sign for the riverside pier hangs over a street at night. A power fluctuation briefly pulls red and cyan edges from the route number and glowing letters, then brings them back into alignment. The streetlights stay steady in the rain.
-Implementation: Apply different texture-coordinate offsets to the color channels as a function of radius or speed.
-Timing: At a reference width of 640 px, start with 2–4 px of offset on each side. Anchor the green channel. Hold the peak for 1 frame and return to zero over the next 4–6 frames.
-Review: The channels realign at the end, leaving the body text free of a persistent double image. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Color Channel Separation. Reference scene: A bronze gong hangs on red cords in a black lacquer frame against a pure white studio, and a red-headed mallet swings in from the right. At the moment of impact the colors of the whole picture split apart and snap back; the second, bigger swing splits them much further.
+Implementation: Render the clean frame to a float texture, then sample red and blue at offset coordinates and green at the original one; make the offset a function of time since impact: a few frames of hold, times exponential decay and a cosine rebound. Let it grow with distance from the impact so outer edges show distinct layers.
+Timing: The mallet winds up until 0.62 s and strikes at 0.96 s with a peak offset near 46 px that settles in about 0.3 s. A higher swing from 1.5 to 2.36 s lands at 2.75 s with a 92 px peak, camera shake and a small punch-in, back in register after about 0.8 s.
+Review: Compare 0.9 s with 1.0 s: before the hit all three channels line up, and on impact the black frame shows three differently colored edges. After 3.5 s the picture should be clean again. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-134"></a>
@@ -4129,25 +4127,25 @@ Review: The channels realign at the end, leaving the body text free of a persist
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Narrative shot / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/134.mp4) · [HTML](atlas.en.html#entry-134)
+- **Media**　1280 × 720 · 24 fps · 174 frames · silent · [MP4](media/134.mp4) · [HTML](atlas.en.html#entry-134)
 
-- **In this clip**　Isobars, scan lines and the moving phosphor band have separate clocks inside the curved television screen.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 134 --output out`
-- **Reference scene**　A curved CRT on a wooden shelf shows a mountain weather forecast. Isobars drift across the image as a bright beam sweeps down its dark green phosphor screen.
+- **In this clip**　The set and room are a ray-marched 3D scene, and the screen samples a program canvas redrawn every frame, rebuilt as 150 lines of 190 red-green-blue groups. Brightness decays exponentially with the time since the scan beam passed each line, and in the close-up the newest line is drawn from left to right.
+- **Source**　[films/134/film.js](studio/films/134/film.js) · `node guide/kit/kit.mjs render studio/films/134 --force`
+- **Reference scene**　An orange vintage picture-tube television sits on a cream counter against a peach wall, next to a mint mug and a potted cactus. A knob turns, a hot-air balloon program appears, the camera pushes in until every phosphor stripe is visible, then pulls back as the set is switched off.
 - **Uses or shot design**　Horizontal scanning, phosphor persistence, and slight screen curvature recreate an old display.
-- **Visual intent**　Treat the weather text, map, and curved glass as one CRT image surface. A passing luminous beam briefly brightens the area underneath it.
-- **Implementation**　Generate scan lines in output pixel coordinates. Use a separate exponential decay for phosphor persistence.
-- **Timing and parameters**　At a frame height of 360 px, try a scan line every 3 px, reducing brightness by about 12% on the dark lines. Sweep a wider beam over the screen height in roughly 1 second.
-- **Troubleshooting**　If the forecast captions look like a broken barcode, reduce contrast in the dark scanlines and widen the beam. Pause at the intended playback size: temperature digits and weather symbols should remain intact.
-- **Playback check**　Fine text stays readable and the lines remain stable after encoding.
+- **Visual intent**　A familiar power-on turns into a discovery: up close the picture is rows of tiny colored bars that a single beam keeps repainting. The last glowing dot recalls how old sets switched off.
+- **Implementation**　In the screen shader split the coordinates into lines and color stripes, sample the picture once per group and leave dark gaps between stripes; get persistence from the fractional part of beam phase minus line position, followed by exponential decay. Drive power on and off with time functions for the picture's half width and half height, widening to a line before opening vertically.
+- **Timing and parameters**　The knob turns at 0.62 s, the line appears by 0.8 s and the picture fills the tube at 1.2 s. The camera pushes in from 2.05 to 3.55 s, holds until 4.75 s as the scan sweeps down, and is back by 5.95 s; at 6.2 s the picture collapses to a line and then a dot with afterglow.
+- **Troubleshooting**　If the wide shot shows heavy moiré, use fewer lines or more antialiasing samples; if the picture looks dim, raise emission to make up for the dark gaps. If the close-up loses the subject, push in less and keep a curved outline in frame.
+- **Playback check**　Pause at 3.8 s and confirm red, green and blue stripes, dark gaps between lines and a bright-to-dim scan boundary are all visible; at 6.5 s only a glowing dot should remain.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Scanlines and CRT Displays. Reference scene: A curved CRT on a wooden shelf shows a mountain weather forecast. Isobars drift across the image as a bright beam sweeps down its dark green phosphor screen.
-Implementation: Generate scan lines in output pixel coordinates. Use a separate exponential decay for phosphor persistence.
-Timing: At a frame height of 360 px, try a scan line every 3 px, reducing brightness by about 12% on the dark lines. Sweep a wider beam over the screen height in roughly 1 second.
-Review: Fine text stays readable and the lines remain stable after encoding. Deliver runnable code and the rendered MP4.
+Create a 174-frame shot at 24 fps (1280 × 720) using Scanlines and CRT Displays. Reference scene: An orange vintage picture-tube television sits on a cream counter against a peach wall, next to a mint mug and a potted cactus. A knob turns, a hot-air balloon program appears, the camera pushes in until every phosphor stripe is visible, then pulls back as the set is switched off.
+Implementation: In the screen shader split the coordinates into lines and color stripes, sample the picture once per group and leave dark gaps between stripes; get persistence from the fractional part of beam phase minus line position, followed by exponential decay. Drive power on and off with time functions for the picture's half width and half height, widening to a line before opening vertically.
+Timing: The knob turns at 0.62 s, the line appears by 0.8 s and the picture fills the tube at 1.2 s. The camera pushes in from 2.05 to 3.55 s, holds until 4.75 s as the scan sweeps down, and is back by 5.95 s; at 6.2 s the picture collapses to a line and then a dot with afterglow.
+Review: Pause at 3.8 s and confirm red, green and blue stripes, dark gaps between lines and a bright-to-dim scan boundary are all visible; at 6.5 s only a glowing dot should remain. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-135"></a>
@@ -4159,25 +4157,25 @@ Review: Fine text stays readable and the lines remain stable after encoding. Del
 - **Perceptual effect**　Showy / Sudden / Shaky
 - **Use cases**　Transition / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/135.mp4) · [HTML](atlas.en.html#entry-135)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/135.mp4) · [HTML](atlas.en.html#entry-135)
 
-- **In this clip**　Displaced strips and stored frames disturb a test card twice. Its running hand makes the return to live time visible.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 135 --output out`
-- **Reference scene**　A broadcast test card begins with a steady circular station ID and color wedges. A brief signal dropout misaligns several horizontal bands and freezes them momentarily before the original channel returns.
+- **In this clip**　A clean broadcast frame with clock and score is drawn first. During the fault a frozen frame sits underneath while 96 px macroblocks randomly take old pixels, new pixels, enlarged mosaic or flat color, the old ball is dragged along its velocity and shifted bands are added; the picture rolls just before recovery. The ball follows ballistic motion with bounces and the net is a simulated rope mesh.
+- **Source**　[films/135/film.js](studio/films/135/film.js) · `node guide/kit/kit.mjs render studio/films/135 --force`
+- **Reference scene**　A live broadcast from a court with a mustard brick wall: Red leads 42 to 41 with about a second left, and a buzzer shot arcs toward the rim. The picture breaks up just as the ball arrives, and when the signal returns the net is swinging and Blue has 43.
 - **Uses or shot design**　Horizontal bands shift locally, color blocks freeze, or scanlines appear displaced.
-- **Visual intent**　Establish the station ID on the test card first. A brief row displacement and frozen color blocks mark a single signal dropout. On recovery, viewers should immediately recognize the original station.
-- **Implementation**　Seed the selection of time windows and horizontal bands. Displace selected areas or sample them from earlier frames.
-- **Timing and parameters**　Play a clean image for 0.5 seconds. Shift 2–3 narrow bands sideways within 3 frames, then reuse image blocks from 2 frames earlier. Restore the current picture after about 6 frames.
-- **Troubleshooting**　If the entire screen flickers randomly, limit the damaged region and keep a stretch of normal timecode visible. Compare the recovery frame against the test card one block at a time. The station ID and color-bar boundaries should return to their original positions.
-- **Playback check**　The glitch has a controlled area and duration. The original picture returns when it ends.
+- **Visual intent**　Get the viewer watching the ball, take the picture away at the decisive instant, then answer with a swinging net and a flipping score. The glitch is the turning point of the story rather than decoration.
+- **Implementation**　Keep two offscreen canvases, the current frame and the frame at signal loss, and hash a time tick with each block index to decide which one it shows and how far it shifts. Cut bands with drawImage, offset them and wrap the ends; with randomness tied only to tick and index, any frame can be reproduced.
+- **Timing and parameters**　A few bands slip at 1.56 s, heavy block corruption starts at 1.82 s, the roll comes at 2.62 s and the signal returns at 2.75 s; the score flips at 2.95 s and a brief aftershock hits at 4.2 s. The ball crosses the rim at 1.9 s, hidden by the fault.
+- **Troubleshooting**　If it looks like stickers flying around, the blocks are changing every frame; update about 12 times a second and cluster the damaged blocks. If viewers cannot tell what happened, strengthen cause and effect with a zeroed clock, a swinging net and a score that flashes and grows.
+- **Playback check**　Pause at 1.7 s for shifted bands and at 2.3 s for the frozen ball and blocks; comparing 1.5 s with 3.0 s, the score, clock and ball position should all have changed.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 114-frame shot at 24 fps (1280 × 720) using Signal Tearing and Block Glitches. Reference scene: A broadcast test card begins with a steady circular station ID and color wedges. A brief signal dropout misaligns several horizontal bands and freezes them momentarily before the original channel returns.
-Implementation: Seed the selection of time windows and horizontal bands. Displace selected areas or sample them from earlier frames.
-Timing: Play a clean image for 0.5 seconds. Shift 2–3 narrow bands sideways within 3 frames, then reuse image blocks from 2 frames earlier. Restore the current picture after about 6 frames.
-Review: The glitch has a controlled area and duration. The original picture returns when it ends. Deliver runnable code and the rendered MP4.
+Create a 126-frame shot at 24 fps (1280 × 720) using Signal Tearing and Block Glitches. Reference scene: A live broadcast from a court with a mustard brick wall: Red leads 42 to 41 with about a second left, and a buzzer shot arcs toward the rim. The picture breaks up just as the ball arrives, and when the signal returns the net is swinging and Blue has 43.
+Implementation: Keep two offscreen canvases, the current frame and the frame at signal loss, and hash a time tick with each block index to decide which one it shows and how far it shifts. Cut bands with drawImage, offset them and wrap the ends; with randomness tied only to tick and index, any frame can be reproduced.
+Timing: A few bands slip at 1.56 s, heavy block corruption starts at 1.82 s, the roll comes at 2.62 s and the signal returns at 2.75 s; the score flips at 2.95 s and a brief aftershock hits at 4.2 s. The ball crosses the rim at 1.9 s, hidden by the fault.
+Review: Pause at 1.7 s for shifted bands and at 2.3 s for the frozen ball and blocks; comparing 1.5 s with 3.0 s, the score, clock and ball position should all have changed. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-136"></a>
@@ -4189,25 +4187,25 @@ Review: The glitch has a controlled area and duration. The original picture retu
 - **Perceptual effect**　Retro / Shaky
 - **Use cases**　Narrative shot / Atmospheric background / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/136.mp4) · [HTML](atlas.en.html#entry-136)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/136.mp4) · [HTML](atlas.en.html#entry-136)
 
-- **In this clip**　The film gate and perforations stay still. The photographic plate moves slightly as fresh silver grain and light leaks pass over it.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 136 --output out`
-- **Reference scene**　A black-and-white photograph of a photographer leaning toward a tripod weaves gently inside a fixed film gate. Silver grain changes from frame to frame in the gray sky, and light occasionally leaks in along the gate edge.
+- **In this clip**　Station and train are a ray-marched 3D scene rendered in color, then toned to sepia in a shader that keeps only reds and ambers, with per-frame grain and flicker. The film layer with its sprocket holes and frame bar moves as one while the gate is drawn on top and never moves; dust, hair and scratches are randomized by frame number.
+- **Source**　[films/136/film.js](studio/films/136/film.js) · `node guide/kit/kit.mjs render studio/films/136 --force`
+- **Reference scene**　In a sepia film with hand-tinted red, three passengers in tall hats wait on a platform while a steam locomotive approaches, stops and vents white steam. A screwed-down metal film gate frames the picture, with lit sprocket holes showing in slots on both sides.
 - **Uses or shot design**　Grain and a slight weave within the frame evoke physical film stock.
-- **Visual intent**　Let the black-and-white photograph weave slightly within the gate while fine grain changes frame by frame in the silver midtones. The face remains legible, giving the impression of film running through a projector.
-- **Implementation**　Index grain by output pixel and frame number. Apply a separate low-frequency displacement to the film image and adjust the strengths independently.
-- **Timing and parameters**　At 640 px wide, try about 1 px of slow weave. Resample the grain every frame and start luminance variation at roughly 3%. Lock the film gate to screen coordinates.
-- **Troubleshooting**　If it resembles camera shake with a dust sticker on top, separate the photograph's displacement from the grain's random seed. Watch the same gray wall. Its grain should change, while the gate edges stay still as the photograph weaves.
-- **Playback check**　Grain preserves shadow detail, and the movement never exposes an unintended frame edge.
+- **Visual intent**　The viewer first accepts an old projection, then at the slip sees the film itself: the picture splits in two, showing that images sit one frame after another on a strip. The fixed gate gives the weave a reference.
+- **Implementation**　Offset picture, frame bar and sprocket holes together as one strip, using slow noise plus a small per-frame jump, with a keyframed curve added for the slip; draw the gate as a separate static image last. Seed hash grain with the frame number and weight it toward midtones.
+- **Timing and parameters**　The train decelerates into the station from 0 to 5.7 s. The film slips from 2.5 s, the frame bar sits mid-picture from 2.95 to 3.3 s, snaps back at 3.42 s with two small rebounds; an orange light leak enters on the left from 4 to 5 s and steam vents from 5.3 s.
+- **Troubleshooting**　If it reads as whole-screen shake rather than film, the gate is moving too, so keep the outer frame perfectly still. If grain looks like a static texture, check that the seed changes every frame; if the slip is weak, offset more than a third of the picture height.
+- **Playback check**　Pause at 3.0 s for the black frame bar across the screen with picture above and below; between any two frames the metal plate and screws stay put while the image shifts a few pixels and the grain differs.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Film Grain and Gate Weave. Reference scene: A black-and-white photograph of a photographer leaning toward a tripod weaves gently inside a fixed film gate. Silver grain changes from frame to frame in the gray sky, and light occasionally leaks in along the gate edge.
-Implementation: Index grain by output pixel and frame number. Apply a separate low-frequency displacement to the film image and adjust the strengths independently.
-Timing: At 640 px wide, try about 1 px of slow weave. Resample the grain every frame and start luminance variation at roughly 3%. Lock the film gate to screen coordinates.
-Review: Grain preserves shadow detail, and the movement never exposes an unintended frame edge. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Film Grain and Gate Weave. Reference scene: In a sepia film with hand-tinted red, three passengers in tall hats wait on a platform while a steam locomotive approaches, stops and vents white steam. A screwed-down metal film gate frames the picture, with lit sprocket holes showing in slots on both sides.
+Implementation: Offset picture, frame bar and sprocket holes together as one strip, using slow noise plus a small per-frame jump, with a keyframed curve added for the slip; draw the gate as a separate static image last. Seed hash grain with the frame number and weight it toward midtones.
+Timing: The train decelerates into the station from 0 to 5.7 s. The film slips from 2.5 s, the frame bar sits mid-picture from 2.95 to 3.3 s, snaps back at 3.42 s with two small rebounds; an orange light leak enters on the left from 4 to 5 s and steam vents from 5.3 s.
+Review: Pause at 3.0 s for the black frame bar across the screen with picture above and below; between any two frames the metal plate and screws stay put while the image shifts a few pixels and the grain differs. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-137"></a>
@@ -4219,25 +4217,25 @@ Review: Grain preserves shadow detail, and the movement never exposes an uninten
 - **Perceptual effect**　Fast / Showy
 - **Use cases**　Action highlight / Music synchronization / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/137.mp4) · [HTML](atlas.en.html#entry-137)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/137.mp4) · [HTML](atlas.en.html#entry-137)
 
-- **In this clip**　Three earlier poses sampled at offsets of three, six and nine frames trail the sharp leading runner.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 137 --output out`
-- **Reference scene**　A side camera tracks a sprinter on a running track. Several exposures trail diagonally behind, each holding a different stride. The leading figure and toe remain sharp.
+- **In this clip**　The spring is 40 elliptical rings that transfer one after another from one step to the next, rising into an arch and tilting with the path. Every 0.17 s the whole pose is drawn to its own canvas and composited translucently, flashing when new and fading with age.
+- **Source**　[films/137/film.js](studio/films/137/film.js) · `node guide/kit/kit.mjs render studio/films/137 --force`
+- **Reference scene**　A rainbow plastic spring walks down a pale turquoise staircase step by step, lit hard from the upper left with its shadow on the wall. Translucent copies of earlier poses stay behind, and at the end the camera pulls back to show four rainbow arches in a chain.
 - **Uses or shot design**　Show a moving subject at several points in time within the same frame.
-- **Visual intent**　Keep the current runner in front, with exposures of different strides trailing along the track. Leave enough space between them to read the leg movements and direction of travel.
-- **Implementation**　Sample several earlier frames with diminishing weights. Isolate the subject with a mask when needed.
-- **Timing and parameters**　Keep the current pose sharp. Composite subject masks from 3, 6 and 9 frames earlier at roughly 45%, 25% and 12% opacity.
-- **Troubleshooting**　If it looks like four runners racing abreast, give the live pose more visual weight and remove the background from the older frames. The leading face and toe should be sharpest, with only one set of track lines.
-- **Playback check**　The temporal order is clear, and no afterimage carries over from the preceding shot.
+- **Visual intent**　The viewer first reads how a spring tumbles, then notices that each moment of the trip is still on screen, like a long multiple exposure. The final wide view sums up the whole journey.
+- **Implementation**　Write the pose as a pure function of hop number and progress, so an afterimage is just the same call at an earlier time. Draw each exposure opaque on an offscreen canvas and fade it as a whole so its own lines do not add up, and skip resting moments so copies do not pile into a solid.
+- **Timing and parameters**　Hops start at 0.3, 1.42, 2.48 and 3.52 s, each about a second long with a small wobble on landing, and exposures run from 0.5 to 4.5 s. The camera moves from following to the full view between 4.45 and 5.45 s, ending at 6 s.
+- **Troubleshooting**　If the frame turns to mush, space the exposures further apart or lower their opacity; if order is unclear, make new ones brighter and old ones fainter. If the subject blends into its trail, give it dark outlines and highlights and keep the copies as thin single strokes.
+- **Playback check**　At 2.95 s one solid spring is arching with faint copies of the previous hop to its left; at 5.6 s you should be able to count four arches and one resting spring.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Afterimages and Multiple Exposures. Reference scene: A side camera tracks a sprinter on a running track. Several exposures trail diagonally behind, each holding a different stride. The leading figure and toe remain sharp.
-Implementation: Sample several earlier frames with diminishing weights. Isolate the subject with a mask when needed.
-Timing: Keep the current pose sharp. Composite subject masks from 3, 6 and 9 frames earlier at roughly 45%, 25% and 12% opacity.
-Review: The temporal order is clear, and no afterimage carries over from the preceding shot. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Afterimages and Multiple Exposures. Reference scene: A rainbow plastic spring walks down a pale turquoise staircase step by step, lit hard from the upper left with its shadow on the wall. Translucent copies of earlier poses stay behind, and at the end the camera pulls back to show four rainbow arches in a chain.
+Implementation: Write the pose as a pure function of hop number and progress, so an afterimage is just the same call at an earlier time. Draw each exposure opaque on an offscreen canvas and fade it as a whole so its own lines do not add up, and skip resting moments so copies do not pile into a solid.
+Timing: Hops start at 0.3, 1.42, 2.48 and 3.52 s, each about a second long with a small wobble on landing, and exposures run from 0.5 to 4.5 s. The camera moves from following to the full view between 4.45 and 5.45 s, ending at 6 s.
+Review: At 2.95 s one solid spring is arching with faint copies of the previous hop to its left; at 5.6 s you should be able to count four arches and one resting spring. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-138"></a>
@@ -4249,25 +4247,25 @@ Review: The temporal order is clear, and no afterimage carries over from the pre
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Opening / Ending / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/138.mp4) · [HTML](atlas.en.html#entry-138)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/138.mp4) · [HTML](atlas.en.html#entry-138)
 
-- **In this clip**　An original illustration of a fictional astronaut feeds the main view, two detail crops and the five-color print.
-- **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 138 --output out`
-- **Reference scene**　An original illustration of a fictional astronaut turns into a five-color print from left to right. Close-ups show the same changes around the eyes, cheek and helmet.
+- **In this clip**　The robot is a ray-marched 3D object with extra passes for normal, depth and material id. A post shader maps luminance to five inks, ink, teal, vermilion, mustard and cream, with halftone dots at the transitions, and draws dark contours where id, normal or depth jumps between neighboring pixels.
+- **Source**　[films/138/film.js](studio/films/138/film.js) · `node guide/kit/kit.mjs render studio/films/138 --force`
+- **Reference scene**　A silver-blue wind-up tin robot stands against a vermilion paper backdrop, its key turning and arms swinging. A screen-printing squeegee sweeps from left to right and leaves a five-color poster behind it.
 - **Uses or shot design**　The picture resolves into poster-like color blocks or outlined comic-book forms.
-- **Visual intent**　Reduce the light and shadow on the astronaut's helmet and face to five broad color levels. Fine contours around the eyes, collar, and helmet rim preserve recognition.
-- **Implementation**　Reduce the number of tonal levels in a defined color space. Recover outlines from gradients or surface normals.
-- **Timing and parameters**　Hold the illustration for about half a second. Reveal the mapping over roughly three seconds. Test four cutoffs on the face and start with 1–2 pixel outlines.
-- **Troubleshooting**　If the face turns into a mask, move the two middle thresholds to separate the eye sockets from the cheeks, then suppress minor edges in the suit fabric. Both eyes and the helmet rim should remain identifiable at a reduced size.
-- **Playback check**　Gentle skin tones stay clean, and the thresholds preserve small subjects.
+- **Visual intent**　The viewer sees a solid glossy toy, then sees it flattened into a few colors and a black outline. As the light moves, the color boundaries move with it, showing they come from the shading.
+- **Implementation**　Split luminance at fixed thresholds and replace each band with a chosen color, giving red and yellow parts their own ramps by material id. For contours compare ids, normals and depth on two rings of neighbors and mix in ink by the share that differ; on the floor compare ids only.
+- **Timing and parameters**　The squeegee crosses from 0.95 to 2.65 s and five swatches pop up from 2.4 s. After 3 s the key light swings around the robot, the head turns twice, from 3.0 to 3.6 and 4.4 to 5.0 s, and the clip ends at 6 s.
+- **Troubleshooting**　Heavy black lines on the distant floor mean the depth threshold treats a grazing surface as an edge, so skip depth tests there. If the subject merges with the background, give the background its own ramp and keep the subject off that color. If bands look speckled, blur luminance slightly first.
+- **Playback check**　At 1.8 s the two sides of the squeegee should show the same robot in two styles with matching outlines; between 3.8 and 4.4 s the color blocks on the body should shift with the light.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Posterization and Contour Lines. Reference scene: An original illustration of a fictional astronaut turns into a five-color print from left to right. Close-ups show the same changes around the eyes, cheek and helmet.
-Implementation: Reduce the number of tonal levels in a defined color space. Recover outlines from gradients or surface normals.
-Timing: Hold the illustration for about half a second. Reveal the mapping over roughly three seconds. Test four cutoffs on the face and start with 1–2 pixel outlines.
-Review: Gentle skin tones stay clean, and the thresholds preserve small subjects. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Posterization and Contour Lines. Reference scene: A silver-blue wind-up tin robot stands against a vermilion paper backdrop, its key turning and arms swinging. A screen-printing squeegee sweeps from left to right and leaves a five-color poster behind it.
+Implementation: Split luminance at fixed thresholds and replace each band with a chosen color, giving red and yellow parts their own ramps by material id. For contours compare ids, normals and depth on two rings of neighbors and mix in ink by the share that differ; on the floor compare ids only.
+Timing: The squeegee crosses from 0.95 to 2.65 s and five swatches pop up from 2.4 s. After 3 s the key light swings around the robot, the head turns twice, from 3.0 to 3.6 and 4.4 to 5.0 s, and the clip ends at 6 s.
+Review: At 1.8 s the two sides of the squeegee should show the same robot in two styles with matching outlines; between 3.8 and 4.4 s the color blocks on the body should shift with the light. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-139"></a>
@@ -4279,25 +4277,25 @@ Review: Gentle skin tones stay clean, and the thresholds preserve small subjects
 - **Perceptual effect**　Focused / Lifelike
 - **Use cases**　Captions / Product showcase / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/139.mp4) · [HTML](atlas.en.html#entry-139)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/139.mp4) · [HTML](atlas.en.html#entry-139)
 
-- **In this clip**　A color-weighted centroid locates the red light on each frame. Ring, line and label follow that measurement.
-- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 139 --output out`
-- **Reference scene**　The camera moves across an old pump-station control cabinet, passing metal pipes, dial gauges, and warning lights. A callout's leader tip stays on the glowing center of the real red lamp.
+- **In this clip**　Counter, plates and sushi are a ray-marched 3D scene. For each frame seven samples of a material id buffer around the target measure how much the teapot covers it; when visible the plate center is projected to screen, when hidden it is extrapolated from the last screen velocity, then eased back over a few frames. The price is illustrative.
+- **Source**　[films/139/film.js](studio/films/139/film.js) · `node guide/kit/kit.mjs render studio/films/139 --force`
+- **Reference scene**　A small sushi bar with a curved conveyor, paper lanterns and a saffron curtain, with a teapot, cup and soy bottle in front. A teal box locks onto a salmon plate, its price tag follows along, and tracking is briefly lost behind the teapot.
 - **Uses or shot design**　Attach a sticker, arrow, or effect to a tracked feature in live-action footage.
-- **Visual intent**　Keep the leader tip pinned to the red light's center on the control cabinet. Leave a gap between the text and the light, with the connection still obvious as the camera tracks sideways.
-- **Implementation**　Track corners and log confidence. Reject outliers and reacquire or manually reinitialize the target after it leaves the frame.
-- **Timing and parameters**　Center the search window on the previous lamp position. Start with a window three lamp diameters wide and update the anchor from the centroid of the red pixels. Extrapolate briefly from the last velocity only when confidence drops.
-- **Troubleshooting**　If the leader jumps to other red parts, limit the search radius and reject regions whose area changes abruptly. Overlay the first, middle, and last frames. The tip should be less than one quarter of a lamp diameter from the center.
-- **Playback check**　The graphic stays registered after fast motion and occlusion. Its size is appropriate to the precision the track can support.
+- **Visual intent**　Show that the tag belongs to one plate rather than floating over the picture. Losing and regaining it shows that tracking keeps judging: it guesses when blind and corrects when it sees again.
+- **Implementation**　Project the tracked point with the same camera parameters used for rendering and scale the box by the projection factor. Read the rendered id buffer for occlusion instead of hard-coding times, and compute the whole track once at load so any frame can be drawn directly.
+- **Timing and parameters**　The box closes in from 0.5 s and the tag pops up at 0.95 s; around 2.8 s the teapot hides the plate and the box turns into a yellow dashed one, and near 3.7 s it locks again with a ring flash. Plates move at constant speed until 6 s.
+- **Troubleshooting**　A constant offset usually means the projection camera differs from the render camera or the vertical axis is flipped. If reacquiring jumps, ease toward the true position over a few frames; if the occlusion flag flickers, sample more points and use the ratio.
+- **Playback check**　At 1.8 s the crosshair should sit on the plate center; at 3.4 s the box should be dashed with changed tag text; at 4.1 s it should be back on the salmon plate rather than a neighbor.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Point-Tracked Labels. Reference scene: The camera moves across an old pump-station control cabinet, passing metal pipes, dial gauges, and warning lights. A callout's leader tip stays on the glowing center of the real red lamp.
-Implementation: Track corners and log confidence. Reject outliers and reacquire or manually reinitialize the target after it leaves the frame.
-Timing: Center the search window on the previous lamp position. Start with a window three lamp diameters wide and update the anchor from the centroid of the red pixels. Extrapolate briefly from the last velocity only when confidence drops.
-Review: The graphic stays registered after fast motion and occlusion. Its size is appropriate to the precision the track can support. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Point-Tracked Labels. Reference scene: A small sushi bar with a curved conveyor, paper lanterns and a saffron curtain, with a teapot, cup and soy bottle in front. A teal box locks onto a salmon plate, its price tag follows along, and tracking is briefly lost behind the teapot.
+Implementation: Project the tracked point with the same camera parameters used for rendering and scale the box by the projection factor. Read the rendered id buffer for occlusion instead of hard-coding times, and compute the whole track once at load so any frame can be drawn directly.
+Timing: The box closes in from 0.5 s and the tag pops up at 0.95 s; around 2.8 s the teapot hides the plate and the box turns into a yellow dashed one, and near 3.7 s it locks again with a ring flash. Plates move at constant speed until 6 s.
+Review: At 1.8 s the crosshair should sit on the plate center; at 3.4 s the box should be dashed with changed tag text; at 4.1 s it should be back on the salmon plate rather than a neighbor. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-140"></a>
@@ -4339,25 +4337,25 @@ Review: The four corners and straight lines align. A hand crossing the screen st
 - **Perceptual effect**　Spatial depth / Lifelike / High contrast
 - **Use cases**　Product showcase / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/141.mp4) · [HTML](atlas.en.html#entry-141)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/141.mp4) · [HTML](atlas.en.html#entry-141)
 
-- **In this clip**　Both panes use the same moving plaza. The bronze loop and its shadow follow the paving in the right pane.
-- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 141 --output out`
-- **Reference scene**　Two synchronized views move across a stone-paved plaza. A twisted bronze ring appears only at right. Its base stays on the same paving joint as the buildings, sculpture, and near ground move at different speeds.
+- **In this clip**　The roof, the city and the rocket are ray-marched frame by frame through one virtual camera, with a low sun casting every shadow the same way. Forty-three fixed 3D points are projected each frame as tracking boxes and locators, and they go dark when the rocket hides them. The wipe renders a second plate without the rocket from the same camera and overlays a wireframe built from the same dimensions.
+- **Source**　[films/141/film.js](studio/films/141/film.js) · `node guide/kit/kit.mjs render studio/films/141 --force`
+- **Reference scene**　A rooftop at dusk, filmed by a handheld camera circling the empty deck. Tracking points grab paving joints, wall corners and distant towers, a ground grid spreads from the origin, and a small red-and-white rocket lands on three solved foot rings. A wipe reveals the empty roof with a wireframe on the left and the final shot on the right, then an orange cat peeks out of the porthole.
 - **Uses or shot design**　A virtual object appears grounded in the filmed scene, with parallax consistent with the camera move.
-- **Visual intent**　Use the unobstructed plaza at left for reference. The base of the bronze sculpture at right must stay on the same paving stone while camera movement naturally changes its alignment with the distant architecture.
-- **Implementation**　Solve the camera and scene from static features, then match the focal length, ground plane and physical scale.
-- **Timing and parameters**　Define the ground scale, origin and up direction. Render the sculpture through the solved plate camera for each frame. Check contact points and shadow direction at the beginning, middle and end of the shot.
-- **Troubleshooting**　If the sculpture seems to slide with the camera, project the four corners of its base back onto ground reference lines. Correct the camera solve or ground plane before adjusting the shadow. On three sampled frames the same paving joint should still meet the base.
-- **Playback check**　Near and distant objects show the correct relative parallax, and the inserted object stays anchored.
+- **Visual intent**　Small boxes seize corners across the roof, leaving long trails up close and barely moving far away. A grid and three axes settle onto the ground, the rocket comes down, and its feet stay planted inside their rings however the camera circles or shakes.
+- **Implementation**　Solve the camera for every frame and the ground plane from static features, then set the origin, scale and up direction. Place the virtual object only in that solved space, render it through the per-frame camera, and match sun direction, contact shadows and foreground occlusion. Use a wipe to compare the plate plus wireframe with the final composite.
+- **Timing and parameters**　Seven seconds. Tracking points pop in from 0.06 to 1.2 s. From 1.2 to 2.15 s they become 3D locators while a grid at 1.2 m tile spacing grows to a 10.5 m radius. The rocket decelerates from 17 m between 1.55 and 3.45 s, then settles on its legs as the camera jolts and a dust ring rolls out. The wipe enters, holds half a second and retreats between 4.45 and 6.02 s, and the cat appears at 6.1 s. The camera swings from −25° to 19° while closing from 17 m to 13.3 m.
+- **Troubleshooting**　If the object seems to skate, first check that the grid lines stay on the same paving joints in every frame, and fix the camera before touching the shadow. Tracking marks, grid, object and wireframe must share one set of camera values, including handheld shake and the landing jolt. Keep both sides of the wipe at the same exposure or they look like two different shots.
+- **Playback check**　Compare 2.0, 3.6 and 6.8 s: each locator should stay on its corner, and after touchdown all three feet should stay inside their rings. At 5.3 s the wireframe should line up with the rendered hull and feet.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 138-frame shot at 24 fps (1280 × 720) using 3D Camera Matchmoving. Reference scene: Two synchronized views move across a stone-paved plaza. A twisted bronze ring appears only at right. Its base stays on the same paving joint as the buildings, sculpture, and near ground move at different speeds.
-Implementation: Solve the camera and scene from static features, then match the focal length, ground plane and physical scale.
-Timing: Define the ground scale, origin and up direction. Render the sculpture through the solved plate camera for each frame. Check contact points and shadow direction at the beginning, middle and end of the shot.
-Review: Near and distant objects show the correct relative parallax, and the inserted object stays anchored. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using 3D Camera Matchmoving. Reference scene: A rooftop at dusk, filmed by a handheld camera circling the empty deck. Tracking points grab paving joints, wall corners and distant towers, a ground grid spreads from the origin, and a small red-and-white rocket lands on three solved foot rings. A wipe reveals the empty roof with a wireframe on the left and the final shot on the right, then an orange cat peeks out of the porthole.
+Implementation: Solve the camera for every frame and the ground plane from static features, then set the origin, scale and up direction. Place the virtual object only in that solved space, render it through the per-frame camera, and match sun direction, contact shadows and foreground occlusion. Use a wipe to compare the plate plus wireframe with the final composite.
+Timing: Seven seconds. Tracking points pop in from 0.06 to 1.2 s. From 1.2 to 2.15 s they become 3D locators while a grid at 1.2 m tile spacing grows to a 10.5 m radius. The rocket decelerates from 17 m between 1.55 and 3.45 s, then settles on its legs as the camera jolts and a dust ring rolls out. The wipe enters, holds half a second and retreats between 4.45 and 6.02 s, and the cat appears at 6.1 s. The camera swings from −25° to 19° while closing from 17 m to 13.3 m.
+Review: Compare 2.0, 3.6 and 6.8 s: each locator should stay on its corner, and after touchdown all three feet should stay inside their rings. At 5.3 s the wireframe should line up with the rendered hull and feet. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-142"></a>
@@ -4369,25 +4367,25 @@ Review: Near and distant objects show the correct relative parallax, and the ins
 - **Perceptual effect**　Lifelike / High contrast
 - **Use cases**　Talking heads and interviews / Narrative shot / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/142.mp4) · [HTML](atlas.en.html#entry-142)
+- **Media**　1280 × 720 · 24 fps · 151 frames · silent · [MP4](media/142.mp4) · [HTML](atlas.en.html#entry-142)
 
-- **In this clip**　A green-screen matte and edge spill correction reveal the spaces between the bird’s toes as the boundary passes.
-- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 142 --output out`
-- **Reference scene**　A robin perches on a branch against studio green. The green screen gives way to a misty habitat. Distant mountains show between fine feathers and toes while the orange-red breast retains its original color.
+- **In this clip**　Every pixel is keyed from the green-screen frame: the matte keeps fine filaments semi-transparent and despill leaves the head clean white.
+- **Source**　[films/142/film.js](studio/films/142/film.js) · `node guide/kit/kit.mjs render studio/films/142 --force`
+- **Reference scene**　A dandelion clock on a green screen wipes to its matte, then into a sunny meadow; a loupe shows the green fringe being removed before a gust carries the seeds away.
 - **Uses or shot design**　Isolate a person against a colored screen and place them over a new background.
-- **Visual intent**　The misty habitat should show through narrow gaps between feathers. Keep the feather tips translucent while retaining the original color and solidity of the bird's belly and beak.
-- **Implementation**　Estimate alpha in an appropriate color space. Treat spill, hair and semitransparent edges before compositing the foreground.
-- **Timing and parameters**　Hold the green-screen view for about 0.5 seconds. Sample the subject, the feather fringe and the background to establish opaque, soft-edge and transparent regions. Despill any residual green locally at the feather edges.
-- **Troubleshooting**　If the plumage looks clipped or has a green fringe, inspect the matte over both pure black and pure white. Restore fine feather transparency before despilling. The tips should remain soft on both backgrounds.
-- **Playback check**　Hair retains its fine edges. Check both bright and dark backgrounds for residual green fringes.
+- **Visual intent**　Hair and translucent edges are the hard part of keying, so inspect the matte first and then the fringe over the new background.
+- **Implementation**　Alpha comes from the green excess G−max(R,B) relative to a clean plate; background colour is subtracted from soft edges, then green is capped at red and blue with luminance restored.
+- **Timing and parameters**　Matte wipe at 0.6 s, background swap at 2.05 s, despill loupe at 3.05 s, wind at 4.05 s.
+- **Troubleshooting**　The leaves and stem are green themselves, so anything below half the plate's green excess is treated as solid.
+- **Playback check**　Leaves and stem should be solid white in the matte and filaments grey; no green should remain on the edges after compositing.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 132-frame shot at 24 fps (1280 × 720) using Green-Screen Keying and Despill. Reference scene: A robin perches on a branch against studio green. The green screen gives way to a misty habitat. Distant mountains show between fine feathers and toes while the orange-red breast retains its original color.
-Implementation: Estimate alpha in an appropriate color space. Treat spill, hair and semitransparent edges before compositing the foreground.
-Timing: Hold the green-screen view for about 0.5 seconds. Sample the subject, the feather fringe and the background to establish opaque, soft-edge and transparent regions. Despill any residual green locally at the feather edges.
-Review: Hair retains its fine edges. Check both bright and dark backgrounds for residual green fringes. Deliver runnable code and the rendered MP4.
+Create a 151-frame shot at 24 fps (1280 × 720) using Green-Screen Keying and Despill. Reference scene: A dandelion clock on a green screen wipes to its matte, then into a sunny meadow; a loupe shows the green fringe being removed before a gust carries the seeds away.
+Implementation: Alpha comes from the green excess G−max(R,B) relative to a clean plate; background colour is subtracted from soft edges, then green is capped at red and blue with luminance restored.
+Timing: Matte wipe at 0.6 s, background swap at 2.05 s, despill loupe at 3.05 s, wind at 4.05 s.
+Review: Leaves and stem should be solid white in the matte and filaments grey; no green should remain on the edges after compositing. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-143"></a>
@@ -4399,25 +4397,25 @@ Review: Hair retains its fine edges. Check both bright and dark backgrounds for 
 - **Perceptual effect**　Spatial depth / High contrast
 - **Use cases**　Captions / Narrative shot / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/143.mp4) · [HTML](atlas.en.html#entry-143)
+- **Media**　1280 × 720 · 24 fps · 163 frames · silent · [MP4](media/143.mp4) · [HTML](atlas.en.html#entry-143)
 
-- **In this clip**　A high-contrast arrow replaces the sign graphics. The left pane shows the hiker’s moving foreground mask.
-- **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 143 --output out`
-- **Reference scene**　A hiker in an orange jacket passes a mileage sign on a mountain-lake trail. The shoulder and back obscure the lettering first, then the swinging arm and lower leg. The left view shows the actual foreground silhouette in sync.
+- **In this clip**　Points trace the boom, stick and bucket into a matte that cuts the balloon layer, leaving it visible through the gaps beside the hydraulic rams.
+- **Source**　[films/143/film.js](studio/films/143/film.js) · `node guide/kit/kit.mjs render studio/films/143 --force`
+- **Reference scene**　A yellow excavator digs under an overcast sky; a striped hot-air balloon first sits on top of its arm, then drops behind it once the outline is traced.
 - **Uses or shot design**　A moving foreground object correctly hides part of a composited layer as it passes.
-- **Visual intent**　Have the hiker's shoulder, arm, and leg obscure the mileage label in sequence. The white outline on the left identifies which body part covers each area of text.
-- **Implementation**　Keyframe the silhouette manually and propagate it with tracking. Correct frames with changing topology or fast motion separately.
-- **Timing and parameters**　Mark the outline when the subject enters the sign, at maximum overlap and on exit. For fast limbs, add a control position every 2–3 frames. Use wider keyframe spacing for the torso.
-- **Troubleshooting**　If letters leak through the hiker's cuff, correct the mask on the frame with the greatest overlap and check a frame on either side. Lettering should show through the gap between the arms and be fully hidden under the sleeve.
-- **Playback check**　Check the front-to-back order and match the matte edge to the motion blur in the footage.
+- **Visual intent**　To place an element behind a moving foreground, that foreground has to be traced frame by frame and used as the occluder.
+- **Implementation**　Outline points are projected every frame into polygons and thick ram strokes, accumulated four times across the shutter for motion blur, then subtracted from the balloon.
+- **Timing and parameters**　Points land from 1.25 to 2.7 s, the matte spreads along the arm at 2.95 s, the bucket bites at 4.4 s and lifts at 5.2 s.
+- **Troubleshooting**　The matte includes both side faces and the rounded ram ends, otherwise balloon colour leaks along the edges.
+- **Playback check**　Gaps should show what is behind, no balloon fringe on bucket or rams, and the matte must not lag during fast moves.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 138-frame shot at 24 fps (1280 × 720) using Rotoscoping and Holdout Mattes. Reference scene: A hiker in an orange jacket passes a mileage sign on a mountain-lake trail. The shoulder and back obscure the lettering first, then the swinging arm and lower leg. The left view shows the actual foreground silhouette in sync.
-Implementation: Keyframe the silhouette manually and propagate it with tracking. Correct frames with changing topology or fast motion separately.
-Timing: Mark the outline when the subject enters the sign, at maximum overlap and on exit. For fast limbs, add a control position every 2–3 frames. Use wider keyframe spacing for the torso.
-Review: Check the front-to-back order and match the matte edge to the motion blur in the footage. Deliver runnable code and the rendered MP4.
+Create a 163-frame shot at 24 fps (1280 × 720) using Rotoscoping and Holdout Mattes. Reference scene: A yellow excavator digs under an overcast sky; a striped hot-air balloon first sits on top of its arm, then drops behind it once the outline is traced.
+Implementation: Outline points are projected every frame into polygons and thick ram strokes, accumulated four times across the shutter for motion blur, then subtracted from the balloon.
+Timing: Points land from 1.25 to 2.7 s, the matte spreads along the arm at 2.95 s, the bucket bites at 4.4 s and lifts at 5.2 s.
+Review: Gaps should show what is behind, no balloon fringe on bucket or rams, and the matte must not lag during fast moves. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-144"></a>
@@ -4641,25 +4639,25 @@ Review: The picture and speech can still be matched phrase by phrase through slo
 - **Perceptual effect**　Rhythmic / High impact / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 150 frames · audio · [MP4](media/151.mp4) · [HTML](atlas.en.html#entry-151)
+- **Media**　1280 × 720 · 24 fps · 180 frames · audio · [MP4](media/151.mp4) · [HTML](atlas.en.html#entry-151)
 
-- **In this clip**　Instrument entrances and the energy envelope expand the lighting across the original stage. Drum accents add shorter flashes.
-- **Source**　[music.js](studio/music.js) · `python3 studio/make.py 151 --output out`
-- **Reference scene**　A soloist begins in a single warm pool of light. The bass entry lights the bassist at center stage. On the drum downbeat, the rig brightens from the center outward and the full bank of lights sweeps across the stage front and the audience.
+- **In this clip**　One cue sheet drives both the soundtrack and the picture: each nozzle reads its on switch and jet height over time, and about 300,000 droplets follow parabolas computed from the frame time. Water and wet paving reflect the lights while a single take pulls back twice.
+- **Source**　[films/151/film.js](studio/films/151/film.js) · `node guide/kit/kit.mjs render studio/films/151 --force`
+- **Reference scene**　In an old town square at blue hour, a child in a yellow raincoat tosses a coin into a fountain and the solo raises a single golden jet. The bass spreads a ring of crimson arches, then the drums set off blue jets and searchlights around the whole basin, peaking on the last hit.
 - **Uses or shot design**　Increase the scale of the space, the number of layers, or the particle display as the verse develops into the chorus.
-- **Visual intent**　Give the solo, bass part, and drums a distinct layer of light or motion each. The stage should be fullest in the ensemble passage. Listeners should be able to identify the corresponding changes in the soundtrack alone.
-- **Implementation**　Write a cue sheet for section boundaries and fills. Use it to control shot density and the upper limit of effect intensity.
-- **Timing and parameters**　Mark two instrumental entrances in a four-second musical phrase. Begin with a single solo spotlight, spread the base lighting over about 0.3 seconds at the bass entrance, and introduce beat-driven movement when the drums arrive.
-- **Troubleshooting**　If the stage seems to brighten at a constant rate throughout, align each visual layer's entrance with the actual change in instrumentation and leave some areas dark early on. Rewind to each entry point and identify the new visual layer.
-- **Playback check**　At normal speed, the sections should feel distinct in scale or intensity, with room to breathe before the climax.
+- **Visual intent**　The eye first catches the coin and one jet rising with the melody, then watches a crimson ring and a wall of blue water join in turn, so the spectacle visibly steps up with each instrument.
+- **Implementation**　Write section entries, notes and drum hits into one table that supplies the timing for both sound and picture. Give each part its own emitter group, color and motion. Read height at the current time and the on switch at each droplet's birth time, so water already in the air finishes falling after a nozzle shuts off.
+- **Timing and parameters**　Over 7.5 seconds: solo at 0.5 s, bass at 2.5 s filling its ring in about 0.3 s, a 0.4-second hush from 4.08 s, drums at 4.5 s and a final hit at 6.5 s. The solo jet starts near 3 m and follows pitch, the bass ring kicks on every note, outer jets alternate on the kick drum, and the camera takes 0.6 to 0.75 s to pull back at each major entry.
+- **Troubleshooting**　If the three sections only seem to get brighter, give each part its own ring and color, keep a ring completely off before its entry, and step the loudness by section without normalizing it flat. If the climax turns into a white mass, lower the brightness of each droplet first.
+- **Playback check**　Pause at 1.5, 3.5 and 5.5 s and count one, two, then three or more groups of water. Around 4.4 s both picture and sound should shrink noticeably before the drum hit suddenly opens the scene up.
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 150-frame shot at 24 fps (1280 × 720) using Musical Section Cues and Energy Buildup. Reference scene: A soloist begins in a single warm pool of light. The bass entry lights the bassist at center stage. On the drum downbeat, the rig brightens from the center outward and the full bank of lights sweeps across the stage front and the audience.
-Implementation: Write a cue sheet for section boundaries and fills. Use it to control shot density and the upper limit of effect intensity.
-Timing: Mark two instrumental entrances in a four-second musical phrase. Begin with a single solo spotlight, spread the base lighting over about 0.3 seconds at the bass entrance, and introduce beat-driven movement when the drums arrive.
-Review: At normal speed, the sections should feel distinct in scale or intensity, with room to breathe before the climax. Deliver runnable code and the rendered MP4.
+Create a 180-frame shot at 24 fps (1280 × 720) using Musical Section Cues and Energy Buildup. Reference scene: In an old town square at blue hour, a child in a yellow raincoat tosses a coin into a fountain and the solo raises a single golden jet. The bass spreads a ring of crimson arches, then the drums set off blue jets and searchlights around the whole basin, peaking on the last hit.
+Implementation: Write section entries, notes and drum hits into one table that supplies the timing for both sound and picture. Give each part its own emitter group, color and motion. Read height at the current time and the on switch at each droplet's birth time, so water already in the air finishes falling after a nozzle shuts off.
+Timing: Over 7.5 seconds: solo at 0.5 s, bass at 2.5 s filling its ring in about 0.3 s, a 0.4-second hush from 4.08 s, drums at 4.5 s and a final hit at 6.5 s. The solo jet starts near 3 m and follows pitch, the bass ring kicks on every note, outer jets alternate on the kick drum, and the camera takes 0.6 to 0.75 s to pull back at each major entry.
+Review: Pause at 1.5, 3.5 and 5.5 s and count one, two, then three or more groups of water. Around 4.4 s both picture and sound should shrink noticeably before the drum hit suddenly opens the scene up. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-152"></a>
@@ -4703,27 +4701,27 @@ Review: Check frame by frame that each second-generation spark first appears at 
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/153.mp4) · [HTML](atlas.en.html#entry-153)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/153.mp4) · [HTML](atlas.en.html#entry-153)
 
-- **In this clip**　Both panes share the same waterfall plate. The right palette advances once every three frames while both color tables stay visible.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 153 --output out`
-- **Reference scene**　Two moonlit canyon views share pixel-identical cliffs and pines. In the right view, the cyan and white palette entries on the waterfall cycle frame by frame, sending water down through a fixed opening in the cliff. The left view retains the original frame.
+- **In this clip**　The whole picture stores only palette indices. The two fountains are pixel-identical but each uses its own run of six indices. Once switched on, the right run rotates its colors one slot every 3 frames and nothing else changes.
+- **Source**　[films/153/film.js](studio/films/153/film.js) · `node guide/kit/kit.mjs render studio/films/153 --force`
+- **Reference scene**　In a pixel-art pastry shop, two chocolate fountains stand side by side. A finger presses the switch on the right one and chocolate starts pouring down its tiers, then a magnifier slides in to enlarge a few pixels of the curtain.
 - **Uses or shot design**　Cycle one indexed image to animate flowing water, a conveyor, or chasing lights in a short pixel-art loop.
-- **Visual intent**　Keep the left canyon still as a reference. On the right, only the bright bands in the waterfall should travel downward. Pixel boundaries along the water, cliffs, and moon should all confirm that the composition is fixed.
-- **Implementation**　Store a palette index for each pixel. Reserve a contiguous palette range for the moving region. Cycle the lookup offset for that range by frame number and leave the remaining indices unchanged.
-- **Timing and parameters**　Start with 4–6 water colors. Arrange bright and dark bands in flow order and rotate the lookup by one slot every 3 frames. A complete cycle must return exactly to the starting colors.
-- **Troubleshooting**　If the cliffs flicker or the water rises, assign the waterfall its own group of palette colors and recheck the index order. Overlay the difference between two frames. Changes should stay inside the waterfall, with the bright bands stepping downward.
-- **Playback check**　Pause and compare the two images. The edges of the cliffs and water channel should stay aligned. Across a full cycle, the water pattern must flow continuously in one direction while the background colors hold steady.
+- **Visual intent**　The viewer sees one fountain flow while the other stays still, then learns from the swatches and magnifier that no pixel moves: colors are being passed along the index numbers.
+- **Implementation**　Store one palette index per pixel and reserve a separate run for the liquid, numbered in the direction of fall. Each frame, derive an offset from the frame number, change only the lookup for that run, and color the whole image from the table. Let the magnifier read the same index image.
+- **Timing and parameters**　Over 6 seconds: switch at 0.45 s, then one palette step every 3 frames with an 18-frame cycle. The magnifier slides in at 2 s and holds to the end.
+- **Troubleshooting**　If the walls or metal flicker, they share indices with the liquid, so give the liquid its own range. If the liquid seems to climb, reverse the rotation or check that indices increase in the direction of fall.
+- **Playback check**　Overlaying frames before and after the switch should show changes only inside the right fountain's liquid. Numbers in the magnifier stay fixed while colors shift one slot every 3 frames and fully repeat after 18.
 
 Research references · [Douyin video · Section 13](https://www.douyin.com/video/7702012321824064881) · [Source and classification review](references/research.en.html#new-153)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Indexed Palette Cycling. Reference scene: Two moonlit canyon views share pixel-identical cliffs and pines. In the right view, the cyan and white palette entries on the waterfall cycle frame by frame, sending water down through a fixed opening in the cliff. The left view retains the original frame.
-Implementation: Store a palette index for each pixel. Reserve a contiguous palette range for the moving region. Cycle the lookup offset for that range by frame number and leave the remaining indices unchanged.
-Timing: Start with 4–6 water colors. Arrange bright and dark bands in flow order and rotate the lookup by one slot every 3 frames. A complete cycle must return exactly to the starting colors.
-Review: Pause and compare the two images. The edges of the cliffs and water channel should stay aligned. Across a full cycle, the water pattern must flow continuously in one direction while the background colors hold steady. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Indexed Palette Cycling. Reference scene: In a pixel-art pastry shop, two chocolate fountains stand side by side. A finger presses the switch on the right one and chocolate starts pouring down its tiers, then a magnifier slides in to enlarge a few pixels of the curtain.
+Implementation: Store one palette index per pixel and reserve a separate run for the liquid, numbered in the direction of fall. Each frame, derive an offset from the frame number, change only the lookup for that run, and color the whole image from the table. Let the magnifier read the same index image.
+Timing: Over 6 seconds: switch at 0.45 s, then one palette step every 3 frames with an 18-frame cycle. The magnifier slides in at 2 s and holds to the end.
+Review: Overlaying frames before and after the switch should show changes only inside the right fountain's liquid. Numbers in the magnifier stay fixed while colors shift one slot every 3 frames and fully repeat after 18. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-154"></a>
@@ -4735,27 +4733,27 @@ Review: Pause and compare the two images. The edges of the cliffs and water chan
 - **Perceptual effect**　Spatial depth / Focused / High contrast
 - **Use cases**　Opening / Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/154.mp4) · [HTML](atlas.en.html#entry-154)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/154.mp4) · [HTML](atlas.en.html#entry-154)
 
-- **In this clip**　Dial marks, pointers and rings are projected back to different depths from the alignment view. They separate again as the camera passes.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 154 --output out`
-- **Reference scene**　Suspended brass fragments appear scattered in depth from the side. As the camera reaches the center of the gallery, metal arcs and an eight-point needle align into a complete compass, then separate again beyond that viewpoint.
+- **In this clip**　All architecture stays fixed. A depth map is recorded from the alignment viewpoint, and while shading, each surface point is reprojected into that view, where the balloon is drawn as a flat figure and applied only to surfaces that viewpoint can see.
+- **Source**　[films/154/film.js](studio/films/154/film.js) · `node guide/kit/kit.mjs render studio/films/154 --force`
+- **Reference scene**　In a whitewashed Mediterranean courtyard at noon, random-looking patches of red, yellow and blue paint cover steps, pillars and a beam. As the camera moves to the front, they lock into one huge hot-air balloon, then break apart again.
 - **Uses or shot design**　The figure resolves only from a chosen viewpoint. Use it to reveal a title, present a spatial installation, or explain perspective projection.
-- **Visual intent**　From the side, the compass fragments should occupy visibly different depths. At the alignment viewpoint, the outer ring and eight-point needle should close into one figure together, then separate again as the camera moves on.
-- **Implementation**　Draw the complete outline from a chosen camera position. Place its vertices at different depths along the camera rays. Lock the fragments in world space and move the camera laterally through the alignment view.
-- **Timing and parameters**　Start with near, middle and far layers. Move the camera from about −18° to +18°, holding the aligned 0° view for 4–6 frames. Use that view to back-project each fragment.
-- **Troubleshooting**　If the aligned ring still has gaps, lock the camera at the alignment viewpoint, correct both ends of each segment, and only then adjust the lateral move. The ring should be closed on the alignment frame. A shift of a few degrees should reveal the gaps between layers.
-- **Playback check**　On the alignment frame, check that the ring closes and the needle segments meet. Scrub to either side along the camera path: the segments should drift apart in opposite directions.
+- **Visual intent**　Scattered color makes the viewer curious, the balloon is recognized the instant it closes, and moving away reveals one picture spread over surfaces at different depths.
+- **Implementation**　Choose the alignment camera and use its projection matrix as a projector. Draw the full figure in that 2D frame with distance functions, sample it per surface point and test occlusion against the depth map. Move the real camera along an arc with zero speed at the alignment point.
+- **Timing and parameters**　Over 6.2 seconds: start near −18 degrees, reach alignment at 2.75 s, hold about 7 frames, then swing to about +18 degrees. Ease in and out so the approach to closure is slow.
+- **Troubleshooting**　Seams at alignment usually come from too small a depth bias or grazing projection, so increase the bias with the viewing angle. If the side view shows little separation, spread the surfaces in depth and put a near pillar across the middle of the figure.
+- **Playback check**　On the alignment frame the outline should be one closed line. Scrub a few frames either way and the piece on the near pillar should shift against the back wall in one direction.
 
 Research references · [Douyin video · Section 11](https://www.douyin.com/video/7702012321824064881) · [Source and classification review](references/research.en.html#new-154)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 138-frame shot at 24 fps (1280 × 720) using Anamorphic Alignment. Reference scene: Suspended brass fragments appear scattered in depth from the side. As the camera reaches the center of the gallery, metal arcs and an eight-point needle align into a complete compass, then separate again beyond that viewpoint.
-Implementation: Draw the complete outline from a chosen camera position. Place its vertices at different depths along the camera rays. Lock the fragments in world space and move the camera laterally through the alignment view.
-Timing: Start with near, middle and far layers. Move the camera from about −18° to +18°, holding the aligned 0° view for 4–6 frames. Use that view to back-project each fragment.
-Review: On the alignment frame, check that the ring closes and the needle segments meet. Scrub to either side along the camera path: the segments should drift apart in opposite directions. Deliver runnable code and the rendered MP4.
+Create a 149-frame shot at 24 fps (1280 × 720) using Anamorphic Alignment. Reference scene: In a whitewashed Mediterranean courtyard at noon, random-looking patches of red, yellow and blue paint cover steps, pillars and a beam. As the camera moves to the front, they lock into one huge hot-air balloon, then break apart again.
+Implementation: Choose the alignment camera and use its projection matrix as a projector. Draw the full figure in that 2D frame with distance functions, sample it per surface point and test occlusion against the depth map. Move the real camera along an arc with zero speed at the alignment point.
+Timing: Over 6.2 seconds: start near −18 degrees, reach alignment at 2.75 s, hold about 7 frames, then swing to about +18 degrees. Ease in and out so the approach to closure is slow.
+Review: On the alignment frame the outline should be one closed line. Scrub a few frames either way and the piece on the near pillar should shift against the back wall in one direction. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-155"></a>
@@ -4769,25 +4767,25 @@ Review: On the alignment frame, check that the ring closes and the needle segmen
 - **Frame method**　A · Input analysis
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/155.mp4) · [HTML](atlas.en.html#entry-155)
 
-- **In this clip**　The original hand motion cues three particle configurations and the forward movement of a lake photograph.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 155 --output out`
-- **Reference scene**　A pine tree made of light particles hangs over a dark workbench. An open palm spreads its needles into a spherical shell, a pinch brings forward a mountain-lake photograph, and releasing the hand draws the same particles back into a tree.
+- **In this clip**　The joint trajectory is predefined. Each frame measures thumb-to-index distance and finger spread, uses separate enter and exit thresholds for the pinch and switches only after 3 stable frames. All three target layouts for the 6,000 beads are precomputed.
+- **Source**　[films/155/film.js](studio/films/155/film.js) · `node guide/kit/kit.mjs render studio/films/155 --force`
+- **Reference scene**　In a mustard-yellow studio, a wooden artist's hand gestures on the right while a tree of glass beads floats on the left. An open palm turns it into a spherical shell, a pinch assembles a mountain-lake photograph and pushes it forward, and release restores the tree.
 - **Uses or shot design**　Hand gestures control the particle formation and photo selection in an interactive exhibit or album. This clip composites a hand in the foreground and uses predetermined open-palm, pinch, and release cues to change states.
-- **Visual intent**　An open palm produces a spherical shell, a pinch brings a photograph forward, and releasing the hand draws the particles back into a tree. Keep the gesture in the same frame so viewers can connect cause and effect.
-- **Implementation**　Save a gesture for each frame or use a prerecorded trajectory. Give open-hand and pinch states separate entry and exit thresholds. Switch only after several stable frames, then interpolate each particle from its current position.
-- **Timing and parameters**　Try 3 stable frames before changing state. Interpolate from tree to spherical shell in about 0.45 seconds. Push the photo forward for about 0.35 seconds after the pinch, then gather the particles again on release.
-- **Troubleshooting**　If a single pinch makes the picture switch repeatedly, set different thresholds for entering and leaving the pinched state and hold through brief detection errors. A held gesture should trigger only once, and the treetop should still be recognizable after the return.
-- **Playback check**　Slowly replay the input near the threshold. A single gesture should produce only one switch. Replaying the same trajectories should select the same photo at the same time.
+- **Visual intent**　The viewer sees the hand move and the beads respond, and can read from the joint overlay and distance curve exactly when each switch is triggered.
+- **Implementation**　Build a per-frame state sequence and record each switch time. Interpolate every bead from the previous layout to the current one with a slightly staggered start and a curved path, and cross-fade its color toward the matching photo pixel.
+- **Timing and parameters**　Over 6 seconds: open palm at 0.8 s with a 0.45-second move to the shell, pinch at 2.55 s with the photo pushing forward in about 0.35 s and holding, release at 4.15 s with about 0.6 s back to the tree.
+- **Troubleshooting**　If one pinch triggers repeatedly, widen the gap between enter and exit thresholds and require several frames. If the tree loses its shape after returning, separate its tiers with a clear change in radius.
+- **Playback check**　Where the distance curve crosses a threshold, the state label should change exactly once, and replaying the same trajectory should switch on identical frames.
 
 Research references · [Douyin video · Gesture-controlled particle tree](https://www.douyin.com/video/7710044873190180777) · [Source and classification review](references/research.en.html#new-155)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Gesture-Controlled Particle States. Reference scene: A pine tree made of light particles hangs over a dark workbench. An open palm spreads its needles into a spherical shell, a pinch brings forward a mountain-lake photograph, and releasing the hand draws the same particles back into a tree.
-Implementation: Save a gesture for each frame or use a prerecorded trajectory. Give open-hand and pinch states separate entry and exit thresholds. Switch only after several stable frames, then interpolate each particle from its current position.
-Timing: Try 3 stable frames before changing state. Interpolate from tree to spherical shell in about 0.45 seconds. Push the photo forward for about 0.35 seconds after the pinch, then gather the particles again on release.
-Review: Slowly replay the input near the threshold. A single gesture should produce only one switch. Replaying the same trajectories should select the same photo at the same time. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Gesture-Controlled Particle States. Reference scene: In a mustard-yellow studio, a wooden artist's hand gestures on the right while a tree of glass beads floats on the left. An open palm turns it into a spherical shell, a pinch assembles a mountain-lake photograph and pushes it forward, and release restores the tree.
+Implementation: Build a per-frame state sequence and record each switch time. Interpolate every bead from the previous layout to the current one with a slightly staggered start and a curved path, and cross-fade its color toward the matching photo pixel.
+Timing: Over 6 seconds: open palm at 0.8 s with a 0.45-second move to the shell, pinch at 2.55 s with the photo pushing forward in about 0.35 s and holding, release at 4.15 s with about 0.6 s back to the tree.
+Review: Where the distance curve crosses a threshold, the state label should change exactly once, and replaying the same trajectory should switch on identical frames. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-156"></a>
@@ -4799,27 +4797,27 @@ Review: Slowly replay the input near the threshold. A single gesture should prod
 - **Perceptual effect**　Lifelike / Layered reveal
 - **Use cases**　Tutorial / Narrative shot / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/156.mp4) · [HTML](atlas.en.html#entry-156)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/156.mp4) · [HTML](atlas.en.html#entry-156)
 
-- **In this clip**　A moving snow layer follows the carriage roof. Clumps break from the rear edge as the vehicle pulls away.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 156 --output out`
-- **Reference scene**　A thin edge of snow gradually thickens on the roof of a dark green narrow-gauge cart. When the cart pulls sharply away from the platform, the snow slides backward, breaks into clumps, and falls beside the track.
+- **In this clip**　Snow depth is stored on a grid in the canopy's own coordinates and the canopy is pre-divided into 48 pieces. At its release time each piece is removed from the cover while a thick slab built from the same grid is launched along the spin direction and turns into crumbs on landing.
+- **Source**　[films/156/film.js](studio/films/156/film.js) · `node guide/kit/kit.mjs render studio/films/156 --force`
+- **Reference scene**　In an overcast snowy garden, a mittened hand holds a red oil-paper umbrella that slowly turns white under falling snow. A twist of the handle sends a few slabs sliding off the rim first, then large pieces fly away, revealing red paper and gold lines.
 - **Uses or shot design**　Store snow depth in the receiving surface's local coordinates. Snow builds up on a stationary object and sheds when the object moves.
-- **Visual intent**　Build a visibly thick white edge of snow on the cart roof. Let the edge clumps slide off only when the cart accelerates. Keep snow falling in the air to give a continuous reference.
-- **Implementation**　Cache snow depth in surface-local coordinates. Use surface normals and occlusion to determine where snow can collect. Subtract local snow according to motion intensity and draw the remaining thickness.
-- **Timing and parameters**　Allow about 1.2 seconds for accumulation. When the change in vehicle speed crosses the trigger, let 2–3 edge clumps slide first. Subtract each departing clump’s snow from its original location before accumulating fresh snow.
-- **Troubleshooting**　If snow clumps seem to duplicate on the car roof, inspect the roof's coverage mask at the release frame. Each departing clump should leave a corresponding dark gap while the remaining snow stays attached to the moving roof.
-- **Playback check**　Snow continues accumulating while the object is stationary. During acceleration or shaking, shedding must correspond to the moving surface. If only the camera moves, the snow remains attached to the same location.
+- **Visual intent**　The viewer watches the white layer build up, then sees each gap match a flying slab the moment the umbrella turns.
+- **Implementation**　Cache depth in surface-local coordinates and rebuild the cover each frame. Shedding only subtracts from the cache. Give each slab the tangential velocity of that point on the canopy at release plus a small outward push.
+- **Timing and parameters**　Over 6.5 seconds: stationary accumulation for 2.3 s, twisting from 2.35 s, three slabs slide between 2.52 and 2.8 s, the rest leave between 3 and 4.8 s, then a thin new layer settles.
+- **Troubleshooting**　If a clump seems duplicated, check that its release frame leaves a gap in the same place. If gap edges look sawtoothed, snap grid vertices onto the piece boundaries and then warp the whole grid.
+- **Playback check**　Around the first release, a red gap of the same shape should appear where the slab was, and snow that stays should rotate with the canopy.
 
 Research references · [Douyin video · Snow accumulating on a surface](https://www.douyin.com/video/7147262147267956008) · [Source and classification review](references/research.en.html#new-156)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 138-frame shot at 24 fps (1280 × 720) using Surface Snow Accumulation and Shedding. Reference scene: A thin edge of snow gradually thickens on the roof of a dark green narrow-gauge cart. When the cart pulls sharply away from the platform, the snow slides backward, breaks into clumps, and falls beside the track.
-Implementation: Cache snow depth in surface-local coordinates. Use surface normals and occlusion to determine where snow can collect. Subtract local snow according to motion intensity and draw the remaining thickness.
-Timing: Allow about 1.2 seconds for accumulation. When the change in vehicle speed crosses the trigger, let 2–3 edge clumps slide first. Subtract each departing clump’s snow from its original location before accumulating fresh snow.
-Review: Snow continues accumulating while the object is stationary. During acceleration or shaking, shedding must correspond to the moving surface. If only the camera moves, the snow remains attached to the same location. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Surface Snow Accumulation and Shedding. Reference scene: In an overcast snowy garden, a mittened hand holds a red oil-paper umbrella that slowly turns white under falling snow. A twist of the handle sends a few slabs sliding off the rim first, then large pieces fly away, revealing red paper and gold lines.
+Implementation: Cache depth in surface-local coordinates and rebuild the cover each frame. Shedding only subtracts from the cache. Give each slab the tangential velocity of that point on the canopy at release plus a small outward push.
+Timing: Over 6.5 seconds: stationary accumulation for 2.3 s, twisting from 2.35 s, three slabs slide between 2.52 and 2.8 s, the rest leave between 3 and 4.8 s, then a thin new layer settles.
+Review: Around the first release, a red gap of the same shape should appear where the slab was, and snow that stays should rotate with the canopy. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-157"></a>
@@ -4831,27 +4829,27 @@ Review: Snow continues accumulating while the object is stationary. During accel
 - **Perceptual effect**　High impact / Sudden / Rhythmic
 - **Use cases**　Character performance / Action highlight / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/157.mp4) · [HTML](atlas.en.html#entry-157)
+- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/157.mp4) · [HTML](atlas.en.html#entry-157)
 
-- **In this clip**　The ring starts at contact. Foreground stones rotate and the two targets react in sequence as the dust wall reaches them.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 157 --output out`
-- **Reference scene**　From a low camera at a steelworks test yard, a suspended cast-iron weight slams into concrete. A wall of dust rises at contact, stones cross the foreground, and two target boards at different distances tip and rebound as the wavefront reaches each one.
+- **In this clip**　Contact times and each object's distance from the impact live in one table. The ring expands at constant speed, each object tips and recovers once when it arrives, and the sound effects read the same times. The slam happens twice.
+- **Source**　[films/157/film.js](studio/films/157/film.js) · `node guide/kit/kit.mjs render studio/films/157 --force`
+- **Reference scene**　In a morning kitchen, two hands slam a ball of dough onto a walnut board. A ring of flour bursts across the surface and rocks the measuring spoons, pepper mill, milk bottle and bowl of eggs in turn.
 - **Uses or shot design**　Link ground contact, shock propagation, and the hit reaction into a readable chain of cause and effect for action shots and ability demonstrations.
-- **Visual intent**　Show a visible chain of events: the weight hits the ground, the dust ring travels outward, and each target falls. Two targets at different distances make the shock's travel time readable.
-- **Implementation**　Save the impact origin on the contact frame. Compute the wave radius from elapsed time. Trigger a target’s recoil and recovery the first time the wavefront reaches its distance from the origin.
-- **Timing and parameters**　Emit the ring at the contact point on the impact frame. For targets at 60 and 120 px, try 240 px/s propagation so they react after about 0.25 and 0.5 seconds, respectively.
-- **Troubleshooting**　If both targets seem to fall together by remote control, trigger each one when the expanding ring's radius reaches the base of that target. Tip it away from the impact center. Pause between the two arrivals: the farther target should still be upright.
-- **Playback check**　On the frame before contact, no dust ring should be visible. Step through the sequence and verify that each target tips backward only when the ring reaches it and reacts only once.
+- **Visual intent**　The eye sees the dough hit, follows the widening white ring, and watches near things react before far ones, so the shake clearly travels from the impact.
+- **Implementation**　Record the contact frame and point, set ring radius to speed times elapsed time, and start each reaction at distance divided by speed, rotating the object about its outer base edge with damping. Draw the same radius in the board shader as a bright flour ring that clears the dust inside it.
+- **Timing and parameters**　Over 5.4 seconds: contacts at 0.82 and 3.12 s, a wave of about 3 scene units per second, the pepper mill reacting about 0.5 s later and the far bottle about 0.8 s later, with a short camera shake only on contact.
+- **Troubleshooting**　If near and far objects seem to fall together, separate their distances or slow the wave and confirm reactions use distance. If the ring is hard to see, darken the board.
+- **Playback check**　No ring should exist on the frame before contact. Pause when the mill is tipped but the ring has not reached the bottle: the bottle should stand perfectly still.
 
 Research references · [Douyin video · “Ground pound,” around 10–20 s](https://www.douyin.com/video/7704507716705832242) · [Source and classification review](references/research.en.html#new-157)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 134-frame shot at 24 fps (1280 × 720) using Ground-Slam Shockwave and Hit Feedback. Reference scene: From a low camera at a steelworks test yard, a suspended cast-iron weight slams into concrete. A wall of dust rises at contact, stones cross the foreground, and two target boards at different distances tip and rebound as the wavefront reaches each one.
-Implementation: Save the impact origin on the contact frame. Compute the wave radius from elapsed time. Trigger a target’s recoil and recovery the first time the wavefront reaches its distance from the origin.
-Timing: Emit the ring at the contact point on the impact frame. For targets at 60 and 120 px, try 240 px/s propagation so they react after about 0.25 and 0.5 seconds, respectively.
-Review: On the frame before contact, no dust ring should be visible. Step through the sequence and verify that each target tips backward only when the ring reaches it and reacts only once. Deliver runnable code and the rendered MP4.
+Create a 130-frame shot at 24 fps (1280 × 720) using Ground-Slam Shockwave and Hit Feedback. Reference scene: In a morning kitchen, two hands slam a ball of dough onto a walnut board. A ring of flour bursts across the surface and rocks the measuring spoons, pepper mill, milk bottle and bowl of eggs in turn.
+Implementation: Record the contact frame and point, set ring radius to speed times elapsed time, and start each reaction at distance divided by speed, rotating the object about its outer base edge with damping. Draw the same radius in the board shader as a bright flour ring that clears the dust inside it.
+Timing: Over 5.4 seconds: contacts at 0.82 and 3.12 s, a wave of about 3 scene units per second, the pepper mill reacting about 0.5 s later and the far bottle about 0.8 s later, with a short camera shake only on contact.
+Review: No ring should exist on the frame before contact. Pause when the mill is tipped but the ring has not reached the bottle: the bottle should stand perfectly still. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-158"></a>
@@ -4863,27 +4861,27 @@ Review: On the frame before contact, no dust ring should be visible. Step throug
 - **Perceptual effect**　Showy / Sudden / High contrast
 - **Use cases**　Opening / Action highlight / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/158.mp4) · [HTML](atlas.en.html#entry-158)
+- **Media**　1280 × 720 · 24 fps · 125 frames · audio · [MP4](media/158.mp4) · [HTML](atlas.en.html#entry-158)
 
-- **In this clip**　The leader, main strike and return flash reuse a branching path. Clouds and water briefly catch the light.
-- **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 158 --output out`
-- **Reference scene**　In front of a dark mountain ridge, a thin electrical leader crosses the cloud base. The main flash connects and branches spread from the channel. A return flash follows the same jagged path, lighting the rock face before the valley goes dark again.
+- **In this clip**　Trunk and branches are generated once from a fixed seed, with every branch rooted at a trunk node. Leader, main stroke, restrike and afterimage all read the same polylines and change only brightness and visible length, while scene colors shift toward cold white during flashes.
+- **Source**　[films/158/film.js](studio/films/158/film.js) · `node guide/kit/kit.mjs render studio/films/158 --force`
+- **Reference scene**　On a stormy evening, low sun lights a wheat field and a red barn while a forked bolt drops from dark cloud onto the roof rod, spins the weathervane and is followed by a curtain of rain.
 - **Uses or shot design**　The branching silhouette is derived from a physical model. A rapid breakdown, decay, and return flash adapt the connected shape to a thunderstorm above snowy peaks.
-- **Visual intent**　Let the main flash connect the cloud to the ridge first. Thinner branches split away from it, and the next flash retraces the same jagged channel so viewers recognize the earlier arc.
-- **Implementation**　Fix the main bolt’s endpoints, subdivide the path and perturb its interior vertices. Grow successively thinner branches from parent vertices. Reuse the path within a flash, and use short intensity curves for the initial stroke, afterglow and restrike.
-- **Timing and parameters**　Light the trunk for 2 frames. Start branch width at one third of the trunk and decay over 3–5 frames. For the restrike, brighten the stored polyline for about 1 frame, keeping branches dimmer.
-- **Troubleshooting**　If the result looks like several white trees flashing at random, anchor each branch to a node on the main channel and reuse the random seed for the return flash. Overlay two bright frames: the strike point and the major bends should coincide.
-- **Playback check**　Step through the frames and verify that each side branch connects to the main channel and that the terminal contact point stays stable. In slow motion, the primary flash, decay, and return flash should read in that order.
+- **Visual intent**　The eye catches the thin line probing down from the cloud, sees it connect with the roof, then recognizes the same jagged channel on the restrike.
+- **Implementation**　Fix both ends of the trunk and displace midpoints recursively, grow branches from chosen nodes at about a third of the width, and drive flash, decay and restrike from per-frame brightness tables that also tint the environment.
+- **Timing and parameters**　Over 5.2 seconds: the leader steps down in 11 stages from 0.95 s, the main stroke at 1.5 s holds 2 frames and decays over 5, a one-frame restrike with much dimmer branches follows at 1.92 s, and rain sweeps in from 2.9 s.
+- **Troubleshooting**　If it looks like several random white trees, anchor branches to trunk nodes and share one path between flashes. If the arc is weak in daylight, darken the cloud and add a blue-violet glow around the trunk.
+- **Playback check**　Overlay the main and restrike frames: the strike point and major bends should coincide. Step through and confirm every branch root touches the trunk.
 
 Research references · [Douyin video · Physical model construction from about 48 s](https://www.douyin.com/video/7671677054781295899) · [Douyin video · Ball and chain lightning in a digital effects list](https://www.douyin.com/video/7704507716705832242) · [Source and classification review](references/research.en.html#new-158)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Branching Lightning and Electric Arcs. Reference scene: In front of a dark mountain ridge, a thin electrical leader crosses the cloud base. The main flash connects and branches spread from the channel. A return flash follows the same jagged path, lighting the rock face before the valley goes dark again.
-Implementation: Fix the main bolt’s endpoints, subdivide the path and perturb its interior vertices. Grow successively thinner branches from parent vertices. Reuse the path within a flash, and use short intensity curves for the initial stroke, afterglow and restrike.
-Timing: Light the trunk for 2 frames. Start branch width at one third of the trunk and decay over 3–5 frames. For the restrike, brighten the stored polyline for about 1 frame, keeping branches dimmer.
-Review: Step through the frames and verify that each side branch connects to the main channel and that the terminal contact point stays stable. In slow motion, the primary flash, decay, and return flash should read in that order. Deliver runnable code and the rendered MP4.
+Create a 125-frame shot at 24 fps (1280 × 720) using Branching Lightning and Electric Arcs. Reference scene: On a stormy evening, low sun lights a wheat field and a red barn while a forked bolt drops from dark cloud onto the roof rod, spins the weathervane and is followed by a curtain of rain.
+Implementation: Fix both ends of the trunk and displace midpoints recursively, grow branches from chosen nodes at about a third of the width, and drive flash, decay and restrike from per-frame brightness tables that also tint the environment.
+Timing: Over 5.2 seconds: the leader steps down in 11 stages from 0.95 s, the main stroke at 1.5 s holds 2 frames and decays over 5, a one-frame restrike with much dimmer branches follows at 1.92 s, and rain sweeps in from 2.9 s.
+Review: Overlay the main and restrike frames: the strike point and major bends should coincide. Step through and confirm every branch root touches the trunk. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-159"></a>
@@ -4961,25 +4959,25 @@ Review: The caustic pattern on the receiving surface should move with the refrac
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/161.mp4) · [HTML](atlas.en.html#entry-161)
 
-- **In this clip**　Each nested window repeats at one third the scale. Exponential travel omits the repeated end frame.
-- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 161 --output out`
-- **Reference scene**　The camera pushes through a vermilion geometric window lattice. Beyond each layer of diamonds and angular wooden bars, the small central opening becomes the entire outer window of the next layer.
+- **In this clip**　A single fragment shader raymarches one room. When a ray passes through the hole in the back wall, its position is scaled up threefold about a fixed point and marching continues in the same room. The camera closes on that point by a factor of 3 every five seconds, and each room's cat runs on loop progress minus room depth.
+- **Source**　[films/161/film.js](studio/films/161/film.js) · `node guide/kit/kit.mjs render studio/films/161 --force`
+- **Reference scene**　A candlelit room seen from mouse height. An arched hole is gnawed into a blue flowered wall, and through it lies the same room, with another beyond. A mouse carrying cheese runs for the hole while a ginger cat swipes from a round window, misses, and grabs again. As the mouse slips through, the next cat opens its eyes.
 - **Uses or shot design**　Let motifs at neighboring scales take over from one another for a continuous inward push. This works for looping backgrounds and for moving from an overview into a detail.
-- **Visual intent**　Hold attention on the central lattice. As the inset pattern grows, it should coincide with the initial outer layer so the viewer perceives continuous forward movement through the loop.
-- **Implementation**　Make a unit with a self-similar image inside it. Set a constant scale ratio between adjacent levels. Zoom exponentially so the inner level replaces its parent when their sizes coincide.
-- **Timing and parameters**　For an inner window one third of the outer width, zoom exponentially from 1× to 3× over a four-second cycle. Omit the repeated end frame that matches the first frame of the next loop.
-- **Troubleshooting**　If the loop seems to blink at the join, check that the inner and outer patterns align at the same relative scale in center, orientation, stroke weight, and color. Play two cycles and watch the star points. Their forward speed should stay consistent at the join.
-- **Playback check**　Play two cycles continuously. The center should keep advancing through the loop point. Compare displacement and scale changes in neighboring frames and check that edges and textures join.
+- **Visual intent**　The chase reads first: glowing eyes, a paw, a mouse looking back. Then the viewer notices that the hole leads into the very same room and realizes the mouse will never get out.
+- **Implementation**　Build one self-similar unit and recurse by transforming coordinates at the opening instead of stacking shrunken images. Shrink the camera's offset from the fixed point exponentially by the same ratio. Drive animation and lighting only from local coordinates or progress minus depth, and keep the lead character periodic in zoom-relative coordinates.
+- **Timing and parameters**　Five seconds, 120 frames, a 3x zoom, no repeated end frame. The paw rises with its pads showing from 0 to 1.1 s and slams at 1.23 s as the mouse leaps and looks back. A second grab misses at 1.65–1.9 s, the mouse passes through the wall at about 2.4 s, and the next cat wakes and leans out at 3.65–3.95 s.
+- **Troubleshooting**　A pop at the loop point usually means a color, fog value or light is tied to a particular level; make it continuous in depth minus progress. If a line of brightness shows on the floor in the doorway, carry the previous room's doorway light into the next room at the right scale and cover the joint with a threshold.
+- **Playback check**　Play two loops and look for the join. Freeze at 0.7 s and count the rooms. At 1.23 s the paw, the leap, the dust and the camera shake should all land together.
 
 Research references · [Douyin video · Section 3, infinite zoom and seamless looping](https://www.douyin.com/video/7702012321824064881) · [Source and classification review](references/research.en.html#new-161)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 120-frame shot at 24 fps (1280 × 720) using Infinite Zoom Loop. Reference scene: The camera pushes through a vermilion geometric window lattice. Beyond each layer of diamonds and angular wooden bars, the small central opening becomes the entire outer window of the next layer.
-Implementation: Make a unit with a self-similar image inside it. Set a constant scale ratio between adjacent levels. Zoom exponentially so the inner level replaces its parent when their sizes coincide.
-Timing: For an inner window one third of the outer width, zoom exponentially from 1× to 3× over a four-second cycle. Omit the repeated end frame that matches the first frame of the next loop.
-Review: Play two cycles continuously. The center should keep advancing through the loop point. Compare displacement and scale changes in neighboring frames and check that edges and textures join. Deliver runnable code and the rendered MP4.
+Create a 120-frame shot at 24 fps (1280 × 720) using Infinite Zoom Loop. Reference scene: A candlelit room seen from mouse height. An arched hole is gnawed into a blue flowered wall, and through it lies the same room, with another beyond. A mouse carrying cheese runs for the hole while a ginger cat swipes from a round window, misses, and grabs again. As the mouse slips through, the next cat opens its eyes.
+Implementation: Build one self-similar unit and recurse by transforming coordinates at the opening instead of stacking shrunken images. Shrink the camera's offset from the fixed point exponentially by the same ratio. Drive animation and lighting only from local coordinates or progress minus depth, and keep the lead character periodic in zoom-relative coordinates.
+Timing: Five seconds, 120 frames, a 3x zoom, no repeated end frame. The paw rises with its pads showing from 0 to 1.1 s and slams at 1.23 s as the mouse leaps and looks back. A second grab misses at 1.65–1.9 s, the mouse passes through the wall at about 2.4 s, and the next cat wakes and leans out at 3.65–3.95 s.
+Review: Play two loops and look for the join. Freeze at 0.7 s and count the rooms. At 1.23 s the paw, the leap, the dust and the camera shake should all land together. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-162"></a>
@@ -4993,25 +4991,25 @@ Review: Play two cycles continuously. The center should keep advancing through t
 - **Frame method**　S · Cached simulation
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/162.mp4) · [HTML](atlas.en.html#entry-162)
 
-- **In this clip**　The original funnel gains a denser inner spiral, dust at ground level and debris rising in successive layers.
-- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 162 --output out`
-- **Reference scene**　A storm bears down on an abandoned field. The broad top of a funnel meets the low cloud, while its narrow tail sweeps up dust. Debris climbs around the vortex core along widening orbits before reaching the cloud base.
+- **In this clip**　Some 2,300 leaf sprites are projected in perspective on a canvas. Each has its own lift-off time, target height, orbit radius factor and angular speed, and its position is computed directly from time. Leaf shadows form a separate layer on the grass, while dust and thin air streaks outline the funnel.
+- **Source**　[films/162/film.js](studio/films/162/film.js) · `node guide/kit/kit.mjs render studio/films/162 --force`
+- **Reference scene**　Noon in an autumn backyard, with a fresh pile of maple leaves, a rake and a straw hat beside it. A small whirlwind drifts in from the left, flips the hat off, twists the leaves into a funnel and knocks the rake over. When the wind dies, leaves and hat fall back to the lawn.
 - **Uses or shot design**　Send dust, mist, or burning particles up and around a vertical axis. The wide top and narrow base can suggest a tornado or a fire whirl.
-- **Visual intent**　Make particles near the ground circle a narrow core and rise along progressively wider orbits. These paths at different heights describe the funnel below the storm cloud.
-- **Implementation**　Vary the vortex radius with height along the central axis. Combine tangential and upward velocity, integrate the tracer particles at a fixed step and tighten their orbits near the ground.
-- **Timing and parameters**　Start the upper radius at 3–4 times the ground radius. Let a particle complete a turn in about 0.8 seconds while rising roughly one quarter of the funnel height. Vary birth times and initial angular phase.
-- **Troubleshooting**　If the entire funnel spins like a drill bit, give different radii slightly different angular speeds and narrow the particle birth zone on the ground. Follow one particle: it should turn, rise, and move farther from the axis at the same time.
-- **Playback check**　Follow one cluster to see it turn as it rises. The lower tip should keep its position while the height at which the upper rim spreads changes continuously.
+- **Visual intent**　A tidy pile suddenly stands up: narrow below, wide above and climbing, then it all comes showering down.
+- **Implementation**　Give the funnel a radius that varies with height. Let each particle approach its own target height exponentially, take the radius at that height as its distance from the axis, and accumulate its angle at its own speed. When the wind stops, fling it along the tangent and let it fall with drag. Reuse prerendered sprites for color and lighting steps.
+- **Timing and parameters**　Six seconds. The dust swirl approaches during the first second. Lift-off starts at the top of the pile at 1 s and every leaf is airborne by 2.4 s. Outer leaves circle in about 1.5 s and inner ones in about 0.6 s. The wind stops at 4.3 s and the fall begins with offsets under 0.25 s.
+- **Troubleshooting**　If the funnel spins like a solid drill, give heights and radii different angular speeds and stagger lift-off. If leaves clump into mush, shrink them, widen the lighting steps and average five subframes.
+- **Playback check**　Follow one yellow leaf: it should turn, rise and move away from the axis at once. The foot of the funnel stays put while the mouth opens over time, and fallen leaves stop moving once they land.
 
 Research references · [Douyin video · The opening montage lists “fire tornado” around 5–9 s](https://www.douyin.com/video/7704507716705832242) · [Source and classification review](references/research.en.html#new-162)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Funnel Vortex. Reference scene: A storm bears down on an abandoned field. The broad top of a funnel meets the low cloud, while its narrow tail sweeps up dust. Debris climbs around the vortex core along widening orbits before reaching the cloud base.
-Implementation: Vary the vortex radius with height along the central axis. Combine tangential and upward velocity, integrate the tracer particles at a fixed step and tighten their orbits near the ground.
-Timing: Start the upper radius at 3–4 times the ground radius. Let a particle complete a turn in about 0.8 seconds while rising roughly one quarter of the funnel height. Vary birth times and initial angular phase.
-Review: Follow one cluster to see it turn as it rises. The lower tip should keep its position while the height at which the upper rim spreads changes continuously. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Funnel Vortex. Reference scene: Noon in an autumn backyard, with a fresh pile of maple leaves, a rake and a straw hat beside it. A small whirlwind drifts in from the left, flips the hat off, twists the leaves into a funnel and knocks the rake over. When the wind dies, leaves and hat fall back to the lawn.
+Implementation: Give the funnel a radius that varies with height. Let each particle approach its own target height exponentially, take the radius at that height as its distance from the axis, and accumulate its angle at its own speed. When the wind stops, fling it along the tangent and let it fall with drag. Reuse prerendered sprites for color and lighting steps.
+Timing: Six seconds. The dust swirl approaches during the first second. Lift-off starts at the top of the pile at 1 s and every leaf is airborne by 2.4 s. Outer leaves circle in about 1.5 s and inner ones in about 0.6 s. The wind stops at 4.3 s and the fall begins with offsets under 0.25 s.
+Review: Follow one yellow leaf: it should turn, rise and move away from the axis at once. The foot of the funnel stays put while the mouth opens over time, and fallen leaves stop moving once they land. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-163"></a>
@@ -5025,25 +5023,25 @@ Review: Follow one cluster to see it turn as it rises. The lower tip should keep
 - **Frame method**　D · Frame functions
 - **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/163.mp4) · [HTML](atlas.en.html#entry-163)
 
-- **In this clip**　Two signed wave slopes combine to displace pebbles and vary the brightness of overlapping ripples.
-- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 163 --output out`
-- **Reference scene**　Two drops strike a shallow pool in succession. Their rings travel outward and form alternating bright and dark interference bands between the sources. The stone bed and leaves resting on the water remain visible.
+- **In this clip**　A fragment shader adds two signed analytic wave heights, then derives refraction, caustics, surface reflection and shading from the combined slope. Lemons and boats are distance fields floating on top, casting shadows on the pool floor.
+- **Source**　[films/163/film.js](studio/films/163/film.js) · `node guide/kit/kit.mjs render studio/films/163 --force`
+- **Reference scene**　A shallow white-tiled pool in midsummer with a white and a red paper boat. Two lemons drop in one after the other, each sending out rings. The two wave trains overlap, rocking the white boat while the red one barely moves.
 - **Uses or shot design**　The source contents list ripples. This clip starts two wave sources at different times and lets them act together to show how waves superimpose when they meet.
-- **Visual intent**　Show clear rings around each source before the two wave trains meet. In the middle, alternate regions of reinforcement and cancellation while keeping both source centers identifiable.
-- **Implementation**　Record each impact position and time. Calculate wave arrival from distance to the impact and attenuate the amplitude after propagation. Sum signed wave heights first, then shade from the combined surface slope.
-- **Timing and parameters**　Add positive and negative wave heights before shading. Start with equal wavelengths and frequencies and source spacing of about 2.5 wavelengths. Leave enough of the area between the sources visible to observe interference.
-- **Troubleshooting**　If every crossing is brighter, check for an absolute-value operation on each wave before summing. Inspect a section through the centers: a crest meeting a trough should flatten, while two crests together should rise higher than a single-source crest.
-- **Playback check**　The first ripple should arrive later with increasing distance from the impact. Overlap should show reinforcement in phase and cancellation out of phase, with both waves continuing after they pass through one another.
+- **Visual intent**　Show clean rings around each centre first, then places in the overlap where waves grow and places where they flatten, with one boat marking each kind of spot.
+- **Implementation**　Wave height equals amplitude times a sine of the phase, times an arrival front and a time decay, divided by a distance term; add both sources. Find strong and weak points before placing the boats. Caustics come from the area change given by second derivatives, with a slightly different factor per colour channel.
+- **Timing and parameters**　Six seconds. The impacts land at 0.55 and 1.39 s, exactly two periods apart, so the sources are in phase. Wavelength is 0.5, period 0.42 s and source spacing about 2.6 wavelengths. After 2.5 s both trains cover the viewing area while the camera eases closer.
+- **Troubleshooting**　If every crossing turns brighter, look for an absolute value applied to a single wave. If the boats behave alike, move them so their path differences sit near a whole wavelength and near one and a half.
+- **Playback check**　The first ring arrives later the farther you are from its impact. Motion is strongest near the perpendicular bisector, and both trains keep travelling after passing through each other.
 
 Research references · [Douyin video · The contents list “ripples” around 5–9 s](https://www.douyin.com/video/7704507716705832242) · [Source and classification review](references/research.en.html#new-163)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Surface Ripples and Wave Superposition. Reference scene: Two drops strike a shallow pool in succession. Their rings travel outward and form alternating bright and dark interference bands between the sources. The stone bed and leaves resting on the water remain visible.
-Implementation: Record each impact position and time. Calculate wave arrival from distance to the impact and attenuate the amplitude after propagation. Sum signed wave heights first, then shade from the combined surface slope.
-Timing: Add positive and negative wave heights before shading. Start with equal wavelengths and frequencies and source spacing of about 2.5 wavelengths. Leave enough of the area between the sources visible to observe interference.
-Review: The first ripple should arrive later with increasing distance from the impact. Overlap should show reinforcement in phase and cancellation out of phase, with both waves continuing after they pass through one another. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Surface Ripples and Wave Superposition. Reference scene: A shallow white-tiled pool in midsummer with a white and a red paper boat. Two lemons drop in one after the other, each sending out rings. The two wave trains overlap, rocking the white boat while the red one barely moves.
+Implementation: Wave height equals amplitude times a sine of the phase, times an arrival front and a time decay, divided by a distance term; add both sources. Find strong and weak points before placing the boats. Caustics come from the area change given by second derivatives, with a slightly different factor per colour channel.
+Timing: Six seconds. The impacts land at 0.55 and 1.39 s, exactly two periods apart, so the sources are in phase. Wavelength is 0.5, period 0.42 s and source spacing about 2.6 wavelengths. After 2.5 s both trains cover the viewing area while the camera eases closer.
+Review: The first ring arrives later the farther you are from its impact. Motion is strongest near the perpendicular bisector, and both trains keep travelling after passing through each other. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-164"></a>
@@ -5055,27 +5053,27 @@ Review: The first ripple should arrive later with increasing distance from the i
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Tutorial / Data explanation
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/164.mp4) · [HTML](atlas.en.html#entry-164)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/164.mp4) · [HTML](atlas.en.html#entry-164)
 
-- **In this clip**　The 38 strongest Fourier terms of a resampled swallow outline move the red pen along a closed path.
-- **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 164 --output out`
-- **Reference scene**　On a drafting table, a chain of rotating vectors of different lengths drives a vermilion pen tip. Large circles trace a swallow’s wings, shorter vectors shape its tail feathers and beak, and the final stroke returns to the starting point.
+- **In this clip**　The teapot outline is resampled by arc length and turned into complex Fourier coefficients, keeping the 44 largest. Each frame a canvas computes every joint from time and draws the arms, orbit circles, sauce line and shadows.
+- **Source**　[films/164/film.js](studio/films/164/film.js) · `node guide/kit/kit.mjs render studio/films/164 --force`
+- **Reference scene**　A white frosted cake sits on a bright marble counter. A brass stand turns its gears while a chain of linked arms carries a piping bag, drawing a teapot in raspberry sauce in one stroke. The arms swing away and a raspberry drops onto the lid as its knob.
 - **Uses or shot design**　The source contents include Fourier mathematics. This example uses rotating vectors to explain how circular motions can combine to trace a periodic contour.
-- **Visual intent**　Use long vectors to establish the overall contour and shorter ones to trace fine reversals. Viewers should be able to follow the final endpoint directly onto the newly drawn line.
-- **Implementation**　Sample the closed contour by arc length and compute its complex Fourier coefficients. Store amplitude, phase and signed frequency for each rotating vector. Sum the vectors tip to tail and record the final endpoint.
-- **Timing and parameters**　Start with 5–9 rotating components at integer multiples of the fundamental. Complete one cycle in 4 seconds. Trace the endpoint every frame, adding 3 intermediate samples per frame at sharp corners if needed.
-- **Troubleshooting**　If arrows obscure the drawing, dim the vector lines and emphasize the pen point at the end. Play one cycle: the trace should return to its starting point without an extra straight segment at the seam.
-- **Playback check**　Verify frame by frame that adjacent vectors remain connected head to tail and that the endpoint follows the newest ink. After one full period it should return to the drawing's starting point.
+- **Visual intent**　The eye travels from the fixed centre through big and small arms to the nozzle and sees stacked circular motion draw a shape anyone recognises.
+- **Implementation**　Sample 512 points along the outline. Use the constant term as the fixed centre and add the other terms tip to tail, largest first. Precompute 1,440 points of the same sum for the sauce line and cut it at the current progress, so the line always ends at the nozzle. Stack five strokes for a rounded, glossy bead.
+- **Timing and parameters**　6.5 seconds. The nozzle lands at 0.45 s and completes one loop by 5.15 s, easing briefly at both ends. The arms lift away over the next 0.8 s and the raspberry drops at 6.05 s. The camera slowly pushes in toward the drawing.
+- **Troubleshooting**　If the outline is unreadable, keep more terms or add control points at the corners. If the arms turn into a knot, draw orbit circles for the six largest only and scale each arm's thickness with its amplitude.
+- **Playback check**　Neighbouring arms stay joined head to tail and the nozzle stays on the newest sauce. After one loop the line returns to the tip of the spout with no extra straight segment.
 
 Research references · [Douyin video · The contents list “Fourier math” around 9 s](https://www.douyin.com/video/7704147125357055272) · [Source and classification review](references/research.en.html#new-164)
 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Fourier Epicycle Drawing. Reference scene: On a drafting table, a chain of rotating vectors of different lengths drives a vermilion pen tip. Large circles trace a swallow’s wings, shorter vectors shape its tail feathers and beak, and the final stroke returns to the starting point.
-Implementation: Sample the closed contour by arc length and compute its complex Fourier coefficients. Store amplitude, phase and signed frequency for each rotating vector. Sum the vectors tip to tail and record the final endpoint.
-Timing: Start with 5–9 rotating components at integer multiples of the fundamental. Complete one cycle in 4 seconds. Trace the endpoint every frame, adding 3 intermediate samples per frame at sharp corners if needed.
-Review: Verify frame by frame that adjacent vectors remain connected head to tail and that the endpoint follows the newest ink. After one full period it should return to the drawing's starting point. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Fourier Epicycle Drawing. Reference scene: A white frosted cake sits on a bright marble counter. A brass stand turns its gears while a chain of linked arms carries a piping bag, drawing a teapot in raspberry sauce in one stroke. The arms swing away and a raspberry drops onto the lid as its knob.
+Implementation: Sample 512 points along the outline. Use the constant term as the fixed centre and add the other terms tip to tail, largest first. Precompute 1,440 points of the same sum for the sauce line and cut it at the current progress, so the line always ends at the nozzle. Stack five strokes for a rounded, glossy bead.
+Timing: 6.5 seconds. The nozzle lands at 0.45 s and completes one loop by 5.15 s, easing briefly at both ends. The arms lift away over the next 0.8 s and the raspberry drops at 6.05 s. The camera slowly pushes in toward the drawing.
+Review: Neighbouring arms stay joined head to tail and the nozzle stays on the newest sauce. After one loop the line returns to the tip of the spout with no extra straight segment. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-165"></a>
@@ -5294,16 +5292,17 @@ Review: If the orbit feels like circling a cardboard cutout, check how the shoul
 - **Perceptual effect**　Playful / High contrast
 - **Use cases**　Opening / Character performance / Tutorial
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/171.mp4) · [HTML](atlas.en.html#entry-171)
+- **Media**　1280 × 720 · 24 fps · 168 frames · silent · [MP4](media/171.mp4) · [HTML](atlas.en.html#entry-171)
 
-- **In this clip**　Each row samples the articulated hand at its own trigger time. Above the line the hand holds still while the lower part keeps moving.
-- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 171 --output out`
-- **Reference scene**　In front of a tiled wall, a hand sweeps down and to the right along a scan line. Each scanned row holds the fingers at that instant, stretching the fingertips into ribbons while the wall grid stays straight.
+- **In this clip**　The giraffe is built from signed distance fields in a fragment shader, with cellular spots that stick to its body. Every image row keeps its own moment: rows the line has passed show the pose from when it arrived, and the rest show the present. The 1,080 row poses are written to a texture each frame and read back row by row.
+- **Source**　[films/171/film.js](studio/films/171/film.js) · `node guide/kit/kit.mjs render studio/films/171 --force`
+- **Reference scene**　On a sunset savanna a giraffe swings its neck from side to side after a blue butterfly while a bright line climbs from the grass. Everything behind the line freezes, writing the neck into a big S, until the butterfly lands on the giraffe's nose and the cross-eyed, tongue-out pose completes the picture.
 - **Uses or shot design**　A horizontal line scans across a portrait. The recorded area behind it freezes while the person can still move ahead of the line to stretch the brim of a hat.
-- **Visual intent**　Choose a gesture in front of the scan line that explains the result on its own. Use the wall's stationary vertical lines as a reference. The fingers should leave a clear, continuous contour as successive rows stretch them out.
-- **Implementation**　Record the input frames in advance. Sample each row at the time the scan reaches it and retain that row. Keep the unswept region live and drive the visible scan line from the same timetable.
-- **Timing and parameters**　Start with a 1.2–2 second full-height scan. Move the hand slowly about one palm width in the scan direction as the line reaches it. Hold the complete frozen image for 0.5 seconds.
-- **Troubleshooting**　If the horizontal line seems only to brighten the whole image, compare a moving hand with a stationary one. The scanned part should retain its earlier position while the unscanned part continues moving. A seam in the background should be imperceptible.
+- **Visual intent**　You first see a giraffe chasing a butterfly, then notice that its neck has turned into a wave below the line while its head is still moving, and finally laugh at the silly shape it is stuck with.
+- **Implementation**　Write every motion as a function of time and build a lookup for when the scan line reaches row y. Draw row y at T = min(now, arrival time) and evaluate the whole scene at T. A static background leaves no visible seam.
+- **Timing and parameters**　Seven seconds in all. The line leaves the bottom edge at 0.55 s and crosses the neck at about 155 px/s from 1.15 to 4.30 s, while the head swings about 125 px to each side, roughly one second per pass. At 4.2 s the head stops and the butterfly lands; the line crosses the face from 4.30 to 5.45 s, leaves at 5.72 s, and the finished picture holds for about 1.3 seconds.
+- **Troubleshooting**　If the neck turns into a thin noodle, the swing is too fast or the line too slow: steeper diagonals look thinner, so reduce the swing or speed up the line. If the face comes out sheared, bring the head to rest before the line reaches it.
+- **Playback check**　Pause at 3.3 seconds: above the line are a straight neck and a live head, below it a frozen S. Step through nearby frames and confirm that the spots below the line never move and that the tree trunks and horizon meet exactly across it.
 
 How related techniques differ 031 reveals the image by angular sector.077 freezes the entire frame. A slit scan records a different instant on each line.
 
@@ -5314,10 +5313,10 @@ Research references · [ZHANGGUOWEI🐟 · Creative freeze-frame photos and the 
 **Adaptable production prompt**
 
 ~~~text
-Create a 125-frame shot at 24 fps (1280 × 720) using Slit-Scan Time Freeze. Reference scene: In front of a tiled wall, a hand sweeps down and to the right along a scan line. Each scanned row holds the fingers at that instant, stretching the fingertips into ribbons while the wall grid stays straight.
-Implementation: Record the input frames in advance. Sample each row at the time the scan reaches it and retain that row. Keep the unswept region live and drive the visible scan line from the same timetable.
-Timing: Start with a 1.2–2 second full-height scan. Move the hand slowly about one palm width in the scan direction as the line reaches it. Hold the complete frozen image for 0.5 seconds.
-Review: If the horizontal line seems only to brighten the whole image, compare a moving hand with a stationary one. The scanned part should retain its earlier position while the unscanned part continues moving. A seam in the background should be imperceptible. Deliver runnable code and the rendered MP4.
+Create a 168-frame shot at 24 fps (1280 × 720) using Slit-Scan Time Freeze. Reference scene: On a sunset savanna a giraffe swings its neck from side to side after a blue butterfly while a bright line climbs from the grass. Everything behind the line freezes, writing the neck into a big S, until the butterfly lands on the giraffe's nose and the cross-eyed, tongue-out pose completes the picture.
+Implementation: Write every motion as a function of time and build a lookup for when the scan line reaches row y. Draw row y at T = min(now, arrival time) and evaluate the whole scene at T. A static background leaves no visible seam.
+Timing: Seven seconds in all. The line leaves the bottom edge at 0.55 s and crosses the neck at about 155 px/s from 1.15 to 4.30 s, while the head swings about 125 px to each side, roughly one second per pass. At 4.2 s the head stops and the butterfly lands; the line crosses the face from 4.30 to 5.45 s, leaves at 5.72 s, and the finished picture holds for about 1.3 seconds.
+Review: Pause at 3.3 seconds: above the line are a straight neck and a live head, below it a frozen S. Step through nearby frames and confirm that the spots below the line never move and that the tree trunks and horizon meet exactly across it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-172"></a>
@@ -5329,16 +5328,17 @@ Review: If the horizontal line seems only to brighten the whole image, compare a
 - **Perceptual effect**　Fast / Smooth
 - **Use cases**　Opening / Map tour / Narrative shot
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/172.mp4) · [HTML](atlas.en.html#entry-172)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/172.mp4) · [HTML](atlas.en.html#entry-172)
 
-- **In this clip**　The clock tower stays on one axis. Arches, railings and pedestrians pass at different rates as sunlight changes.
-- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 172 --output out`
-- **Reference scene**　A clock tower on the square stays on the same sightline. Stone arches, railings, and people hurrying to catch their rides cross the foreground, middle distance, and background at different speeds.
+- **In this clip**　The whole town is built from signed distance fields in a shader: the tower, striped market umbrellas, little peg figures, a grid of white houses and the sea. The camera moves on an arc centred on the clock face and always looks at it, with a shifted lens holding the horizon. Each frame accumulates sixteen samples for motion blur.
+- **Source**　[films/172/film.js](studio/films/172/film.js) · `node guide/kit/kit.mjs render studio/films/172 --force`
+- **Reference scene**　On a sunny island square the camera strides in an arc around a white clock tower while the clock face stays put. The hands race from eight to noon, and when the bell strikes a flock of pigeons bursts from the square.
 - **Uses or shot design**　Take large steps across a square while keeping the clock-tower face in the same part of the frame. Pedestrians and clouds cross in compressed time.
-- **Visual intent**　Use the same clock face as a visual anchor. Nearby railings should pass continuously while distant buildings shift slowly. Preserve both the speed of pedestrian traffic and the stability of the landmark.
-- **Implementation**　Track a fixed world anchor across sampled frames. Resample the route by distance traveled, stabilize rotation and translation, then calculate the usable crop bounds.
-- **Timing and parameters**　Capture or simulate 24–48 equally spaced positions for a 1–2 second test at 24 fps. Use a smaller step on bends and leave about 10–20% crop margin for stabilization.
-- **Troubleshooting**　If the view nods with every step, inspect the anchor trajectory and horizon before changing smoothing strength. If building edges warp, use rigid transformations over shorter segments to preserve their shape.
+- **Visual intent**　The eye locks onto the motionless clock face, then notices the whole square spinning around it, and finally lifts with the burst of pigeons.
+- **Implementation**　Pick an anchor point in the world, move the camera on an arc centred on it and keep aiming at it, so the anchor never moves on screen. Ring the near field with slim, evenly spaced objects to sell speed, and run the hands, sun and clouds on accelerated time.
+- **Timing and parameters**　Six and a half seconds. The walk accelerates over the first 0.6 s, covers about 58 degrees of arc until 4.7 s and settles by 5.8 s. The clock runs from 8:05 to 11:43 between 0.35 and 4.55 s, strikes noon at 5.0 s and releases the pigeons. A half-frame shutter.
+- **Troubleshooting**　If the anchor wobbles, make sure the camera aims at the anchor itself rather than the building's axis. If a foreground object covers the clock face, keep it below the dial.
+- **Playback check**　Step through frames: the centre of the dial should keep the same pixel position while the nearest flowerpots jump tens of pixels per frame and the far houses only a few.
 
 How related techniques differ 084 uses a continuous dolly move.145 stabilizes footage. A hyperlapse also compresses discrete positions recorded over an extended period into a continuous journey through space.
 
@@ -5349,10 +5349,10 @@ Research references · [ZE · Stabilizing a moving time-lapse in post](https://w
 **Adaptable production prompt**
 
 ~~~text
-Create a 125-frame shot at 24 fps (1280 × 720) using Traveling Time-Lapse (Hyperlapse). Reference scene: A clock tower on the square stays on the same sightline. Stone arches, railings, and people hurrying to catch their rides cross the foreground, middle distance, and background at different speeds.
-Implementation: Track a fixed world anchor across sampled frames. Resample the route by distance traveled, stabilize rotation and translation, then calculate the usable crop bounds.
-Timing: Capture or simulate 24–48 equally spaced positions for a 1–2 second test at 24 fps. Use a smaller step on bends and leave about 10–20% crop margin for stabilization.
-Review: If the view nods with every step, inspect the anchor trajectory and horizon before changing smoothing strength. If building edges warp, use rigid transformations over shorter segments to preserve their shape. Deliver runnable code and the rendered MP4.
+Create a 156-frame shot at 24 fps (1280 × 720) using Traveling Time-Lapse (Hyperlapse). Reference scene: On a sunny island square the camera strides in an arc around a white clock tower while the clock face stays put. The hands race from eight to noon, and when the bell strikes a flock of pigeons bursts from the square.
+Implementation: Pick an anchor point in the world, move the camera on an arc centred on it and keep aiming at it, so the anchor never moves on screen. Ring the near field with slim, evenly spaced objects to sell speed, and run the hands, sun and clouds on accelerated time.
+Timing: Six and a half seconds. The walk accelerates over the first 0.6 s, covers about 58 degrees of arc until 4.7 s and settles by 5.8 s. The clock runs from 8:05 to 11:43 between 0.35 and 4.55 s, strikes noon at 5.0 s and releases the pigeons. A half-frame shutter.
+Review: Step through frames: the centre of the dial should keep the same pixel position while the nearest flowerpots jump tens of pixels per frame and the far houses only a few. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-173"></a>
@@ -5364,16 +5364,17 @@ Review: If the view nods with every step, inspect the anchor trajectory and hori
 - **Perceptual effect**　Spatial depth / Showy
 - **Use cases**　Opening / Map tour / Transition
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/173.mp4) · [HTML](atlas.en.html#entry-173)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/173.mp4) · [HTML](atlas.en.html#entry-173)
 
-- **In this clip**　A spherical projection unfolds a continuous campus panorama. The clock tower returns to the center as the horizon levels.
-- **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 173 --output out`
-- **Reference scene**　A ring-shaped campus hangs in a cloudy sky with buildings standing along the tiny planet's rim. The camera turns into a conventional view with a level horizon.
+- **In this clip**　Field, windmill, houses, trees and balloon are signed distance fields in a shader. A pixel at distance q from screen centre looks 2·atan(q/2f) away from the view axis; the axis tilts from straight down to slightly upward while f grows from 0.34 to 1.22.
+- **Source**　[films/173/film.js](studio/films/173/film.js) · `node guide/kit/kit.mjs render studio/films/173 --force`
+- **Reference scene**　On a bright morning a tulip field first appears as a little planet with a windmill on top. The view sinks and flattens into a level shot, a hot-air balloon lands beside the windmill, and petals burst up.
 - **Uses or shot design**　A campus plaza first appears as a little planet rimmed by buildings. As the camera descends, it returns gradually to a recognizable street view.
-- **Visual intent**　Place a recognizable, clearly oriented building at the planet's rim. Viewers should still be able to locate it after the panorama unfolds. The sky should join into a continuous ring around the outside.
-- **Implementation**　Sample an equirectangular panorama or procedural spherical environment and project it onto the image plane. Animate pitch and field of view about a shared center and handle the longitude seam.
-- **Timing and parameters**　Hold the planet for about 0.6 seconds so it reads, then unfold it over 1–1.6 seconds. Put the strongest distortion in open sky away from faces and ease the change in field of view before leveling out.
-- **Troubleshooting**　If the skyline has a seam, first check the longitude wrap and exposure match. If buildings at the rim stretch into spikes, narrow the field of view or move the projection center. Blurring the spikes would conceal the projection error.
+- **Visual intent**　You see a colourful little planet, note the windmill on top, then find yourself standing on a path through the tulips with the windmill straight ahead.
+- **Implementation**　Generate each pixel's ray with a stereographic projection and sample one 3D scene. Animate only pitch, projection focal length and heading. Put the landmark straight ahead in the final view so it starts at the top of the planet.
+- **Timing and parameters**　6.2 seconds. The planet turns about 25 degrees in the first second; pitch rises from 1.0 to 3.35 s and focal length is interpolated logarithmically from 1.15 to 3.45 s; eye height drops from 7.2 to 2.7; the balloon touches down at 3.62 s, petals burst and the windmill speeds up.
+- **Troubleshooting**　If nothing sticks out past the planet's rim, the eye is too high: lower it below the surrounding objects. If the unfold feels like a sudden zoom, interpolate the focal length logarithmically.
+- **Playback check**　The windmill should sit at the top of the planet at the start and dead centre once level, and the sky should wrap around the planet without a seam.
 
 How related techniques differ 121 repeats a polar pattern.059 flies over a map. This effect reprojects the entire spherical field of view.
 
@@ -5384,10 +5385,10 @@ Research references · [Shanghai University of Sport · A tiny-planet view of ca
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Tiny-Planet Panorama Unfold. Reference scene: A ring-shaped campus hangs in a cloudy sky with buildings standing along the tiny planet's rim. The camera turns into a conventional view with a level horizon.
-Implementation: Sample an equirectangular panorama or procedural spherical environment and project it onto the image plane. Animate pitch and field of view about a shared center and handle the longitude seam.
-Timing: Hold the planet for about 0.6 seconds so it reads, then unfold it over 1–1.6 seconds. Put the strongest distortion in open sky away from faces and ease the change in field of view before leveling out.
-Review: If the skyline has a seam, first check the longitude wrap and exposure match. If buildings at the rim stretch into spikes, narrow the field of view or move the projection center. Blurring the spikes would conceal the projection error. Deliver runnable code and the rendered MP4.
+Create a 149-frame shot at 24 fps (1280 × 720) using Tiny-Planet Panorama Unfold. Reference scene: On a bright morning a tulip field first appears as a little planet with a windmill on top. The view sinks and flattens into a level shot, a hot-air balloon lands beside the windmill, and petals burst up.
+Implementation: Generate each pixel's ray with a stereographic projection and sample one 3D scene. Animate only pitch, projection focal length and heading. Put the landmark straight ahead in the final view so it starts at the top of the planet.
+Timing: 6.2 seconds. The planet turns about 25 degrees in the first second; pitch rises from 1.0 to 3.35 s and focal length is interpolated logarithmically from 1.15 to 3.45 s; eye height drops from 7.2 to 2.7; the balloon touches down at 3.62 s, petals burst and the windmill speeds up.
+Review: The windmill should sit at the top of the planet at the start and dead centre once level, and the sky should wrap around the planet without a seam. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-174"></a>
@@ -5434,16 +5435,17 @@ Review: If a high-rise looks cut horizontally into a sharp half and a blurred ha
 - **Perceptual effect**　Dreamlike / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/175.mp4) · [HTML](atlas.en.html#entry-175)
+- **Media**　1280 × 720 · 24 fps · 124 frames · silent · [MP4](media/175.mp4) · [HTML](atlas.en.html#entry-175)
 
-- **In this clip**　A moving light follows the shoe outline by distance. Only after closure do the mesh, laces and reflection appear.
-- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 175 --output out`
-- **Reference scene**　A warm light traces the outline of a running shoe section by section. Only after the outline closes do the tabletop and shoe upper emerge from the dark.
+- **In this clip**　The camera holds still while the body, windows and two wheels are drawn in turn. Soft light reveals the red paint and wet floor, then the car leaves the frame.
+- **Source**　[films/175/film.js](studio/films/175/film.js) · `node guide/kit/kit.mjs render studio/films/175 --force`
+- **Reference scene**　In a black garage a blue light pen traces a vintage car. A softbox then reveals the paint, the headlights come on and the car drives away, leaving its light drawing behind.
 - **Uses or shot design**　In a dark studio, a moving light traces a running shoe's outline. Soft light reveals the shoe upper only after the path is complete.
-- **Visual intent**　Give the moving light tip, the thin line it has already drawn, and the physical object revealed at the end distinct brightness levels so viewers can distinguish all three.
-- **Implementation**　Add the moving light source’s energy over the exposure interval. Sample by path arc length and normalize the accumulation. Expose the subject and environment separately.
-- **Timing and parameters**　Try a 1–1.5 second trace. Begin slightly dimmer and reduce emission where the light slows at corners. Hold the complete outline for about half a second after closing it.
-- **Troubleshooting**　If slow curves burn into white blobs, reduce the energy deposited per unit of arc length. Once the light tip has moved on, revisit the start of the stroke: its trail should remain, with a distinct core and outer halo.
+- **Visual intent**　Separate the live tip, the thin finished line and the lit object, then let the departing car show that the exposure records the path.
+- **Implementation**　The pen route samples the car profile by arc length, stays on screen and is mirrored into the floor. The car is raymarched and the softbox rises over 0.7 s from 2.11 s.
+- **Timing and parameters**　Tracing runs from 0.22 to 2.05 s, the reveal from 2.11 to 2.8 s, headlights come on at 3.15 s, the car leaves at 3.62 s and the clip ends at 5.15 s.
+- **Troubleshooting**　If corners bloom into hot dots, lower the light at corners. The object must stay dim until the outline closes.
+- **Playback check**　Tip, line and paint should read as three brightness levels, and the outline should remain complete after the car is gone.
 
 How related techniques differ 106 normally lets trails fade according to their lifetime.137 superimposes frames. Light painting accumulates the positions visited by a light source within an exposure window.
 
@@ -5454,10 +5456,10 @@ Research references · [Xing 📷 · Capturing a moving light trail with a long 
 **Adaptable production prompt**
 
 ~~~text
-Create a 127-frame shot at 24 fps (1280 × 720) using Long-Exposure Light Painting. Reference scene: A warm light traces the outline of a running shoe section by section. Only after the outline closes do the tabletop and shoe upper emerge from the dark.
-Implementation: Add the moving light source’s energy over the exposure interval. Sample by path arc length and normalize the accumulation. Expose the subject and environment separately.
-Timing: Try a 1–1.5 second trace. Begin slightly dimmer and reduce emission where the light slows at corners. Hold the complete outline for about half a second after closing it.
-Review: If slow curves burn into white blobs, reduce the energy deposited per unit of arc length. Once the light tip has moved on, revisit the start of the stroke: its trail should remain, with a distinct core and outer halo. Deliver runnable code and the rendered MP4.
+Create a 124-frame shot at 24 fps (1280 × 720) using Long-Exposure Light Painting. Reference scene: In a black garage a blue light pen traces a vintage car. A softbox then reveals the paint, the headlights come on and the car drives away, leaving its light drawing behind.
+Implementation: The pen route samples the car profile by arc length, stays on screen and is mirrored into the floor. The car is raymarched and the softbox rises over 0.7 s from 2.11 s.
+Timing: Tracing runs from 0.22 to 2.05 s, the reveal from 2.11 to 2.8 s, headlights come on at 3.15 s, the car leaves at 3.62 s and the clip ends at 5.15 s.
+Review: Tip, line and paint should read as three brightness levels, and the outline should remain complete after the car is gone. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-176"></a>
@@ -5504,16 +5506,17 @@ Review: If the stationary camera still produces a jello wobble, check that each 
 - **Perceptual effect**　Rhythmic / High contrast
 - **Use cases**　Tutorial / Music synchronization / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/177.mp4) · [HTML](atlas.en.html#entry-177)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/177.mp4) · [HTML](atlas.en.html#entry-177)
 
-- **In this clip**　Twelve spokes pass through a stationary-looking interval at two turns per second. A red valve keeps tracing the actual rotation.
-- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 177 --output out`
-- **Reference scene**　A bicycle wheel turns continuously forward in sidelight. Its repeated silver spokes appear to slow and nearly stop, while the red valve marker continues forward.
+- **In this clip**　Berries and flag first turn together. The berries then drift backward and stand still while the flag keeps racing forward, and one berry finally splats onto the lens.
+- **Source**　[films/177/film.js](studio/films/177/film.js) · `node guide/kit/kit.mjs render studio/films/177 --force`
+- **Reference scene**　In a white-tiled kitchen, twelve identical strawberries and one blue flag ride a cake turntable. As it speeds up the berries seem to creep backward and freeze, then they all fly off.
 - **Uses or shot design**　The red wheel hub continues forward while the equally spaced spokes appear to slow, nearly stop, and then turn backward.
-- **Visual intent**　Show the true direction of the wheel and the apparent direction of its spokes in the same shot. Hold the near-stationary phase long enough for viewers to notice it.
-- **Implementation**　Sample the true forward wheel angle at a fixed display frame rate. Identical spokes make different phases appear equivalent. Retain an asymmetric mark or direction indicator for comparison.
-- **Timing and parameters**　At 24 fps with 12 identical spokes, 2 revolutions per second advances exactly one spoke interval per frame. Accelerate from just below 2 revolutions per second to just above it and use a short virtual exposure.
-- **Troubleshooting**　If the wheel turns into a gray disc, reduce motion blur first. Step through the frames: the red marker should always advance, with only the repeated spoke pattern changing its apparent direction.
+- **Visual intent**　A single flag shows the true direction, so the reversing and frozen berries read as an illusion, and the fly-off reveals how fast it really spins.
+- **Implementation**　The angle is the integral of the speed. At 24 fps two turns per second moves exactly one berry spacing per frame, the shutter is 0.07 frame and released berries leave along the tangent.
+- **Timing and parameters**　Slow to 0.9 s, 1.88 turns per second from 1.6 to 2.85 s, frozen at 2 turns from 3.25 to 4.15 s, release at 4.62 s, lens splat at 5.06 s, end at 5.75 s.
+- **Troubleshooting**　If the reversal is unreadable, shorten the shutter and keep the speed just under 2 turns per second. Give the marker a colour that contrasts with the repeated items.
+- **Playback check**　The flag must keep moving forward while the berries creep back or stop, and all twelve berry and cream units must be identical.
 
 How related techniques differ 080 actually reverses the playback sequence. Here playback continues forward, and the relationship between rotation period and sampling rate produces the illusion.
 
@@ -5524,10 +5527,10 @@ Research references · [Shicuojue · Stroboscopic effects in wheels and the phen
 **Adaptable production prompt**
 
 ~~~text
-Create a 156-frame shot at 24 fps (1280 × 720) using Stroboscopic Sampling and the Wagon-Wheel Effect. Reference scene: A bicycle wheel turns continuously forward in sidelight. Its repeated silver spokes appear to slow and nearly stop, while the red valve marker continues forward.
-Implementation: Sample the true forward wheel angle at a fixed display frame rate. Identical spokes make different phases appear equivalent. Retain an asymmetric mark or direction indicator for comparison.
-Timing: At 24 fps with 12 identical spokes, 2 revolutions per second advances exactly one spoke interval per frame. Accelerate from just below 2 revolutions per second to just above it and use a short virtual exposure.
-Review: If the wheel turns into a gray disc, reduce motion blur first. Step through the frames: the red marker should always advance, with only the repeated spoke pattern changing its apparent direction. Deliver runnable code and the rendered MP4.
+Create a 138-frame shot at 24 fps (1280 × 720) using Stroboscopic Sampling and the Wagon-Wheel Effect. Reference scene: In a white-tiled kitchen, twelve identical strawberries and one blue flag ride a cake turntable. As it speeds up the berries seem to creep backward and freeze, then they all fly off.
+Implementation: The angle is the integral of the speed. At 24 fps two turns per second moves exactly one berry spacing per frame, the shutter is 0.07 frame and released berries leave along the tangent.
+Timing: Slow to 0.9 s, 1.88 turns per second from 1.6 to 2.85 s, frozen at 2 turns from 3.25 to 4.15 s, release at 4.62 s, lens splat at 5.06 s, end at 5.75 s.
+Review: The flag must keep moving forward while the berries creep back or stop, and all twelve berry and cream units must be identical. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-178"></a>
@@ -5539,16 +5542,17 @@ Review: If the wheel turns into a gray disc, reduce motion blur first. Step thro
 - **Perceptual effect**　Spatial depth / Retro
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/178.mp4) · [HTML](atlas.en.html#entry-178)
+- **Media**　1280 × 720 · 24 fps · 106 frames · silent · [MP4](media/178.mp4) · [HTML](atlas.en.html#entry-178)
 
-- **In this clip**　The two eyes render stalls, pedestrians and umbrella at different horizontal offsets. Their luminance goes into red and cyan.
-- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 178 --output out`
-- **Reference scene**　Street stalls appear in red–cyan stereo. Horizontal disparity decreases with depth from a nearby umbrella to pedestrians and then the distant buildings.
+- **In this clip**　A grey picture split into red and cyan: the netting sits back, the machine lies on the screen plane, and the balls and bat come forward.
+- **Source**　[films/178/film.js](studio/films/178/film.js) · `node guide/kit/kit.mjs render studio/films/178 --force`
+- **Reference scene**　In a sunny batting cage a pitching machine fires three balls at the camera. The batter swings and misses once, and the last ball cracks the lens.
 - **Uses or shot design**　A person walks through a market. Through red–cyan glasses, the foreground awning, person, and distant passage should form three depth layers.
-- **Visual intent**　Place the face in a low-disparity region. Let the near edge project only slightly in front of the screen so viewers can fuse the left and right images.
-- **Implementation**　Rectify the stereo views. According to the glasses, put one eye in the red channel and the other in cyan. Choose the subject’s zero-parallax plane and control horizontal disparity on both sides of that depth.
-- **Timing and parameters**　Hold the camera for half a second. Try a typical subject-edge disparity of about 0.3–0.8% of frame width, then adjust on the target screen with the intended glasses. Put captions on the screen plane.
-- **Troubleshooting**　If all outlines have the same color offset, check for a simple translation of a single image. Align the horizons, remove vertical disparity, and view through the matching glasses to check the near–far relationships.
+- **Visual intent**　Incoming balls act out the depth, and cracks fixed on the screen plane make viewers feel there is a pane of glass in front of the camera.
+- **Implementation**　Two parallel cameras 0.05 m apart render grey views, the left into red and the right into cyan. The images are shifted so disparity is zero at 6 m.
+- **Timing and parameters**　Balls launch at 0.3, 1.3 and 2.45 s, the swing misses near 1.8 s, the lens cracks at 3.21 s and the clip ends at 4.4 s.
+- **Troubleshooting**　If everything just looks colour-shifted, render each eye separately instead of offsetting one image. If the views will not fuse, narrow the baseline or move near objects back.
+- **Playback check**　With red-left, cyan-right glasses three depth layers should separate, with no vertical offset anywhere.
 
 How related techniques differ 133 directly offsets color channels. In an anaglyph, the colors encode left and right viewpoints. Occlusion and displacement vary with depth.
 
@@ -5559,10 +5563,10 @@ Research references · [3D Liti Shipin PS · A crowded street in red–cyan ster
 **Adaptable production prompt**
 
 ~~~text
-Create a 125-frame shot at 24 fps (1280 × 720) using Red–Cyan Anaglyph Stereo. Reference scene: Street stalls appear in red–cyan stereo. Horizontal disparity decreases with depth from a nearby umbrella to pedestrians and then the distant buildings.
-Implementation: Rectify the stereo views. According to the glasses, put one eye in the red channel and the other in cyan. Choose the subject’s zero-parallax plane and control horizontal disparity on both sides of that depth.
-Timing: Hold the camera for half a second. Try a typical subject-edge disparity of about 0.3–0.8% of frame width, then adjust on the target screen with the intended glasses. Put captions on the screen plane.
-Review: If all outlines have the same color offset, check for a simple translation of a single image. Align the horizons, remove vertical disparity, and view through the matching glasses to check the near–far relationships. Deliver runnable code and the rendered MP4.
+Create a 106-frame shot at 24 fps (1280 × 720) using Red–Cyan Anaglyph Stereo. Reference scene: In a sunny batting cage a pitching machine fires three balls at the camera. The batter swings and misses once, and the last ball cracks the lens.
+Implementation: Two parallel cameras 0.05 m apart render grey views, the left into red and the right into cyan. The images are shifted so disparity is zero at 6 m.
+Timing: Balls launch at 0.3, 1.3 and 2.45 s, the swing misses near 1.8 s, the lens cracks at 3.21 s and the clip ends at 4.4 s.
+Review: With red-left, cyan-right glasses three depth layers should separate, with no vertical offset anywhere. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-179"></a>
@@ -5574,16 +5578,17 @@ Review: If all outlines have the same color offset, check for a simple translati
 - **Perceptual effect**　Playful / Lifelike
 - **Use cases**　Character performance / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/179.mp4) · [HTML](atlas.en.html#entry-179)
+- **Media**　1280 × 720 · 24 fps · 137 frames · silent · [MP4](media/179.mp4) · [HTML](atlas.en.html#entry-179)
 
-- **In this clip**　Both hands share one continuous ticket path. The first traveler lets go before the second draws the ticket back.
-- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 179 --output out`
-- **Reference scene**　Two versions of the same curly-haired traveler sit opposite each other beside a window. The one on the left slides a ticket to the center of the table. The one on the right takes it, looks down, and draws it back.
+- **In this clip**　Two copies sit across a small table under a locked camera. The ticket stops at the centre, the other hand starts four frames later, and it returns the same way.
+- **Source**　[films/179/film.js](studio/films/179/film.js) · `node guide/kit/kit.mjs render studio/films/179 --force`
+- **Reference scene**　In a train carriage one yellow tin robot plays both passenger and conductor. The passenger slides over a ticket, the conductor punches it and sends it back, and the passenger peers through the hole.
 - **Uses or shot design**　The same person sits on both sides of a counter in conversation. One version reaches out with a ticket and the other takes it.
-- **Visual intent**　Let the two characters look at each other before one hand reaches into the other's space. Their hands, the ticket, and their lines of sight establish that they share the room.
-- **Implementation**　Lock the camera for two performance passes. Record eyelines and contact times, mask in depth order, and retain a clean plate. Give exactly one layer ownership of the prop as it crosses the matte.
-- **Timing and parameters**　Use a spoken cue or beat sheet to align the ticket handoff. Try letting the receiving hand start 3–5 frames after the offering gesture. Keep only one ticket visible in transit and allow about half a beat before the reaction.
-- **Troubleshooting**　If the composite seam is noticeable, freeze on contact and correct any doubled prop, inconsistent shadow direction, or mismatched eyeline height. With the sound off, it should still be clear who passes the ticket and who receives it.
+- **Visual intent**　One face in two outfits, a short delay in the handover and matched eyelines put both roles in the same room, and an eye in the punch hole ends it.
+- **Implementation**　Both roles reuse one robot model mirrored left and right, with elbows solved from shoulder and hand positions. A single ticket path is held by one side and then the other.
+- **Timing and parameters**　The ticket is offered at 0.95 s, the other hand starts at 1.9 s and takes hold at 2.3 s, the punch lands at 3.34 s, the peek starts at 4.9 s and the clip ends at 5.7 s.
+- **Troubleshooting**　If the composite looks stitched, freeze on contact and check for a doubled ticket, mismatched shadow direction or mismatched eyeline height.
+- **Playback check**　Without any text it should be clear who gives and who takes, and only one ticket should ever be visible.
 
 How related techniques differ 137 superimposes afterimages of the same action. Each double here has its own performance and occlusions, allowing the two to respond to each other.
 
@@ -5594,10 +5599,10 @@ Research references · [Daxie de Yi · Duplicating and recombining a performer](
 **Adaptable production prompt**
 
 ~~~text
-Create a 146-frame shot at 24 fps (1280 × 720) using Same-Actor Split-Screen Dialogue. Reference scene: Two versions of the same curly-haired traveler sit opposite each other beside a window. The one on the left slides a ticket to the center of the table. The one on the right takes it, looks down, and draws it back.
-Implementation: Lock the camera for two performance passes. Record eyelines and contact times, mask in depth order, and retain a clean plate. Give exactly one layer ownership of the prop as it crosses the matte.
-Timing: Use a spoken cue or beat sheet to align the ticket handoff. Try letting the receiving hand start 3–5 frames after the offering gesture. Keep only one ticket visible in transit and allow about half a beat before the reaction.
-Review: If the composite seam is noticeable, freeze on contact and correct any doubled prop, inconsistent shadow direction, or mismatched eyeline height. With the sound off, it should still be clear who passes the ticket and who receives it. Deliver runnable code and the rendered MP4.
+Create a 137-frame shot at 24 fps (1280 × 720) using Same-Actor Split-Screen Dialogue. Reference scene: In a train carriage one yellow tin robot plays both passenger and conductor. The passenger slides over a ticket, the conductor punches it and sends it back, and the passenger peers through the hole.
+Implementation: Both roles reuse one robot model mirrored left and right, with elbows solved from shoulder and hand positions. A single ticket path is held by one side and then the other.
+Timing: The ticket is offered at 0.95 s, the other hand starts at 1.9 s and takes hold at 2.3 s, the punch lands at 3.34 s, the peek starts at 4.9 s and the clip ends at 5.7 s.
+Review: Without any text it should be clear who gives and who takes, and only one ticket should ever be visible. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-180"></a>
@@ -5644,16 +5649,17 @@ Review: If it looks like a conventional photo wall, shrink the clip to 160 pixel
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Data explanation / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 137 frames · audio · [MP4](media/181.mp4) · [HTML](atlas.en.html#entry-181)
+- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/181.mp4) · [HTML](atlas.en.html#entry-181)
 
-- **In this clip**　Four mechanical clicks set the flap timing. Old and new digits exchange faces as each flap turns edge-on.
-- **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 181 --output out`
-- **Reference scene**　As an airport clock reaches the hour, its four digits flip in staggered succession. Upper flaps fold toward the central hinge, lower flaps open, and the clock settles at 10:00.
+- **In this clip**　The whole set is ray traced in a fragment shader, with direct sun cut by window and leaf shadows, one bounce of indirect light, reflections, depth of field and motion blur. Each digit is built from one moving flap, two static halves and a few spare cards behind, all rounded plates with real thickness.
+- **Source**　[films/181/film.js](studio/films/181/film.js) · `node guide/kit/kit.mjs render studio/films/181 --force`
+- **Reference scene**　An ivory flip clock sits on a walnut table by a sunny window, with a cobalt wall and a potted plant behind it. A ladybug is perched on top of the last 9 card when 09:59 turns to 10:00, and the falling flap tosses it into the air.
 - **Uses or shot design**　A platform clock flips from 09:59 to 10:00. Its flaps settle in sequence around a fixed horizontal hinge.
-- **Visual intent**　Give viewers time to read the old digit, see the thickness of the turning flap, and finally read the new digit. Keep the central seam thin enough to preserve the character's essential strokes.
-- **Implementation**　Split the glyph into upper and lower leaves. Define the moving leaf’s front and back and the next stationary half-glyph. Rotate about the center line and switch the visible face as it passes edge-on.
-- **Timing and parameters**　At 24 fps, try 8–12 frames per flip, with only 1–2 frames near edge-on. Stagger a carry to the neighboring digit by 1–2 frames and hold the completed number.
-- **Troubleshooting**　If a digit reads upside down halfway through the flip, correct the reverse texture and occlusion order. Step through the flip to check that the hinge stays fixed and that the upper and lower halves align completely when settled.
+- **Visual intent**　Viewers read 09:59 and notice the ladybug, watch the last flap swing down with visible thickness as the insect springs away, then see the four digits settle right to left into 10:00 before the ladybug returns and folds its wings.
+- **Implementation**　Split each glyph at the hinge and map the halves onto thin plates. The moving flap carries the old top half on its front and the new bottom half on its back, over a static new top and old bottom. Rotate it from 0 to 180 degrees and pick the texture by which face the ray hits. Anything resting on the flap follows the same angle until the moment it leaves.
+- **Timing and parameters**　Six seconds at 24 fps. The flaps land at 1.90, 2.16, 2.42 and 2.80 s. The first three take 0.46 s each and the last 0.56 s, accelerating as progress to the power of 1.75. Give a 3-degree tap before release and a double rebound of about 11 degrees on impact. The ladybug takes off at 1.62 s, lands at 4.30 s and closes its wings at 4.72 s.
+- **Troubleshooting**　If a flap looks like a sheet being squashed, give the plate real thickness, brighten its edges and let it cast a shadow on the lower half. Keep the camera about 15 degrees off axis so the near edge-on frames still read as rotation. Keep anything sitting on a card clear of the digit strokes.
+- **Playback check**　Step through 1.44 to 2.80 s. The hinge must stay fixed, the new top half appears first, the new bottom arrives last, and both halves align once settled. At 2.08 s two flaps should be visible at different angles.
 
 How related techniques differ 014 Rolling type moves continuously around a drum and past a window. On a split-flap display, half of each character falls around a fixed central hinge.
 
@@ -5664,10 +5670,10 @@ Research references · [Yan Shuma · Mechanical split-flap clock](https://www.do
 **Adaptable production prompt**
 
 ~~~text
-Create a 137-frame shot at 24 fps (1280 × 720) using Split-Flap Clock. Reference scene: As an airport clock reaches the hour, its four digits flip in staggered succession. Upper flaps fold toward the central hinge, lower flaps open, and the clock settles at 10:00.
-Implementation: Split the glyph into upper and lower leaves. Define the moving leaf’s front and back and the next stationary half-glyph. Rotate about the center line and switch the visible face as it passes edge-on.
-Timing: At 24 fps, try 8–12 frames per flip, with only 1–2 frames near edge-on. Stagger a carry to the neighboring digit by 1–2 frames and hold the completed number.
-Review: If a digit reads upside down halfway through the flip, correct the reverse texture and occlusion order. Step through the flip to check that the hinge stays fixed and that the upper and lower halves align completely when settled. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Split-Flap Clock. Reference scene: An ivory flip clock sits on a walnut table by a sunny window, with a cobalt wall and a potted plant behind it. A ladybug is perched on top of the last 9 card when 09:59 turns to 10:00, and the falling flap tosses it into the air.
+Implementation: Split each glyph at the hinge and map the halves onto thin plates. The moving flap carries the old top half on its front and the new bottom half on its back, over a static new top and old bottom. Rotate it from 0 to 180 degrees and pick the texture by which face the ray hits. Anything resting on the flap follows the same angle until the moment it leaves.
+Timing: Six seconds at 24 fps. The flaps land at 1.90, 2.16, 2.42 and 2.80 s. The first three take 0.46 s each and the last 0.56 s, accelerating as progress to the power of 1.75. Give a 3-degree tap before release and a double rebound of about 11 degrees on impact. The ladybug takes off at 1.62 s, lands at 4.30 s and closes its wings at 4.72 s.
+Review: Step through 1.44 to 2.80 s. The hinge must stay fixed, the new top half appears first, the new bottom arrives last, and both halves align once settled. At 2.08 s two flaps should be visible at different angles. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-182"></a>
@@ -5679,16 +5685,17 @@ Review: If a digit reads upside down halfway through the flip, correct the rever
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Product showcase / Opening / Captions
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/182.mp4) · [HTML](atlas.en.html#entry-182)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/182.mp4) · [HTML](atlas.en.html#entry-182)
 
-- **In this clip**　Letter widths determine positions around a circular path. Separate rear and front passes let the bottle hide the far letters.
-- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 182 --output out`
-- **Reference scene**　A ring of golden type wraps around a teal perfume bottle. The bottle hides the rear letters, and the visible letters narrow continuously as they approach the silhouette.
+- **In this clip**　The envelope is a teardrop surface of revolution. The banner is a slightly tilted cylinder about a third wider than the waist, with glyphs laid out by their real widths on an unrolled strip. The whole scene is ray traced in a fragment shader, with clouds made from noise.
+- **Source**　[films/182/film.js](studio/films/182/film.js) · `node guide/kit/kit.mjs render studio/films/182 --force`
+- **Reference scene**　A red and white hot air balloon waits on a noon meadow with a cream cloth banner ringing its waist. The burner fires, the tethers drop, and as the balloon rises and turns, a Chinese send-off reading Bon Voyage swings from the back to the front.
 - **Uses or shot design**　A short phrase wraps around the bottle like a label band. The bottle occludes the back of the ring, and the front remains readable.
-- **Visual intent**　Let viewers read the main word fully on the front before following the text around the back of the bottle. Characters may narrow at the sides, but front-facing weight and spacing should stay steady.
-- **Implementation**　Accumulate actual glyph widths along the circumference and place each letter tangent to the ring. Use its angle for depth, occlusion and foreshortening. Slow the main word as it passes across the front.
-- **Timing and parameters**　Start with a readable forward arc of about 70°–100°. Keep the main word inside it for at least 0.7 seconds. Leave one word space across the phrase seam and recalculate circumference when changing type size.
-- **Troubleshooting**　If it resembles a scrolling caption, hide the rear half of the ring first. If side spacing varies erratically, accumulate arc length using each glyph's actual advance width. Equal angles for every character will distort the spacing.
+- **Visual intent**　Viewers meet a bright balloon and half a greeting, sense departure when the flame roars, watch the letters travel behind the envelope, and end on the big phrase facing them.
+- **Implementation**　Draw the whole phrase on a long strip as long as the circumference, using actual glyph widths, and wrap it by azimuth. Test both cylinder intersections so near and far halves occlude correctly, and render the inner face fainter and mirrored. Drive the ring with one angle that ends with the key word centred.
+- **Timing and parameters**　Six seconds at 24 fps. Fire and release at 1.15 s. The banner eases through about 190 degrees, the key phrase reaches the front at 3.85 s, then drifts slowly and stays readable for over two seconds.
+- **Troubleshooting**　If it reads as a label stuck on the balloon, widen and tilt the ring so the rear arc shows beyond the silhouette. If letters bunch at the ends, lay them out by glyph width instead of equal angles.
+- **Playback check**　Watch the foreshortening and occlusion around 2.5 s, then confirm the phrase is complete and centred at 3.9 s.
 
 How related techniques differ 024 moves one object along a path. Wrapped lettering must also preserve reading order, orient each glyph, and pass correctly in front of and behind the object.
 
@@ -5699,10 +5706,10 @@ Research references · [Xiao Y ✂️ · Orbiting text effect](https://www.douyi
 **Adaptable production prompt**
 
 ~~~text
-Create a 142-frame shot at 24 fps (1280 × 720) using Type Wrapped Around an Object. Reference scene: A ring of golden type wraps around a teal perfume bottle. The bottle hides the rear letters, and the visible letters narrow continuously as they approach the silhouette.
-Implementation: Accumulate actual glyph widths along the circumference and place each letter tangent to the ring. Use its angle for depth, occlusion and foreshortening. Slow the main word as it passes across the front.
-Timing: Start with a readable forward arc of about 70°–100°. Keep the main word inside it for at least 0.7 seconds. Leave one word space across the phrase seam and recalculate circumference when changing type size.
-Review: If it resembles a scrolling caption, hide the rear half of the ring first. If side spacing varies erratically, accumulate arc length using each glyph's actual advance width. Equal angles for every character will distort the spacing. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Type Wrapped Around an Object. Reference scene: A red and white hot air balloon waits on a noon meadow with a cream cloth banner ringing its waist. The burner fires, the tethers drop, and as the balloon rises and turns, a Chinese send-off reading Bon Voyage swings from the back to the front.
+Implementation: Draw the whole phrase on a long strip as long as the circumference, using actual glyph widths, and wrap it by azimuth. Test both cylinder intersections so near and far halves occlude correctly, and render the inner face fainter and mirrored. Drive the ring with one angle that ends with the key word centred.
+Timing: Six seconds at 24 fps. Fire and release at 1.15 s. The banner eases through about 190 degrees, the key phrase reaches the front at 3.85 s, then drifts slowly and stays readable for over two seconds.
+Review: Watch the foreshortening and occlusion around 2.5 s, then confirm the phrase is complete and centred at 3.9 s. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-183"></a>
@@ -5714,16 +5721,17 @@ Review: If it resembles a scrolling caption, hide the rear half of the ring firs
 - **Perceptual effect**　Rhythmic / Retro
 - **Use cases**　Data explanation / Opening / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/183.mp4) · [HTML](atlas.en.html#entry-183)
+- **Media**　1280 × 720 · 24 fps · 111 frames · silent · [MP4](media/183.mp4) · [HTML](atlas.en.html#entry-183)
 
-- **In this clip**　A comparison of the EAST and WEST dot patterns turns only the discs whose displayed values change.
-- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 183 --output out`
-- **Reference scene**　A station sign changes from EAST to WEST. Each yellow-and-black disc whose state must change flips on a horizontal axle. Unchanged discs keep their faces toward the passengers.
+- **In this clip**　A snowball hits the arrow and leaves a splat; discs flip outward from the impact point to spell the Chinese word for “open”, then the stuck snow slides off.
+- **Source**　[films/183/film.js](studio/films/183/film.js) · `node guide/kit/kit.mjs render studio/films/183 --force`
+- **Reference scene**　A 36×18 mechanical flip-dot sign stands on two red posts in a ski field, capped with snow and icicles, with mountains, pines and a slowly moving chairlift behind it.
 - **Uses or shot design**　A station's dot display changes from an arrow to the station name. Only discs whose bright or dark face must change turn over.
-- **Visual intent**　Show one row of discs turn edge-on and then reveal their opposite faces. Let the entire sign resolve quickly, with unchanged regions remaining still.
-- **Implementation**　Convert the old and new patterns to binary grids and compare their cells. Assign an axis angle, trigger time and small settling motion only to disks that change state.
-- **Timing and parameters**　At 24 fps, try 4–7 frames per flip and a 1-frame delay between columns. Reduce the delay for thin letterforms. Hold the complete pattern for at least 0.7 seconds.
-- **Troubleshooting**　If the flip looks like an LED getting brighter, add a shaded rim and a narrow side-on view to show physical rotation. Compare two consecutive identical patterns: matching elements should remain completely stationary.
+- **Visual intent**　Show that a flip-dot display is made of physical discs turning over, and that the change of message has a cause and a direction of travel.
+- **Implementation**　Store each cell's old state, new state and flip delay in a data texture, with delay = 0.05 + cells from impact × 0.036 + a little noise. Only discs whose state changes rotate 180° about their own horizontal axis, with a slight overshoot.
+- **Timing and parameters**　Impact at 1.15 s; each disc flips in 0.24 s and the ripple crosses the board in about 1.3 s; snow slides off from 2.35 to 3.75 s; 4.63 s total with a slow push toward a frontal view.
+- **Troubleshooting**　If the delays are too close together it reads as a single cut, so spread them by distance. Give discs thickness and two different face colours so the edge-on moment reads as mechanical.
+- **Playback check**　A frame near 1.6 s should show unflipped, edge-on and flipped discs at once; the final word must be readable on a phone; unchanged cells never move.
 
 How related techniques differ 096 builds structures from instances.147 drives lights with frequency bands. The flip-dot display stores the state of each two-sided mechanical element and flips only the dots that change.
 
@@ -5734,10 +5742,10 @@ Research references · [Weilai Shiye Technology (Mechanical Matrix) · Magnetic 
 **Adaptable production prompt**
 
 ~~~text
-Create a 118-frame shot at 24 fps (1280 × 720) using Mechanical Flip-Dot Display. Reference scene: A station sign changes from EAST to WEST. Each yellow-and-black disc whose state must change flips on a horizontal axle. Unchanged discs keep their faces toward the passengers.
-Implementation: Convert the old and new patterns to binary grids and compare their cells. Assign an axis angle, trigger time and small settling motion only to disks that change state.
-Timing: At 24 fps, try 4–7 frames per flip and a 1-frame delay between columns. Reduce the delay for thin letterforms. Hold the complete pattern for at least 0.7 seconds.
-Review: If the flip looks like an LED getting brighter, add a shaded rim and a narrow side-on view to show physical rotation. Compare two consecutive identical patterns: matching elements should remain completely stationary. Deliver runnable code and the rendered MP4.
+Create a 111-frame shot at 24 fps (1280 × 720) using Mechanical Flip-Dot Display. Reference scene: A 36×18 mechanical flip-dot sign stands on two red posts in a ski field, capped with snow and icicles, with mountains, pines and a slowly moving chairlift behind it.
+Implementation: Store each cell's old state, new state and flip delay in a data texture, with delay = 0.05 + cells from impact × 0.036 + a little noise. Only discs whose state changes rotate 180° about their own horizontal axis, with a slight overshoot.
+Timing: Impact at 1.15 s; each disc flips in 0.24 s and the ripple crosses the board in about 1.3 s; snow slides off from 2.35 to 3.75 s; 4.63 s total with a slow push toward a frontal view.
+Review: A frame near 1.6 s should show unflipped, edge-on and flipped discs at once; the final word must be readable on a phone; unchanged cells never move. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-184"></a>
@@ -5749,16 +5757,17 @@ Review: If the flip looks like an LED getting brighter, add a shaded rim and a n
 - **Perceptual effect**　Fast / High contrast
 - **Use cases**　Music synchronization / Transition / Opening
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/184.mp4) · [HTML](atlas.en.html#entry-184)
+- **Media**　1280 × 720 · 24 fps · 96 frames · silent · [MP4](media/184.mp4) · [HTML](atlas.en.html#entry-184)
 
-- **In this clip**　Bright pixels start local intervals along each row. A stable luminance sort stretches them before the original storefront returns.
-- **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 184 --output out`
-- **Reference scene**　Warm nightclub window lights and a cool street stretch into streaks one row at a time. The sorting region sweeps downward, and the sign's outline reassembles at its trailing edge.
+- **In this clip**　The car rushes in and brakes hard, but its colours keep going: row after row they stream forward into ribbons, tearing the sign lettering apart, then snap back into the body and the sign reassembles.
+- **Source**　[films/184/film.js](studio/films/184/film.js) · `node guide/kit/kit.mjs render studio/films/184 --force`
+- **Reference scene**　A yellow sports car on a sunny seaside road in front of a row of striped beach huts, with a blue road sign with white Chinese lettering on the right.
 - **Uses or shot design**　A sports car passes a neon sign at night. The bright tail lights stretch into colored ribbons in the direction of travel while the front emblem stays sharp.
-- **Visual intent**　Grow the streaks from actual bright edges and keep the main outline readable throughout. Preserve the colors present in the original texture within each streak.
-- **Implementation**　Find contiguous row or column runs with a luminance threshold. Stable-sort within each run by lightness or hue and mask the length and intensity. Protect faces and brand marks.
-- **Timing and parameters**　Start with the brightest 15–25% of the image. Limit streaks to about 8–15% of frame width. Introduce them over 4–8 frames, then take about twice as long to remove them.
-- **Troubleshooting**　If it resembles full-screen motion blur, restrict sorting to contiguous selected segments. Compare the set of colors in each segment before and after. Reduce frame-to-frame threshold jumps if the boundaries flicker.
+- **Visual intent**　Use segmented pixel sorting to picture inertia: the car has stopped, the colour has not.
+- **Implementation**　Render a separate mask for body, roundel and sign. Per row, find runs above a brightness threshold, stably sort only the leading part of each run by luminance and stretch it along the direction of travel. Never write over the roundel, and delay each row from top to bottom.
+- **Timing and parameters**　Braking starts at 1.0 s with a nose dip and rebound; ribbons reach full length (under 15% of frame width) at 1.45 s, hold until 2.15 s and retract by 3.45 s; 4 s total.
+- **Troubleshooting**　Sorting the whole frame looks like a broken file; restrict it to a subject mask, cap the length and keep one anchor that is never sorted.
+- **Playback check**　A frame at 1.7 s should show horizontal ribbons of uneven length with a sharp roundel; in the last frame the car and sign text are fully restored.
 
 How related techniques differ 135 offsets blocks to simulate a signal fault.129 integrates samples along a motion path. Pixel sorting reorders the pixels already present within each selected segment.
 
@@ -5769,10 +5778,10 @@ Research references · [Bingsan Yier Jiayi · Pixel-sorting glitch effect in Pho
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Segmented Pixel Sorting. Reference scene: Warm nightclub window lights and a cool street stretch into streaks one row at a time. The sorting region sweeps downward, and the sign's outline reassembles at its trailing edge.
-Implementation: Find contiguous row or column runs with a luminance threshold. Stable-sort within each run by lightness or hue and mask the length and intensity. Protect faces and brand marks.
-Timing: Start with the brightest 15–25% of the image. Limit streaks to about 8–15% of frame width. Introduce them over 4–8 frames, then take about twice as long to remove them.
-Review: If it resembles full-screen motion blur, restrict sorting to contiguous selected segments. Compare the set of colors in each segment before and after. Reduce frame-to-frame threshold jumps if the boundaries flicker. Deliver runnable code and the rendered MP4.
+Create a 96-frame shot at 24 fps (1280 × 720) using Segmented Pixel Sorting. Reference scene: A yellow sports car on a sunny seaside road in front of a row of striped beach huts, with a blue road sign with white Chinese lettering on the right.
+Implementation: Render a separate mask for body, roundel and sign. Per row, find runs above a brightness threshold, stably sort only the leading part of each run by luminance and stretch it along the direction of travel. Never write over the roundel, and delay each row from top to bottom.
+Timing: Braking starts at 1.0 s with a nose dip and rebound; ribbons reach full length (under 15% of frame width) at 1.45 s, hold until 2.15 s and retract by 3.45 s; 4 s total.
+Review: A frame at 1.7 s should show horizontal ribbons of uneven length with a sharp roundel; in the last frame the car and sign text are fully restored. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-185"></a>
@@ -5994,16 +6003,17 @@ Review: If the entire vine slides like a snake, lock the stem sections already i
 - **Perceptual effect**　Layered reveal / Lifelike
 - **Use cases**　Tutorial / Product showcase / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/191.mp4) · [HTML](atlas.en.html#entry-191)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/191.mp4) · [HTML](atlas.en.html#entry-191)
 
-- **In this clip**　A varying arrival time spreads branching crystals through a reflective drop. Roughness changes only in the frozen region.
-- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 191 --output out`
-- **Reference scene**　A droplet on dark glass begins to freeze at a single point on the left. Branching ice crystals grow along an irregular front, while the unfrozen liquid on the right still reflects soft light.
+- **In this clip**　The drop is a ray-marched 3D teardrop, and rays refract into it and out again, so the panorama behind it appears inverted. Each surface point gets a freezing order from its spherical distance to the nucleation point plus noise; it switches to ice only after the front passes, with a fern texture mapped in the same angular coordinates.
+- **Source**　[films/191/film.js](studio/films/191/film.js) · `node guide/kit/kit.mjs render studio/films/191 --force`
+- **Reference scene**　A dewdrop hangs from a snowy twig at dawn, holding an upside-down image of a lamp-lit cabin. A snowflake touches it, ice spreads from that point until the cabin is sealed away, and a small icy tip pushes out at the bottom.
 - **Uses or shot design**　A single freezing point appears in a transparent droplet on a cold stage. The front advances outward until the entire drop loses its original transparency.
-- **Visual intent**　Use sidelight to establish the droplet's curved surface, then focus attention on the single white nucleation point. The unfrozen region should keep its liquid appearance until the ice front reaches it.
-- **Implementation**　Store a freezing-front arrival time for each pixel or voxel. Allow different propagation speeds along the surface and inward. Use local phase fraction to drive roughness, transmission and the visible boundary.
-- **Timing and parameters**　For an instructional slow-motion shot, show nucleation over 2–4 frames, sideways front propagation over about 0.6 seconds and the internal change for another 0.5 seconds. These times are deliberately expanded for visibility.
-- **Troubleshooting**　If the droplet looks covered in white fog, reduce overall whitening and sharpen the boundary between phases. Watch a fixed point near the edge: its material should change only when the front reaches it.
+- **Visual intent**　The lit window inside the drop registers first, then the ice chasing in from a single white point. When the last round pocket of water closes over that window, it is clear the drop has frozen solid.
+- **Implementation**　Compute an arrival time for every surface point: distance from the nucleation point, plus low-frequency noise, plus a Gaussian delay wherever you want freezing to finish last. Use it to switch refraction, roughness and fern detail, and draw a thin bright rim along the front.
+- **Timing and parameters**　The snowflake lands at 1.25 s with a white flash of about 4 frames and a ripple across the liquid. The front finishes between 1.25 and 4.34 s, with fern tips running about 0.34 radians ahead. The tip springs out at 4.46 s, and a band of dawn light sweeps the ice from 4.75 to 5.55 s.
+- **Troubleshooting**　If the ice looks like white fog, darken its body color, keep the phase boundary crisp and brighten only the ferns. Apply the ripple to unfrozen areas only. Build the drop from tangent-continuous shapes, or horizontal seams will show in the refraction.
+- **Playback check**　Pause at 2.9 s: one side of the front is fern-patterned ice and the other still holds a sharp inverted image. Watch the window inside the drop; it should not close until after 3.9 s.
 
 How related techniques differ 156 accumulates falling snow on a surface.123 produces a pattern by diffusion. In this shot, the liquid changes phase in place and the change propagates.
 
@@ -6014,10 +6024,10 @@ Research references · [Qianyanlang High-Speed Cameras · Droplet nucleation and
 **Adaptable production prompt**
 
 ~~~text
-Create a 142-frame shot at 24 fps (1280 × 720) using Nucleation and the Freezing Front. Reference scene: A droplet on dark glass begins to freeze at a single point on the left. Branching ice crystals grow along an irregular front, while the unfrozen liquid on the right still reflects soft light.
-Implementation: Store a freezing-front arrival time for each pixel or voxel. Allow different propagation speeds along the surface and inward. Use local phase fraction to drive roughness, transmission and the visible boundary.
-Timing: For an instructional slow-motion shot, show nucleation over 2–4 frames, sideways front propagation over about 0.6 seconds and the internal change for another 0.5 seconds. These times are deliberately expanded for visibility.
-Review: If the droplet looks covered in white fog, reduce overall whitening and sharpen the boundary between phases. Watch a fixed point near the edge: its material should change only when the front reaches it. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Nucleation and the Freezing Front. Reference scene: A dewdrop hangs from a snowy twig at dawn, holding an upside-down image of a lamp-lit cabin. A snowflake touches it, ice spreads from that point until the cabin is sealed away, and a small icy tip pushes out at the bottom.
+Implementation: Compute an arrival time for every surface point: distance from the nucleation point, plus low-frequency noise, plus a Gaussian delay wherever you want freezing to finish last. Use it to switch refraction, roughness and fern detail, and draw a thin bright rim along the front.
+Timing: The snowflake lands at 1.25 s with a white flash of about 4 frames and a ripple across the liquid. The front finishes between 1.25 and 4.34 s, with fern tips running about 0.34 radians ahead. The tip springs out at 4.46 s, and a band of dawn light sweeps the ice from 4.75 to 5.55 s.
+Review: Pause at 2.9 s: one side of the front is fern-patterned ice and the other still holds a sharp inverted image. Watch the window inside the drop; it should not close until after 3.9 s. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-192"></a>
@@ -6029,16 +6039,17 @@ Review: If the droplet looks covered in white fog, reduce overall whitening and 
 - **Perceptual effect**　Showy / Lifelike
 - **Use cases**　Product showcase / Tutorial / Music synchronization
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/192.mp4) · [HTML](atlas.en.html#entry-192)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/192.mp4) · [HTML](atlas.en.html#entry-192)
 
-- **In this clip**　Staggered peaks share a height field. Moving excitation and delayed relaxation reshape the cyan and magenta strip reflections.
-- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 192 --output out`
-- **Reference scene**　Under a lightbox, a low mound in a pool of black ferrofluid rises into a cluster of peaks. Strip reflections narrow toward their tips, and the peaks sink back toward the oil surface as the magnetic field weakens.
+- **In this clip**　The surface is a heightfield: hexagonally spaced cones scaled by an envelope centered under the magnet, baked to a texture each frame and then ray-marched. The black liquid is shaped almost entirely by reflections, with a softbox and two strip lights narrowing into slivers on the peaks.
+- **Source**　[films/192/film.js](studio/films/192/film.js) · `node guide/kit/kit.mjs render studio/films/192 --force`
+- **Reference scene**　A dish of black ferrofluid sits on a sunflower-yellow studio sweep. A red horseshoe magnet comes down, the surface bulges into spikes that chase it, and when the magnet jerks away it drags up two black threads and takes a tuft with it.
 - **Uses or shot design**　A black droplet settles into a smooth low mound. A nearby magnet pulls its top into a cluster of distinct peaks that subside when the magnet moves away.
-- **Visual intent**　Keep one continuous broad highlight across the liquid as it first bulges and then splits into peaks. The tallest points should shift as the magnetic source moves.
-- **Implementation**　Build local field strength from the magnetic source position. Above threshold, set the spacing and height of neighboring peaks. Narrow the surrounding base as each peak rises, and damp the relaxation independently.
-- **Timing and parameters**　Approach the magnet over about 0.5 seconds and grow peak height over 0.2–0.4 seconds. Allow a slightly longer collapse on withdrawal. Start with 6–12 major peaks before adding fine texture.
-- **Troubleshooting**　If the spikes jump around like random noise, lock the random seed and constrain spacing between adjacent peaks. With the magnet still, the peaks should settle. Removing it should restore a continuous liquid surface.
+- **Visual intent**　The red magnet and the calm black pool read first, then the surface swells and splits into spikes, so it is obvious the magnet is pulling it. The stretched threads at the lift are the payoff.
+- **Implementation**　Derive each lattice point's peak height from the source position and shift the lattice by about half the source movement, so peaks trade places. Lean the tips slightly toward the source and damp the relaxation separately.
+- **Timing and parameters**　Peaks rise from 0.55 to 1.25 s and the magnet travels sideways from 1.4 to 3.4 s, with the cluster lagging about 0.14 s. It presses lowest by 4.0 s and lifts at 4.3 s; the threads thin and break within about 0.4 s before ripples die out.
+- **Troubleshooting**　If the black liquid looks grey or yellow, drop the ambient reflection below a fifth and keep only the lamps bright. If it looks like a pin cushion, make the cone flanks concave and widen the bases. Bake the heightfield to a texture if shader compilation is slow.
+- **Playback check**　Pause at 3.85 s: tips should lean toward the magnet and bases should still join into one surface. Step through the frames after 4.3 s to see the threads neck before they snap.
 
 How related techniques differ 115 shows flowing and splashing liquid. Here an external field creates stable peaks that sink again when it weakens.
 
@@ -6049,10 +6060,10 @@ Research references · [Quchuang Laboratory · A magnet draws ferrofluid into sp
 **Adaptable production prompt**
 
 ~~~text
-Create a 146-frame shot at 24 fps (1280 × 720) using Ferrofluid Peaks. Reference scene: Under a lightbox, a low mound in a pool of black ferrofluid rises into a cluster of peaks. Strip reflections narrow toward their tips, and the peaks sink back toward the oil surface as the magnetic field weakens.
-Implementation: Build local field strength from the magnetic source position. Above threshold, set the spacing and height of neighboring peaks. Narrow the surrounding base as each peak rises, and damp the relaxation independently.
-Timing: Approach the magnet over about 0.5 seconds and grow peak height over 0.2–0.4 seconds. Allow a slightly longer collapse on withdrawal. Start with 6–12 major peaks before adding fine texture.
-Review: If the spikes jump around like random noise, lock the random seed and constrain spacing between adjacent peaks. With the magnet still, the peaks should settle. Removing it should restore a continuous liquid surface. Deliver runnable code and the rendered MP4.
+Create a 134-frame shot at 24 fps (1280 × 720) using Ferrofluid Peaks. Reference scene: A dish of black ferrofluid sits on a sunflower-yellow studio sweep. A red horseshoe magnet comes down, the surface bulges into spikes that chase it, and when the magnet jerks away it drags up two black threads and takes a tuft with it.
+Implementation: Derive each lattice point's peak height from the source position and shift the lattice by about half the source movement, so peaks trade places. Lean the tips slightly toward the source and damp the relaxation separately.
+Timing: Peaks rise from 0.55 to 1.25 s and the magnet travels sideways from 1.4 to 3.4 s, with the cluster lagging about 0.14 s. It presses lowest by 4.0 s and lifts at 4.3 s; the threads thin and break within about 0.4 s before ripples die out.
+Review: Pause at 3.85 s: tips should lean toward the magnet and bases should still join into one surface. Step through the frames after 4.3 s to see the threads neck before they snap. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-193"></a>
@@ -6064,16 +6075,17 @@ Review: If the spikes jump around like random noise, lock the random seed and co
 - **Perceptual effect**　Calm / Lifelike
 - **Use cases**　Data explanation / Tutorial / Product showcase
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/193.mp4) · [HTML](atlas.en.html#entry-193)
+- **Media**　1280 × 720 · 24 fps · 137 frames · silent · [MP4](media/193.mp4) · [HTML](atlas.en.html#entry-193)
 
-- **In this clip**　A height field accounts for sand on the slope and in flight. Crossing the critical slope triggers three slides.
-- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 193 --output out`
-- **Reference scene**　A sieve releases a thin stream of sand and the pile grows higher. The slope gives way in three small slides. A few grains continue rolling to the bottom after the feed stops.
+- **In this clip**　Sand is stored as two-pixel columns, each grain with a color and shade; when neighboring columns differ by more than the critical slope, the top grain moves downhill. Snapshots are simulated in advance and painted as pixels, with rolling grains drawn on top.
+- **Source**　[films/193/film.js](studio/films/193/film.js) · `node guide/kit/kit.mjs render studio/films/193 --force`
+- **Reference scene**　Sand art in a glass bottle on a sunny windowsill. A funnel lays colored sand in layers, the cone sharpens and slumps three times, then the funnel lifts away and a cork drops in.
 - **Uses or shot design**　A thin stream from an hourglass falls on the top of a sand pile. As the peak grows, the slope briefly slides and the base spreads.
-- **Visual intent**　Keep the bulk of the sand pile still. Concentrate movement at the feed point and in the narrow bands of occasional slides. The incoming stream and grains in the pile should share the same material color.
-- **Implementation**　Simulate granular collisions offline or deposit material into a mass-conserving height field. Move material downslope when the local gradient exceeds the angle of repose. Fix the seed and total mass released.
-- **Timing and parameters**　For an illustration, start with an angle of repose of 28°–35°. Feed grains evenly for 1 second, then close the gate. Let the last falling grains land before the slope settles.
-- **Troubleshooting**　If the sand resembles yellow smoke, reduce the airborne count and strengthen contact shadows. Watch the base of the pile: material should accumulate below as the sliding region thins.
+- **Visual intent**　A thin colored stream and a sharpening cone read first, then the peak suddenly gives way and drags the colors across the slope. Color changes keep each slump visible inside the bottle.
+- **Implementation**　Use a critical slope near 1.14 while building, drop it to 0.28 during a slide and cap the grains moved per step so the collapse takes time. Cut the feed to 4% while sliding.
+- **Timing and parameters**　Sand starts at 0.15 s and slides at 1.55, 2.9 and 4.15 s, each about 0.45 s. Feed stops at 4.45 s, the funnel lifts, the cork falls from 4.6 s and seats at 4.95 s with two small bounces.
+- **Troubleshooting**　If the pile grows into a thin tower, check that the relaxation loop does not stop early on a flat top. If slides are invisible, lower the sliding slope, spread the grain moves over more frames and pause the feed.
+- **Playback check**　Step through 4.15 to 4.4 s: the tip should blunt and the foot should spread while buried color layers stay put.
 
 How related techniques differ 108 allows drifting dust to disappear.104 controls a burst of emitted material. Here incoming grains make a lasting deposit that can trigger local slope failure.
 
@@ -6084,10 +6096,10 @@ Research references · [Wuxi Maiding Technology Co., Ltd. · Falling time and a 
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Granular Deposition and Slope Failure. Reference scene: A sieve releases a thin stream of sand and the pile grows higher. The slope gives way in three small slides. A few grains continue rolling to the bottom after the feed stops.
-Implementation: Simulate granular collisions offline or deposit material into a mass-conserving height field. Move material downslope when the local gradient exceeds the angle of repose. Fix the seed and total mass released.
-Timing: For an illustration, start with an angle of repose of 28°–35°. Feed grains evenly for 1 second, then close the gate. Let the last falling grains land before the slope settles.
-Review: If the sand resembles yellow smoke, reduce the airborne count and strengthen contact shadows. Watch the base of the pile: material should accumulate below as the sliding region thins. Deliver runnable code and the rendered MP4.
+Create a 137-frame shot at 24 fps (1280 × 720) using Granular Deposition and Slope Failure. Reference scene: Sand art in a glass bottle on a sunny windowsill. A funnel lays colored sand in layers, the cone sharpens and slumps three times, then the funnel lifts away and a cork drops in.
+Implementation: Use a critical slope near 1.14 while building, drop it to 0.28 during a slide and cap the grains moved per step so the collapse takes time. Cut the feed to 4% while sliding.
+Timing: Sand starts at 0.15 s and slides at 1.55, 2.9 and 4.15 s, each about 0.45 s. Feed stops at 4.45 s, the funnel lifts, the cork falls from 4.6 s and seats at 4.95 s with two small bounces.
+Review: Step through 4.15 to 4.4 s: the tip should blunt and the foot should spread while buried color layers stay put. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-194"></a>
@@ -6099,16 +6111,17 @@ Review: If the sand resembles yellow smoke, reduce the airborne count and streng
 - **Perceptual effect**　Smooth / Lifelike
 - **Use cases**　Product showcase / Tutorial / Action highlight
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/194.mp4) · [HTML](atlas.en.html#entry-194)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/194.mp4) · [HTML](atlas.en.html#entry-194)
 
-- **In this clip**　The neck narrows and separates. The upper thread retracts, the lower drop falls and three ripples spread from the impact.
-- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 194 --output out`
-- **Reference scene**　A wooden dipper pulls a bridge of honey into a thin neck. After it breaks, the upper end retracts and the lower drop sends three ripples across the surface.
+- **In this clip**　The thread is a surface of revolution: its neck radius shrinks over time, with an exponential meniscus at each fixed attachment point. After the break it becomes two stubs, each growing a bead as it recoils, over a heightfield pool whose reflections bend with the ripples.
+- **Source**　[films/194/film.js](studio/films/194/film.js) · `node guide/kit/kit.mjs render studio/films/194 --force`
+- **Reference scene**　On a cherry-blossom pink dessert table, a gold-rimmed white bowl holds dark chocolate. A strawberry is lifted out on a gold pick, trailing a thread that thins and snaps; the top end retracts into the tip, the bottom drops back and three ripples spread.
 - **Uses or shot design**　As a spoon lifts away from honey, a thick liquid bridge links the underside to the pool. Its middle narrows, then each end retracts after the bridge breaks.
-- **Visual intent**　Hold several frames while the liquid bridge is still connected. Use light from the rear and side to outline the narrowest neck against a clean patch of background.
-- **Implementation**　Anchor the liquid bridge to both contact points. Derive cross section from length and retained volume. Break the thinnest neck first, then update recoil and falling motion independently for the two ends.
-- **Timing and parameters**　Lift the spoon over 0.6–1 second to stretch the bridge. Keep the thinnest neck about 2–3 px wide at delivery size. After breakup, let the top retract and the bottom drop back, offset by 2–4 frames if needed.
-- **Troubleshooting**　If it behaves like a rubber band, let the middle thin as it stretches and keep thicker menisci at the attachment points. Pause one frame before breakup: the liquid must still connect the spoon to the pool.
+- **Visual intent**　The red berry rising from dark liquid reads first, then the thread gets finer against a clean pink wall and holds just short of breaking. The snap and the ripples are the payoff.
+- **Implementation**　Drive the minimum neck radius with its own curve and keep it above zero until the break. Break at 46% of the height above the pool, recoil the upper stub with an eased overshoot and let the lower one free-fall.
+- **Timing and parameters**　Lifting starts at 0.35 s, the tip clears the surface near 1.1 s and the thread stays connected until 3.05 s. The top retracts within 0.36 s, the bottom lands 0.33 s after the break and the three rings follow 0.21 s apart.
+- **Troubleshooting**　If it stretches like a rubber band, thin the neck much faster than the ends and keep the menisci thick. If the neck gets lost, clear the background and add a tall strip light behind it. If the pool looks grey, dim the ambient reflections and keep only lamps bright.
+- **Playback check**　Pause at 3.02 s: the thread must run unbroken from berry to pool, and on the next frame both ends must have left the break point. Count three rings.
 
 How related techniques differ 115 covers fluid motion in general.027 shows a rope that remains intact. A liquid bridge changes connectivity when the neck breaks.
 
@@ -6119,10 +6132,10 @@ Research references · [Hengmei Laboratory · Honey filaments and rheology](http
 **Adaptable production prompt**
 
 ~~~text
-Create a 142-frame shot at 24 fps (1280 × 720) using Viscous Liquid Bridge Thinning and Breakup. Reference scene: A wooden dipper pulls a bridge of honey into a thin neck. After it breaks, the upper end retracts and the lower drop sends three ripples across the surface.
-Implementation: Anchor the liquid bridge to both contact points. Derive cross section from length and retained volume. Break the thinnest neck first, then update recoil and falling motion independently for the two ends.
-Timing: Lift the spoon over 0.6–1 second to stretch the bridge. Keep the thinnest neck about 2–3 px wide at delivery size. After breakup, let the top retract and the bottom drop back, offset by 2–4 frames if needed.
-Review: If it behaves like a rubber band, let the middle thin as it stretches and keep thicker menisci at the attachment points. Pause one frame before breakup: the liquid must still connect the spoon to the pool. Deliver runnable code and the rendered MP4.
+Create a 120-frame shot at 24 fps (1280 × 720) using Viscous Liquid Bridge Thinning and Breakup. Reference scene: On a cherry-blossom pink dessert table, a gold-rimmed white bowl holds dark chocolate. A strawberry is lifted out on a gold pick, trailing a thread that thins and snaps; the top end retracts into the tip, the bottom drops back and three ripples spread.
+Implementation: Drive the minimum neck radius with its own curve and keep it above zero until the break. Break at 46% of the height above the pool, recoil the upper stub with an eased overshoot and let the lower one free-fall.
+Timing: Lifting starts at 0.35 s, the tip clears the surface near 1.1 s and the thread stays connected until 3.05 s. The top retracts within 0.36 s, the bottom lands 0.33 s after the break and the three rings follow 0.21 s apart.
+Review: Pause at 3.02 s: the thread must run unbroken from berry to pool, and on the next frame both ends must have left the break point. Count three rings. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-195"></a>
@@ -6134,16 +6147,17 @@ Review: If it behaves like a rubber band, let the middle thin as it stretches an
 - **Perceptual effect**　Sudden / Lifelike
 - **Use cases**　Action highlight / Tutorial / Narrative shot
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/195.mp4) · [HTML](atlas.en.html#entry-195)
+- **Media**　1280 × 720 · 24 fps · 110 frames · audio · [MP4](media/195.mp4) · [HTML](atlas.en.html#entry-195)
 
-- **In this clip**　A sound cue at frame 60 opens a hole. Surface distance controls the retreating film and the release of each droplet.
-- **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 195 --output out`
-- **Reference scene**　Slanting light catches the hollow shell of a bubble. A small hole at the upper-right rim rapidly sweeps across the whole surface. The iridescent edge retracts, leaving tiny droplets flying radially outward.
+- **In this clip**　The film is a gently breathing sphere shaded with interference colors from its local thickness plus sky and sun reflections. The hole is defined by angular distance from the contact point, with a thickened white rim; each droplet launches when the rim reaches it.
+- **Source**　[films/195/film.js](studio/films/195/film.js) · `node guide/kit/kit.mjs mix studio/films/195 && node guide/kit/kit.mjs render studio/films/195 --force`
+- **Reference scene**　A noon courtyard with a cactus in a yellow pot against a cobalt wall. An iridescent bubble wobbles in, meets a long spine and opens from that point; the rim sweeps across it, the film bursts into droplets and the flower on top shakes.
 - **Uses or shot design**　Leave space around the first opening so slow playback shows both the retreating rim and its spray of fine droplets.
-- **Visual intent**　Make the point of contact and the first stretch of retracting film clearly visible. Keep enough difference in scale between the disappearing membrane and the tiny droplets.
-- **Implementation**　Store the film surface and contact point. Use propagation distance along the surface to determine when the hole reaches each point. Keep a briefly thickened retracting rim and emit droplets where it breaks up.
-- **Timing and parameters**　At normal speed the rupture may occupy only a few frames. For an explainer, stretch retraction to 8–14 frames at 24 fps. Hold the intact bubble for about half a second before showing the rupture and residual droplets.
-- **Troubleshooting**　If the bubble simply fades, pause partway through. The same frame should contain intact curved film, a hole, and its retreating edge. The hole must spread over the curved surface while the background brightness stays steady.
+- **Visual intent**　A whole bubble and a spine aimed at it read first, so the viewer waits for the touch. The rupture is slowed until the hole can be seen spreading over a curved surface.
+- **Implementation**　Grow the hole angle from zero past a half turn and test near and far surfaces with their own normals. Give droplets the outward normal plus a tangential velocity pointing away from the contact.
+- **Timing and parameters**　The bubble drifts in and slows until it touches at 2.875 s, and the film is gone 11 frames later. Droplets fall with drag for 0.6 to 1.7 s, the flower settles in about 1 s and the clip ends at 4.6 s.
+- **Troubleshooting**　If it looks like a fade, pause mid-rupture and confirm that intact film, hole and rim share one frame. If the bubble looks like marble, lower the thickness noise frequency and use broad swirling bands.
+- **Playback check**　Pause at 3.05 s: film on the left, empty space on the right, a white rim between. Background brightness stays constant and the pop lands on the first open frame.
 
 How related techniques differ 026 splits and merges shapes.115 focuses on splashing water. Here a hole starts at one point on a two-dimensional liquid film, which then retracts along its original curved surface.
 
@@ -6154,10 +6168,10 @@ Research references · [Yulin Science and Technology Museum · The full sequence
 **Adaptable production prompt**
 
 ~~~text
-Create a 130-frame shot at 24 fps (1280 × 720) using Thin-Film Rupture and Bubble Popping. Reference scene: Slanting light catches the hollow shell of a bubble. A small hole at the upper-right rim rapidly sweeps across the whole surface. The iridescent edge retracts, leaving tiny droplets flying radially outward.
-Implementation: Store the film surface and contact point. Use propagation distance along the surface to determine when the hole reaches each point. Keep a briefly thickened retracting rim and emit droplets where it breaks up.
-Timing: At normal speed the rupture may occupy only a few frames. For an explainer, stretch retraction to 8–14 frames at 24 fps. Hold the intact bubble for about half a second before showing the rupture and residual droplets.
-Review: If the bubble simply fades, pause partway through. The same frame should contain intact curved film, a hole, and its retreating edge. The hole must spread over the curved surface while the background brightness stays steady. Deliver runnable code and the rendered MP4.
+Create a 110-frame shot at 24 fps (1280 × 720) using Thin-Film Rupture and Bubble Popping. Reference scene: A noon courtyard with a cactus in a yellow pot against a cobalt wall. An iridescent bubble wobbles in, meets a long spine and opens from that point; the rim sweeps across it, the film bursts into droplets and the flower on top shakes.
+Implementation: Grow the hole angle from zero past a half turn and test near and far surfaces with their own normals. Give droplets the outward normal plus a tangential velocity pointing away from the contact.
+Timing: The bubble drifts in and slows until it touches at 2.875 s, and the film is gone 11 frames later. Droplets fall with drag for 0.6 to 1.7 s, the flower settles in about 1 s and the clip ends at 4.6 s.
+Review: Pause at 3.05 s: film on the left, empty space on the right, a white rim between. Background brightness stays constant and the pop lands on the first open frame. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-196"></a>
@@ -6169,16 +6183,17 @@ Review: If the bubble simply fades, pause partway through. The same frame should
 - **Perceptual effect**　Playful / Layered reveal
 - **Use cases**　Opening / Product showcase / Captions
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/196.mp4) · [HTML](atlas.en.html#entry-196)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/196.mp4) · [HTML](atlas.en.html#entry-196)
 
-- **In this clip**　Pressure rises in three stages inside fixed seams and counters. The calculated surface normals shape the foil highlights.
-- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 196 --output out`
-- **Reference scene**　Flat film letters spelling POP gradually inflate. A bright band climbs the sides of the air-filled strokes, while the counters and heat-sealed outer seams stay in place.
+- **In this clip**　A membrane height is solved inside the outline of the eight, with flat heat seals and two fixed counters. That heightfield pushes out a front and back mesh; low pressure deepens wrinkles and bends the top over. Room reflections shape the foil.
+- **Source**　[films/196/film.js](studio/films/196/film.js) · `node guide/kit/kit.mjs render studio/films/196 --force`
+- **Reference scene**　A living room before a birthday, with a tomato-red wall, pale wood floor and a big window. A limp gold foil figure eight sits on an electric pump, swells upright in three pushes, then lets go of the nozzle, floats and pulls its ribbon tight.
 - **Uses or shot design**　Inflate flat festive lettering from within. The strokes thicken first, with the edge seams and counters constraining the shapes into readable balloon letters.
-- **Visual intent**　Convey the increase in volume through the changing curvature of highlights. The middle of each letter stroke can swell higher while the counters and seams keep the outline anchored.
-- **Implementation**　Increase internal pressure in a closed, double-surface letterform. Pin seams and any required counter edges. Limit stretching and self-intersection and cache the deformation.
-- **Timing and parameters**　Start at about 10% of the target thickness and increase pressure over 0.6–1 second. Allow roughly 0.3 seconds at the end for settling. Thin strokes reach their limit before broad ones.
-- **Troubleshooting**　If it looks like a uniform scale change, hold the outline fixed and compare highlights and cast shadows before and after. If the counters close up, pin the inner outlines and reduce pressure before adjusting elasticity.
+- **Visual intent**　The pump light tells the viewer what is coming, and the eight stands up push by push as speckled highlights join into long arcs. The float and the taut ribbon finish it.
+- **Implementation**　Raise the solved height to the power 0.42 for steep edges and a full middle. Build pressure in three eased steps with short holds, and let the bottom fill before the top.
+- **Timing and parameters**　The pump starts at 0.45 s, the three pushes peak at 1.0, 1.85 and 2.75 s, then ringing settles in about 0.3 s. It releases at 3.05 s, rises over 0.72 s and sways gently until 5.4 s.
+- **Troubleshooting**　If it reads as uniform scaling, pin seams and counters and change only thickness and wrinkles. If highlights merge into a blur, add a few dark bands to the reflected environment.
+- **Playback check**　Compare 0.7 s with 2.9 s: both counters and the seam stay crisp, speckle turns into continuous arcs along the strokes and the shadow thickens with it.
 
 How related techniques differ 114 emphasizes a soft body's compression and rebound under load. Here internal pressure drives the increase in volume while seams constrain the shape.
 
@@ -6189,10 +6204,10 @@ Research references · [Shen Shiliu Visuals · Animated balloon letters in Cinem
 **Adaptable production prompt**
 
 ~~~text
-Create a 126-frame shot at 24 fps (1280 × 720) using Inflation with Seam Constraints. Reference scene: Flat film letters spelling POP gradually inflate. A bright band climbs the sides of the air-filled strokes, while the counters and heat-sealed outer seams stay in place.
-Implementation: Increase internal pressure in a closed, double-surface letterform. Pin seams and any required counter edges. Limit stretching and self-intersection and cache the deformation.
-Timing: Start at about 10% of the target thickness and increase pressure over 0.6–1 second. Allow roughly 0.3 seconds at the end for settling. Thin strokes reach their limit before broad ones.
-Review: If it looks like a uniform scale change, hold the outline fixed and compare highlights and cast shadows before and after. If the counters close up, pin the inner outlines and reduce pressure before adjusting elasticity. Deliver runnable code and the rendered MP4.
+Create a 130-frame shot at 24 fps (1280 × 720) using Inflation with Seam Constraints. Reference scene: A living room before a birthday, with a tomato-red wall, pale wood floor and a big window. A limp gold foil figure eight sits on an electric pump, swells upright in three pushes, then lets go of the nozzle, floats and pulls its ribbon tight.
+Implementation: Raise the solved height to the power 0.42 for steep edges and a full middle. Build pressure in three eased steps with short holds, and let the bottom fill before the top.
+Timing: The pump starts at 0.45 s, the three pushes peak at 1.0, 1.85 and 2.75 s, then ringing settles in about 0.3 s. It releases at 3.05 s, rises over 0.72 s and sways gently until 5.4 s.
+Review: Compare 0.7 s with 2.9 s: both counters and the seam stay crisp, speckle turns into continuous arcs along the strokes and the shadow thickens with it. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-197"></a>
@@ -6204,16 +6219,17 @@ Review: If it looks like a uniform scale change, hold the outline fixed and comp
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Tutorial / Data explanation / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/197.mp4) · [HTML](atlas.en.html#entry-197)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/197.mp4) · [HTML](atlas.en.html#entry-197)
 
-- **In this clip**　A teaching model offsets counter-rotating vortices by half a cycle. They deform two tracer bands as they travel downstream.
-- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 197 --output out`
-- **Reference scene**　Two bands of dye pass a cylinder in an illustrative flow tank. Alternating vortices travel downstream while the upstream bands stay parallel.
+- **In this clip**　The wind is a lattice Boltzmann simulation on a 960×540 grid at a Reynolds number near 180. Clouds are not stored as color; only each parcel's upstream coordinate is advected and used to sample cell noise. Dry air off the island and strong rotation thin the deck.
+- **Source**　[films/197/film.js](studio/films/197/film.js) · `node guide/kit/kit.mjs render studio/films/197 --force`
+- **Reference scene**　A noon satellite view: trade-wind cumulus drifts left to right past a brown-green island, and in its lee the cloud deck rolls into vortices, one side then the other, that travel downstream.
 - **Uses or shot design**　Water flows past a fixed cylinder. Vortices shed successively from opposite sides downstream and form a long, staggered wake.
-- **Visual intent**　Retain straight upstream flow as a baseline. Make the first downstream pair of vortices the largest and clearest. Farther downstream the vortex street should fade while retaining its alternating orientation.
-- **Implementation**　For simulation, bake the velocity field. For an instructional approximation, release vortex cores with alternating rotation and a half-cycle offset. Advect them downstream and decay the tracer concentration.
-- **Timing and parameters**　Offset upper and lower releases by half a period. Check the framing after 3–5 vortex pairs. When flow speed changes, also update downstream spacing so shedding frequency stays consistent with the flow.
-- **Troubleshooting**　If the two sides resemble synchronized springs, check the shedding phase and direction of rotation. Follow one dye line: it should roll up at the cylinder's side and continue downstream.
+- **Visual intent**　The island and the straight incoming clouds read first; the eye follows the first bend downstream and picks up the alternating rhythm on its own.
+- **Implementation**　Run over twenty thousand steps to establish shedding, then fill the domain with upstream coordinates; advance 32 steps and four advections per frame. Swap over-stretched areas for thin even cloud.
+- **Timing and parameters**　The 6 s clip covers about one and a half shedding periods with the two sides half a period apart. Features move about 5 px per frame while the camera pushes in only 7%.
+- **Troubleshooting**　If both sides pulse together, check that the island shape and the initial disturbance are asymmetric enough to start shedding. If fine detail shimmers or forms tight rings, fade fine noise by coordinate stretch.
+- **Playback check**　On any frame the eyes should alternate above and below the axis with opposite rotation, while upstream clouds stay straight.
 
 How related techniques differ 109 depicts a general flow field.162 winds around a common axis into a funnel. Here vortices detach alternately from opposite sides of an obstacle and travel downstream.
 
@@ -6224,10 +6240,10 @@ Research references · [Tanjing Huagong · How a vortex flowmeter works](https:/
 **Adaptable production prompt**
 
 ~~~text
-Create a 154-frame shot at 24 fps (1280 × 720) using Alternating Vortex Shedding (Kármán Vortex Street). Reference scene: Two bands of dye pass a cylinder in an illustrative flow tank. Alternating vortices travel downstream while the upstream bands stay parallel.
-Implementation: For simulation, bake the velocity field. For an instructional approximation, release vortex cores with alternating rotation and a half-cycle offset. Advect them downstream and decay the tracer concentration.
-Timing: Offset upper and lower releases by half a period. Check the framing after 3–5 vortex pairs. When flow speed changes, also update downstream spacing so shedding frequency stays consistent with the flow.
-Review: If the two sides resemble synchronized springs, check the shedding phase and direction of rotation. Follow one dye line: it should roll up at the cylinder's side and continue downstream. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Alternating Vortex Shedding (Kármán Vortex Street). Reference scene: A noon satellite view: trade-wind cumulus drifts left to right past a brown-green island, and in its lee the cloud deck rolls into vortices, one side then the other, that travel downstream.
+Implementation: Run over twenty thousand steps to establish shedding, then fill the domain with upstream coordinates; advance 32 steps and four advections per frame. Swap over-stretched areas for thin even cloud.
+Timing: The 6 s clip covers about one and a half shedding periods with the two sides half a period apart. Features move about 5 px per frame while the camera pushes in only 7%.
+Review: On any frame the eyes should alternate above and below the axis with opposite rotation, while upstream clouds stay straight. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-198"></a>
@@ -6239,16 +6255,17 @@ Review: If the two sides resemble synchronized springs, check the shedding phase
 - **Perceptual effect**　Layered reveal / Showy
 - **Use cases**　Tutorial / Data explanation / Music synchronization
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 151 frames · audio · [MP4](media/198.mp4) · [HTML](atlas.en.html#entry-198)
+- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/198.mp4) · [HTML](atlas.en.html#entry-198)
 
-- **In this clip**　The soundtrack switches between 162 and 245 Hz. Over 10,000 grains move toward two illustrative sets of nodal lines.
-- **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 198 --output out`
-- **Reference scene**　Sand on a simulated plate gathers along one set of nodal lines, disperses at the pitch change and reforms in a different symmetric pattern.
+- **In this clip**　Free-boundary Laplacian eigenmodes are solved on the violin outline as an illustrative stand-in for plate modes. Over 13,000 grains hop with the local amplitude and drift toward quiet zones; inside the nodal band they only jitter. Positions are precomputed.
+- **Source**　[films/198/film.js](studio/films/198/film.js) · `node guide/kit/kit.mjs mix studio/films/198 && node guide/kit/kit.mjs render studio/films/198 --force`
+- **Reference scene**　On a walnut violin maker's bench in morning light, an unvarnished spruce top is strewn with black sand. A bow at the waist sounds a low note and the sand gathers into crossed lines; a higher note throws it into curves and an olive-shaped ring.
 - **Uses or shot design**　Start with loose sand on a vibrating plate. At a steady frequency the grains collect into symmetrical curves. Changing frequency rearranges the pattern.
-- **Visual intent**　Show the loose grains first, then let sparse nodal lines connect into a complete figure. Allow time for the old pattern to disperse and reform after the frequency changes so the cause is legible.
-- **Implementation**　Use a measured plate mode or an explicitly illustrative mode-shape field. Move grains away from strong vibration and retain them near nodes. A frequency change triggers the transition to a new mode.
-- **Timing and parameters**　Hold the first frequency band for about 1–2 seconds, then switch to the second. Let the old nodal lines loosen over roughly 0.3 seconds. Make individual grains visibly smaller than the lines on the target screen.
-- **Troubleshooting**　If the result resembles a generic particle puzzle, overlay the vibration mode's nodal lines as a check. Once settled, grains should lie near the nodes. For science education, state the boundary conditions and data source.
+- **Visual intent**　A loose layer of sand reads first; when the bow moves and the note starts, grains flee the shaking areas and the lines join up, then break apart and rebuild at the new pitch.
+- **Implementation**　Scale hop size by normalized amplitude, nearly freeze grains under a threshold, drag them down the amplitude gradient and discard any hop that leaves the plate. Separate each shadow by hop height.
+- **Timing and parameters**　The bow plays 165 Hz from 0.7 to 2.95 s and 298 Hz from 3.35 to 5.55 s. Each figure forms in about 1.5 s and the old lines loosen in about half a second. The sound is synthesized to match.
+- **Troubleshooting**　If the lines look drawn on, keep slight jitter inside the band and reduce the drag. If it looks like a particle puzzle, overlay the zero lines of the mode. Label it illustrative for science use.
+- **Playback check**　Pause at 2.6 and 5.0 s: both figures should be left-right symmetric with grains clearly smaller than the lines, and the pitch change should coincide with the sand jumping.
 
 How related techniques differ 105 samples points from a specified shape.147 maps frequency bands to lights. Here the pattern is determined by the nodes of the plate's vibration mode.
 
@@ -6259,10 +6276,10 @@ Research references · [Guilin Chuangfang Education · Chladni figure experiment
 **Adaptable production prompt**
 
 ~~~text
-Create a 151-frame shot at 24 fps (1280 × 720) using Vibrating-Plate Sand Patterns (Chladni Figures). Reference scene: Sand on a simulated plate gathers along one set of nodal lines, disperses at the pitch change and reforms in a different symmetric pattern.
-Implementation: Use a measured plate mode or an explicitly illustrative mode-shape field. Move grains away from strong vibration and retain them near nodes. A frequency change triggers the transition to a new mode.
-Timing: Hold the first frequency band for about 1–2 seconds, then switch to the second. Let the old nodal lines loosen over roughly 0.3 seconds. Make individual grains visibly smaller than the lines on the target screen.
-Review: If the result resembles a generic particle puzzle, overlay the vibration mode's nodal lines as a check. Once settled, grains should lie near the nodes. For science education, state the boundary conditions and data source. Deliver runnable code and the rendered MP4.
+Create a 144-frame shot at 24 fps (1280 × 720) using Vibrating-Plate Sand Patterns (Chladni Figures). Reference scene: On a walnut violin maker's bench in morning light, an unvarnished spruce top is strewn with black sand. A bow at the waist sounds a low note and the sand gathers into crossed lines; a higher note throws it into curves and an olive-shaped ring.
+Implementation: Scale hop size by normalized amplitude, nearly freeze grains under a threshold, drag them down the amplitude gradient and discard any hop that leaves the plate. Separate each shadow by hop height.
+Timing: The bow plays 165 Hz from 0.7 to 2.95 s and 298 Hz from 3.35 to 5.55 s. Each figure forms in about 1.5 s and the old lines loosen in about half a second. The sound is synthesized to match.
+Review: Pause at 2.6 and 5.0 s: both figures should be left-right symmetric with grains clearly smaller than the lines, and the pitch change should coincide with the sand jumping. Deliver runnable code and the rendered MP4.
 ~~~
 
 <a id="entry-199"></a>
