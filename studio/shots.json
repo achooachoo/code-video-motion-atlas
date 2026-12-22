@@ -32,18 +32,12 @@
     "hero": 0.573
   },
   "9": {
-    "reel": "letter",
-    "hero": 0.69,
-    "plates": [
-      "shop"
-    ]
+    "reel": "films/009/film",
+    "hero": 0.56
   },
   "10": {
-    "reel": "letter",
-    "hero": 0.65,
-    "plates": [
-      "cape"
-    ]
+    "reel": "films/010/film",
+    "hero": 0.905
   },
   "11": {
     "reel": "films/011/film",
@@ -77,15 +71,12 @@
     "hero": 0.403
   },
   "18": {
-    "reel": "caption",
-    "hero": 0.51
+    "reel": "films/018/film",
+    "hero": 0.664
   },
   "19": {
-    "reel": "caption",
-    "hero": 0.62,
-    "plates": [
-      "lake"
-    ]
+    "reel": "films/019/film",
+    "hero": 0.976
   },
   "20": {
     "reel": "caption",
@@ -123,8 +114,8 @@
     "hero": 0.272
   },
   "28": {
-    "reel": "traces",
-    "hero": 0.872
+    "reel": "films/028/film",
+    "hero": 0.992
   },
   "29": {
     "reel": "masks",
@@ -134,8 +125,8 @@
     ]
   },
   "30": {
-    "reel": "masks",
-    "hero": 0.816
+    "reel": "films/030/film",
+    "hero": 0.915
   },
   "31": {
     "reel": "films/031/film",
@@ -170,12 +161,12 @@
     "hero": 0.769
   },
   "39": {
-    "reel": "interfaces",
-    "hero": 0.736
+    "reel": "films/039/film",
+    "hero": 0.288
   },
   "40": {
-    "reel": "interfaces",
-    "hero": 0.733
+    "reel": "films/040/film",
+    "hero": 0.49
   },
   "41": {
     "reel": "films/041/film",
@@ -283,20 +274,20 @@
     "hero": 0.597
   },
   "67": {
-    "reel": "atelier",
-    "hero": 0.507
+    "reel": "films/067/film",
+    "hero": 0.946
   },
   "68": {
-    "reel": "cuts",
-    "hero": 0.826
+    "reel": "films/068/film",
+    "hero": 0.784
   },
   "69": {
-    "reel": "cuts",
-    "hero": 0.498
+    "reel": "films/069/film",
+    "hero": 0.317
   },
   "70": {
-    "reel": "cuts",
-    "hero": 0.392
+    "reel": "films/070/film",
+    "hero": 0.376
   },
   "71": {
     "reel": "films/071/film",
@@ -322,24 +313,24 @@
     ]
   },
   "76": {
-    "reel": "cuts",
-    "hero": 0.494
+    "reel": "films/076/film",
+    "hero": 0.633
   },
   "77": {
-    "reel": "timing",
-    "hero": 0.492
+    "reel": "films/077/film",
+    "hero": 0.495
   },
   "78": {
-    "reel": "timing",
-    "hero": 0.474
+    "reel": "films/078/film",
+    "hero": 0.451
   },
   "79": {
-    "reel": "timing",
-    "hero": 0.546
+    "reel": "films/079/film",
+    "hero": 0.168
   },
   "80": {
-    "reel": "timing",
-    "hero": 0.293
+    "reel": "films/080/film",
+    "hero": 0.57
   },
   "81": {
     "reel": "films/081/film",
@@ -354,36 +345,32 @@
     "hero": 0.265
   },
   "84": {
-    "reel": "camera",
-    "hero": 0.474
+    "reel": "films/084/film",
+    "hero": 0.462
   },
   "85": {
-    "reel": "camera",
-    "hero": 0.833
+    "reel": "films/085/film",
+    "hero": 0.35
   },
   "86": {
-    "reel": "camera",
-    "hero": 0.807
+    "reel": "films/086/film",
+    "hero": 0.548
   },
   "87": {
-    "reel": "camera",
-    "hero": 0.535
+    "reel": "films/087/film",
+    "hero": 0.336
   },
   "88": {
-    "reel": "camera",
-    "hero": 0.463,
-    "plates": [
-      "lake"
-    ]
+    "reel": "films/088/film",
+    "hero": 0.811
   },
   "89": {
-    "reel": "camera",
-    "hero": 0.806
+    "reel": "films/089/film",
+    "hero": 0.225
   },
   "90": {
-    "reel": "camera",
-    "hero": 0.517,
-    "track": true
+    "reel": "films/090/film",
+    "hero": 0.481
   },
   "91": {
     "reel": "films/091/film",
@@ -422,8 +409,8 @@
     "hero": 0.503
   },
   "100": {
-    "reel": "acting",
-    "hero": 0.487
+    "reel": "films/100/film",
+    "hero": 0.876
   },
   "101": {
     "reel": "films/101/film",
@@ -438,39 +425,32 @@
     "hero": 0.434
   },
   "104": {
-    "reel": "weather",
-    "hero": 0.55,
-    "plates": [
-      "saw"
-    ]
+    "reel": "films/104/film",
+    "hero": 0.387
   },
   "105": {
-    "reel": "weather",
-    "hero": 0.484
+    "reel": "films/105/film",
+    "hero": 0.576
   },
   "106": {
-    "reel": "weather",
-    "hero": 0.74,
-    "plates": [
-      "lake"
-    ]
+    "reel": "films/106/film",
+    "hero": 0.693
   },
   "107": {
-    "reel": "weather",
-    "hero": 0.37
+    "reel": "films/107/film",
+    "hero": 0.343
   },
   "108": {
-    "reel": "weather",
-    "hero": 0.59,
-    "track": true
+    "reel": "films/108/film",
+    "hero": 0.542
   },
   "109": {
-    "reel": "weather",
-    "hero": 0.553
+    "reel": "films/109/film",
+    "hero": 0.627
   },
   "110": {
-    "reel": "weather",
-    "hero": 0.484
+    "reel": "films/110/film",
+    "hero": 0.906
   },
   "111": {
     "reel": "films/111/film",
@@ -489,29 +469,28 @@
     "hero": 0.21
   },
   "115": {
-    "reel": "dynamics",
-    "hero": 0.482
+    "reel": "films/115/film",
+    "hero": 0.202
   },
   "116": {
-    "reel": "dynamics",
-    "hero": 0.641
+    "reel": "films/116/film",
+    "hero": 0.768
   },
   "117": {
-    "reel": "dynamics",
-    "hero": 0.478,
-    "track": true
+    "reel": "films/117/film",
+    "hero": 0.318
   },
   "118": {
-    "reel": "material",
-    "hero": 0.321
+    "reel": "films/118/film",
+    "hero": 0.973
   },
   "119": {
-    "reel": "material",
-    "hero": 0.487
+    "reel": "films/119/film",
+    "hero": 0.653
   },
   "120": {
-    "reel": "material",
-    "hero": 0.58
+    "reel": "films/120/film",
+    "hero": 0.845
   },
   "121": {
     "reel": "films/121/film",
@@ -546,12 +525,12 @@
     "hero": 0.183
   },
   "129": {
-    "reel": "optics",
-    "hero": 0.487
+    "reel": "films/129/film",
+    "hero": 0.252
   },
   "130": {
-    "reel": "optics",
-    "hero": 0.492
+    "reel": "films/130/film",
+    "hero": 0.522
   },
   "131": {
     "reel": "films/131/film",
@@ -590,11 +569,8 @@
     "hero": 0.301
   },
   "140": {
-    "reel": "composite",
-    "hero": 0.608,
-    "plates": [
-      "museum"
-    ]
+    "reel": "films/140/film",
+    "hero": 0.287
   },
   "141": {
     "reel": "films/141/film",
@@ -609,38 +585,32 @@
     "hero": 0.549
   },
   "144": {
-    "reel": "composite",
-    "hero": 0.494,
-    "plates": [
-      "rocket"
-    ]
+    "reel": "films/144/film",
+    "hero": 0.301
   },
   "145": {
-    "reel": "composite",
-    "hero": 0.563,
-    "plates": [
-      "negative"
-    ]
+    "reel": "films/145/film",
+    "hero": 0.471
   },
   "146": {
-    "reel": "music",
-    "hero": 0.66
+    "reel": "films/146/film",
+    "hero": 0.562
   },
   "147": {
-    "reel": "music",
-    "hero": 0.714
+    "reel": "films/147/film",
+    "hero": 0.649
   },
   "148": {
-    "reel": "music",
-    "hero": 0.392
+    "reel": "films/148/film",
+    "hero": 0.45
   },
   "149": {
-    "reel": "music",
-    "hero": 0.391
+    "reel": "films/149/film",
+    "hero": 0.817
   },
   "150": {
-    "reel": "music",
-    "hero": 0.763
+    "reel": "films/150/film",
+    "hero": 0.769
   },
   "151": {
     "reel": "films/151/film",
@@ -683,8 +653,8 @@
     "crf": 22
   },
   "160": {
-    "reel": "waveforms",
-    "hero": 0.56
+    "reel": "films/160/film",
+    "hero": 0.216
   },
   "161": {
     "reel": "films/161/film",
@@ -703,43 +673,28 @@
     "hero": 0.529
   },
   "165": {
-    "reel": "waveforms",
-    "hero": 0.437
+    "reel": "films/165/film",
+    "hero": 0.825
   },
   "166": {
-    "reel": "waveforms",
-    "hero": 0.564,
-    "plates": [
-      "alley"
-    ]
+    "reel": "films/166/film",
+    "hero": 0.5
   },
   "167": {
-    "reel": "reveals",
-    "hero": 0.246,
-    "plates": [
-      "lake",
-      "cape"
-    ]
+    "reel": "films/167/film",
+    "hero": 0.42
   },
   "168": {
-    "reel": "reveals",
-    "hero": 0.457,
-    "plates": [
-      "concert"
-    ]
+    "reel": "films/168/film",
+    "hero": 0.473
   },
   "169": {
-    "reel": "reveals",
-    "hero": 0.489,
-    "plates": [
-      "rail",
-      "alley"
-    ]
+    "reel": "films/169/film",
+    "hero": 0.403
   },
   "170": {
-    "reel": "reveals",
-    "hero": 0.427,
-    "track": true
+    "reel": "films/170/film",
+    "hero": 0.336
   },
   "171": {
     "reel": "films/171/film",
@@ -784,25 +739,8 @@
     "hero": 0.853
   },
   "180": {
-    "reel": "exposure",
-    "hero": 0.828,
-    "plates": [
-      "rail",
-      "alps",
-      "camera",
-      "cape",
-      "room",
-      "port",
-      "stone",
-      "coast",
-      "alley",
-      "kiln",
-      "shop",
-      "sign",
-      "tower",
-      "bag",
-      "valley"
-    ]
+    "reel": "films/180/film",
+    "hero": 0.669
   },
   "181": {
     "reel": "films/181/film",
@@ -821,28 +759,28 @@
     "hero": 0.432
   },
   "185": {
-    "reel": "screens",
-    "hero": 0.214
+    "reel": "films/185/film",
+    "hero": 0.84
   },
   "186": {
-    "reel": "screens",
-    "hero": 0.366
+    "reel": "films/186/film",
+    "hero": 0.101
   },
   "187": {
-    "reel": "craft",
-    "hero": 0.83
+    "reel": "films/187/film",
+    "hero": 0.839
   },
   "188": {
-    "reel": "craft",
-    "hero": 0.934
+    "reel": "films/188/film",
+    "hero": 0.555
   },
   "189": {
-    "reel": "craft",
-    "hero": 0.375
+    "reel": "films/189/film",
+    "hero": 0.992
   },
   "190": {
-    "reel": "craft",
-    "hero": 0.822
+    "reel": "films/190/film",
+    "hero": 0.954
   },
   "191": {
     "reel": "films/191/film",
@@ -877,20 +815,11 @@
     "hero": 0.825
   },
   "199": {
-    "reel": "finale",
-    "hero": 0.838
+    "reel": "films/199/film",
+    "hero": 0.449
   },
   "200": {
-    "reel": "finale",
-    "hero": 0.917,
-    "picks": [
-      0,
-      0.06,
-      0.13,
-      0.492,
-      0.879,
-      0.917,
-      1
-    ]
+    "reel": "films/200/film",
+    "hero": 0.168
   }
 }

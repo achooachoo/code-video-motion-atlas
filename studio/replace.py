@@ -40,7 +40,7 @@ def sources(folder):
         for p in sorted(folder.rglob("*"))
         if p.is_file() and not PRIVATE & set(p.relative_to(folder).parts)
     ]
-    found = [folder / "film.js", *sorted(folder.glob("*.mjs"))]
+    found = [folder / "film.js", *sorted(folder.glob("*.mjs")), *sorted(folder.glob("*.py"))]
     for source in found:
         try:
             text = read(source)
