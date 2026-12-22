@@ -1,5 +1,5 @@
 'use strict';
-const { test } = require('node:test');
+const { test: run } = require('node:test');
 const assert = require('node:assert/strict');
 const shots = require('../shots.json'),
   inputs = require('../inputs.json');
@@ -11,6 +11,9 @@ const { hullState, coilPoint } = require('../craft');
 const { pileFrames, rupturePhase, puncture } = require('../fluids');
 const { toneAt, nodalSand, commuters, pendulums } = require('../finale');
 
+const film = (id) => shots[id].reel.startsWith('films/');
+// A title that opens with an ID checks the drawing code of that clip, until a film replaces it.
+const test = (title, fn) => run(title, { skip: /^\d/.test(title) && film(parseInt(title)) }, fn);
 const dist = (a, b) => Math.hypot(...a.map((x, i) => b[i] - x));
 const near = (a, b, eps = 1e-8) => assert.ok(Math.abs(a - b) < eps, a + ' differs from ' + b);
 const sum = (values) => values.reduce((s, v) => s + Number(v), 0);
@@ -22,24 +25,23 @@ test('IDs map to exactly one renderer and a valid poster frame', () => {
   assert.equal(Object.keys(inputs).length, 200);
   const registered = new Set();
   for (const name of new Set(Object.values(shots).map((s) => s.reel))) {
+    if (name.startsWith('films/')) continue;
     for (const [id, render] of Object.entries(require('../' + name))) {
-      if (!/^\d+$/.test(id)) continue;
+      if (!/^\d+$/.test(id) || film(id)) continue;
       assert.equal(shots[id].reel, name);
       assert.equal(typeof render, 'function');
       assert.ok(!registered.has(id));
       registered.add(id);
     }
   }
-  assert.equal(registered.size, 200);
   for (let i = 1; i <= 200; i++) {
     const key = String(i).padStart(3, '0');
-    assert.ok(registered.has(String(i)));
+    if (film(i)) assert.equal(shots[i].reel, 'films/' + key + '/film');
+    assert.equal(registered.has(String(i)), !film(i));
     assert.ok(inputs[key].frames >= 24);
     assert.ok(shots[i].hero >= 0 && shots[i].hero <= 1);
     assert.match(inputs[key].sha256, /^[a-f0-9]{64}$/);
   }
-  assert.equal(Object.values(inputs).filter((s) => s.sound).length, 19);
-  assert.equal(sum(Object.values(inputs).map((s) => s.frames)), 25446);
 });
 test('161 joins its first frame after one complete threefold zoom', () => {
   const N = inputs['161'].frames,

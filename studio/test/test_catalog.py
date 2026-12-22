@@ -14,8 +14,13 @@ from urllib.parse import unquote, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import catalog
 import make
+import replace
 
 ROOT = catalog.ROOT
+
+
+def film(clip):
+    return catalog.SHOTS[str(clip)]["reel"].startswith("films/")
 
 
 class Index(HTMLParser):
@@ -117,10 +122,8 @@ class CatalogTests(unittest.TestCase):
             )
 
     def test_caption_sources(self):
-        ids = {"017", "018", "019", "101", "148", "150"}
         cues = json.loads(catalog.captions())
-        self.assertEqual(set(cues), ids)
-        for key in ids:
+        for key in cues:
             self.assertTrue(catalog.INPUTS[key]["sound"])
             previous = 0
             for start, end, line in cues[key]:
@@ -132,11 +135,37 @@ class CatalogTests(unittest.TestCase):
         for id, scene in catalog.SHOTS.items():
             for name in scene.get("plates", []):
                 clip, n, w, h, x, y = make.PLATES[name]
-                self.assertTrue(0 <= n < catalog.INPUTS[f"{clip:03}"]["frames"], name)
+                if not film(clip):
+                    # Plates come from the first edition. A film has its own length.
+                    self.assertTrue(
+                        0 <= n < catalog.INPUTS[f"{clip:03}"]["frames"], name
+                    )
                 self.assertTrue(w > 0 and x >= 0 and x + w <= 1280, name)
                 self.assertTrue(h > 0 and y >= 0 and y + h <= 720, name)
         self.assertEqual(len(set(catalog.PICKS)), 24)
         self.assertTrue(set(catalog.FEATURES).issubset(catalog.PICKS))
+
+    def test_replaced_entry(self):
+        keys = ("scene", "actual", "intent", "code", "timing", "fix", "check")
+        note = {**{k: f"New {k}\nnote." for k in keys}, "method": "S"}
+        for lang in ("zh", "en"):
+            text = (ROOT / f"llms.{lang}.md").read_text(encoding="utf-8")
+            # 101 has subtitles. 171 cites research and may lack a playback check.
+            for key in ("101", "171"):
+                args = (lang, key, note, 99, True, "node render.mjs", False)
+                once = replace.rewrite(text, *args)
+                self.assertEqual(replace.rewrite(once, *args), once)
+                before, after = (
+                    s.split(f"\n## {key} ")[1].split("\n## ")[0] for s in (text, once)
+                )
+                self.assertEqual(once.replace(after, before), text)
+                self.assertNotIn("WebVTT", after)
+                self.assertIn(" 99", after.split("~~~text")[1])
+                for k in keys:
+                    copies = 2 if k in ("scene", "code", "timing", "check") else 1
+                    self.assertEqual(after.count(f"New {k} note."), copies, k)
+                links = [s for s in before.split("](") if s.startswith("http")]
+                self.assertTrue(all(s.split(")")[0] in after for s in links))
 
     def test_selections(self):
         self.assertEqual(make.parse("002,5-7,005,8,7"), [2, 5, 6, 7, 8])
@@ -147,13 +176,16 @@ class CatalogTests(unittest.TestCase):
     def test_no_output_overwrite(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            clip = next((i for i in range(1, 201) if not film(i)), None)
+            if clip is None:
+                self.skipTest("make.py has no clips left to draw")
             for proof in (True, False):
-                files = make.output_paths(root, [62], proof)
+                files = make.output_paths(root, [clip], proof)
                 self.assertEqual(len(files), 2)
                 for f in files:
                     f.parent.mkdir(exist_ok=True)
                     f.write_bytes(b"retain")
-                    args = ["make.py", "62", "--output", folder] + (
+                    args = ["make.py", str(clip), "--output", folder] + (
                         ["--proof"] if proof else []
                     )
                     with (

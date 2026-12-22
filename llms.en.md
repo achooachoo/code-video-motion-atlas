@@ -1,6 +1,6 @@
 # Motion Atlas · Making Video with Code
 
-LLM edition · English · [HTML](index.en.html) · [简体中文](llms.zh.md)
+LLM edition · English · [HTML](atlas.en.html) · [简体中文](llms.zh.md)
 
 [Rendering guide](studio/README.md) · “In this clip” describes the rendered example. Frame methods and timing are suggestions for adaptations. Install the dependencies and prepare any input plates first, then run the entry command at the repository root.
 
@@ -129,7 +129,7 @@ Choose a production tool and frame-generation method and explain the choice. Spe
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Captions / Talking heads and interviews / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/001.mp4) · [HTML](index.en.html#entry-001)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/001.mp4) · [HTML](atlas.en.html#entry-001)
 
 - **In this clip**　The swallows cross the lake during the hold. The location tag accelerates back out along its entrance path.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 001 --output out`
@@ -159,7 +159,7 @@ Review: Hold long enough for viewers to read the label. Its trailing edge should
 - **Perceptual effect**　Playful / Sudden / Focused
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/002.mp4) · [HTML](index.en.html#entry-002)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/002.mp4) · [HTML](atlas.en.html#entry-002)
 
 - **In this clip**　The wheat emblem overshoots once. Paper and ink then move together as the camera eases toward the bag.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 002 --output out`
@@ -189,7 +189,7 @@ Review: The final size holds steady, and the overshoot keeps the small lettering
 - **Perceptual effect**　Sudden / Fast
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/003.mp4) · [HTML](index.en.html#entry-003)
+- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/003.mp4) · [HTML](atlas.en.html#entry-003)
 
 - **In this clip**　The fox crouches, stretches in flight and tucks its feet to land. Loose leaves follow a beat later.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 003 --output out`
@@ -219,7 +219,7 @@ Review: The anticipation move is smaller than the main action, and viewers can t
 - **Perceptual effect**　Smooth / Playful
 - **Use cases**　Opening / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/004.mp4) · [HTML](index.en.html#entry-004)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/004.mp4) · [HTML](atlas.en.html#entry-004)
 
 - **In this clip**　The nose follows the tangent to the flight path. The lip of the post box hides it on arrival.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 004 --output out`
@@ -249,7 +249,7 @@ Review: Orientation changes continuously around bends, and the element does not 
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/005.mp4) · [HTML](index.en.html#entry-005)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/005.mp4) · [HTML](atlas.en.html#entry-005)
 
 - **In this clip**　Each card narrows as it turns. Staggered rows of arms lift fragments of the sunset into alignment.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 005 --output out`
@@ -279,7 +279,7 @@ Review: Even with more objects, the last one still has time to settle. Deliver r
 - **Perceptual effect**　Playful / Rhythmic
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/006.mp4) · [HTML](index.en.html#entry-006)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/006.mp4) · [HTML](atlas.en.html#entry-006)
 
 - **In this clip**　Squash and stretch preserve the silhouette’s area. The cast shadow tightens on contact and the leaf keeps bouncing.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 006 --output out`
@@ -309,7 +309,7 @@ Review: The contact edge stays against the supporting surface. Products that nee
 - **Perceptual effect**　Lifelike / Smooth
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/007.mp4) · [HTML](index.en.html#entry-007)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/007.mp4) · [HTML](atlas.en.html#entry-007)
 
 - **In this clip**　A sudden stop travels down the ribbon from its attachment to its free end.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 007 --output out`
@@ -339,7 +339,7 @@ Review: Motion at the tip dies away gradually, and the attachment point stays co
 - **Perceptual effect**　Calm / Lifelike
 - **Use cases**　Narrative shot / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/008.mp4) · [HTML](index.en.html#entry-008)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/008.mp4) · [HTML](atlas.en.html#entry-008)
 
 - **In this clip**　The lantern pivots about the hook. The flame and the pool of light in the grass brighten together.
 - **Source**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 008 --output out`
@@ -369,7 +369,7 @@ Review: Position and velocity meet at the loop point while the body text stays s
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Captions / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/009.mp4) · [HTML](index.en.html#entry-009)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/009.mp4) · [HTML](atlas.en.html#entry-009)
 
 - **In this clip**　The cursor advances by the measured width of the line, pausing twice as the message arrives.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 009 --output out`
@@ -399,7 +399,7 @@ Review: Keep grapheme clusters intact and prevent later characters from rewrappi
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Captions / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/010.mp4) · [HTML](index.en.html#entry-010)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/010.mp4) · [HTML](atlas.en.html#entry-010)
 
 - **In this clip**　A darker headland keeps the three staggered title fragments legible against the surf.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 010 --output out`
@@ -429,7 +429,7 @@ Review: The full title reads in the correct order at a glance. Punctuation stays
 - **Perceptual effect**　Handmade / Smooth
 - **Use cases**　Opening / Ending
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/011.mp4) · [HTML](index.en.html#entry-011)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/011.mp4) · [HTML](atlas.en.html#entry-011)
 
 - **In this clip**　A gilded nib follows a resampled path. Downstrokes widen, then the pen returns to dot the i and underline the name.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 011 --output out`
@@ -459,7 +459,7 @@ Review: The turns follow the actual writing order, and thick strokes never revea
 - **Perceptual effect**　Showy / Rhythmic / Focused
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 113 frames · silent · [MP4](media/012.mp4) · [HTML](index.en.html#entry-012)
+- **Media**　1280 × 720 · 24 fps · 113 frames · silent · [MP4](media/012.mp4) · [HTML](atlas.en.html#entry-012)
 
 - **In this clip**　Gold fills the hollow letters from below while concentric sound waves move behind the counters.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 012 --output out`
@@ -489,7 +489,7 @@ Review: Narrow counters inside letters stay recognizable at the final delivery s
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Opening / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/013.mp4) · [HTML](index.en.html#entry-013)
+- **Media**　1280 × 720 · 24 fps · 110 frames · silent · [MP4](media/013.mp4) · [HTML](atlas.en.html#entry-013)
 
 - **In this clip**　Each letter closes its own gap. The coral flowers open as the type draws together.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 013 --output out`
@@ -519,7 +519,7 @@ Review: The final kerning matches the approved title. Deliver runnable code and 
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Data explanation / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/014.mp4) · [HTML](index.en.html#entry-014)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/014.mp4) · [HTML](atlas.en.html#entry-014)
 
 - **In this clip**　The reels brake at different times, with the colon and reflected light held in place.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 014 --output out`
@@ -549,7 +549,7 @@ Review: At rest, no edge of an adjacent cell shows and the digit positions have 
 - **Perceptual effect**　Spatial depth / Showy
 - **Use cases**　Opening / Transition
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/015.mp4) · [HTML](index.en.html#entry-015)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/015.mp4) · [HTML](atlas.en.html#entry-015)
 
 - **In this clip**　A stationary mountain image fills a growing letter mask until the upright of the L covers the frame.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 015 --output out`
@@ -579,7 +579,7 @@ Review: The title is legible at the start and the enlarging mask edge remains sh
 - **Perceptual effect**　Smooth / High contrast
 - **Use cases**　Opening / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/016.mp4) · [HTML](index.en.html#entry-016)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/016.mp4) · [HTML](atlas.en.html#entry-016)
 
 - **In this clip**　The copper baseline stays fixed while weight, width and slant change in separate phases.
 - **Source**　[letter.js](studio/letter.js) · `python3 studio/make.py 016 --output out`
@@ -609,7 +609,7 @@ Review: Extreme weights preserve the counters, and neighboring text stays in pla
 - **Perceptual effect**　Focused / Rhythmic
 - **Use cases**　Captions / Talking heads and interviews
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/017.mp4) · [HTML](index.en.html#entry-017)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/017.mp4) · [HTML](atlas.en.html#entry-017)
 - **English captions**　[WebVTT](media/captions/017.en.vtt)
 
 - **In this clip**　A word-sized highlight uses the voice timing. The speaker’s pauses clear it without removing the line.
@@ -640,7 +640,7 @@ Review: The highlights follow both fast delivery and pauses. Sentence-level SRT 
 - **Perceptual effect**　Rhythmic / Smooth / Focused
 - **Use cases**　Captions / Music synchronization
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/018.mp4) · [HTML](index.en.html#entry-018)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/018.mp4) · [HTML](atlas.en.html#entry-018)
 - **English captions**　[WebVTT](media/captions/018.en.vtt)
 
 - **In this clip**　The sweep advances across each character in its own vocal interval while grooves turn under the stylus.
@@ -671,7 +671,7 @@ Review: The sweep continues through sustained notes, and the first word on a new
 - **Perceptual effect**　Smooth / Layered reveal
 - **Use cases**　Ending / Captions / Talking heads and interviews
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 168 frames · audio · [MP4](media/019.mp4) · [HTML](index.en.html#entry-019)
+- **Media**　1280 × 720 · 24 fps · 168 frames · audio · [MP4](media/019.mp4) · [HTML](atlas.en.html#entry-019)
 - **English captions**　[WebVTT](media/captions/019.en.vtt)
 
 - **In this clip**　Each new sentence rests on the same baseline. Its predecessor rolls up and loses opacity.
@@ -702,7 +702,7 @@ Review: Keep meaning groups intact and ensure that controls along the bottom of 
 - **Perceptual effect**　Focused / Layered reveal
 - **Use cases**　Captions / Talking heads and interviews / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/020.mp4) · [HTML](index.en.html#entry-020)
+- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/020.mp4) · [HTML](atlas.en.html#entry-020)
 
 - **In this clip**　Two reveals bring in the name ahead of the occupation. The potter’s face stays clear of the mark.
 - **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 020 --output out`
@@ -732,7 +732,7 @@ Review: Long names remain complete, and the lower third leaves the mouth and imp
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Captions / Product showcase / Tutorial / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/021.mp4) · [HTML](index.en.html#entry-021)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/021.mp4) · [HTML](atlas.en.html#entry-021)
 
 - **In this clip**　A ring stays centered on the little pulley. The label trails the moving gear but remains inside the shot.
 - **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 021 --output out`
@@ -762,7 +762,7 @@ Review: Before and after occlusion the leader points to the same subject. Label 
 - **Perceptual effect**　Focused / Handmade
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/022.mp4) · [HTML](index.en.html#entry-022)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/022.mp4) · [HTML](atlas.en.html#entry-022)
 
 - **In this clip**　A chisel tip highlights the date. A red pen then follows an open loop around B12 and lifts off the card.
 - **Source**　[caption.js](studio/caption.js) · `python3 studio/make.py 022 --output out`
@@ -792,7 +792,7 @@ Review: The order of highlights follows the narration and the marks leave the nu
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/023.mp4) · [HTML](index.en.html#entry-023)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/023.mp4) · [HTML](atlas.en.html#entry-023)
 
 - **In this clip**　Separate strokes build the rocks, tower, lantern room and small window. The beam switches on after the final stroke.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 023 --output out`
@@ -822,7 +822,7 @@ Review: The path segments follow a plausible stroke order, without a stray conne
 - **Perceptual effect**　Smooth / Lifelike
 - **Use cases**　Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/024.mp4) · [HTML](index.en.html#entry-024)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/024.mp4) · [HTML](atlas.en.html#entry-024)
 
 - **In this clip**　Arc length controls travel along the hairpins. The frame and handlebars turn separately as the bike slows into a bend.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 024 --output out`
@@ -852,7 +852,7 @@ Review: The icon stays upright through tight bends and its center remains on the
 - **Perceptual effect**　Smooth / Handmade
 - **Use cases**　Opening / Transition
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/025.mp4) · [HTML](index.en.html#entry-025)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/025.mp4) · [HTML](atlas.en.html#entry-025)
 
 - **In this clip**　Each petal and notch maps to a star edge. The central opening stays cut through both paper and foil.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 025 --output out`
@@ -882,7 +882,7 @@ Review: Intermediate shapes preserve the holes and avoid self-intersection. Deli
 - **Perceptual effect**　Smooth / Dreamlike
 - **Use cases**　Transition / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/026.mp4) · [HTML](index.en.html#entry-026)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/026.mp4) · [HTML](atlas.en.html#entry-026)
 
 - **In this clip**　A continuous field defines the ink surface. Its normals reflect the window as the necks form, separate and retract.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 026 --output out`
@@ -912,7 +912,7 @@ Review: Splitting leaves no stray specks, and the number of parts matches the de
 - **Perceptual effect**　Shaky / Lifelike
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/027.mp4) · [HTML](index.en.html#entry-027)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/027.mp4) · [HTML](atlas.en.html#entry-027)
 
 - **In this clip**　The reflected pulse reverses sign. Colored strands follow the rope and the wall shadow lags behind it.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 027 --output out`
@@ -942,7 +942,7 @@ Review: The fixed endpoint stays steady, and local displacement does not make th
 - **Perceptual effect**　Rhythmic / Layered reveal / Handmade
 - **Use cases**　Opening / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/028.mp4) · [HTML](index.en.html#entry-028)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/028.mp4) · [HTML](atlas.en.html#entry-028)
 
 - **In this clip**　Three rings of stamps use an offset second impression. Brief pressure marks leave small variations in the ink.
 - **Source**　[traces.js](studio/traces.js) · `python3 studio/make.py 028 --output out`
@@ -972,7 +972,7 @@ Review: Spacing stays even through curves, and a closed array does not duplicate
 - **Perceptual effect**　Focused / Layered reveal
 - **Use cases**　Opening / Transition / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/029.mp4) · [HTML](index.en.html#entry-029)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/029.mp4) · [HTML](atlas.en.html#entry-029)
 
 - **In this clip**　Two engraved metal shutters move away from the optical center. A highlight travels across the exposed lens.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 029 --output out`
@@ -1002,7 +1002,7 @@ Review: As the mask moves, check that the window and its contents each use the c
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Transition
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/030.mp4) · [HTML](index.en.html#entry-030)
+- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/030.mp4) · [HTML](atlas.en.html#entry-030)
 
 - **In this clip**　Paper brightness controls when the sails, sunset and engraved waves appear. One threshold passes through the whole print.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 030 --output out`
@@ -1032,7 +1032,7 @@ Review: The first and last states are clean, and intermediate tones progress wit
 - **Perceptual effect**　Smooth / Layered reveal
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/031.mp4) · [HTML](index.en.html#entry-031)
+- **Media**　1280 × 720 · 24 fps · 108 frames · silent · [MP4](media/031.mp4) · [HTML](atlas.en.html#entry-031)
 
 - **In this clip**　The reveal starts at twelve o’clock. Each sector brings out peel, seeds, membranes and small highlights.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 031 --output out`
@@ -1062,7 +1062,7 @@ Review: The sweep starts on the correct line and opens from zero to a full ring 
 - **Perceptual effect**　Focused / High contrast
 - **Use cases**　Product showcase / Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/032.mp4) · [HTML](index.en.html#entry-032)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/032.mp4) · [HTML](atlas.en.html#entry-032)
 
 - **In this clip**　The loupe magnifies a crop of the same frame, keeping the screw slot aligned with the moving brass mechanism.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 032 --output out`
@@ -1092,7 +1092,7 @@ Review: The magnified window shows the exact area indicated by the leader. Deliv
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/033.mp4) · [HTML](index.en.html#entry-033)
+- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/033.mp4) · [HTML](atlas.en.html#entry-033)
 
 - **In this clip**　Two channel grades share one image. The handle moves over matching edges on the sofa, cushions and window.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 033 --output out`
@@ -1122,7 +1122,7 @@ Review: Align background features so viewers can attribute the difference to the
 - **Perceptual effect**　Showy / Dreamlike
 - **Use cases**　Transition / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/034.mp4) · [HTML](index.en.html#entry-034)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/034.mp4) · [HTML](atlas.en.html#entry-034)
 
 - **In this clip**　A fixed noise field erodes the metallic wing veins. Hot edges and flying sparks follow the moving boundary.
 - **Source**　[masks.js](studio/masks.js) · `python3 studio/make.py 034 --output out`
@@ -1152,7 +1152,7 @@ Review: The same texture erodes continuously over time, leaving no stray pixels 
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Product showcase / Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/035.mp4) · [HTML](index.en.html#entry-035)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/035.mp4) · [HTML](atlas.en.html#entry-035)
 
 - **In this clip**　The same lake image expands from the selected row into a wider crop before the route details arrive.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 035 --output out`
@@ -1182,7 +1182,7 @@ Review: The thumbnail and detail view refer to the same item, and the body text 
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/036.mp4) · [HTML](index.en.html#entry-036)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/036.mp4) · [HTML](atlas.en.html#entry-036)
 
 - **In this clip**　Each race number stays with its name. Two rows make room for 08, then 25 enters the ranking.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 036 --output out`
@@ -1212,7 +1212,7 @@ Review: Items with the same name or rank keep their individual identities. Deliv
 - **Perceptual effect**　Focused / Playful
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/037.mp4) · [HTML](index.en.html#entry-037)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/037.mp4) · [HTML](atlas.en.html#entry-037)
 
 - **In this clip**　The press changes the icon, level and playback state on one frame. The playhead keeps moving.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 037 --output out`
@@ -1242,7 +1242,7 @@ Review: At the click, the pointer is inside the hit area and the feedback events
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/038.mp4) · [HTML](index.en.html#entry-038)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/038.mp4) · [HTML](atlas.en.html#entry-038)
 
 - **In this clip**　A fixed chapter bar frames the scrolling page. The focus scale and lens drawing settle with their heading.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 038 --output out`
@@ -1272,7 +1272,7 @@ Review: The target field is readable at the scroll endpoint, and fixed navigatio
 - **Perceptual effect**　Playful / Smooth
 - **Use cases**　Product showcase / Data explanation / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/039.mp4) · [HTML](index.en.html#entry-039)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/039.mp4) · [HTML](atlas.en.html#entry-039)
 
 - **In this clip**　Two moving ends stretch the switch as seven time samples turn into a weekly forecast.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 039 --output out`
@@ -1302,7 +1302,7 @@ Review: After switching between short and long labels, the backing fits the sele
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/040.mp4) · [HTML](index.en.html#entry-040)
+- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/040.mp4) · [HTML](atlas.en.html#entry-040)
 
 - **In this clip**　File sizes drive the individual bars, the total and the completion marks on the recording deck.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 040 --output out`
@@ -1332,7 +1332,7 @@ Review: The displayed value, fill level, and completion state agree. Deliver run
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/041.mp4) · [HTML](index.en.html#entry-041)
+- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/041.mp4) · [HTML](atlas.en.html#entry-041)
 
 - **In this clip**　The ticket assembles in reading order, ending with the seat count and purchase button.
 - **Source**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 041 --output out`
@@ -1362,7 +1362,7 @@ Review: The main action is legible first, and secondary elements leave it in foc
 - **Perceptual effect**　High contrast / Rhythmic
 - **Use cases**　Tutorial / Action highlight / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/042.mp4) · [HTML](index.en.html#entry-042)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/042.mp4) · [HTML](atlas.en.html#entry-042)
 
 - **In this clip**　Each kayaker has an independent stroke cycle. Paddle depth determines which blade and splash appear in front.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 042 --output out`
@@ -1392,7 +1392,7 @@ Review: The subjects appear at comparable sizes, and cropping preserves what is 
 - **Perceptual effect**　Spatial depth / Focused
 - **Use cases**　Tutorial / Talking heads and interviews / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/043.mp4) · [HTML](index.en.html#entry-043)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/043.mp4) · [HTML](atlas.en.html#entry-043)
 
 - **In this clip**　Two synchronized views retain the original hand motion. A larger inset separates the potter’s face from the wheel.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 043 --output out`
@@ -1422,7 +1422,7 @@ Review: Faces or gestures in the inset remain recognizable. Deliver runnable cod
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/044.mp4) · [HTML](index.en.html#entry-044)
+- **Media**　1280 × 720 · 24 fps · 122 frames · silent · [MP4](media/044.mp4) · [HTML](atlas.en.html#entry-044)
 
 - **In this clip**　Four moving crops reveal the market in different directions while the thin dividing lines stay put.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 044 --output out`
@@ -1452,7 +1452,7 @@ Review: Each cell has an identifiable subject and the adjoining edges have no ga
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Transition / Talking heads and interviews / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/045.mp4) · [HTML](index.en.html#entry-045)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/045.mp4) · [HTML](atlas.en.html#entry-045)
 
 - **In this clip**　The conductor and cellist exchange screen space on the original bow stroke. Side light and fine dust accent the beat.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 045 --output out`
@@ -1482,7 +1482,7 @@ Review: Both videos keep playing through the handoff, with no black flash. Deliv
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Ending / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/046.mp4) · [HTML](index.en.html#entry-046)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/046.mp4) · [HTML](atlas.en.html#entry-046)
 
 - **In this clip**　Four scenes snap to the pitch of the film perforations. Trains keep moving inside their frames.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 046 --output out`
@@ -1512,7 +1512,7 @@ Review: Each frame holds long enough to read, and travel follows the reading dir
 - **Perceptual effect**　Smooth / Layered reveal
 - **Use cases**　Transition / Tutorial / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/047.mp4) · [HTML](index.en.html#entry-047)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/047.mp4) · [HTML](atlas.en.html#entry-047)
 
 - **In this clip**　One continuous coordinate carries the parcel past three stations. Rollers and the inspection beam follow its passage.
 - **Source**　[montage.js](studio/montage.js) · `python3 studio/make.py 047 --output out`
@@ -1542,7 +1542,7 @@ Review: Speed, size, and direction remain continuous across the seam. Deliver ru
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Data explanation
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/048.mp4) · [HTML](index.en.html#entry-048)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/048.mp4) · [HTML](atlas.en.html#entry-048)
 
 - **In this clip**　Book spines form bars on one baseline. Lengths and counts share a value, with ranks exchanged at the crossover.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 048 --output out`
@@ -1572,7 +1572,7 @@ Review: Use the correct baseline and units, and explicitly handle ties, negative
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/049.mp4) · [HTML](index.en.html#entry-049)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/049.mp4) · [HTML](atlas.en.html#entry-049)
 
 - **In this clip**　A time cursor crosses a hatched gap between 10:30 and 14:00. The line resumes at the next observation.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 049 --output out`
@@ -1602,7 +1602,7 @@ Review: Unequal time intervals remain visible, and missing values never appear a
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Product showcase / Data explanation / Action highlight
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/050.mp4) · [HTML](index.en.html#entry-050)
+- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/050.mp4) · [HTML](atlas.en.html#entry-050)
 
 - **In this clip**　The needle, numerical readout, peak mark and history curve all sample the same power trace.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 050 --output out`
@@ -1632,7 +1632,7 @@ Review: Rounding, percentages, and final values agree with the source table. Del
 - **Perceptual effect**　High contrast / Smooth / Focused
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/051.mp4) · [HTML](index.en.html#entry-051)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/051.mp4) · [HTML](atlas.en.html#entry-051)
 
 - **In this clip**　The identification ring stays with B08 as the bird samples move onto the scale and settles at 302 mm.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 051 --output out`
@@ -1662,7 +1662,7 @@ Review: Points retain their identities, and observations entering or leaving the
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/052.mp4) · [HTML](index.en.html#entry-052)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/052.mp4) · [HTML](atlas.en.html#entry-052)
 
 - **In this clip**　Each envelope follows its own route. A branch forwards the notice only after receiving it.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 052 --output out`
@@ -1692,7 +1692,7 @@ Review: Edges connect the correct entities, and the layout remains steady enough
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/053.mp4) · [HTML](index.en.html#entry-053)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/053.mp4) · [HTML](atlas.en.html#entry-053)
 
 - **In this clip**　The flow slows inside layers of gravel. Water starts to rise in the glass tank only after it reaches the inlet.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 053 --output out`
@@ -1722,7 +1722,7 @@ Review: At each step in the narration, emphasize only the corresponding change o
 - **Perceptual effect**　Layered reveal / High contrast
 - **Use cases**　Data explanation / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/054.mp4) · [HTML](index.en.html#entry-054)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/054.mp4) · [HTML](atlas.en.html#entry-054)
 
 - **In this clip**　A copy rotates about a visible pin at the midpoint of the hypotenuse. The equation follows the completed rectangle.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 054 --output out`
@@ -1752,7 +1752,7 @@ Review: Verify symbol meanings, proportions, and correspondences one step at a t
 - **Perceptual effect**　High contrast / Focused
 - **Use cases**　Data explanation / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/055.mp4) · [HTML](index.en.html#entry-055)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/055.mp4) · [HTML](atlas.en.html#entry-055)
 
 - **In this clip**　Five samples use one 15 × 7 grid and one color key. A change in color always means a change in density.
 - **Source**　[charts.js](studio/charts.js) · `python3 studio/make.py 055 --output out`
@@ -1782,7 +1782,7 @@ Review: Color changes reflect the data, and the legend range stays fixed. Delive
 - **Perceptual effect**　Layered reveal / Smooth
 - **Use cases**　Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/056.mp4) · [HTML](index.en.html#entry-056)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/056.mp4) · [HTML](atlas.en.html#entry-056)
 
 - **In this clip**　Arc length advances the route past four landmarks. Each place receives its label as the line arrives.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 056 --output out`
@@ -1812,7 +1812,7 @@ Review: Show each label when the endpoint reaches its location. At the internati
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Data explanation / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/057.mp4) · [HTML](index.en.html#entry-057)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/057.mp4) · [HTML](atlas.en.html#entry-057)
 
 - **In this clip**　Five fixed rainfall bands cover all three years. Hatching consistently marks the missing southwest region.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 057 --output out`
@@ -1842,7 +1842,7 @@ Review: Distinguish a region with no reported data from one with a reported valu
 - **Perceptual effect**　Layered reveal / Focused
 - **Use cases**　Data explanation / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/058.mp4) · [HTML](index.en.html#entry-058)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/058.mp4) · [HTML](atlas.en.html#entry-058)
 
 - **In this clip**　Three clusters separate into groups of four, five and three. Numbers appear after the markers spread out.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 058 --output out`
@@ -1872,7 +1872,7 @@ Review: The total count is conserved through clustering, and markers stay at the
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/059.mp4) · [HTML](index.en.html#entry-059)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/059.mp4) · [HTML](atlas.en.html#entry-059)
 
 - **In this clip**　A moving viewpoint follows the tangent of the ship’s course. Nearby buoys travel faster than the distant coastline.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 059 --output out`
@@ -1902,7 +1902,7 @@ Review: Crossing a heading of zero degrees should not make the camera swing the 
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Data explanation / Map tour / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/060.mp4) · [HTML](index.en.html#entry-060)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/060.mp4) · [HTML](atlas.en.html#entry-060)
 
 - **In this clip**　Each year highlights the newly protected salt pans while retaining the boundaries of the earlier reserve.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 060 --output out`
@@ -1932,7 +1932,7 @@ Review: Dates and sources are traceable. Distinguish interpolated outlines from 
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Data explanation / Tutorial / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/061.mp4) · [HTML](index.en.html#entry-061)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/061.mp4) · [HTML](atlas.en.html#entry-061)
 
 - **In this clip**　Six contours lift in stages. Shading distinguishes exposed rock faces from the recessed crater.
 - **Source**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 061 --output out`
@@ -1962,7 +1962,7 @@ Review: Equal elevations use the same legend values, and the vertical exaggerati
 - **Perceptual effect**　Handmade / Spatial depth
 - **Use cases**　Opening / Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/062.mp4) · [HTML](index.en.html#entry-062)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/062.mp4) · [HTML](atlas.en.html#entry-062)
 
 - **In this clip**　The crane changes wing pose every two frames. Cut-paper shadows grow longer as the folded wings lift.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 062 --output out`
@@ -1992,7 +1992,7 @@ Review: The object edges retain the appearance of paper, and the typography stay
 - **Perceptual effect**　Handmade / Calm
 - **Use cases**　Opening / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/063.mp4) · [HTML](index.en.html#entry-063)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/063.mp4) · [HTML](atlas.en.html#entry-063)
 
 - **In this clip**　The stems appear first. Irregular wet edges, washes and veins build three irises one petal at a time.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 063 --output out`
@@ -2022,7 +2022,7 @@ Review: The highlights retain the paper's own color, and the pigment pattern sta
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Ending / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/064.mp4) · [HTML](index.en.html#entry-064)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/064.mp4) · [HTML](atlas.en.html#entry-064)
 
 - **In this clip**　Pressure changes along the bamboo stems. Split brush tips leave streaks of paper among the darker leaves.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 064 --output out`
@@ -2052,7 +2052,7 @@ Review: The dry-brush gaps follow the strokes, and the unpainted paper remains p
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Opening / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/065.mp4) · [HTML](index.en.html#entry-065)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/065.mp4) · [HTML](atlas.en.html#entry-065)
 
 - **In this clip**　Carved belly lines, short scales, fin rays and tail marks reveal the paper in separate passes.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 065 --output out`
@@ -2082,7 +2082,7 @@ Review: The light and shadow structure remains clear when the image is reduced. 
 - **Perceptual effect**　Retro / Playful / Rhythmic
 - **Use cases**　Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/066.mp4) · [HTML](index.en.html#entry-066)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/066.mp4) · [HTML](atlas.en.html#entry-066)
 
 - **In this clip**　Four pixel poses drive the fox. The firs, moon and bridge scroll in distinct whole-pixel steps.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 066 --output out`
@@ -2112,7 +2112,7 @@ Review: The walk loop maintains foot contact, and the enlarged sprite edges rema
 - **Perceptual effect**　Fast / Sudden / Handmade
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/067.mp4) · [HTML](index.en.html#entry-067)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/067.mp4) · [HTML](atlas.en.html#entry-067)
 
 - **In this clip**　A two-frame smear stretches the rabbit over the ditch. Gravel kicks up only after its feet land.
 - **Source**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 067 --output out`
@@ -2142,7 +2142,7 @@ Review: At normal speed the action is readable, and stretched poses appear only 
 - **Perceptual effect**　Calm / Smooth
 - **Use cases**　Transition / Ending / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/068.mp4) · [HTML](index.en.html#entry-068)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/068.mp4) · [HTML](atlas.en.html#entry-068)
 
 - **In this clip**　Two aligned views of the headland share a horizon. The lighthouse beam sweeps the rocks as night takes over.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 068 --output out`
@@ -2172,7 +2172,7 @@ Review: Avoid distracting doubled faces at the midpoint and keep the brightness 
 - **Perceptual effect**　Smooth / High contrast
 - **Use cases**　Transition
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/069.mp4) · [HTML](index.en.html#entry-069)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/069.mp4) · [HTML](atlas.en.html#entry-069)
 
 - **In this clip**　A narrow feathered edge crosses roofs, wires, greenhouse arches and leaves arranged in depth.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 069 --output out`
@@ -2202,7 +2202,7 @@ Review: The boundary travels in a direction consistent with the content movement
 - **Perceptual effect**　Focused / Spatial depth
 - **Use cases**　Opening / Transition / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/070.mp4) · [HTML](index.en.html#entry-070)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/070.mp4) · [HTML](atlas.en.html#entry-070)
 
 - **In this clip**　Ten overlapping iris blades close over the sun. The observatory takes over at the same center while the iris is shut.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 070 --output out`
@@ -2232,7 +2232,7 @@ Review: When the design calls for a circle it should stay circular, with its cen
 - **Perceptual effect**　Smooth / Spatial depth
 - **Use cases**　Transition / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/071.mp4) · [HTML](index.en.html#entry-071)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/071.mp4) · [HTML](atlas.en.html#entry-071)
 
 - **In this clip**　The train’s leading and trailing edges determine when the station can give way to the headland behind the carriage.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 071 --output out`
@@ -2262,7 +2262,7 @@ Review: Match the foreground object's direction and speed on either side of the 
 - **Perceptual effect**　Handmade / Spatial depth
 - **Use cases**　Transition / Tutorial / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/072.mp4) · [HTML](index.en.html#entry-072)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/072.mp4) · [HTML](atlas.en.html#entry-072)
 
 - **In this clip**　Each column of the ginkgo page follows the curling sheet. The reverse print and cast shadow bend with it.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 072 --output out`
@@ -2292,7 +2292,7 @@ Review: Halfway through the turn, the reverse face, fold line, and cast shadow a
 - **Perceptual effect**　Sudden / High contrast
 - **Use cases**　Transition / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/073.mp4) · [HTML](index.en.html#entry-073)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/073.mp4) · [HTML](atlas.en.html#entry-073)
 
 - **In this clip**　Record and clock share a center and radius at the hard cut. The pickup arm points in the direction of the clock hand.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 073 --output out`
@@ -2322,7 +2322,7 @@ Review: Viewers should immediately find the matching subject in the second shot.
 - **Perceptual effect**　Fast / Sudden / Showy
 - **Use cases**　Transition / Action highlight / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/074.mp4) · [HTML](index.en.html#entry-074)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/074.mp4) · [HTML](atlas.en.html#entry-074)
 
 - **In this clip**　Multiple camera samples stretch the bus and roofs in the direction of the pan. The motion settles on the lighthouse.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 074 --output out`
@@ -2352,7 +2352,7 @@ Review: The subject in the second shot resolves as the pan stops, and the horizo
 - **Perceptual effect**　Spatial depth / High impact / Smooth
 - **Use cases**　Opening / Transition / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/075.mp4) · [HTML](index.en.html#entry-075)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/075.mp4) · [HTML](atlas.en.html#entry-075)
 
 - **In this clip**　A brass rim and valve wheel pass the camera before fish and bubbles open onto the whale in deep water.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 075 --output out`
@@ -2382,7 +2382,7 @@ Review: The vanishing point and direction of travel remain consistent across the
 - **Perceptual effect**　Showy / Layered reveal
 - **Use cases**　Transition / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/076.mp4) · [HTML](index.en.html#entry-076)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/076.mp4) · [HTML](atlas.en.html#entry-076)
 
 - **In this clip**　Local time travels diagonally through the panes. They narrow, turn and open again on a mountain night.
 - **Source**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 076 --output out`
@@ -2412,7 +2412,7 @@ Review: No last tile hangs unfinished, and the viewer can still identify a visua
 - **Perceptual effect**　Sudden / Focused
 - **Use cases**　Action highlight / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/077.mp4) · [HTML](index.en.html#entry-077)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/077.mp4) · [HTML](atlas.en.html#entry-077)
 
 - **In this clip**　The skater and the dust freeze together at the top of the jump, leaving the trick name free to move.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 077 --output out`
@@ -2442,7 +2442,7 @@ Review: Motion resumes from the right pose. Captions and narration each keep the
 - **Perceptual effect**　Fast / Rhythmic / Showy
 - **Use cases**　Action highlight / Music synchronization / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/078.mp4) · [HTML](index.en.html#entry-078)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/078.mp4) · [HTML](atlas.en.html#entry-078)
 
 - **In this clip**　Integrated speed drives travel, wheels and pedals together. The rider’s knees follow the pedals through inverse kinematics.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 078 --output out`
@@ -2472,7 +2472,7 @@ Review: Speed changes join smoothly, and the target action lands on the designat
 - **Perceptual effect**　Smooth / High contrast
 - **Use cases**　Tutorial / Action highlight / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/079.mp4) · [HTML](index.en.html#entry-079)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/079.mp4) · [HTML](atlas.en.html#entry-079)
 
 - **In this clip**　Both balls follow one curve. The upper lane samples every sixth frame and the lower lane shows the intervening positions.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 079 --output out`
@@ -2502,7 +2502,7 @@ Review: Inspect fingers, railings, and edges of crossing objects for interpolati
 - **Perceptual effect**　Dreamlike / Smooth
 - **Use cases**　Transition / Action highlight / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/080.mp4) · [HTML](index.en.html#entry-080)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/080.mp4) · [HTML](atlas.en.html#entry-080)
 
 - **In this clip**　Pebble, droplets, reflections and ripples all read the same time index in reverse on the return pass.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 080 --output out`
@@ -2532,7 +2532,7 @@ Review: The join adds no duplicate hold, and the meaning of cause-and-effect mom
 - **Perceptual effect**　Sudden / Rhythmic
 - **Use cases**　Tutorial / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/081.mp4) · [HTML](index.en.html#entry-081)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/081.mp4) · [HTML](atlas.en.html#entry-081)
 
 - **In this clip**　Six pottery profiles share a base and turntable. Hard cuts interrupt the shape while highlights follow the clay.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 081 --output out`
@@ -2562,7 +2562,7 @@ Review: The edited sentence keeps its meaning, with no unintended jump in the su
 - **Perceptual effect**　Smooth / Calm
 - **Use cases**　Ending / Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/082.mp4) · [HTML](index.en.html#entry-082)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/082.mp4) · [HTML](atlas.en.html#entry-082)
 
 - **In this clip**　Six cabins stay upright. The wheel, lights and reflected water complete whole cycles across the loop.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 082 --output out`
@@ -2592,7 +2592,7 @@ Review: Watch three cycles. The join should introduce neither a single-frame hol
 - **Perceptual effect**　Smooth / Rhythmic
 - **Use cases**　Transition / Talking heads and interviews / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/083.mp4) · [HTML](index.en.html#entry-083)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/083.mp4) · [HTML](atlas.en.html#entry-083)
 
 - **In this clip**　The picture cuts at frames 42 and 81. The original bell sound bridges the greenhouse, clock and coast.
 - **Source**　[timing.js](studio/timing.js) · `python3 studio/make.py 083 --output out`
@@ -2622,7 +2622,7 @@ Review: The sound source is identifiable, and the edit introduces no clicks or c
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Opening / Product showcase / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/084.mp4) · [HTML](index.en.html#entry-084)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/084.mp4) · [HTML](atlas.en.html#entry-084)
 
 - **In this clip**　A fixed focal length and a track from three meters to two and back separate columns, floor tiles and the far window.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 084 --output out`
@@ -2652,7 +2652,7 @@ Review: The foreground shows stronger parallax, and the approaching subject clea
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Product showcase / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/085.mp4) · [HTML](index.en.html#entry-085)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/085.mp4) · [HTML](atlas.en.html#entry-085)
 
 - **In this clip**　The camera stays in one place while the focal length changes from 35 to 60 mm. The entire gallery scales together.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 085 --output out`
@@ -2682,7 +2682,7 @@ Review: Check that the camera position has stayed fixed and the final framing re
 - **Perceptual effect**　Spatial depth / High impact / Dreamlike
 - **Use cases**　Narrative shot / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/086.mp4) · [HTML](index.en.html#entry-086)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/086.mp4) · [HTML](atlas.en.html#entry-086)
 
 - **In this clip**　Focal length falls from 48 to 32 mm as distance drops from three meters to two. The armillary sphere holds its size.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 086 --output out`
@@ -2712,7 +2712,7 @@ Review: The subject's size remains nearly locked while spatial relationships in 
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Product showcase / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/087.mp4) · [HTML](index.en.html#entry-087)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/087.mp4) · [HTML](atlas.en.html#entry-087)
 
 - **In this clip**　The lighthouse, roofs, railing and lamps occupy different depths. Visibility changes as the viewpoint orbits the model.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 087 --output out`
@@ -2742,7 +2742,7 @@ Review: The horizon avoids unintended roll, and viewers can reacquire the subjec
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Opening / Narrative shot / Atmospheric background
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/088.mp4) · [HTML](index.en.html#entry-088)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/088.mp4) · [HTML](atlas.en.html#entry-088)
 
 - **In this clip**　Shoreline, pines and reeds cross the lake at different speeds. Reflections and birds reinforce the depth.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 088 --output out`
@@ -2772,7 +2772,7 @@ Review: When foreground layers move aside they reveal filled areas, and the edge
 - **Perceptual effect**　Focused / Spatial depth
 - **Use cases**　Product showcase / Narrative shot
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/089.mp4) · [HTML](index.en.html#entry-089)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/089.mp4) · [HTML](atlas.en.html#entry-089)
 
 - **In this clip**　Near and distant layers exchange sharpness between the brass letter slot and the post office across the street.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 089 --output out`
@@ -2802,7 +2802,7 @@ Review: Important information is readable during its in-focus interval, and occl
 - **Perceptual effect**　Shaky / High impact / Sudden
 - **Use cases**　Narrative shot / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/090.mp4) · [HTML](index.en.html#entry-090)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/090.mp4) · [HTML](atlas.en.html#entry-090)
 
 - **In this clip**　The press and soundtrack keep their timing. A damped camera kick, swinging line and falling chips respond to the strike.
 - **Source**　[camera.js](studio/camera.js) · `python3 studio/make.py 090 --output out`
@@ -2832,7 +2832,7 @@ Review: The movement avoids random single-frame jolts and exposes no empty borde
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Narrative shot / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/091.mp4) · [HTML](index.en.html#entry-091)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/091.mp4) · [HTML](atlas.en.html#entry-091)
 
 - **In this clip**　The camera rises beside the mountain tram. Bridge piers pass faster than the village and lake below.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 091 --output out`
@@ -2862,7 +2862,7 @@ Review: Leave lead room in the direction of travel, and stop the camera without 
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/092.mp4) · [HTML](index.en.html#entry-092)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/092.mp4) · [HTML](atlas.en.html#entry-092)
 
 - **In this clip**　A depth buffer handles the radio’s case, grille, handle and controls. Brief holds show both front and back.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 092 --output out`
@@ -2892,7 +2892,7 @@ Review: The model turns on its intended axis without orbiting an offset point in
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/093.mp4) · [HTML](index.en.html#entry-093)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/093.mp4) · [HTML](atlas.en.html#entry-093)
 
 - **In this clip**　The cap, plunger, tapered spring and base separate along one axis and settle back in reverse order.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 093 --output out`
@@ -2922,7 +2922,7 @@ Review: Base the motion on the actual structure. Reassembled parts should align 
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial / Map tour
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/094.mp4) · [HTML](index.en.html#entry-094)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/094.mp4) · [HTML](atlas.en.html#entry-094)
 
 - **In this clip**　The cut plane exposes changing rock boundaries and a continuous gold vein beneath the terrain mesh.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 094 --output out`
@@ -2952,7 +2952,7 @@ Review: Keep the cut direction steady and assign a cross-section material that a
 - **Perceptual effect**　Showy / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/095.mp4) · [HTML](index.en.html#entry-095)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/095.mp4) · [HTML](atlas.en.html#entry-095)
 
 - **In this clip**　A single rotating profile defines the wire grid, rim and glazed vessel as the reveal travels up its surface.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 095 --output out`
@@ -2982,7 +2982,7 @@ Review: The two passes share coordinates and do not flicker from depth conflicts
 - **Perceptual effect**　Spatial depth / Layered reveal
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/096.mp4) · [HTML](index.en.html#entry-096)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/096.mp4) · [HTML](atlas.en.html#entry-096)
 
 - **In this clip**　Wedges of seating descend ring by ring. Lighting separates the treads from their risers and keeps three aisles clear.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 096 --output out`
@@ -3012,7 +3012,7 @@ Review: The hierarchy and load-bearing relationships make sense, with no parts f
 - **Perceptual effect**　Showy / Layered reveal / Spatial depth
 - **Use cases**　Data explanation / Tutorial / Map tour
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/097.mp4) · [HTML](index.en.html#entry-097)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/097.mp4) · [HTML](atlas.en.html#entry-097)
 
 - **In this clip**　The point cloud and triangles share one terrain grid. The advancing scan fills successive rows using surface normals.
 - **Source**　[solids.js](studio/solids.js) · `python3 studio/make.py 097 --output out`
@@ -3042,7 +3042,7 @@ Review: Surface and point samples agree spatially. Keep the limits of sparse dat
 - **Perceptual effect**　Lifelike / Rhythmic
 - **Use cases**　Tutorial / Character performance
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/098.mp4) · [HTML](index.en.html#entry-098)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/098.mp4) · [HTML](atlas.en.html#entry-098)
 
 - **In this clip**　Shoulder, elbow and wrist curves are offset by a few frames. The tip of the baton finishes the rebound.
 - **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 098 --output out`
@@ -3072,7 +3072,7 @@ Review: Elbows and knees bend in the intended direction, and the shape retains i
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Character performance / Action highlight
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/099.mp4) · [HTML](index.en.html#entry-099)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/099.mp4) · [HTML](atlas.en.html#entry-099)
 
 - **In this clip**　A planted shoe holds a fixed position on the platform. The knee bends to connect it to the moving hip.
 - **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 099 --output out`
@@ -3102,7 +3102,7 @@ Review: The soles maintain traction, and cadence matches forward speed. Deliver 
 - **Perceptual effect**　Smooth / Focused
 - **Use cases**　Product showcase / Tutorial / Character performance
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/100.mp4) · [HTML](index.en.html#entry-100)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/100.mp4) · [HTML](atlas.en.html#entry-100)
 
 - **In this clip**　A two-link arm solves for the elbow. Ownership of the disc passes from rail to gripper and then to the stand.
 - **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 100 --output out`
@@ -3132,7 +3132,7 @@ Review: The elbow should retain its bend direction at the edge of the reachable 
 - **Perceptual effect**　Lifelike / Rhythmic
 - **Use cases**　Talking heads and interviews / Character performance
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/101.mp4) · [HTML](index.en.html#entry-101)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/101.mp4) · [HTML](atlas.en.html#entry-101)
 - **English captions**　[WebVTT](media/captions/101.en.vtt)
 
 - **In this clip**　Three syllable onsets cue closures, opening, spreading and rounding. The mouth relaxes between sounds.
@@ -3163,7 +3163,7 @@ Review: The lips meet on closed-lip sounds and return to an appropriate resting 
 - **Perceptual effect**　Lifelike / Playful
 - **Use cases**　Character performance / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/102.mp4) · [HTML](index.en.html#entry-102)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/102.mp4) · [HTML](atlas.en.html#entry-102)
 
 - **In this clip**　The eyes follow the butterfly first. The brows rise three frames later, followed by the corners of the mouth.
 - **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 102 --output out`
@@ -3193,7 +3193,7 @@ Review: The changing expression preserves the character's identity, and both eye
 - **Perceptual effect**　High contrast / Rhythmic
 - **Use cases**　Tutorial / Character performance
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/103.mp4) · [HTML](index.en.html#entry-103)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/103.mp4) · [HTML](atlas.en.html#entry-103)
 
 - **In this clip**　One sequence of joint angles drives both figures. The two sets of arm lengths produce different paths at the hands.
 - **Source**　[acting.js](studio/acting.js) · `python3 studio/make.py 103 --output out`
@@ -3223,7 +3223,7 @@ Review: The ground height is correct, and differences in bone length between sou
 - **Perceptual effect**　Showy / Fast / Sudden
 - **Use cases**　Product showcase / Action highlight
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/104.mp4) · [HTML](index.en.html#entry-104)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/104.mp4) · [HTML](atlas.en.html#entry-104)
 
 - **In this clip**　Sparks leave along the wheel tangent. A few rebound off the bench and each cools after leaving the contact point.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 104 --output out`
@@ -3255,7 +3255,7 @@ Review: The emitter follows the subject, and particles fade naturally at the end
 - **Perceptual effect**　Dreamlike / Showy
 - **Use cases**　Opening / Transition / Ending
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/105.mp4) · [HTML](index.en.html#entry-105)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/105.mp4) · [HTML](atlas.en.html#entry-105)
 
 - **In this clip**　Separate feather, body and tail targets gather the stars in stages before wind releases the bird.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 105 --output out`
@@ -3287,7 +3287,7 @@ Review: The silhouette is still legible on the densest frame. Rendering that fra
 - **Perceptual effect**　Smooth / Fast / Showy
 - **Use cases**　Action highlight / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/106.mp4) · [HTML](index.en.html#entry-106)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/106.mp4) · [HTML](atlas.en.html#entry-106)
 
 - **In this clip**　Two ribbons sample past wing positions while the glider’s nose follows the flight tangent.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 106 --output out`
@@ -3317,7 +3317,7 @@ Review: The ribbon keeps its orientation through tight turns. Clear its history 
 - **Perceptual effect**　Lifelike / Smooth
 - **Use cases**　Tutorial / Narrative shot / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/107.mp4) · [HTML](index.en.html#entry-107)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/107.mp4) · [HTML](atlas.en.html#entry-107)
 
 - **In this clip**　Neighbor separation and limited turn rates spread the leading fish’s change of direction through the school.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 107 --output out`
@@ -3347,7 +3347,7 @@ Review: The group keeps enough separation to avoid a single overlapping mass, an
 - **Perceptual effect**　Calm / Spatial depth
 - **Use cases**　Narrative shot / Atmospheric background / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/108.mp4) · [HTML](index.en.html#entry-108)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/108.mp4) · [HTML](atlas.en.html#entry-108)
 
 - **In this clip**　Near and far snow cross the original street at different speeds. A pool of light and wet reflections separate the layers.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 108 --output out`
@@ -3379,7 +3379,7 @@ Review: The entire population should never reset together at the loop point, and
 - **Perceptual effect**　Showy / Smooth
 - **Use cases**　Data explanation / Tutorial / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/109.mp4) · [HTML](index.en.html#entry-109)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/109.mp4) · [HTML](atlas.en.html#entry-109)
 
 - **In this clip**　Midpoint integration builds the paths. Short pulses move along them and fade as they leave each vortex.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 109 --output out`
@@ -3409,7 +3409,7 @@ Review: Neighboring paths are smooth, and velocity and direction vary continuous
 - **Perceptual effect**　Playful / Spatial depth
 - **Use cases**　Ending / Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/110.mp4) · [HTML](index.en.html#entry-110)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/110.mp4) · [HTML](atlas.en.html#entry-110)
 
 - **In this clip**　Three shapes of confetti turn in the stage light, switching between lit faces, thin edges and dark backs.
 - **Source**　[weather.js](studio/weather.js) · `python3 studio/make.py 110 --output out`
@@ -3439,7 +3439,7 @@ Review: Viewers see edges as well as faces. Falling debris turns through differe
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Tutorial / Action highlight
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/111.mp4) · [HTML](index.en.html#entry-111)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/111.mp4) · [HTML](atlas.en.html#entry-111)
 
 - **In this clip**　Contact angles constrain successive dominoes. The moving camera shows how the fallen tiles rest on one another.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 111 --output out`
@@ -3469,7 +3469,7 @@ Review: Contact shows no obvious interpenetration. Rendering the shot in separat
 - **Perceptual effect**　Shaky / Rhythmic
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/112.mp4) · [HTML](index.en.html#entry-112)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/112.mp4) · [HTML](atlas.en.html#entry-112)
 
 - **In this clip**　A damped oscillator drives the spring spacing, brass weight and pointer against one red reference line.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 112 --output out`
@@ -3499,7 +3499,7 @@ Review: The attachment point stays fixed and the oscillation decays according to
 - **Perceptual effect**　Lifelike / Smooth
 - **Use cases**　Product showcase / Character performance / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/113.mp4) · [HTML](index.en.html#entry-113)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/113.mp4) · [HTML](atlas.en.html#entry-113)
 
 - **In this clip**　A traveling delay carries wind from the fixed edge to the free one. Cloth and checks share the same shaded mesh.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 113 --output out`
@@ -3529,7 +3529,7 @@ Review: Attachment points stay in contact, the cloth clears the body, and the si
 - **Perceptual effect**　Shaky / Playful
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/114.mp4) · [HTML](index.en.html#entry-114)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/114.mp4) · [HTML](atlas.en.html#entry-114)
 
 - **In this clip**　The gel changes width and height together to approximate constant volume. Bubbles and reflections deform with it.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 114 --output out`
@@ -3559,7 +3559,7 @@ Review: The contact zone deforms first. The object's overall volume agrees with 
 - **Perceptual effect**　Sudden / Lifelike
 - **Use cases**　Product showcase / Action highlight / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/115.mp4) · [HTML](index.en.html#entry-115)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/115.mp4) · [HTML](atlas.en.html#entry-115)
 
 - **In this clip**　The crown has separate front and back walls. Individual drops leave near the peaks and ripples outlast the splash.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 115 --output out`
@@ -3589,7 +3589,7 @@ Review: In close-up, check that surface intersections, frame-to-frame flicker, a
 - **Perceptual effect**　Calm / Dreamlike
 - **Use cases**　Product showcase / Atmospheric background / Live-action graphics
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/116.mp4) · [HTML](index.en.html#entry-116)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/116.mp4) · [HTML](atlas.en.html#entry-116)
 
 - **In this clip**　Rising noise at several scales produces a branching smoke core, curling edges and uneven absorption of the side light.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 116 --output out`
@@ -3619,7 +3619,7 @@ Review: The volume is lit consistently with the scene, and its edges never revea
 - **Perceptual effect**　High impact / Sudden
 - **Use cases**　Transition / Narrative shot / Action highlight
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/117.mp4) · [HTML](index.en.html#entry-117)
+- **Media**　1280 × 720 · 24 fps · 120 frames · audio · [MP4](media/117.mp4) · [HTML](atlas.en.html#entry-117)
 
 - **In this clip**　The original shards and impact sound set the timing for fine debris, brief camera shake and fading reflections.
 - **Source**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 117 --output out`
@@ -3649,7 +3649,7 @@ Review: The fracture begins where the action motivates it. Fragments settle with
 - **Perceptual effect**　Retro / Handmade / High contrast
 - **Use cases**　Opening / Ending / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/118.mp4) · [HTML](index.en.html#entry-118)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/118.mp4) · [HTML](atlas.en.html#entry-118)
 
 - **In this clip**　The carved plates and registration marks are drawn separately. A multiply blend leaves cuts and paper visible.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 118 --output out`
@@ -3679,7 +3679,7 @@ Review: Color fringes follow the plate displacement. The body text is clear when
 - **Perceptual effect**　Retro / High contrast
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/119.mp4) · [HTML](index.en.html#entry-119)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/119.mp4) · [HTML](atlas.en.html#entry-119)
 
 - **In this clip**　An angled screen holds dot centers still. Source brightness sets their radii on one side of a red dividing line.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 119 --output out`
@@ -3709,7 +3709,7 @@ Review: Scaling and encoding preserve the image without introducing unintended m
 - **Perceptual effect**　Dreamlike / Calm
 - **Use cases**　Opening / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/120.mp4) · [HTML](index.en.html#entry-120)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/120.mp4) · [HTML](atlas.en.html#entry-120)
 
 - **In this clip**　Layers of noise displace one shared flow field. Narrow gold contours follow the broader copper ridges.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 120 --output out`
@@ -3739,7 +3739,7 @@ Review: Motion is continuous over time. The random seed stays stable, avoiding f
 - **Perceptual effect**　Showy / Dreamlike
 - **Use cases**　Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/121.mp4) · [HTML](index.en.html#entry-121)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/121.mp4) · [HTML](atlas.en.html#entry-121)
 
 - **In this clip**　Alternate sectors reflect their polar angle. The rings slide independently while the glass borders meet at the seams.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 121 --output out`
@@ -3769,7 +3769,7 @@ Review: The center holds steady, with no visible lines at the sector boundaries.
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/122.mp4) · [HTML](index.en.html#entry-122)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/122.mp4) · [HTML](atlas.en.html#entry-122)
 
 - **In this clip**　Sphere normals place the reflected window, floor and light box. Their highlights tighten as wood gives way to silver.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 122 --output out`
@@ -3799,7 +3799,7 @@ Review: Changes come from the material properties. The model's silhouette and te
 - **Perceptual effect**　Dreamlike / Layered reveal
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/123.mp4) · [HTML](index.en.html#entry-123)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/123.mp4) · [HTML](atlas.en.html#entry-123)
 
 - **In this clip**　A seeded reaction–diffusion pattern evolves in two alternating buffers. Local concentration changes light the ridges.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 123 --output out`
@@ -3829,7 +3829,7 @@ Review: The same seed reproduces the pattern. The boundary handling and time ste
 - **Perceptual effect**　Showy / Retro / Layered reveal
 - **Use cases**　Opening / Transition / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/124.mp4) · [HTML](index.en.html#entry-124)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/124.mp4) · [HTML](atlas.en.html#entry-124)
 
 - **In this clip**　Mean brightness within each cell chooses a glyph and weight. Cool and warm tones keep the moon’s terminator readable.
 - **Source**　[material.js](studio/material.js) · `python3 studio/make.py 124 --output out`
@@ -3859,7 +3859,7 @@ Review: Check both viewing scales: the silhouette reads from a distance, and the
 - **Perceptual effect**　Focused / Smooth
 - **Use cases**　Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/125.mp4) · [HTML](index.en.html#entry-125)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/125.mp4) · [HTML](atlas.en.html#entry-125)
 
 - **In this clip**　Different responses on the brushed face, bevel and knurled rim split the strip light into successive highlights.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 125 --output out`
@@ -3889,7 +3889,7 @@ Review: The highlight follows the surface, and lettering on flat areas remains l
 - **Perceptual effect**　Spatial depth / Lifelike
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/126.mp4) · [HTML](index.en.html#entry-126)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/126.mp4) · [HTML](atlas.en.html#entry-126)
 
 - **In this clip**　Light and ball positions determine the long shadow. As the ball rises the penumbra spreads and contact shading fades.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 126 --output out`
@@ -3919,7 +3919,7 @@ Review: The contact shadow closes the gap when the object touches down, and the 
 - **Perceptual effect**　Dreamlike / Calm
 - **Use cases**　Opening / Product showcase / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/127.mp4) · [HTML](index.en.html#entry-127)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/127.mp4) · [HTML](atlas.en.html#entry-127)
 
 - **In this clip**　Separate circuits light the beacon, tower and waves. Brick reflections sit underneath halos and bright tube cores.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 127 --output out`
@@ -3949,7 +3949,7 @@ Review: Dark subjects retain their contrast, and small lettering remains readabl
 - **Perceptual effect**　Dreamlike / Lifelike
 - **Use cases**　Transition / Atmospheric background / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/128.mp4) · [HTML](index.en.html#entry-128)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/128.mp4) · [HTML](atlas.en.html#entry-128)
 
 - **In this clip**　The tower blocks the sun. Five groups of flare elements on the optical axis fade and return with the visible solar area.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 128 --output out`
@@ -3979,7 +3979,7 @@ Review: Flare ghosts respond consistently to the light source, and the subject r
 - **Perceptual effect**　Fast / High contrast
 - **Use cases**　Product showcase / Action highlight / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/129.mp4) · [HTML](index.en.html#entry-129)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/129.mp4) · [HTML](atlas.en.html#entry-129)
 
 - **In this clip**　Both fans share geometry and speed. The right fan accumulates 19 exposure samples before the stationary screws are drawn.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 129 --output out`
@@ -4009,7 +4009,7 @@ Review: Stationary objects stay sharp. Sampling must stop at a cut so the two sh
 - **Perceptual effect**　Spatial depth / Dreamlike
 - **Use cases**　Product showcase / Atmospheric background / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/130.mp4) · [HTML](index.en.html#entry-130)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/130.mp4) · [HTML](atlas.en.html#entry-130)
 
 - **In this clip**　A ray from the lamp to each sample tests for the hanging moon, cutting a shadow through the haze and onto the stage.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 130 --output out`
@@ -4039,7 +4039,7 @@ Review: When the object blocks the source, the corresponding part of the beam vi
 - **Perceptual effect**　Dreamlike / Spatial depth
 - **Use cases**　Product showcase / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/131.mp4) · [HTML](index.en.html#entry-131)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/131.mp4) · [HTML](atlas.en.html#entry-131)
 
 - **In this clip**　Surface curvature bends the inverted village view inside the glass. Window reflections strengthen toward the rim.
 - **Source**　[optics.js](studio/optics.js) · `python3 studio/make.py 131 --output out`
@@ -4069,7 +4069,7 @@ Review: Edge sampling leaves no black holes, and the amount of distortion is con
 - **Perceptual effect**　High contrast / Smooth
 - **Use cases**　Tutorial / Atmospheric background / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/132.mp4) · [HTML](index.en.html#entry-132)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/132.mp4) · [HTML](atlas.en.html#entry-132)
 
 - **In this clip**　One source frame blends into a grade with cool shadows and warm highlights. A readout tracks the strength.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 132 --output out`
@@ -4099,7 +4099,7 @@ Review: Preserve tonal detail in skin and highlights. Apply the display transfor
 - **Perceptual effect**　Showy / Sudden
 - **Use cases**　Opening / Transition / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/133.mp4) · [HTML](index.en.html#entry-133)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/133.mp4) · [HTML](atlas.en.html#entry-133)
 
 - **In this clip**　Green stays aligned while red and blue shift and settle around the route sign. The rest of the street stays still.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 133 --output out`
@@ -4129,7 +4129,7 @@ Review: The channels realign at the end, leaving the body text free of a persist
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Narrative shot / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/134.mp4) · [HTML](index.en.html#entry-134)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/134.mp4) · [HTML](atlas.en.html#entry-134)
 
 - **In this clip**　Isobars, scan lines and the moving phosphor band have separate clocks inside the curved television screen.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 134 --output out`
@@ -4159,7 +4159,7 @@ Review: Fine text stays readable and the lines remain stable after encoding. Del
 - **Perceptual effect**　Showy / Sudden / Shaky
 - **Use cases**　Transition / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/135.mp4) · [HTML](index.en.html#entry-135)
+- **Media**　1280 × 720 · 24 fps · 114 frames · silent · [MP4](media/135.mp4) · [HTML](atlas.en.html#entry-135)
 
 - **In this clip**　Displaced strips and stored frames disturb a test card twice. Its running hand makes the return to live time visible.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 135 --output out`
@@ -4189,7 +4189,7 @@ Review: The glitch has a controlled area and duration. The original picture retu
 - **Perceptual effect**　Retro / Shaky
 - **Use cases**　Narrative shot / Atmospheric background / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/136.mp4) · [HTML](index.en.html#entry-136)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/136.mp4) · [HTML](atlas.en.html#entry-136)
 
 - **In this clip**　The film gate and perforations stay still. The photographic plate moves slightly as fresh silver grain and light leaks pass over it.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 136 --output out`
@@ -4219,7 +4219,7 @@ Review: Grain preserves shadow detail, and the movement never exposes an uninten
 - **Perceptual effect**　Fast / Showy
 - **Use cases**　Action highlight / Music synchronization / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/137.mp4) · [HTML](index.en.html#entry-137)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/137.mp4) · [HTML](atlas.en.html#entry-137)
 
 - **In this clip**　Three earlier poses sampled at offsets of three, six and nine frames trail the sharp leading runner.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 137 --output out`
@@ -4249,7 +4249,7 @@ Review: The temporal order is clear, and no afterimage carries over from the pre
 - **Perceptual effect**　High contrast / Layered reveal
 - **Use cases**　Opening / Ending / Live-action graphics
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/138.mp4) · [HTML](index.en.html#entry-138)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/138.mp4) · [HTML](atlas.en.html#entry-138)
 
 - **In this clip**　An original illustration of a fictional astronaut feeds the main view, two detail crops and the five-color print.
 - **Source**　[signal.js](studio/signal.js) · `python3 studio/make.py 138 --output out`
@@ -4279,7 +4279,7 @@ Review: Gentle skin tones stay clean, and the thresholds preserve small subjects
 - **Perceptual effect**　Focused / Lifelike
 - **Use cases**　Captions / Product showcase / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/139.mp4) · [HTML](index.en.html#entry-139)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/139.mp4) · [HTML](atlas.en.html#entry-139)
 
 - **In this clip**　A color-weighted centroid locates the red light on each frame. Ring, line and label follow that measurement.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 139 --output out`
@@ -4309,7 +4309,7 @@ Review: The graphic stays registered after fast motion and occlusion. Its size i
 - **Perceptual effect**　Lifelike / Spatial depth
 - **Use cases**　Product showcase / Map tour / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/140.mp4) · [HTML](index.en.html#entry-140)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/140.mp4) · [HTML](atlas.en.html#entry-140)
 
 - **In this clip**　Four corners map the visitor guide into the angled sign. A post and its hanging rope pass in front.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 140 --output out`
@@ -4339,7 +4339,7 @@ Review: The four corners and straight lines align. A hand crossing the screen st
 - **Perceptual effect**　Spatial depth / Lifelike / High contrast
 - **Use cases**　Product showcase / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/141.mp4) · [HTML](index.en.html#entry-141)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/141.mp4) · [HTML](atlas.en.html#entry-141)
 
 - **In this clip**　Both panes use the same moving plaza. The bronze loop and its shadow follow the paving in the right pane.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 141 --output out`
@@ -4369,7 +4369,7 @@ Review: Near and distant objects show the correct relative parallax, and the ins
 - **Perceptual effect**　Lifelike / High contrast
 - **Use cases**　Talking heads and interviews / Narrative shot / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/142.mp4) · [HTML](index.en.html#entry-142)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/142.mp4) · [HTML](atlas.en.html#entry-142)
 
 - **In this clip**　A green-screen matte and edge spill correction reveal the spaces between the bird’s toes as the boundary passes.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 142 --output out`
@@ -4399,7 +4399,7 @@ Review: Hair retains its fine edges. Check both bright and dark backgrounds for 
 - **Perceptual effect**　Spatial depth / High contrast
 - **Use cases**　Captions / Narrative shot / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/143.mp4) · [HTML](index.en.html#entry-143)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/143.mp4) · [HTML](atlas.en.html#entry-143)
 
 - **In this clip**　A high-contrast arrow replaces the sign graphics. The left pane shows the hiker’s moving foreground mask.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 143 --output out`
@@ -4429,7 +4429,7 @@ Review: Check the front-to-back order and match the matte edge to the motion blu
 - **Perceptual effect**　Lifelike / High contrast
 - **Use cases**　Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/144.mp4) · [HTML](index.en.html#entry-144)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/144.mp4) · [HTML](atlas.en.html#entry-144)
 
 - **In this clip**　A single push-in moves the marked tower, bolts and clean plate together on both sides of the removal boundary.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 144 --output out`
@@ -4459,7 +4459,7 @@ Review: The patched region preserves continuous texture, parallax, and brightnes
 - **Perceptual effect**　Shaky / High contrast
 - **Use cases**　Action highlight / Live-action graphics
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/145.mp4) · [HTML](index.en.html#entry-145)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/145.mp4) · [HTML](atlas.en.html#entry-145)
 
 - **In this clip**　Both views use one crop and scale. The right view cancels most of the injected shake while the traces record displacement.
 - **Source**　[composite.js](studio/composite.js) · `python3 studio/make.py 145 --output out`
@@ -4489,7 +4489,7 @@ Review: The result should show no black borders or sudden changes of heading, an
 - **Perceptual effect**　Rhythmic / Shaky
 - **Use cases**　Data explanation / Talking heads and interviews / Music synchronization
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/146.mp4) · [HTML](index.en.html#entry-146)
+- **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/146.mp4) · [HTML](atlas.en.html#entry-146)
 
 - **In this clip**　A rising zero crossing anchors a 20 ms window of the original waveform alongside an estimate of pitch.
 - **Source**　[music.js](studio/music.js) · `python3 studio/make.py 146 --output out`
@@ -4519,7 +4519,7 @@ Review: The trace settles during quiet passages. A wide time window should still
 - **Perceptual effect**　Showy / Rhythmic
 - **Use cases**　Data explanation / Atmospheric background / Music synchronization
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 138 frames · audio · [MP4](media/147.mp4) · [HTML](index.en.html#entry-147)
+- **Media**　1280 × 720 · 24 fps · 138 frames · audio · [MP4](media/147.mp4) · [HTML](atlas.en.html#entry-147)
 
 - **In this clip**　A windowed spectrum feeds 30 logarithmic bands. The lights respond quickly to attacks and fade more slowly.
 - **Source**　[music.js](studio/music.js) · `python3 studio/make.py 147 --output out`
@@ -4549,7 +4549,7 @@ Review: Bass leaves room in the display range for other bands, and silence produ
 - **Perceptual effect**　Rhythmic / Smooth
 - **Use cases**　Talking heads and interviews / Music synchronization
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/148.mp4) · [HTML](index.en.html#entry-148)
+- **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/148.mp4) · [HTML](atlas.en.html#entry-148)
 - **English captions**　[WebVTT](media/captions/148.en.vtt)
 
 - **In this clip**　An asymmetric volume envelope drives the flame and surrounding glow inside the bamboo frame.
@@ -4580,7 +4580,7 @@ Review: Plosives keep the graphic within the frame, and audible breaths do not c
 - **Perceptual effect**　Sudden / Rhythmic
 - **Use cases**　Opening / Music synchronization
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/149.mp4) · [HTML](index.en.html#entry-149)
+- **Media**　1280 × 720 · 24 fps · 132 frames · audio · [MP4](media/149.mp4) · [HTML](atlas.en.html#entry-149)
 
 - **In this clip**　Eight onsets in the original track drive two sticks and separate center and rim ripples. The decays produce no extra strikes.
 - **Source**　[music.js](studio/music.js) · `python3 studio/make.py 149 --output out`
@@ -4610,7 +4610,7 @@ Review: Strong accents should coincide with what the listener hears. Leave enoug
 - **Perceptual effect**　Focused / Layered reveal
 - **Use cases**　Tutorial / Map tour / Talking heads and interviews
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/150.mp4) · [HTML](index.en.html#entry-150)
+- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/150.mp4) · [HTML](atlas.en.html#entry-150)
 - **English captions**　[WebVTT](media/captions/150.en.vtt)
 
 - **In this clip**　Three spoken cues advance the two routes and the station stamp. The meeting point lights only when both lines arrive.
@@ -4641,7 +4641,7 @@ Review: The picture and speech can still be matched phrase by phrase through slo
 - **Perceptual effect**　Rhythmic / High impact / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 150 frames · audio · [MP4](media/151.mp4) · [HTML](index.en.html#entry-151)
+- **Media**　1280 × 720 · 24 fps · 150 frames · audio · [MP4](media/151.mp4) · [HTML](atlas.en.html#entry-151)
 
 - **In this clip**　Instrument entrances and the energy envelope expand the lighting across the original stage. Drum accents add shorter flashes.
 - **Source**　[music.js](studio/music.js) · `python3 studio/make.py 151 --output out`
@@ -4671,7 +4671,7 @@ Review: At normal speed, the sections should feel distinct in scale or intensity
 - **Perceptual effect**　Showy / Rhythmic / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/152.mp4) · [HTML](index.en.html#entry-152)
+- **Media**　1280 × 720 · 24 fps · 144 frames · audio · [MP4](media/152.mp4) · [HTML](atlas.en.html#entry-152)
 
 - **In this clip**　The main burst and three secondary bursts use timed audio cues. Each cluster starts at a parent branch tip and fades in the river.
 - **Source**　[music.js](studio/music.js) · `python3 studio/make.py 152 --output out`
@@ -4703,7 +4703,7 @@ Review: Check frame by frame that each second-generation spark first appears at 
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/153.mp4) · [HTML](index.en.html#entry-153)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/153.mp4) · [HTML](atlas.en.html#entry-153)
 
 - **In this clip**　Both panes share the same waterfall plate. The right palette advances once every three frames while both color tables stay visible.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 153 --output out`
@@ -4735,7 +4735,7 @@ Review: Pause and compare the two images. The edges of the cliffs and water chan
 - **Perceptual effect**　Spatial depth / Focused / High contrast
 - **Use cases**　Opening / Product showcase / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/154.mp4) · [HTML](index.en.html#entry-154)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/154.mp4) · [HTML](atlas.en.html#entry-154)
 
 - **In this clip**　Dial marks, pointers and rings are projected back to different depths from the alignment view. They separate again as the camera passes.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 154 --output out`
@@ -4767,7 +4767,7 @@ Review: On the alignment frame, check that the ring closes and the needle segmen
 - **Perceptual effect**　Showy / Layered reveal
 - **Use cases**　Product showcase / Tutorial / Opening
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/155.mp4) · [HTML](index.en.html#entry-155)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/155.mp4) · [HTML](atlas.en.html#entry-155)
 
 - **In this clip**　The original hand motion cues three particle configurations and the forward movement of a lake photograph.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 155 --output out`
@@ -4799,7 +4799,7 @@ Review: Slowly replay the input near the threshold. A single gesture should prod
 - **Perceptual effect**　Lifelike / Layered reveal
 - **Use cases**　Tutorial / Narrative shot / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/156.mp4) · [HTML](index.en.html#entry-156)
+- **Media**　1280 × 720 · 24 fps · 138 frames · silent · [MP4](media/156.mp4) · [HTML](atlas.en.html#entry-156)
 
 - **In this clip**　A moving snow layer follows the carriage roof. Clumps break from the rear edge as the vehicle pulls away.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 156 --output out`
@@ -4831,7 +4831,7 @@ Review: Snow continues accumulating while the object is stationary. During accel
 - **Perceptual effect**　High impact / Sudden / Rhythmic
 - **Use cases**　Character performance / Action highlight / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/157.mp4) · [HTML](index.en.html#entry-157)
+- **Media**　1280 × 720 · 24 fps · 134 frames · audio · [MP4](media/157.mp4) · [HTML](atlas.en.html#entry-157)
 
 - **In this clip**　The ring starts at contact. Foreground stones rotate and the two targets react in sequence as the dust wall reaches them.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 157 --output out`
@@ -4863,7 +4863,7 @@ Review: On the frame before contact, no dust ring should be visible. Step throug
 - **Perceptual effect**　Showy / Sudden / High contrast
 - **Use cases**　Opening / Action highlight / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/158.mp4) · [HTML](index.en.html#entry-158)
+- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/158.mp4) · [HTML](atlas.en.html#entry-158)
 
 - **In this clip**　The leader, main strike and return flash reuse a branching path. Clouds and water briefly catch the light.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 158 --output out`
@@ -4895,7 +4895,7 @@ Review: Step through the frames and verify that each side branch connects to the
 - **Perceptual effect**　Spatial depth / Smooth / Calm
 - **Use cases**　Opening / Atmospheric background / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/159.mp4) · [HTML](index.en.html#entry-159)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/159.mp4) · [HTML](atlas.en.html#entry-159)
 
 - **In this clip**　Three traveling waves cross a fixed mesh. Perspective changes the apparent dot size as the colored crests move through it.
 - **Source**　[forces.js](studio/forces.js) · `python3 studio/make.py 159 --output out`
@@ -4927,7 +4927,7 @@ Review: Track a single point and check that its planar coordinates stay fixed. A
 - **Perceptual effect**　Dreamlike / Lifelike
 - **Use cases**　Product showcase / Atmospheric background / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/160.mp4) · [HTML](index.en.html#entry-160)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/160.mp4) · [HTML](atlas.en.html#entry-160)
 
 - **In this clip**　Three sets of surface slopes redirect light onto the pool floor. Bilinear weights distribute it over stationary tiles and sand.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 160 --output out`
@@ -4959,7 +4959,7 @@ Review: The caustic pattern on the receiving surface should move with the refrac
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Opening / Transition / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/161.mp4) · [HTML](index.en.html#entry-161)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/161.mp4) · [HTML](atlas.en.html#entry-161)
 
 - **In this clip**　Each nested window repeats at one third the scale. Exponential travel omits the repeated end frame.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 161 --output out`
@@ -4991,7 +4991,7 @@ Review: Play two cycles continuously. The center should keep advancing through t
 - **Perceptual effect**　High impact / Spatial depth
 - **Use cases**　Narrative shot / Action highlight / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/162.mp4) · [HTML](index.en.html#entry-162)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/162.mp4) · [HTML](atlas.en.html#entry-162)
 
 - **In this clip**　The original funnel gains a denser inner spiral, dust at ground level and debris rising in successive layers.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 162 --output out`
@@ -5023,7 +5023,7 @@ Review: Follow one cluster to see it turn as it rises. The lower tip should keep
 - **Perceptual effect**　Calm / Lifelike
 - **Use cases**　Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/163.mp4) · [HTML](index.en.html#entry-163)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/163.mp4) · [HTML](atlas.en.html#entry-163)
 
 - **In this clip**　Two signed wave slopes combine to displace pebbles and vary the brightness of overlapping ripples.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 163 --output out`
@@ -5055,7 +5055,7 @@ Review: The first ripple should arrive later with increasing distance from the i
 - **Perceptual effect**　Layered reveal / Rhythmic
 - **Use cases**　Tutorial / Data explanation
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/164.mp4) · [HTML](index.en.html#entry-164)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/164.mp4) · [HTML](atlas.en.html#entry-164)
 
 - **In this clip**　The 38 strongest Fourier terms of a resampled swallow outline move the red pen along a closed path.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 164 --output out`
@@ -5087,7 +5087,7 @@ Review: Verify frame by frame that adjacent vectors remain connected head to tai
 - **Perceptual effect**　Showy / Dreamlike / High contrast
 - **Use cases**　Product showcase / Atmospheric background / Opening
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/165.mp4) · [HTML](index.en.html#entry-165)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/165.mp4) · [HTML](atlas.en.html#entry-165)
 
 - **In this clip**　Mica flakes have fixed orientations. Moving light picks out individual glints in the enamel beside sapphire insets.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 165 --output out`
@@ -5119,7 +5119,7 @@ Review: Bright points should stay fixed while paused. Scrubbing back to the same
 - **Perceptual effect**　Layered reveal / Playful
 - **Use cases**　Transition / Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/166.mp4) · [HTML](index.en.html#entry-166)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/166.mp4) · [HTML](atlas.en.html#entry-166)
 
 - **In this clip**　Brass teeth turn with the opening fabric. The moving slider lets the evening alley take over the whole frame.
 - **Source**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 166 --output out`
@@ -5154,7 +5154,7 @@ Review: If it resembles an ordinary directional wipe, inspect the tooth just ahe
 - **Perceptual effect**　Handmade / Sudden
 - **Use cases**　Transition / Opening / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/167.mp4) · [HTML](index.en.html#entry-167)
+- **Media**　1280 × 720 · 24 fps · 120 frames · silent · [MP4](media/167.mp4) · [HTML](atlas.en.html#entry-167)
 
 - **In this clip**　Uneven notches, thin backing paper and individual fibers separate along a diagonal tear that pauses partway through.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 167 --output out`
@@ -5189,7 +5189,7 @@ Review: If the edge resembles moving white sawteeth, anchor the paper texture, n
 - **Perceptual effect**　Retro / Sudden
 - **Use cases**　Transition / Narrative shot / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/168.mp4) · [HTML](index.en.html#entry-168)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/168.mp4) · [HTML](atlas.en.html#entry-168)
 
 - **In this clip**　A hot red edge and yellow band surround the blown-out center. The warm audience appears as the flare recedes.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 168 --output out`
@@ -5224,7 +5224,7 @@ Review: If the shot looks like a full-screen white flash, lower global exposure 
 - **Perceptual effect**　Rhythmic / Layered reveal
 - **Use cases**　Transition / Opening / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/169.mp4) · [HTML](index.en.html#entry-169)
+- **Media**　1280 × 720 · 24 fps · 115 frames · silent · [MP4](media/169.mp4) · [HTML](atlas.en.html#entry-169)
 
 - **In this clip**　Eleven solid slats carry the station on one face and the alley on the other. Shaded edges turn in sequence.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 169 --output out`
@@ -5259,7 +5259,7 @@ Review: If the slats look like a row of wipe masks, add perspective foreshorteni
 - **Perceptual effect**　High impact / Spatial depth
 - **Use cases**　Action highlight / Product showcase / Opening
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/170.mp4) · [HTML](index.en.html#entry-170)
+- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/170.mp4) · [HTML](atlas.en.html#entry-170)
 
 - **In this clip**　The original orbit and body motion remain visible against a new stage with side light, reflections and suspended droplets.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 170 --output out`
@@ -5294,7 +5294,7 @@ Review: If the orbit feels like circling a cardboard cutout, check how the shoul
 - **Perceptual effect**　Playful / High contrast
 - **Use cases**　Opening / Character performance / Tutorial
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/171.mp4) · [HTML](index.en.html#entry-171)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/171.mp4) · [HTML](atlas.en.html#entry-171)
 
 - **In this clip**　Each row samples the articulated hand at its own trigger time. Above the line the hand holds still while the lower part keeps moving.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 171 --output out`
@@ -5329,7 +5329,7 @@ Review: If the horizontal line seems only to brighten the whole image, compare a
 - **Perceptual effect**　Fast / Smooth
 - **Use cases**　Opening / Map tour / Narrative shot
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/172.mp4) · [HTML](index.en.html#entry-172)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/172.mp4) · [HTML](atlas.en.html#entry-172)
 
 - **In this clip**　The clock tower stays on one axis. Arches, railings and pedestrians pass at different rates as sunlight changes.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 172 --output out`
@@ -5364,7 +5364,7 @@ Review: If the view nods with every step, inspect the anchor trajectory and hori
 - **Perceptual effect**　Spatial depth / Showy
 - **Use cases**　Opening / Map tour / Transition
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/173.mp4) · [HTML](index.en.html#entry-173)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/173.mp4) · [HTML](atlas.en.html#entry-173)
 
 - **In this clip**　A spherical projection unfolds a continuous campus panorama. The clock tower returns to the center as the horizon levels.
 - **Source**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 173 --output out`
@@ -5399,7 +5399,7 @@ Review: If the skyline has a seam, first check the longitude wrap and exposure m
 - **Perceptual effect**　Dreamlike / Focused
 - **Use cases**　Product showcase / Map tour / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/174.mp4) · [HTML](index.en.html#entry-174)
+- **Media**　1280 × 720 · 24 fps · 132 frames · silent · [MP4](media/174.mp4) · [HTML](atlas.en.html#entry-174)
 
 - **In this clip**　Blur varies with distance from the tracks. Focus briefly reaches the near platform before returning to the train windows.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 174 --output out`
@@ -5434,7 +5434,7 @@ Review: If a high-rise looks cut horizontally into a sharp half and a blurred ha
 - **Perceptual effect**　Dreamlike / Layered reveal
 - **Use cases**　Opening / Ending / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/175.mp4) · [HTML](index.en.html#entry-175)
+- **Media**　1280 × 720 · 24 fps · 127 frames · silent · [MP4](media/175.mp4) · [HTML](atlas.en.html#entry-175)
 
 - **In this clip**　A moving light follows the shoe outline by distance. Only after closure do the mesh, laces and reflection appear.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 175 --output out`
@@ -5469,7 +5469,7 @@ Review: If slow curves burn into white blobs, reduce the energy deposited per un
 - **Perceptual effect**　Shaky / High contrast
 - **Use cases**　Tutorial / Narrative shot / Action highlight
 - **Frame method**　A · Input analysis
-- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/176.mp4) · [HTML](index.en.html#entry-176)
+- **Media**　1280 × 720 · 24 fps · 139 frames · silent · [MP4](media/176.mp4) · [HTML](atlas.en.html#entry-176)
 
 - **In this clip**　Near and distant layers use each row’s exposure time. The rail shows how the lean reverses with the pan.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 176 --output out`
@@ -5504,7 +5504,7 @@ Review: If the stationary camera still produces a jello wobble, check that each 
 - **Perceptual effect**　Rhythmic / High contrast
 - **Use cases**　Tutorial / Music synchronization / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/177.mp4) · [HTML](index.en.html#entry-177)
+- **Media**　1280 × 720 · 24 fps · 156 frames · silent · [MP4](media/177.mp4) · [HTML](atlas.en.html#entry-177)
 
 - **In this clip**　Twelve spokes pass through a stationary-looking interval at two turns per second. A red valve keeps tracing the actual rotation.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 177 --output out`
@@ -5539,7 +5539,7 @@ Review: If the wheel turns into a gray disc, reduce motion blur first. Step thro
 - **Perceptual effect**　Spatial depth / Retro
 - **Use cases**　Product showcase / Tutorial / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/178.mp4) · [HTML](index.en.html#entry-178)
+- **Media**　1280 × 720 · 24 fps · 125 frames · silent · [MP4](media/178.mp4) · [HTML](atlas.en.html#entry-178)
 
 - **In this clip**　The two eyes render stalls, pedestrians and umbrella at different horizontal offsets. Their luminance goes into red and cyan.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 178 --output out`
@@ -5574,7 +5574,7 @@ Review: If all outlines have the same color offset, check for a simple translati
 - **Perceptual effect**　Playful / Lifelike
 - **Use cases**　Character performance / Narrative shot / Live-action graphics
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/179.mp4) · [HTML](index.en.html#entry-179)
+- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/179.mp4) · [HTML](atlas.en.html#entry-179)
 
 - **In this clip**　Both hands share one continuous ticket path. The first traveler lets go before the second draws the ticket back.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 179 --output out`
@@ -5609,7 +5609,7 @@ Review: If the composite seam is noticeable, freeze on contact and correct any d
 - **Perceptual effect**　Layered reveal / High contrast
 - **Use cases**　Opening / Ending / Product showcase
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/180.mp4) · [HTML](index.en.html#entry-180)
+- **Media**　1280 × 720 · 24 fps · 149 frames · silent · [MP4](media/180.mp4) · [HTML](atlas.en.html#entry-180)
 
 - **In this clip**　A 54 × 32 grid matches the brightness of photographic crops to a mountain lake. The pullback starts on one station image.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 180 --output out`
@@ -5644,7 +5644,7 @@ Review: If it looks like a conventional photo wall, shrink the clip to 160 pixel
 - **Perceptual effect**　Retro / Rhythmic
 - **Use cases**　Opening / Data explanation / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 137 frames · audio · [MP4](media/181.mp4) · [HTML](index.en.html#entry-181)
+- **Media**　1280 × 720 · 24 fps · 137 frames · audio · [MP4](media/181.mp4) · [HTML](atlas.en.html#entry-181)
 
 - **In this clip**　Four mechanical clicks set the flap timing. Old and new digits exchange faces as each flap turns edge-on.
 - **Source**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 181 --output out`
@@ -5679,7 +5679,7 @@ Review: If a digit reads upside down halfway through the flip, correct the rever
 - **Perceptual effect**　Spatial depth / Smooth
 - **Use cases**　Product showcase / Opening / Captions
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/182.mp4) · [HTML](index.en.html#entry-182)
+- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/182.mp4) · [HTML](atlas.en.html#entry-182)
 
 - **In this clip**　Letter widths determine positions around a circular path. Separate rear and front passes let the bottle hide the far letters.
 - **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 182 --output out`
@@ -5714,7 +5714,7 @@ Review: If it resembles a scrolling caption, hide the rear half of the ring firs
 - **Perceptual effect**　Rhythmic / Retro
 - **Use cases**　Data explanation / Opening / Music synchronization
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/183.mp4) · [HTML](index.en.html#entry-183)
+- **Media**　1280 × 720 · 24 fps · 118 frames · silent · [MP4](media/183.mp4) · [HTML](atlas.en.html#entry-183)
 
 - **In this clip**　A comparison of the EAST and WEST dot patterns turns only the discs whose displayed values change.
 - **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 183 --output out`
@@ -5749,7 +5749,7 @@ Review: If the flip looks like an LED getting brighter, add a shaded rim and a n
 - **Perceptual effect**　Fast / High contrast
 - **Use cases**　Music synchronization / Transition / Opening
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/184.mp4) · [HTML](index.en.html#entry-184)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/184.mp4) · [HTML](atlas.en.html#entry-184)
 
 - **In this clip**　Bright pixels start local intervals along each row. A stable luminance sort stretches them before the original storefront returns.
 - **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 184 --output out`
@@ -5784,7 +5784,7 @@ Review: If it resembles full-screen motion blur, restrict sorting to contiguous 
 - **Perceptual effect**　Dreamlike / High contrast
 - **Use cases**　Product showcase / Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/185.mp4) · [HTML](index.en.html#entry-185)
+- **Media**　1280 × 720 · 24 fps · 134 frames · silent · [MP4](media/185.mp4) · [HTML](atlas.en.html#entry-185)
 
 - **In this clip**　Two fine grids overlap on a brass plate. A red registration mark makes the small rotation behind the broad bands readable.
 - **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 185 --output out`
@@ -5819,7 +5819,7 @@ Review: If dirty speckles flicker on a small screen, increase sampling, widen th
 - **Perceptual effect**　Playful / Rhythmic
 - **Use cases**　Product showcase / Opening / Tutorial
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/186.mp4) · [HTML](index.en.html#entry-186)
+- **Media**　1280 × 720 · 24 fps · 130 frames · silent · [MP4](media/186.mp4) · [HTML](atlas.en.html#entry-186)
 
 - **In this clip**　Six whale-tail poses interlace behind a moving two-pixel slit. A little light passes through the mask for smaller screens.
 - **Source**　[screens.js](studio/screens.js) · `python3 studio/make.py 186 --output out`
@@ -5854,7 +5854,7 @@ Review: If the edge shows two tails, check slit width and grid pitch. Slide the 
 - **Perceptual effect**　Spatial depth / Layered reveal / Handmade
 - **Use cases**　Product showcase / Narrative shot / Opening
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/187.mp4) · [HTML](index.en.html#entry-187)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/187.mp4) · [HTML](atlas.en.html#entry-187)
 
 - **In this clip**　The cover and three cut-paper layers share the spine. Staggered lifts, visible folded tabs and a moving camera reveal their depth.
 - **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 187 --output out`
@@ -5889,7 +5889,7 @@ Review: If the result looks like three flat illustrations sliding, pause with th
 - **Perceptual effect**　Handmade / Layered reveal
 - **Use cases**　Tutorial / Product showcase / Narrative shot
 - **Frame method**　K · Assets or keyframes
-- **Media**　1280 × 720 · 24 fps · 151 frames · silent · [MP4](media/188.mp4) · [HTML](index.en.html#entry-188)
+- **Media**　1280 × 720 · 24 fps · 151 frames · silent · [MP4](media/188.mp4) · [HTML](atlas.en.html#entry-188)
 
 - **In this clip**　Four diagonal creases keep the folded ends rigid as the sides rise. The camera turns to show the open hull.
 - **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 188 --output out`
@@ -5924,7 +5924,7 @@ Review: If the paper looks like a lump of soft rubber, draw a test grid on each 
 - **Perceptual effect**　Layered reveal / Handmade
 - **Use cases**　Product showcase / Tutorial / Opening
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 137 frames · silent · [MP4](media/189.mp4) · [HTML](index.en.html#entry-189)
+- **Media**　1280 × 720 · 24 fps · 137 frames · silent · [MP4](media/189.mp4) · [HTML](atlas.en.html#entry-189)
 
 - **In this clip**　The shuttle and beater follow different timings. Each new row reverses the over-under order of the threads.
 - **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 189 --output out`
@@ -5959,7 +5959,7 @@ Review: If the fabric resembles two transparent grids, correct occlusion and con
 - **Perceptual effect**　Lifelike / Layered reveal
 - **Use cases**　Narrative shot / Atmospheric background / Tutorial
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/190.mp4) · [HTML](index.en.html#entry-190)
+- **Media**　1280 × 720 · 24 fps · 150 frames · silent · [MP4](media/190.mp4) · [HTML](atlas.en.html#entry-190)
 
 - **In this clip**　A shoot meets the copper support and climbs a helix. Front and back segments alternate as the camera follows the growing tip.
 - **Source**　[craft.js](studio/craft.js) · `python3 studio/make.py 190 --output out`
@@ -5994,7 +5994,7 @@ Review: If the entire vine slides like a snake, lock the stem sections already i
 - **Perceptual effect**　Layered reveal / Lifelike
 - **Use cases**　Tutorial / Product showcase / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/191.mp4) · [HTML](index.en.html#entry-191)
+- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/191.mp4) · [HTML](atlas.en.html#entry-191)
 
 - **In this clip**　A varying arrival time spreads branching crystals through a reflective drop. Roughness changes only in the frozen region.
 - **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 191 --output out`
@@ -6029,7 +6029,7 @@ Review: If the droplet looks covered in white fog, reduce overall whitening and 
 - **Perceptual effect**　Showy / Lifelike
 - **Use cases**　Product showcase / Tutorial / Music synchronization
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/192.mp4) · [HTML](index.en.html#entry-192)
+- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/192.mp4) · [HTML](atlas.en.html#entry-192)
 
 - **In this clip**　Staggered peaks share a height field. Moving excitation and delayed relaxation reshape the cyan and magenta strip reflections.
 - **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 192 --output out`
@@ -6064,7 +6064,7 @@ Review: If the spikes jump around like random noise, lock the random seed and co
 - **Perceptual effect**　Calm / Lifelike
 - **Use cases**　Data explanation / Tutorial / Product showcase
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/193.mp4) · [HTML](index.en.html#entry-193)
+- **Media**　1280 × 720 · 24 fps · 144 frames · silent · [MP4](media/193.mp4) · [HTML](atlas.en.html#entry-193)
 
 - **In this clip**　A height field accounts for sand on the slope and in flight. Crossing the critical slope triggers three slides.
 - **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 193 --output out`
@@ -6099,7 +6099,7 @@ Review: If the sand resembles yellow smoke, reduce the airborne count and streng
 - **Perceptual effect**　Smooth / Lifelike
 - **Use cases**　Product showcase / Tutorial / Action highlight
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/194.mp4) · [HTML](index.en.html#entry-194)
+- **Media**　1280 × 720 · 24 fps · 142 frames · silent · [MP4](media/194.mp4) · [HTML](atlas.en.html#entry-194)
 
 - **In this clip**　The neck narrows and separates. The upper thread retracts, the lower drop falls and three ripples spread from the impact.
 - **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 194 --output out`
@@ -6134,7 +6134,7 @@ Review: If it behaves like a rubber band, let the middle thin as it stretches an
 - **Perceptual effect**　Sudden / Lifelike
 - **Use cases**　Action highlight / Tutorial / Narrative shot
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/195.mp4) · [HTML](index.en.html#entry-195)
+- **Media**　1280 × 720 · 24 fps · 130 frames · audio · [MP4](media/195.mp4) · [HTML](atlas.en.html#entry-195)
 
 - **In this clip**　A sound cue at frame 60 opens a hole. Surface distance controls the retreating film and the release of each droplet.
 - **Source**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 195 --output out`
@@ -6169,7 +6169,7 @@ Review: If the bubble simply fades, pause partway through. The same frame should
 - **Perceptual effect**　Playful / Layered reveal
 - **Use cases**　Opening / Product showcase / Captions
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/196.mp4) · [HTML](index.en.html#entry-196)
+- **Media**　1280 × 720 · 24 fps · 126 frames · silent · [MP4](media/196.mp4) · [HTML](atlas.en.html#entry-196)
 
 - **In this clip**　Pressure rises in three stages inside fixed seams and counters. The calculated surface normals shape the foil highlights.
 - **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 196 --output out`
@@ -6204,7 +6204,7 @@ Review: If it looks like a uniform scale change, hold the outline fixed and comp
 - **Perceptual effect**　Rhythmic / Lifelike
 - **Use cases**　Tutorial / Data explanation / Atmospheric background
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/197.mp4) · [HTML](index.en.html#entry-197)
+- **Media**　1280 × 720 · 24 fps · 154 frames · silent · [MP4](media/197.mp4) · [HTML](atlas.en.html#entry-197)
 
 - **In this clip**　A teaching model offsets counter-rotating vortices by half a cycle. They deform two tracer bands as they travel downstream.
 - **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 197 --output out`
@@ -6239,7 +6239,7 @@ Review: If the two sides resemble synchronized springs, check the shedding phase
 - **Perceptual effect**　Layered reveal / Showy
 - **Use cases**　Tutorial / Data explanation / Music synchronization
 - **Frame method**　S · Cached simulation
-- **Media**　1280 × 720 · 24 fps · 151 frames · audio · [MP4](media/198.mp4) · [HTML](index.en.html#entry-198)
+- **Media**　1280 × 720 · 24 fps · 151 frames · audio · [MP4](media/198.mp4) · [HTML](atlas.en.html#entry-198)
 
 - **In this clip**　The soundtrack switches between 162 and 245 Hz. Over 10,000 grains move toward two illustrative sets of nodal lines.
 - **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 198 --output out`
@@ -6274,7 +6274,7 @@ Review: If the result resembles a generic particle puzzle, overlay the vibration
 - **Perceptual effect**　Layered reveal / Smooth
 - **Use cases**　Data explanation / Tutorial / Product showcase
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/199.mp4) · [HTML](index.en.html#entry-199)
+- **Media**　1280 × 720 · 24 fps · 146 frames · silent · [MP4](media/199.mp4) · [HTML](atlas.en.html#entry-199)
 
 - **In this clip**　Nine bands use one scale and a fixed station order. The East Station to Wharf flow stays visible while totals update.
 - **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 199 --output out`
@@ -6309,7 +6309,7 @@ Review: If viewers notice only that lines move, follow one link frame by frame a
 - **Perceptual effect**　Rhythmic / Calm
 - **Use cases**　Music synchronization / Tutorial / Atmospheric background
 - **Frame method**　D · Frame functions
-- **Media**　1280 × 720 · 24 fps · 198 frames · silent · [MP4](media/200.mp4) · [HTML](index.en.html#entry-200)
+- **Media**　1280 × 720 · 24 fps · 198 frames · silent · [MP4](media/200.mp4) · [HTML](atlas.en.html#entry-200)
 
 - **In this clip**　Fifteen suspended balls travel on circular arcs at eight through twenty-two cycles per eight seconds, meeting again in phase.
 - **Source**　[finale.js](studio/finale.js) · `python3 studio/make.py 200 --output out`

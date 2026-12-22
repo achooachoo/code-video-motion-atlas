@@ -1596,7 +1596,7 @@ pre {
   }
 }
 @media (max-width: 865px) {
-  .mast nav a:last-child {
+  .mast nav a:nth-last-child(-n + 2) {
     display: none;
   }
   .catalog-head {
@@ -1674,7 +1674,7 @@ pre {
   .mast nav a {
     padding: 0.58em 0;
   }
-  .mast nav a:last-child {
+  .mast nav a:nth-last-child(-n + 2) {
     display: block;
   }
   .mast nav a:hover {
@@ -1988,6 +1988,9 @@ pre {
   .mast nav {
     font-size: 12px;
   }
+  .mast nav a:last-child {
+    display: none;
+  }
   .resultbar {
     row-gap: 0;
   }
@@ -2014,7 +2017,7 @@ pre {
   .mast nav {
     gap: 7px;
   }
-  .mast nav a:last-child {
+  .mast nav a:nth-last-child(-n + 2) {
     display: none;
   }
   .catalog-head {
@@ -2089,9 +2092,6 @@ pre {
   }
   .feature-index {
     gap: 7px;
-  }
-  .mast nav a:nth-child(4) {
-    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {

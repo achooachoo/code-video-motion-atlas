@@ -36,6 +36,7 @@ PICKS = (
 )
 SHOTS = json.loads((HERE / "shots.json").read_text(encoding="utf8"))
 INPUTS = json.loads((HERE / "inputs.json").read_text(encoding="utf8"))
+CAPTIONS = {p.name for p in (ROOT / "media/captions").glob("*.en.vtt")}
 
 
 FIELDS = {
@@ -111,10 +112,17 @@ def captions():
     return json.dumps(out, ensure_ascii=False).replace("<", r"\u003c")
 
 
+def command(key):
+    # Films in studio/films run in guide/kit. make.py draws the other entries.
+    if SHOTS[str(int(key))]["reel"].startswith("films/"):
+        return f"node guide/kit/kit.mjs render studio/films/{key} --force"
+    return f"python3 studio/make.py {key} --output out"
+
+
 class Edition:
     def __init__(self, lang):
         self.lang = lang
-        self.file = ROOT / self.tr("index.html", "index.en.html")
+        self.file = ROOT / self.tr("atlas.html", "atlas.en.html")
         self.tax = json.loads(self.partial("taxonomy", "json"))
         source = (ROOT / f"llms.{lang}.md").read_text(encoding="utf8")
         self.clips = {}
@@ -146,7 +154,8 @@ class Edition:
             d["module"] = SHOTS[str(int(key))]["reel"] + ".js"
             need(key not in self.clips and key in INPUTS, key)
             need(
-                f"media/{key}.mp4" in d["media"] and f"#entry-{key}" in d["media"],
+                f"media/{key}.mp4" in d["media"]
+                and f"{self.file.name}#entry-{key}" in d["media"],
                 key + " media",
             )
             need(
@@ -154,7 +163,12 @@ class Edition:
                 and (HERE / d["module"]).is_file(),
                 key + " module",
             )
-            need(f"make.py {key} --output out" in d["source"], key + " command")
+            need(command(key) in d["source"], key + " command")
+            need(
+                ("English captions" in bits)
+                == (lang == "en" and f"{key}.en.vtt" in CAPTIONS),
+                key + " captions",
+            )
             need(d["scene"] in d["prompt"], key + " stale prompt")
             need(str(INPUTS[key]["frames"]) in d["media"], key + " frame count")
             self.clips[key] = d
@@ -185,7 +199,7 @@ class Edition:
         tr = self.tr
         key = d["id"]
         module = d["module"]
-        command = f"python3 studio/make.py {key} --output out"
+        command = re.search(r"`(.+)`", d["source"])[1]
 
         def pair(name, term):
             return f"<dt>{term}</dt><dd>{esc(d[name])}</dd>" if name in d else ""
@@ -221,7 +235,7 @@ class Edition:
   <summary>{icon("code")}{tr("源码与渲染", "Source and rendering")}</summary>
   <div class="shortcuts"><a href="studio/{module}" target="_blank" rel="noopener">{module} {icon("out")}</a>
   <a href="studio/README.md" target="_blank" rel="noopener">{tr("安装与输入文件", "Setup and inputs")} {icon("out")}</a></div>
-  <div class="prompt-box"><pre>{command}</pre><button data-copy>{tr("复制命令", "Copy command")}</button></div>
+  <div class="prompt-box"><pre>{esc(command)}</pre><button data-copy>{tr("复制命令", "Copy command")}</button></div>
  </details>
  <details class="entry-prompt">
   <summary>{icon("copy")}{tr("制作提示词", "Production prompt")}</summary>
@@ -323,8 +337,10 @@ class Edition:
             lang=self.tr("zh-CN", "en"),
             other_lang=self.tr("en", "zh-CN"),
             locale=self.lang,
-            other=self.tr("index.en.html", "index.html"),
+            other=self.tr("atlas.en.html", "atlas.html"),
+            front=self.tr("index.html", "index.en.html"),
             picked=len(PICKS),
+            audible=sum(spec["sound"] for spec in INPUTS.values()),
             subtitle=self.tr(
                 '<span class="subtitle" lang="en">Motion Atlas</span>', ""
             ),

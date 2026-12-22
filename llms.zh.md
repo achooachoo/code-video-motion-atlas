@@ -1,6 +1,6 @@
 # 代码生成视频动效图鉴 · Motion Atlas
 
-LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
+LLM 调用版 · 中文 · [HTML](atlas.html) · [English](llms.en.md)
 
 [渲染入门](studio/README.md) · 本片实现记录了成片中实际采用的做法，取帧方式与节奏参数供改编时参考。可在仓库根目录运行条目中的命令，先按入门说明安装依赖并准备所需底片。
 
@@ -129,7 +129,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　字幕 / 口播访谈 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/001.mp4) · [HTML](index.html#entry-001)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/001.mp4) · [HTML](atlas.html#entry-001)
 
 - **本片实现**　地点签沿左侧滑入，燕群在停留期间掠过湖面，随后地点签沿原路加速退出。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 001 --output out`
@@ -159,7 +159,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 突然 / 聚焦
 - **使用场景**　片头 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/002.mp4) · [HTML](index.html#entry-002)
+- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/002.mp4) · [HTML](atlas.html#entry-002)
 
 - **本片实现**　麦穗章只过冲一次。纸袋和油墨同步推近，章心始终锁在折痕旁。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 002 --output out`
@@ -189,7 +189,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 速度感
 - **使用场景**　角色表演 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 110 帧 · 静音 · [MP4](media/003.mp4) · [HTML](index.html#entry-003)
+- **媒体**　1280 × 720 · 24 fps · 110 帧 · 静音 · [MP4](media/003.mp4) · [HTML](atlas.html#entry-003)
 
 - **本片实现**　赤狐先后坐蓄力，在空中伸展，落地前收足。被带起的树叶晚一拍落下。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 003 --output out`
@@ -219,7 +219,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 轻快
 - **使用场景**　片头 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/004.mp4) · [HTML](index.html#entry-004)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/004.mp4) · [HTML](atlas.html#entry-004)
 
 - **本片实现**　飞机机头沿弧线的切向转动，抵达信箱时由投信口前沿遮住机头。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 004 --output out`
@@ -249,7 +249,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/005.mp4) · [HTML](index.html#entry-005)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/005.mp4) · [HTML](atlas.html#entry-005)
 
 - **本片实现**　让牌背先收窄，再由看台上的手臂接力举起晚霞。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 005 --output out`
@@ -279,7 +279,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 节奏感
 - **使用场景**　角色表演 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/006.mp4) · [HTML](index.html#entry-006)
+- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/006.mp4) · [HTML](atlas.html#entry-006)
 
 - **本片实现**　用等面积压伸、落影、果皮和叶梗回弹强化落地。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 006 --output out`
@@ -309,7 +309,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 丝滑
 - **使用场景**　角色表演 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/007.mp4) · [HTML](index.html#entry-007)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/007.mp4) · [HTML](atlas.html#entry-007)
 
 - **本片实现**　改为大特写，刹停后织带从根部到梢端逐段下垂。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 007 --output out`
@@ -339,7 +339,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 自然真实
 - **使用场景**　叙事镜头 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/008.mp4) · [HTML](index.html#entry-008)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/008.mp4) · [HTML](atlas.html#entry-008)
 
 - **本片实现**　整灯绕吊钩摆动，灯芯亮度同时驱动草地上的映光。
 - **源码**　[kinetic.js](studio/kinetic.js) · `python3 studio/make.py 008 --output out`
@@ -369,7 +369,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开
 - **使用场景**　片头 / 字幕 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/009.mp4) · [HTML](index.html#entry-009)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/009.mp4) · [HTML](atlas.html#entry-009)
 
 - **本片实现**　让光标跟随排字宽度，雨窗前按两次停顿落字。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 009 --output out`
@@ -399,7 +399,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开
 - **使用场景**　片头 / 字幕 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/010.mp4) · [HTML](index.html#entry-010)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/010.mp4) · [HTML](atlas.html#entry-010)
 
 - **本片实现**　压暗剪影，三段文字从同一条崖线后错峰升起。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 010 --output out`
@@ -429,7 +429,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 丝滑
 - **使用场景**　片头 / 片尾
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/011.mp4) · [HTML](index.html#entry-011)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/011.mp4) · [HTML](atlas.html#entry-011)
 
 - **本片实现**　金属笔尖沿等距采样的曲线移动，下笔时墨线变粗，写完另起两笔补点和签名线。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 011 --output out`
@@ -459,7 +459,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 节奏感 / 聚焦
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 113 帧 · 静音 · [MP4](media/012.mp4) · [HTML](index.html#entry-012)
+- **媒体**　1280 × 720 · 24 fps · 113 帧 · 静音 · [MP4](media/012.mp4) · [HTML](atlas.html#entry-012)
 
 - **本片实现**　层层声纹从镂空处透出，一道从底部升起的遮罩把金色填进笔画。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 012 --output out`
@@ -489,7 +489,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　片头 / 片尾
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 110 帧 · 静音 · [MP4](media/013.mp4) · [HTML](index.html#entry-013)
+- **媒体**　1280 × 720 · 24 fps · 110 帧 · 静音 · [MP4](media/013.mp4) · [HTML](atlas.html#entry-013)
 
 - **本片实现**　逐字控制字距，让花朵的开放响应铅字靠拢。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 013 --output out`
@@ -519,7 +519,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 节奏感
 - **使用场景**　数据讲解 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/014.mp4) · [HTML](index.html#entry-014)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/014.mp4) · [HTML](atlas.html#entry-014)
 
 - **本片实现**　独立滚筒以不同速度制动，檐下亮面和玻璃反光保持稳定。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 014 --output out`
@@ -549,7 +549,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 炫酷
 - **使用场景**　片头 / 转场
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/015.mp4) · [HTML](index.html#entry-015)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/015.mp4) · [HTML](atlas.html#entry-015)
 
 - **本片实现**　锁住雪山背景，放大字膜直到 L 的竖笔完全占满画面。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 015 --output out`
@@ -579,7 +579,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 对比鲜明
 - **使用场景**　片头 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/016.mp4) · [HTML](index.html#entry-016)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/016.mp4) · [HTML](atlas.html#entry-016)
 
 - **本片实现**　铜色基线定位，笔重、字宽和右倾在不同阶段变化。
 - **源码**　[letter.js](studio/letter.js) · `python3 studio/make.py 016 --output out`
@@ -609,7 +609,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 节奏感
 - **使用场景**　字幕 / 口播访谈
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/017.mp4) · [HTML](index.html#entry-017)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/017.mp4) · [HTML](atlas.html#entry-017)
 
 - **本片实现**　按原声逐词标记起音。强调色在停顿中撤去，字幕行保留在原处。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 017 --output out`
@@ -639,7 +639,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 丝滑 / 聚焦
 - **使用场景**　字幕 / 音乐卡点
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/018.mp4) · [HTML](index.html#entry-018)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/018.mp4) · [HTML](atlas.html#entry-018)
 
 - **本片实现**　重绘唱片沟槽与摆臂，在每个字的发声窗口内扫色。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 018 --output out`
@@ -669,7 +669,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 逐层展开
 - **使用场景**　片尾 / 字幕 / 口播访谈
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 168 帧 · 有声 · [MP4](media/019.mp4) · [HTML](index.html#entry-019)
+- **媒体**　1280 × 720 · 24 fps · 168 帧 · 有声 · [MP4](media/019.mp4) · [HTML](atlas.html#entry-019)
 
 - **本片实现**　旧句上移并逐渐变淡，新句停在同一条基线上。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 019 --output out`
@@ -699,7 +699,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 逐层展开
 - **使用场景**　字幕 / 口播访谈 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 118 帧 · 静音 · [MP4](media/020.mp4) · [HTML](index.html#entry-020)
+- **媒体**　1280 × 720 · 24 fps · 118 帧 · 静音 · [MP4](media/020.mp4) · [HTML](atlas.html#entry-020)
 
 - **本片实现**　陶器图章跟随姓名条入画。两层遮罩先揭开姓名，再显示职业，右上角留出标识区。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 020 --output out`
@@ -729,7 +729,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 丝滑
 - **使用场景**　字幕 / 产品展示 / 教程演示 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/021.mp4) · [HTML](index.html#entry-021)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/021.mp4) · [HTML](atlas.html#entry-021)
 
 - **本片实现**　橙色圆环钉在后拨导轮上。标签迟一步跟随，最右侧的位置也留在画幅内。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 021 --output out`
@@ -759,7 +759,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 手作感
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/022.mp4) · [HTML](index.html#entry-022)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/022.mp4) · [HTML](atlas.html#entry-022)
 
 - **本片实现**　宽笔尖沿日期铺开荧光色，第二支红笔沿开口弧线圈出 B12，再抬笔离开。
 - **源码**　[caption.js](studio/caption.js) · `python3 studio/make.py 022 --output out`
@@ -789,7 +789,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 逐层展开
 - **使用场景**　片头 / 产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/023.mp4) · [HTML](index.html#entry-023)
+- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/023.mp4) · [HTML](atlas.html#entry-023)
 
 - **本片实现**　把礁岸、塔身、灯室和窗拆成真实笔路，笔尖挟粉尘行进，合窗后亮灯扫过海面。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 023 --output out`
@@ -819,7 +819,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 自然真实
 - **使用场景**　教程演示 / 地图导览
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/024.mp4) · [HTML](index.html#entry-024)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/024.mp4) · [HTML](atlas.html#entry-024)
 
 - **本片实现**　绘出山体等高线与溪桥，按弧长分配路程，入弯减速，车架和车把分开转向。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 024 --output out`
@@ -849,7 +849,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 手作感
 - **使用场景**　片头 / 转场
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/025.mp4) · [HTML](index.html#entry-025)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/025.mp4) · [HTML](atlas.html#entry-025)
 
 - **本片实现**　给每一瓣和凹口分配对应星形边，红纸与金箔同步过渡，保持圆孔和切面阴影。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 025 --output out`
@@ -879,7 +879,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 梦幻
 - **使用场景**　转场 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/026.mp4) · [HTML](index.html#entry-026)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/026.mp4) · [HTML](atlas.html#entry-026)
 
 - **本片实现**　用连续隐式场计算墨面，按法向画出窗光，拉颈、分离、回缩各自配速。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 026 --output out`
@@ -909,7 +909,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 自然真实
 - **使用场景**　教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/027.mp4) · [HTML](index.html#entry-027)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/027.mp4) · [HTML](atlas.html#entry-027)
 
 - **本片实现**　两端固定，叠加反号的行波和滞后的墙面影子，沿弧长编织双色绳股。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 027 --output out`
@@ -939,7 +939,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开 / 手作感
 - **使用场景**　片头 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/028.mp4) · [HTML](index.html#entry-028)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/028.mp4) · [HTML](atlas.html#entry-028)
 
 - **本片实现**　棉纸上用三圈异色印花和偏移半步的套印，落印时带短促压痕和色差。
 - **源码**　[traces.js](studio/traces.js) · `python3 studio/make.py 028 --output out`
@@ -969,7 +969,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 逐层展开
 - **使用场景**　片头 / 转场 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/029.mp4) · [HTML](index.html#entry-029)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/029.mp4) · [HTML](atlas.html#entry-029)
 
 - **本片实现**　保留相机实物，重新定位光心，给金属挡板增加刻线与侧光，开合变速配合镜片反光。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 029 --output out`
@@ -999,7 +999,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 逐层展开
 - **使用场景**　片头 / 转场
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/030.mp4) · [HTML](index.html#entry-030)
+- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/030.mp4) · [HTML](atlas.html#entry-030)
 
 - **本片实现**　重刻渔帆、夕阳和叠浪，纸纹明度驱动同一张版画的显影，阈值扫过全部像素。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 030 --output out`
@@ -1029,7 +1029,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 逐层展开
 - **使用场景**　片头 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/031.mp4) · [HTML](index.html#entry-031)
+- **媒体**　1280 × 720 · 24 fps · 108 帧 · 静音 · [MP4](media/031.mp4) · [HTML](atlas.html#entry-031)
 
 - **本片实现**　从顶端顺时针扫描，按扇区绘制果皮油腺、囊瓣、籽与高光，用绿叶衬出明亮果肉。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 031 --output out`
@@ -1059,7 +1059,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 对比鲜明
 - **使用场景**　产品展示 / 数据讲解 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/032.mp4) · [HTML](index.html#entry-032)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/032.mp4) · [HTML](atlas.html#entry-032)
 
 - **本片实现**　在动态黄铜机芯上采同帧同心的放大区域，给螺丝加入槽和磨纹，以镜圈和光泽区分焦点。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 032 --output out`
@@ -1089,7 +1089,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 丝滑
 - **使用场景**　产品展示 / 教程演示 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/033.mp4) · [HTML](index.html#entry-033)
+- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/033.mp4) · [HTML](atlas.html#entry-033)
 
 - **本片实现**　对单张净底分通道调色，暖阳与冷调室内严丝合缝，重画带阴影的双向滑柄。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 033 --output out`
@@ -1119,7 +1119,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 梦幻
 - **使用场景**　转场 / 片尾
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/034.mp4) · [HTML](index.html#entry-034)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/034.mp4) · [HTML](atlas.html#entry-034)
 
 - **本片实现**　重绘双尾蛾金属脉络，固定多层噪声场，热边和离散火星只沿溶解前缘生成。
 - **源码**　[masks.js](studio/masks.js) · `python3 studio/make.py 034 --output out`
@@ -1149,7 +1149,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　产品展示 / 教程演示 / 地图导览
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/035.mp4) · [HTML](index.html#entry-035)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/035.mp4) · [HTML](atlas.html#entry-035)
 
 - **本片实现**　选中行获得焦点，裁剪窗口跨布局展开，同张湖景落在页头，最后才补全里程和游线。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 035 --output out`
@@ -1179,7 +1179,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/036.mp4) · [HTML](index.html#entry-036)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/036.mp4) · [HTML](atlas.html#entry-036)
 
 - **本片实现**　号码与姓名绑定，08 号抬起跨行，受影响的行依次让位，25 号最后入榜。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 036 --output out`
@@ -1209,7 +1209,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 轻快
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/037.mp4) · [HTML](index.html#entry-037)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/037.mp4) · [HTML](atlas.html#entry-037)
 
 - **本片实现**　给真实指针路径留悬停，按下帧联动靶心、图标、状态和输出电平，播放头继续前进。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 037 --output out`
@@ -1239,7 +1239,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/038.mp4) · [HTML](index.html#entry-038)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/038.mp4) · [HTML](atlas.html#entry-038)
 
 - **本片实现**　固定黑色章节栏，滚动画册后吸附标题，焦距标尺和镜片示意同框到位。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 038 --output out`
@@ -1269,7 +1269,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 丝滑
 - **使用场景**　产品展示 / 数据讲解 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/039.mp4) · [HTML](index.html#entry-039)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/039.mp4) · [HTML](atlas.html#entry-039)
 
 - **本片实现**　滑块两端独立变宽，七点数据连续插值到日期，光照和波形面积提供天气氛围。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 039 --output out`
@@ -1299,7 +1299,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 聚焦
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/040.mp4) · [HTML](index.html#entry-040)
+- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/040.mp4) · [HTML](atlas.html#entry-040)
 
 - **本片实现**　用录音卷盘和文件清单分区，依文件字节数统一计算总量、局部进度和完成标记。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 040 --output out`
@@ -1329,7 +1329,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 节奏感
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/041.mp4) · [HTML](index.html#entry-041)
+- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/041.mp4) · [HTML](atlas.html#entry-041)
 
 - **本片实现**　沿用海岸气氛，重做带齿孔的船票，按航线、发到时刻、余票、按钮依次展开。
 - **源码**　[interfaces.js](studio/interfaces.js) · `python3 studio/make.py 041 --output out`
@@ -1359,7 +1359,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 节奏感
 - **使用场景**　教程演示 / 动作高光 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/042.mp4) · [HTML](index.html#entry-042)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/042.mp4) · [HTML](atlas.html#entry-042)
 
 - **本片实现**　重绘冷暖双湖、双手握点和入水深度，前后桨叶分层，浪花跟随各自节拍。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 042 --output out`
@@ -1389,7 +1389,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 聚焦
 - **使用场景**　教程演示 / 口播访谈 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/043.mp4) · [HTML](index.html#entry-043)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/043.mp4) · [HTML](atlas.html#entry-043)
 
 - **本片实现**　保留原镜头的时间变化，拆分两路画面，扩大实操特写和脸部，重设陶艺人物信息。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 043 --output out`
@@ -1419,7 +1419,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/044.mp4) · [HTML](index.html#entry-044)
+- **媒体**　1280 × 720 · 24 fps · 122 帧 · 静音 · [MP4](media/044.mp4) · [HTML](atlas.html#entry-044)
 
 - **本片实现**　提取四块市场素材，按食材分方向推进取景窗，交错揭开，细分隔线保持稳定。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 044 --output out`
@@ -1449,7 +1449,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　转场 / 口播访谈 / 音乐卡点
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/045.mp4) · [HTML](index.html#entry-045)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/045.mp4) · [HTML](atlas.html#entry-045)
 
 - **本片实现**　保留双镜交接和弓的运动，用舞台暗角、侧光与细金粉强调落弓的拍点。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 045 --output out`
@@ -1479,7 +1479,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 节奏感
 - **使用场景**　片头 / 片尾 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 149 帧 · 静音 · [MP4](media/046.mp4) · [HTML](index.html#entry-046)
+- **媒体**　1280 × 720 · 24 fps · 149 帧 · 静音 · [MP4](media/046.mp4) · [HTML](atlas.html#entry-046)
 
 - **本片实现**　给四格统一暗房边框和标距，镜内始终有车前进，横移按孔距精确吸附。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 046 --output out`
@@ -1509,7 +1509,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 逐层展开
 - **使用场景**　转场 / 教程演示 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/047.mp4) · [HTML](index.html#entry-047)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/047.mp4) · [HTML](atlas.html#entry-047)
 
 - **本片实现**　分开三站景深，纸箱采用单一世界坐标，输送带滚轮同步转动，核验线跟随箱体。
 - **源码**　[montage.js](studio/montage.js) · `python3 studio/make.py 047 --output out`
@@ -1539,7 +1539,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 丝滑
 - **使用场景**　数据讲解
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/048.mp4) · [HTML](index.html#entry-048)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/048.mp4) · [HTML](atlas.html#entry-048)
 
 - **本片实现**　用书脊组成书架柱，长度和册数同源，交叉点附近才交换名次，保留统一零点。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 048 --output out`
@@ -1569,7 +1569,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 聚焦
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/049.mp4) · [HTML](index.html#entry-049)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/049.mp4) · [HTML](atlas.html#entry-049)
 
 - **本片实现**　重做海潮曲线、斜线缺测带、小时和米刻度，让时间扫针独立走过断点。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 049 --output out`
@@ -1599,7 +1599,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 丝滑
 - **使用场景**　产品展示 / 数据讲解 / 动作高光
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/050.mp4) · [HTML](index.html#entry-050)
+- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/050.mp4) · [HTML](atlas.html#entry-050)
 
 - **本片实现**　重制夜间仪表玻璃，指针和数字同源，增加峰值记忆线与同一数据的历史曲线。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 050 --output out`
@@ -1629,7 +1629,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 丝滑 / 聚焦
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/051.mp4) · [HTML](index.html#entry-051)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/051.mp4) · [HTML](atlas.html#entry-051)
 
 - **本片实现**　为白鹭绘制独立图鉴，放大编号样点，环标全程跟随 B08 并落到 302 毫米。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 051 --output out`
@@ -1659,7 +1659,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 节奏感
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/052.mp4) · [HTML](index.html#entry-052)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/052.mp4) · [HTML](atlas.html#entry-052)
 
 - **本片实现**　单独计算每条连线，消息图标按路程行走，抵达分馆之后再分发。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 052 --output out`
@@ -1689,7 +1689,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 聚焦
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/053.mp4) · [HTML](index.html#entry-053)
+- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/053.mp4) · [HTML](atlas.html#entry-053)
 
 - **本片实现**　用剖面房屋、分级砾石和玻璃罐表达水路，过滤时降低速度，水流到罐后才累积。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 053 --output out`
@@ -1719,7 +1719,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 对比鲜明
 - **使用场景**　数据讲解 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/054.mp4) · [HTML](index.html#entry-054)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/054.mp4) · [HTML](atlas.html#entry-054)
 
 - **本片实现**　固定原三角形，给中点画轴销和角度轨迹，旋转副本拼框后依次写出公式。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 054 --output out`
@@ -1749,7 +1749,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 聚焦
 - **使用场景**　数据讲解 / 地图导览
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/055.mp4) · [HTML](index.html#entry-055)
+- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/055.mp4) · [HTML](atlas.html#entry-055)
 
 - **本片实现**　重新制定五档连续明度色阶，保持 15 × 7 网格和固定图例，逐档更新五次采样。
 - **源码**　[charts.js](studio/charts.js) · `python3 studio/make.py 055 --output out`
@@ -1779,7 +1779,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 丝滑
 - **使用场景**　地图导览 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/056.mp4) · [HTML](index.html#entry-056)
+- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/056.mp4) · [HTML](atlas.html#entry-056)
 
 - **本片实现**　路线按弧长推进，经过四个地标时分别揭开小景和地名。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 056 --output out`
@@ -1809,7 +1809,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 逐层展开
 - **使用场景**　数据讲解 / 地图导览
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/057.mp4) · [HTML](index.html#entry-057)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/057.mp4) · [HTML](atlas.html#entry-057)
 
 - **本片实现**　固定边界网格和五档蓝绿图例，三个年份用同一映射，西南未报区始终斜纹处理。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 057 --output out`
@@ -1839,7 +1839,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 聚焦
 - **使用场景**　数据讲解 / 地图导览
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/058.mp4) · [HTML](index.html#entry-058)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/058.mp4) · [HTML](atlas.html#entry-058)
 
 - **本片实现**　三簇按 4、5、3 分组，颜色和编号绑定，先位移再显号，最终保留十二站。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 058 --output out`
@@ -1869,7 +1869,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　地图导览 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/059.mp4) · [HTML](index.html#entry-059)
+- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/059.mp4) · [HTML](atlas.html#entry-059)
 
 - **本片实现**　用航迹切线建随船镜头，按深度投影海岸、浅滩与浮标，入港减速后显示北湾码头。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 059 --output out`
@@ -1899,7 +1899,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 逐层展开
 - **使用场景**　数据讲解 / 地图导览 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/060.mp4) · [HTML](index.html#entry-060)
+- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/060.mp4) · [HTML](atlas.html#entry-060)
 
 - **本片实现**　重画二十四块盐池与潮线，年度差集分别着色，档案切换保留早年的范围和年份。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 060 --output out`
@@ -1929,7 +1929,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 逐层展开
 - **使用场景**　数据讲解 / 教程演示 / 地图导览
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/061.mp4) · [HTML](index.html#entry-061)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/061.mp4) · [HTML](atlas.html#entry-061)
 
 - **本片实现**　六层等高轮廓逐级升起，按朝向分出明暗岩壁，火口内凹，镜头缓绕到峰顶。
 - **源码**　[cartography.js](studio/cartography.js) · `python3 studio/make.py 061 --output out`
@@ -1959,7 +1959,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 空间感
 - **使用场景**　片头 / 角色表演 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/062.mp4) · [HTML](index.html#entry-062)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/062.mp4) · [HTML](atlas.html#entry-062)
 
 - **本片实现**　分层裁出远山、折翼与芦花，翅姿一拍二，侧影距离随抬翅而变。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 062 --output out`
@@ -1989,7 +1989,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 舒缓
 - **使用场景**　片头 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/063.mp4) · [HTML](index.html#entry-063)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/063.mp4) · [HTML](atlas.html#entry-063)
 
 - **本片实现**　逐瓣叠加不规则湿边、深浅洇色与花脉，先长叶茎，再错开三朵鸢尾。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 063 --output out`
@@ -2019,7 +2019,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 逐层展开
 - **使用场景**　片头 / 片尾 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/064.mp4) · [HTML](index.html#entry-064)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/064.mp4) · [HTML](atlas.html#entry-064)
 
 - **本片实现**　用压感笔路生成浓淡竹节，笔锋分叉作飞白，前后叶群分批落墨。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 064 --output out`
@@ -2049,7 +2049,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 逐层展开
 - **使用场景**　片头 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/065.mp4) · [HTML](index.html#entry-065)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/065.mp4) · [HTML](atlas.html#entry-065)
 
 - **本片实现**　刻出鱼腹、鳞片、背斑和鳍骨，用不同方向的排线表现明暗，按区域露出纸白。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 065 --output out`
@@ -2079,7 +2079,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 轻快 / 节奏感
 - **使用场景**　角色表演 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/066.mp4) · [HTML](index.html#entry-066)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/066.mp4) · [HTML](atlas.html#entry-066)
 
 - **本片实现**　手搭四套整像素跑姿，白尾尖随重心起落，冷杉、月亮和砖桥按不同整数速度移动。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 066 --output out`
@@ -2109,7 +2109,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 突然 / 手作感
 - **使用场景**　角色表演 / 动作高光
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/067.mp4) · [HTML](index.html#entry-067)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/067.mp4) · [HTML](atlas.html#entry-067)
 
 - **本片实现**　重画耳、胸、腿和半空姿态，固定两帧速度拖影，脚落后才扬起砂砾。
 - **源码**　[atelier.js](studio/atelier.js) · `python3 studio/make.py 067 --output out`
@@ -2139,7 +2139,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 丝滑
 - **使用场景**　转场 / 片尾 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/068.mp4) · [HTML](index.html#entry-068)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/068.mp4) · [HTML](atlas.html#entry-068)
 
 - **本片实现**　昼夜分两次绘制，海面、云层、星光同机位交叠，灯束在入夜后扫过礁石。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 068 --output out`
@@ -2169,7 +2169,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 对比鲜明
 - **使用场景**　转场
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/069.mp4) · [HTML](index.html#entry-069)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/069.mp4) · [HTML](atlas.html#entry-069)
 
 - **本片实现**　重绘坡屋顶、电缆与温室拱架、蕉叶，斜边带窄羽化扫过不同景深。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 069 --output out`
@@ -2199,7 +2199,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 空间感
 - **使用场景**　片头 / 转场 / 片尾
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/070.mp4) · [HTML](index.html#entry-070)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/070.mp4) · [HTML](atlas.html#entry-070)
 
 - **本片实现**　以日轮和穹顶中心配准，绘制十片叠压的金属光圈，闭合时切换观测台。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 070 --output out`
@@ -2229,7 +2229,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 空间感
 - **使用场景**　转场 / 叙事镜头 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/071.mp4) · [HTML](index.html#entry-071)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/071.mp4) · [HTML](atlas.html#entry-071)
 
 - **本片实现**　按车身前后缘位置藏切，重绘车门、窗框、反射及铆钉，背景换成动海岬。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 071 --output out`
@@ -2259,7 +2259,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 空间感
 - **使用场景**　转场 / 教程演示 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/072.mp4) · [HTML](index.html#entry-072)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/072.mp4) · [HTML](atlas.html#entry-072)
 
 - **本片实现**　用逐列曲率投影卷起银杏图版，弧面背印和桌面投影同步跟随，露出溪鱼。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 072 --output out`
@@ -2289,7 +2289,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 对比鲜明
 - **使用场景**　转场 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/073.mp4) · [HTML](index.html#entry-073)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/073.mp4) · [HTML](atlas.html#entry-073)
 
 - **本片实现**　固定圆心和半径硬切，唱针与时针沿同一视觉方向，强化秒针和唱片反光。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 073 --output out`
@@ -2319,7 +2319,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 突然 / 炫酷
 - **使用场景**　转场 / 动作高光 / 音乐卡点
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/074.mp4) · [HTML](index.html#entry-074)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/074.mp4) · [HTML](atlas.html#entry-074)
 
 - **本片实现**　街景巴士加速出框，按镜头位移多次采样方向模糊，同向刹停在灯塔前。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 074 --output out`
@@ -2349,7 +2349,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 震撼 / 丝滑
 - **使用场景**　片头 / 转场 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/075.mp4) · [HTML](index.html#entry-075)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/075.mp4) · [HTML](atlas.html#entry-075)
 
 - **本片实现**　铆接黄铜与偏置阀轮构成舱壁，玻璃反射、近鱼、气泡和深水按景深依次掠过。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 075 --output out`
@@ -2379,7 +2379,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 逐层展开
 - **使用场景**　转场 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/076.mp4) · [HTML](index.html#entry-076)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/076.mp4) · [HTML](atlas.html#entry-076)
 
 - **本片实现**　按对角线驱动翻片局部时间，逐格收窄、过背、反向展开，末格归齐山巅星空。
 - **源码**　[cuts.js](studio/cuts.js) · `python3 studio/make.py 076 --output out`
@@ -2409,7 +2409,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 聚焦
 - **使用场景**　动作高光 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/077.mp4) · [HTML](index.html#entry-077)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/077.mp4) · [HTML](atlas.html#entry-077)
 
 - **本片实现**　按起跳、提板、收腿、落板编排动作，在抛物线顶点锁住尘影和滑手，独立弹入动作名。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 077 --output out`
@@ -2439,7 +2439,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 节奏感 / 炫酷
 - **使用场景**　动作高光 / 音乐卡点 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/078.mp4) · [HTML](index.html#entry-078)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/078.mp4) · [HTML](atlas.html#entry-078)
 
 - **本片实现**　加大骑手和比赛拱门，速度积分同时驱动行程、轮辐和曲柄，关节按脚踏反解。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 078 --output out`
@@ -2469,7 +2469,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 对比鲜明
 - **使用场景**　教程演示 / 动作高光 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/079.mp4) · [HTML](index.html#entry-079)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/079.mp4) · [HTML](atlas.html#entry-079)
 
 - **本片实现**　高对比球场、阴影和弧形球缝共用一条轨迹，上排每六帧取样，下排保留全部中间帧。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 079 --output out`
@@ -2499,7 +2499,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 丝滑
 - **使用场景**　转场 / 动作高光 / 音乐卡点
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/080.mp4) · [HTML](index.html#entry-080)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/080.mp4) · [HTML](atlas.html#entry-080)
 
 - **本片实现**　近景青石旋转入水，水冠、弹道水滴、反光和圆波按同一个时间索引原路倒退。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 080 --output out`
@@ -2529,7 +2529,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 节奏感
 - **使用场景**　教程演示 / 叙事镜头 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/081.mp4) · [HTML](index.html#entry-081)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/081.mp4) · [HTML](atlas.html#entry-081)
 
 - **本片实现**　固定转台和瓶底，六个拉坯截面硬切，泥纹、高光和转盘依序转动。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 081 --output out`
@@ -2559,7 +2559,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 舒缓
 - **使用场景**　片尾 / 氛围背景 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/082.mp4) · [HTML](index.html#entry-082)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/082.mp4) · [HTML](atlas.html#entry-082)
 
 - **本片实现**　扩大摩天轮的几何结构，保持六舱朝上，灯、海面和倒影按整周期计算。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 082 --output out`
@@ -2589,7 +2589,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 节奏感
 - **使用场景**　转场 / 口播访谈 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/083.mp4) · [HTML](index.html#entry-083)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/083.mp4) · [HTML](atlas.html#entry-083)
 
 - **本片实现**　沿用原声，在第 42 和 81 帧切换画面。温室微风、摆动的钟针和海上灯束由各自的时间曲线控制。
 - **源码**　[timing.js](studio/timing.js) · `python3 studio/make.py 083 --output out`
@@ -2619,7 +2619,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　片头 / 产品展示 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/084.mp4) · [HTML](index.html#entry-084)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/084.mp4) · [HTML](atlas.html#entry-084)
 
 - **本片实现**　搭出有近柱、拼石地砖和远窗的透视走廊，固定焦距让相机在 3 米与 2 米间往返。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 084 --output out`
@@ -2649,7 +2649,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 丝滑
 - **使用场景**　产品展示 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/085.mp4) · [HTML](index.html#entry-085)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/085.mp4) · [HTML](atlas.html#entry-085)
 
 - **本片实现**　同一展品和场景锁机位，35 到 60 毫米等比变化，补黄铜刻度与斜窗光。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 085 --output out`
@@ -2679,7 +2679,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 震撼 / 梦幻
 - **使用场景**　叙事镜头 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/086.mp4) · [HTML](index.html#entry-086)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/086.mp4) · [HTML](atlas.html#entry-086)
 
 - **本片实现**　推轨距离从 3 米缩至 2 米，焦距从 48 毫米缩至 32 毫米。浑天仪大小保持稳定，砖线和远窗随透视变化。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 086 --output out`
@@ -2709,7 +2709,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　产品展示 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/087.mp4) · [HTML](index.html#entry-087)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/087.mp4) · [HTML](atlas.html#entry-087)
 
 - **本片实现**　生成真正空间坐标的分层灯塔、彩色窗屋、护栏和路灯，镜头绕行时逐面排序。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 087 --output out`
@@ -2739,7 +2739,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　片头 / 叙事镜头 / 氛围背景
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/088.mp4) · [HTML](index.html#entry-088)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/088.mp4) · [HTML](atlas.html#entry-088)
 
 - **本片实现**　原湖景独立慢移，沿岸林、近树和前景芦苇各自平移，倒影与雁群补上景深。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 088 --output out`
@@ -2769,7 +2769,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 空间感
 - **使用场景**　产品展示 / 叙事镜头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/089.mp4) · [HTML](index.html#entry-089)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/089.mp4) · [HTML](atlas.html#entry-089)
 
 - **本片实现**　增加信口、黄铜标、邮局石砌柱廊，在两张独立景深层之间连续转换清晰度。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 089 --output out`
@@ -2799,7 +2799,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 震撼 / 突然
 - **使用场景**　叙事镜头 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/090.mp4) · [HTML](index.html#entry-090)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/090.mp4) · [HTML](atlas.html#entry-090)
 
 - **本片实现**　保留原工坊、压板时序与音轨，在冲击帧叠加衰减回震、摆绳和独立铜屑轨迹。
 - **源码**　[camera.js](studio/camera.js) · `python3 studio/make.py 090 --output out`
@@ -2829,7 +2829,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　叙事镜头 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/091.mp4) · [HTML](index.html#entry-091)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/091.mp4) · [HTML](atlas.html#entry-091)
 
 - **本片实现**　重画架空山地电车与高架桥，栏杆、桥墩、村庄、山湖按各自距离跟随升机。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 091 --output out`
@@ -2859,7 +2859,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/092.mp4) · [HTML](index.html#entry-092)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/092.mp4) · [HTML](atlas.html#entry-092)
 
 - **本片实现**　重绘正背纹理、提手和旋钮，在透视和深度缓冲下转动，正面与背面分段停留。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 092 --output out`
@@ -2889,7 +2889,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 逐层展开
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/093.mp4) · [HTML](index.html#entry-093)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/093.mp4) · [HTML](atlas.html#entry-093)
 
 - **本片实现**　红玉帽、黄铜柱塞、逐圈锥簧和底座按轴分时拆开，再逆序扣合，留出可见间隙。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 093 --output out`
@@ -2919,7 +2919,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 逐层展开
 - **使用场景**　产品展示 / 教程演示 / 地图导览
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/094.mp4) · [HTML](index.html#entry-094)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/094.mp4) · [HTML](atlas.html#entry-094)
 
 - **本片实现**　建立起伏山体网格，剖切推进时联动岩层上下边界，金色矿脉沿切面贯穿。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 094 --output out`
@@ -2949,7 +2949,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 逐层展开
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/095.mp4) · [HTML](index.html#entry-095)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/095.mp4) · [HTML](atlas.html#entry-095)
 
 - **本片实现**　共享一个旋转截面，绘制前后网格、口沿和孔雀釉反光，沿高度扫成实体。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 095 --output out`
@@ -2979,7 +2979,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 逐层展开
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/096.mp4) · [HTML](index.html#entry-096)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/096.mp4) · [HTML](atlas.html#entry-096)
 
 - **本片实现**　按极坐标生成楔形台阶，排间错峰落座，日照区分立面与座面，保留三道通道。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 096 --output out`
@@ -3009,7 +3009,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 逐层展开 / 空间感
 - **使用场景**　数据讲解 / 教程演示 / 地图导览
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/097.mp4) · [HTML](index.html#entry-097)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/097.mp4) · [HTML](atlas.html#entry-097)
 
 - **本片实现**　用同一个多尺度地形采样网格生成点和三角面，扫描到达后逐排填面，按法线着色。
 - **源码**　[solids.js](studio/solids.js) · `python3 studio/make.py 097 --output out`
@@ -3039,7 +3039,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 节奏感
 - **使用场景**　教程演示 / 角色表演
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/098.mp4) · [HTML](index.html#entry-098)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/098.mp4) · [HTML](atlas.html#entry-098)
 
 - **本片实现**　拉近侧光下的乐池，用相差两帧和一帧的关节曲线传递动作，保留指挥棒的回弹弧线。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 098 --output out`
@@ -3069,7 +3069,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 自然真实
 - **使用场景**　角色表演 / 动作高光
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/099.mp4) · [HTML](index.html#entry-099)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/099.mp4) · [HTML](atlas.html#entry-099)
 
 - **本片实现**　扩大人物，支撑鞋底固定在月台坐标，跨步时反解膝盖，让固定标线成为参照。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 099 --output out`
@@ -3099,7 +3099,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 聚焦
 - **使用场景**　产品展示 / 教程演示 / 角色表演
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/100.mp4) · [HTML](index.html#entry-100)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/100.mp4) · [HTML](atlas.html#entry-100)
 
 - **本片实现**　用双杆长度反解肘点，逐帧划分滑轨、夹具和托座的接管时刻，铜片在夹持后才离开轨道。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 100 --output out`
@@ -3129,7 +3129,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 节奏感
 - **使用场景**　口播访谈 / 角色表演
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/101.mp4) · [HTML](index.html#entry-101)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/101.mp4) · [HTML](atlas.html#entry-101)
 
 - **本片实现**　按原声音节的起音帧切换闭唇、开口、横展与圆唇，三个音节之间留出自然停顿。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 101 --output out`
@@ -3159,7 +3159,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 轻快
 - **使用场景**　角色表演 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/102.mp4) · [HTML](index.html#entry-102)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/102.mp4) · [HTML](atlas.html#entry-102)
 
 - **本片实现**　重设蝶的飞行路线和前后景，眼神先跟，眉峰晚三帧，嘴角再抬起，收尾停视。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 102 --output out`
@@ -3189,7 +3189,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 节奏感
 - **使用场景**　教程演示 / 角色表演
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/103.mp4) · [HTML](index.html#entry-103)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/103.mp4) · [HTML](atlas.html#entry-103)
 
 - **本片实现**　蓝绿参考骨架与长臂木偶共用关节角序列，各自保持骨长与脚下支点，手端保留短轨迹。
 - **源码**　[acting.js](studio/acting.js) · `python3 studio/make.py 103 --output out`
@@ -3219,7 +3219,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 速度感 / 突然
 - **使用场景**　产品展示 / 动作高光
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/104.mp4) · [HTML](index.html#entry-104)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/104.mp4) · [HTML](atlas.html#entry-104)
 
 - **本片实现**　重建砂轮纹理、切向抛射、接触光和一轮低回弹，离点后逐粒冷却。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 104 --output out`
@@ -3251,7 +3251,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 炫酷
 - **使用场景**　片头 / 转场 / 片尾
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/105.mp4) · [HTML](index.html#entry-105)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/105.mp4) · [HTML](atlas.html#entry-105)
 
 - **本片实现**　分别构造左右羽轴和身尾，用分级到达与风向释放刻画星尘。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 105 --output out`
@@ -3283,7 +3283,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 速度感 / 炫酷
 - **使用场景**　动作高光 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/106.mp4) · [HTML](index.html#entry-106)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/106.mp4) · [HTML](atlas.html#entry-106)
 
 - **本片实现**　统一按历史姿态取两条带边，按曲线切线转机头，远近改变翼展。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 106 --output out`
@@ -3313,7 +3313,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 丝滑
 - **使用场景**　教程演示 / 叙事镜头 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/107.mp4) · [HTML](index.html#entry-107)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/107.mp4) · [HTML](atlas.html#entry-107)
 
 - **本片实现**　加入邻域分离、限速转向和首尾时差，银鳞扫光接力传递。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 107 --output out`
@@ -3343,7 +3343,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 空间感
 - **使用场景**　叙事镜头 / 氛围背景 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/108.mp4) · [HTML](index.html#entry-108)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/108.mp4) · [HTML](atlas.html#entry-108)
 
 - **本片实现**　保留原街口，在三层风速下穿过路灯光锥，用焦外雪和水面细闪拉开景深。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 108 --output out`
@@ -3375,7 +3375,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 丝滑
 - **使用场景**　数据讲解 / 教程演示 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/109.mp4) · [HTML](index.html#entry-109)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/109.mp4) · [HTML](atlas.html#entry-109)
 
 - **本片实现**　以中点积分生成轨道，按路程时间逐束扫过，增加互补色和明灭尾梢。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 109 --output out`
@@ -3405,7 +3405,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 空间感
 - **使用场景**　片尾 / 氛围背景 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/110.mp4) · [HTML](index.html#entry-110)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/110.mp4) · [HTML](atlas.html#entry-110)
 
 - **本片实现**　重绘丝绒幕和木台，三类纸片按旋转相位切换背面、边缘与灯下高光。
 - **源码**　[weather.js](studio/weather.js) · `python3 studio/make.py 110 --output out`
@@ -3435,7 +3435,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 自然真实
 - **使用场景**　教程演示 / 动作高光
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/111.mp4) · [HTML](index.html#entry-111)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/111.mp4) · [HTML](atlas.html#entry-111)
 
 - **本片实现**　骨牌的倾斜受下一块牌面的接触角约束。镜头沿行进方向跟拍，落定后牌面仍有搭接。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 111 --output out`
@@ -3465,7 +3465,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 节奏感
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/112.mp4) · [HTML](index.html#entry-112)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/112.mp4) · [HTML](atlas.html#entry-112)
 
 - **本片实现**　用带阻尼的解析振子控制圈距、铜砝码和针尖，零点与红线重合。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 112 --output out`
@@ -3495,7 +3495,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 丝滑
 - **使用场景**　产品展示 / 角色表演 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/113.mp4) · [HTML](index.html#entry-113)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/113.mp4) · [HTML](atlas.html#entry-113)
 
 - **本片实现**　给固定边到自由边分配传播时差，在三角网格上投射织纹并按波面受光。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 113 --output out`
@@ -3525,7 +3525,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 轻快
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/114.mp4) · [HTML](index.html#entry-114)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/114.mp4) · [HTML](atlas.html#entry-114)
 
 - **本片实现**　下落、压扁和回弹分别控制，宽高按近似体积守恒联动，泡点和倒影跟随形变。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 114 --output out`
@@ -3555,7 +3555,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 自然真实
 - **使用场景**　产品展示 / 动作高光 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/115.mp4) · [HTML](index.html#entry-115)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/115.mp4) · [HTML](atlas.html#entry-115)
 
 - **本片实现**　分前后半环绘制透光的冠壁，尖峰附近发射独立液珠，回落后余波延展。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 115 --output out`
@@ -3585,7 +3585,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 梦幻
 - **使用场景**　产品展示 / 氛围背景 / 实拍包装
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/116.mp4) · [HTML](index.html#entry-116)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/116.mp4) · [HTML](atlas.html#entry-116)
 
 - **本片实现**　从炉口向上输送多尺度噪声，叠出分叉烟芯、回卷薄边与侧光吸收。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 116 --output out`
@@ -3615,7 +3615,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震撼 / 突然
 - **使用场景**　转场 / 叙事镜头 / 动作高光
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/117.mp4) · [HTML](index.html#entry-117)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 有声 · [MP4](media/117.mp4) · [HTML](atlas.html#entry-117)
 
 - **本片实现**　保留原有瓷片、青花纹理和撞击声，在撞点加细屑、短促机震和衰减反光。
 - **源码**　[dynamics.js](studio/dynamics.js) · `python3 studio/make.py 117 --output out`
@@ -3645,7 +3645,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 手作感 / 对比鲜明
 - **使用场景**　片头 / 片尾 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/118.mp4) · [HTML](index.html#entry-118)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/118.mp4) · [HTML](atlas.html#entry-118)
 
 - **本片实现**　分别刻画两块墨版和套准标，正片叠底时刻痕与留白始终可读。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 118 --output out`
@@ -3675,7 +3675,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 对比鲜明
 - **使用场景**　教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/119.mp4) · [HTML](index.html#entry-119)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/119.mp4) · [HTML](atlas.html#entry-119)
 
 - **本片实现**　建立倾斜印网，格心固定，以原始表面亮度决定墨点半径并用红边标出分界。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 119 --output out`
@@ -3705,7 +3705,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 舒缓
 - **使用场景**　片头 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/120.mp4) · [HTML](index.html#entry-120)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/120.mp4) · [HTML](atlas.html#entry-120)
 
 - **本片实现**　多层噪声扭曲同一流动坐标，铜色主脉内按等值线起金丝。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 120 --output out`
@@ -3735,7 +3735,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 梦幻
 - **使用场景**　氛围背景 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/121.mp4) · [HTML](index.html#entry-121)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/121.mp4) · [HTML](atlas.html#entry-121)
 
 - **本片实现**　每隔一扇反射极角，内外圈分别滑动，玻璃镶边在径向接缝合拢。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 121 --output out`
@@ -3765,7 +3765,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 丝滑
 - **使用场景**　产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/122.mp4) · [HTML](index.html#entry-122)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/122.mp4) · [HTML](atlas.html#entry-122)
 
 - **本片实现**　按球面法线求反射，随材质切换收窄光箱、窗框和地面亮带，保留同一轮廓。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 122 --output out`
@@ -3795,7 +3795,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 逐层展开
 - **使用场景**　教程演示 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/123.mp4) · [HTML](index.html#entry-123)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/123.mp4) · [HTML](atlas.html#entry-123)
 
 - **本片实现**　用固定初值和双缓冲重算反应扩散图案，按局部浓度差给边缘打光。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 123 --output out`
@@ -3825,7 +3825,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 复古 / 逐层展开
 - **使用场景**　片头 / 转场 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/124.mp4) · [HTML](index.html#entry-124)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/124.mp4) · [HTML](atlas.html#entry-124)
 
 - **本片实现**　按字符格的平均亮度选择字重和字形，用冷暖映射和扫光保留半月层次。
 - **源码**　[material.js](studio/material.js) · `python3 studio/make.py 124 --output out`
@@ -3855,7 +3855,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 丝滑
 - **使用场景**　片头 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/125.mp4) · [HTML](index.html#entry-125)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/125.mp4) · [HTML](atlas.html#entry-125)
 
 - **本片实现**　把外圈齿纹、内侧拉丝和亮边分开处理，使条灯跨倒角时产生第二道折光。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 125 --output out`
@@ -3885,7 +3885,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 自然真实
 - **使用场景**　产品展示 / 教程演示 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/126.mp4) · [HTML](index.html#entry-126)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/126.mp4) · [HTML](atlas.html#entry-126)
 
 - **本片实现**　放大赤陶球，按灯、球和台面的关系投射长影，升高时拉宽半影并减弱贴底暗部。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 126 --output out`
@@ -3915,7 +3915,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 舒缓
 - **使用场景**　片头 / 产品展示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/127.mp4) · [HTML](index.html#entry-127)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/127.mp4) · [HTML](atlas.html#entry-127)
 
 - **本片实现**　把灯塔、警示光和海浪分时接电，按墙砖、外晕、管芯三个层次合成。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 127 --output out`
@@ -3945,7 +3945,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 自然真实
 - **使用场景**　转场 / 氛围背景 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/128.mp4) · [HTML](index.html#entry-128)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/128.mp4) · [HTML](atlas.html#entry-128)
 
 - **本片实现**　加入近处栏杆和有受光侧的塔身，按日面遮挡驱动轴线上五组光斑与漏光。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 128 --output out`
@@ -3975,7 +3975,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 对比鲜明
 - **使用场景**　产品展示 / 动作高光 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/129.mp4) · [HTML](index.html#entry-129)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/129.mp4) · [HTML](atlas.html#entry-129)
 
 - **本片实现**　用同一个叶轮材质和角速度，右侧做十九次曝光采样，固定螺钉独立合成。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 129 --output out`
@@ -4005,7 +4005,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 梦幻
 - **使用场景**　产品展示 / 氛围背景 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/130.mp4) · [HTML](index.html#entry-130)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/130.mp4) · [HTML](atlas.html#entry-130)
 
 - **本片实现**　按光源至每个采样点的射线测试遮挡，让悬月同时截住舞台烟尘与台面光斑。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 130 --output out`
@@ -4035,7 +4035,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 空间感
 - **使用场景**　产品展示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/131.mp4) · [HTML](index.html#entry-131)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/131.mp4) · [HTML](atlas.html#entry-131)
 
 - **本片实现**　按照球面曲率逐像素重采样山村图像，让屋顶倒转。接近球缘处增强窗格的反光。
 - **源码**　[optics.js](studio/optics.js) · `python3 studio/make.py 131 --output out`
@@ -4065,7 +4065,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 丝滑
 - **使用场景**　教程演示 / 氛围背景 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/132.mp4) · [HTML](index.html#entry-132)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/132.mp4) · [HTML](atlas.html#entry-132)
 
 - **本片实现**　从同一张原片生成冷暗暖亮的映射，逐帧混合并给出当前强度。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 132 --output out`
@@ -4095,7 +4095,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 突然
 - **使用场景**　片头 / 转场 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/133.mp4) · [HTML](index.html#entry-133)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/133.mp4) · [HTML](atlas.html#entry-133)
 
 - **本片实现**　重绘发光线路牌，保留绿通道为锚，独立错开红蓝通道并阻尼复位，背景不受影响。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 133 --output out`
@@ -4125,7 +4125,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 节奏感
 - **使用场景**　片头 / 叙事镜头 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/134.mp4) · [HTML](index.html#entry-134)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/134.mp4) · [HTML](atlas.html#entry-134)
 
 - **本片实现**　重画弧面木壳电视与黄铜旋钮，分开慢移的等压纹、扫描纹和荧光亮束。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 134 --output out`
@@ -4155,7 +4155,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 突然 / 震动
 - **使用场景**　转场 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 114 帧 · 静音 · [MP4](media/135.mp4) · [HTML](index.html#entry-135)
+- **媒体**　1280 × 720 · 24 fps · 114 帧 · 静音 · [MP4](media/135.mp4) · [HTML](atlas.html#entry-135)
 
 - **本片实现**　重绘带走秒指针的测试卡，交错调用旧帧和错行切片，两次干扰后均恢复。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 135 --output out`
@@ -4185,7 +4185,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 震动
 - **使用场景**　叙事镜头 / 氛围背景 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/136.mp4) · [HTML](index.html#entry-136)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/136.mp4) · [HTML](atlas.html#entry-136)
 
 - **本片实现**　取原摄影师底片作为静帧，片门和齿孔固定，底片轻移并叠逐帧银粒与短漏光。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 136 --output out`
@@ -4215,7 +4215,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 炫酷
 - **使用场景**　动作高光 / 音乐卡点 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/137.mp4) · [HTML](index.html#entry-137)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/137.mp4) · [HTML](atlas.html#entry-137)
 
 - **本片实现**　重绘运动员和跑道，按脚底触地速度滚动地面，取前三、六、九帧的独立剪影分色。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 137 --output out`
@@ -4245,7 +4245,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　对比鲜明 / 逐层展开
 - **使用场景**　片头 / 片尾 / 实拍包装
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/138.mp4) · [HTML](index.html#entry-138)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/138.mp4) · [HTML](atlas.html#entry-138)
 
 - **本片实现**　同一张原创虚构航天员插画同时驱动主像和两个细节裁片。轮廓与五阶亮度映射共用一份像素数据。
 - **源码**　[signal.js](studio/signal.js) · `python3 studio/make.py 138 --output out`
@@ -4275,7 +4275,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 自然真实
 - **使用场景**　字幕 / 产品展示 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/139.mp4) · [HTML](index.html#entry-139)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/139.mp4) · [HTML](atlas.html#entry-139)
 
 - **本片实现**　从控制柜干净帧重做移镜，依红色像素权重逐帧求质心，再放置报警环、引线和文字。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 139 --output out`
@@ -4305,7 +4305,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 空间感
 - **使用场景**　产品展示 / 地图导览 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/140.mp4) · [HTML](index.html#entry-140)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/140.mp4) · [HTML](atlas.html#entry-140)
 
 - **本片实现**　重绘导览图，按四角深度透视投射进铜框，栏杆和挂绳独立通过前景。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 140 --output out`
@@ -4335,7 +4335,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 自然真实 / 对比鲜明
 - **使用场景**　产品展示 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/141.mp4) · [HTML](index.html#entry-141)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/141.mp4) · [HTML](atlas.html#entry-141)
 
 - **本片实现**　取同步的空广场作为两窗底片，按砖缝位移渲染有深度遮挡的扭转铜环和投影。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 141 --output out`
@@ -4365,7 +4365,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 对比鲜明
 - **使用场景**　口播访谈 / 叙事镜头 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/142.mp4) · [HTML](index.html#entry-142)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/142.mp4) · [HTML](atlas.html#entry-142)
 
 - **本片实现**　从绿幕帧重算透明度与边缘去绿，用移动分界展示趾间透空和细羽。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 142 --output out`
@@ -4395,7 +4395,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 对比鲜明
 - **使用场景**　字幕 / 叙事镜头 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/143.mp4) · [HTML](index.html#entry-143)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/143.mp4) · [HTML](atlas.html#entry-143)
 
 - **本片实现**　以干净路牌帧保留真实遮挡，换成矢量方向箭头和高对比路牌，重建左窗轮廓显示。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 143 --output out`
@@ -4425,7 +4425,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 对比鲜明
 - **使用场景**　实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/144.mp4) · [HTML](index.html#entry-144)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/144.mp4) · [HTML](atlas.html#entry-144)
 
 - **本片实现**　让清除线、螺栓标牌和干净底板共享同一推近变换，扫过后能逐处核对钢架。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 144 --output out`
@@ -4455,7 +4455,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 对比鲜明
 - **使用场景**　动作高光 / 实拍包装
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/145.mp4) · [HTML](index.html#entry-145)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/145.mp4) · [HTML](atlas.html#entry-145)
 
 - **本片实现**　同源图像、相同放大率和取景框，左窗加入手持扰动，右窗抵消大部分位移，底边同步画曲线。
 - **源码**　[composite.js](studio/composite.js) · `python3 studio/make.py 145 --output out`
@@ -4485,7 +4485,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 震动
 - **使用场景**　数据讲解 / 口播访谈 / 音乐卡点
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 有声 · [MP4](media/146.mp4) · [HTML](index.html#entry-146)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 有声 · [MP4](media/146.mp4) · [HTML](atlas.html#entry-146)
 
 - **本片实现**　从原声寻找同向过零点，固定 20 毫秒窗口绘制真实波形，同时标出估算频率。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 146 --output out`
@@ -4515,7 +4515,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 节奏感
 - **使用场景**　数据讲解 / 氛围背景 / 音乐卡点
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 有声 · [MP4](media/147.mp4) · [HTML](index.html#entry-147)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 有声 · [MP4](media/147.mp4) · [HTML](atlas.html#entry-147)
 
 - **本片实现**　在原声上计算加窗离散频谱，聚合进三十个对数频带，分别处理快速起亮与余辉。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 147 --output out`
@@ -4545,7 +4545,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 丝滑
 - **使用场景**　口播访谈 / 音乐卡点
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 134 帧 · 有声 · [MP4](media/148.mp4) · [HTML](index.html#entry-148)
+- **媒体**　1280 × 720 · 24 fps · 134 帧 · 有声 · [MP4](media/148.mp4) · [HTML](atlas.html#entry-148)
 
 - **本片实现**　用非对称的音量包络推动灯芯与暖晕，重绘竹骨、穗子和窗外散景。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 148 --output out`
@@ -4575,7 +4575,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 节奏感
 - **使用场景**　片头 / 音乐卡点
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 有声 · [MP4](media/149.mp4) · [HTML](index.html#entry-149)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 有声 · [MP4](media/149.mp4) · [HTML](atlas.html#entry-149)
 
 - **本片实现**　从波形定位八次起音，分别驱动两根鼓棒和中心、边沿两组振纹，尾音不再触发。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 149 --output out`
@@ -4605,7 +4605,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　聚焦 / 逐层展开
 - **使用场景**　教程演示 / 地图导览 / 口播访谈
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 有声 · [MP4](media/150.mp4) · [HTML](index.html#entry-150)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 有声 · [MP4](media/150.mp4) · [HTML](atlas.html#entry-150)
 
 - **本片实现**　按原声三处关键词标记推进蓝线、朱线与总站印记，交汇点在两线到达后才亮。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 150 --output out`
@@ -4635,7 +4635,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 震撼 / 逐层展开
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 150 帧 · 有声 · [MP4](media/151.mp4) · [HTML](index.html#entry-151)
+- **媒体**　1280 × 720 · 24 fps · 150 帧 · 有声 · [MP4](media/151.mp4) · [HTML](atlas.html#entry-151)
 
 - **本片实现**　保留原镜头及配乐，按声部进入帧和能量包络铺开光束，后段跟随鼓击补光。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 151 --output out`
@@ -4665,7 +4665,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 节奏感 / 逐层展开
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 有声 · [MP4](media/152.mp4) · [HTML](index.html#entry-152)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 有声 · [MP4](media/152.mp4) · [HTML](atlas.html#entry-152)
 
 - **本片实现**　按主爆和三次次爆的实测时间点发射，逐簇取对应金枝的端点，河面随余辉衰减。
 - **源码**　[music.js](studio/music.js) · `python3 studio/make.py 152 --output out`
@@ -4697,7 +4697,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 节奏感
 - **使用场景**　教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/153.mp4) · [HTML](index.html#entry-153)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/153.mp4) · [HTML](atlas.html#entry-153)
 
 - **本片实现**　从同一底片重建色位，右窗每三帧轮换一格，同步显示两侧色表供暂停检查。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 153 --output out`
@@ -4729,7 +4729,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 聚焦 / 对比鲜明
 - **使用场景**　片头 / 产品展示 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/154.mp4) · [HTML](index.html#entry-154)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/154.mp4) · [HTML](atlas.html#entry-154)
 
 - **本片实现**　从正确视点把指针、刻度和双环分别回投至不同深度，正位停留后反向散开。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 154 --output out`
@@ -4761,7 +4761,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 逐层展开
 - **使用场景**　产品展示 / 教程演示 / 片头
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/155.mp4) · [HTML](index.html#entry-155)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/155.mp4) · [HTML](atlas.html#entry-155)
 
 - **本片实现**　保留原手掌表演，按张开、捏合、放松三个阶段重算树、球壳与前推相纸的层次。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 155 --output out`
@@ -4793,7 +4793,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 逐层展开
 - **使用场景**　教程演示 / 叙事镜头 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/156.mp4) · [HTML](index.html#entry-156)
+- **媒体**　1280 × 720 · 24 fps · 138 帧 · 静音 · [MP4](media/156.mp4) · [HTML](atlas.html#entry-156)
 
 - **本片实现**　跟踪车厢位置覆盖连续起伏的雪层，从后沿依次剥下雪团，车灯和近景雪随发车增强。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 156 --output out`
@@ -4825,7 +4825,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震撼 / 突然 / 节奏感
 - **使用场景**　角色表演 / 动作高光 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 134 帧 · 有声 · [MP4](media/157.mp4) · [HTML](index.html#entry-157)
+- **媒体**　1280 × 720 · 24 fps · 134 帧 · 有声 · [MP4](media/157.mp4) · [HTML](atlas.html#entry-157)
 
 - **本片实现**　从实际接地帧才起环，保留尘墙和靶牌错时回弹，加近景带转动的飞石及衰减震动。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 157 --output out`
@@ -4857,7 +4857,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 突然 / 对比鲜明
 - **使用场景**　片头 / 动作高光 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 有声 · [MP4](media/158.mp4) · [HTML](index.html#entry-158)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 有声 · [MP4](media/158.mp4) · [HTML](atlas.html#entry-158)
 
 - **本片实现**　递归生成主干与二级侧枝，先导、贯通和复闪共用同一条路径，叠加云层和水面回光。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 158 --output out`
@@ -4889,7 +4889,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑 / 舒缓
 - **使用场景**　片头 / 氛围背景 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/159.mp4) · [HTML](index.html#entry-159)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/159.mp4) · [HTML](atlas.html#entry-159)
 
 - **本片实现**　重建固定平面网格叠加三道行波，用透视点径和青金过渡标记移动波峰。
 - **源码**　[forces.js](studio/forces.js) · `python3 studio/make.py 159 --output out`
@@ -4921,7 +4921,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 自然真实
 - **使用场景**　产品展示 / 氛围背景 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/160.mp4) · [HTML](index.html#entry-160)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/160.mp4) · [HTML](atlas.html#entry-160)
 
 - **本片实现**　按三组水面斜率重投采样点，在池底按双线性权重累积光量，瓷砖和细砂固定。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 160 --output out`
@@ -4953,7 +4953,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　片头 / 转场 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/161.mp4) · [HTML](index.html#entry-161)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/161.mp4) · [HTML](atlas.html#entry-161)
 
 - **本片实现**　重新绘制朱漆、青玉和金嵌折角，按三倍嵌套指数推进，省略下一圈重复帧。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 161 --output out`
@@ -4985,7 +4985,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震撼 / 空间感
 - **使用场景**　叙事镜头 / 动作高光 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/162.mp4) · [HTML](index.html#entry-162)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/162.mp4) · [HTML](atlas.html#entry-162)
 
 - **本片实现**　保留风暴底片和原运动，追加内侧螺旋密度、贴地尘雾与逐层上升的碎屑。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 162 --output out`
@@ -5017,7 +5017,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 自然真实
 - **使用场景**　教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/163.mp4) · [HTML](index.html#entry-163)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/163.mp4) · [HTML](atlas.html#entry-163)
 
 - **本片实现**　重建卵石和落叶，叠加两组带正负的波面斜率，同时改变折射偏移与明暗。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 163 --output out`
@@ -5049,7 +5049,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 节奏感
 - **使用场景**　教程演示 / 数据讲解
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/164.mp4) · [HTML](index.html#entry-164)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/164.mp4) · [HTML](atlas.html#entry-164)
 
 - **本片实现**　沿燕形轮廓重新采样，计算复数离散傅里叶系数。幅值较大的 38 项共同驱动红色笔尖并留下闭合轨迹。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 164 --output out`
@@ -5081,7 +5081,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 梦幻 / 对比鲜明
 - **使用场景**　产品展示 / 氛围背景 / 片头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/165.mp4) · [HTML](index.html#entry-165)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/165.mp4) · [HTML](atlas.html#entry-165)
 
 - **本片实现**　移动光源依次照亮固定朝向的云母片，珐琅翅面上的蓝宝石与金色镶边保持静止。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 165 --output out`
@@ -5113,7 +5113,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 轻快
 - **使用场景**　转场 / 片头 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/166.mp4) · [HTML](index.html#entry-166)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/166.mp4) · [HTML](atlas.html#entry-166)
 
 - **本片实现**　重建蓝色织物、双排黄铜齿和活动拉片，让齿带沿开口切线旋转，街景接管全幅。
 - **源码**　[waveforms.js](studio/waveforms.js) · `python3 studio/make.py 166 --output out`
@@ -5148,7 +5148,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 突然
 - **使用场景**　转场 / 片头 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/167.mp4) · [HTML](index.html#entry-167)
+- **媒体**　1280 × 720 · 24 fps · 120 帧 · 静音 · [MP4](media/167.mp4) · [HTML](atlas.html#entry-167)
 
 - **本片实现**　重排登山海报，撕口用多尺度缺口、薄背纸和单丝划分，斜拉间短暂停手。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 167 --output out`
@@ -5183,7 +5183,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 突然
 - **使用场景**　转场 / 叙事镜头 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/168.mp4) · [HTML](index.html#entry-168)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/168.mp4) · [HTML](atlas.html#entry-168)
 
 - **本片实现**　以冷蓝现场和暖色观众席对照，从右方生成红热、黄边和过曝核心，再衰减退光。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 168 --output out`
@@ -5218,7 +5218,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 逐层展开
 - **使用场景**　转场 / 片头 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/169.mp4) · [HTML](index.html#entry-169)
+- **媒体**　1280 × 720 · 24 fps · 115 帧 · 静音 · [MP4](media/169.mp4) · [HTML](atlas.html#entry-169)
 
 - **本片实现**　把车站和街巷映射到十一片有厚度的叶片上，错时转动并独立计算侧边明暗。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 169 --output out`
@@ -5253,7 +5253,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震撼 / 空间感
 - **使用场景**　动作高光 / 产品展示 / 片头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/170.mp4) · [HTML](index.html#entry-170)
+- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/170.mp4) · [HTML](atlas.html#entry-170)
 
 - **本片实现**　保留原有环移与肢体动作，分离舞者及水珠，加入金线舞台、侧光、倒影与环绕光点。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 170 --output out`
@@ -5288,7 +5288,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 对比鲜明
 - **使用场景**　片头 / 角色表演 / 教程演示
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/171.mp4) · [HTML](index.html#entry-171)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/171.mp4) · [HTML](atlas.html#entry-171)
 
 - **本片实现**　构造关节和手指轨迹，按各行触发时刻独立取样，上方定格、下方仍按当前时间演出。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 171 --output out`
@@ -5323,7 +5323,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 丝滑
 - **使用场景**　片头 / 地图导览 / 叙事镜头
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/172.mp4) · [HTML](index.html#entry-172)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/172.mp4) · [HTML](atlas.html#entry-172)
 
 - **本片实现**　固定钟塔主轴，推进指针与日照，石拱、行人与近栏杆按不同速率经过。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 172 --output out`
@@ -5358,7 +5358,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 炫酷
 - **使用场景**　片头 / 地图导览 / 转场
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/173.mp4) · [HTML](index.html#entry-173)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/173.mp4) · [HTML](atlas.html#entry-173)
 
 - **本片实现**　绘制连续校园全景，用球面反投影转入地平视角，钟塔在落地时转回画心。
 - **源码**　[reveals.js](studio/reveals.js) · `python3 studio/make.py 173 --output out`
@@ -5393,7 +5393,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 聚焦
 - **使用场景**　产品展示 / 地图导览 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/174.mp4) · [HTML](index.html#entry-174)
+- **媒体**　1280 × 720 · 24 fps · 132 帧 · 静音 · [MP4](media/174.mp4) · [HTML](atlas.html#entry-174)
 
 - **本片实现**　按透视消失点移动车组，沿轨道计算不同半径的散焦，焦点短暂落到近站台再回到车窗。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 174 --output out`
@@ -5428,7 +5428,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 逐层展开
 - **使用场景**　片头 / 片尾 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/175.mp4) · [HTML](index.html#entry-175)
+- **媒体**　1280 × 720 · 24 fps · 127 帧 · 静音 · [MP4](media/175.mp4) · [HTML](atlas.html#entry-175)
 
 - **本片实现**　将外轮廓按弧长采样，让发光笔拖出热尾和火星，闭合后亮出网面、鞋带和鞋底倒影。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 175 --output out`
@@ -5463,7 +5463,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　震动 / 对比鲜明
 - **使用场景**　教程演示 / 叙事镜头 / 动作高光
 - **取帧方式**　A · 先分析输入
-- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/176.mp4) · [HTML](index.html#entry-176)
+- **媒体**　1280 × 720 · 24 fps · 139 帧 · 静音 · [MP4](media/176.mp4) · [HTML](atlas.html#entry-176)
 
 - **本片实现**　远近层按每行的曝光时刻水平采样，底部扶手作为参照，摇动反向时斜率随之翻转。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 176 --output out`
@@ -5498,7 +5498,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 对比鲜明
 - **使用场景**　教程演示 / 音乐卡点 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 156 帧 · 静音 · [MP4](media/177.mp4) · [HTML](index.html#entry-177)
+- **媒体**　1280 × 720 · 24 fps · 156 帧 · 静音 · [MP4](media/177.mp4) · [HTML](atlas.html#entry-177)
 
 - **本片实现**　按角速度积分得到轮转相位。十二根辐条在每秒两圈附近看似静止，红色气门仍在前进。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 177 --output out`
@@ -5533,7 +5533,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 复古
 - **使用场景**　产品展示 / 教程演示 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/178.mp4) · [HTML](index.html#entry-178)
+- **媒体**　1280 × 720 · 24 fps · 125 帧 · 静音 · [MP4](media/178.mp4) · [HTML](atlas.html#entry-178)
 
 - **本片实现**　左右眼分别渲染摊位、行人和前伞，按深度分配水平视差，再将两眼的亮度分别写入红、青通道。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 178 --output out`
@@ -5568,7 +5568,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 自然真实
 - **使用场景**　角色表演 / 叙事镜头 / 实拍包装
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/179.mp4) · [HTML](index.html#entry-179)
+- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/179.mp4) · [HTML](atlas.html#entry-179)
 
 - **本片实现**　卷发、眼镜、围巾让两个角色容易对上，车票用单一坐标连接双方手势，增加松手、接票和低头停顿。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 179 --output out`
@@ -5603,7 +5603,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 对比鲜明
 - **使用场景**　片头 / 片尾 / 产品展示
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 149 帧 · 静音 · [MP4](media/180.mp4) · [HTML](index.html#entry-180)
+- **媒体**　1280 × 720 · 24 fps · 149 帧 · 静音 · [MP4](media/180.mp4) · [HTML](atlas.html#entry-180)
 
 - **本片实现**　用 54 × 32 个照片裁块匹配雪山与湖面的明度，镜头从单张车站照片持续后拉。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 180 --output out`
@@ -5638,7 +5638,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　复古 / 节奏感
 - **使用场景**　片头 / 数据讲解 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 137 帧 · 有声 · [MP4](media/181.mp4) · [HTML](index.html#entry-181)
+- **媒体**　1280 × 720 · 24 fps · 137 帧 · 有声 · [MP4](media/181.mp4) · [HTML](atlas.html#entry-181)
 
 - **本片实现**　按原声机械落点驱动四次翻牌，切开新旧字面，在横轴侧视点换面，使用明暗模拟上下瓣折返。
 - **源码**　[exposure.js](studio/exposure.js) · `python3 studio/make.py 181 --output out`
@@ -5673,7 +5673,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 丝滑
 - **使用场景**　产品展示 / 片头 / 字幕
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/182.mp4) · [HTML](index.html#entry-182)
+- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/182.mp4) · [HTML](atlas.html#entry-182)
 
 - **本片实现**　重做翡翠玻璃、瓶盖滚花与水面焦散，按字宽沿圆弧排金字，分前后两次绘制处理瓶身遮挡。
 - **源码**　[screens.js](studio/screens.js) · `python3 studio/make.py 182 --output out`
@@ -5708,7 +5708,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 复古
 - **使用场景**　数据讲解 / 片头 / 音乐卡点
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 118 帧 · 静音 · [MP4](media/183.mp4) · [HTML](index.html#entry-183)
+- **媒体**　1280 × 720 · 24 fps · 118 帧 · 静音 · [MP4](media/183.mp4) · [HTML](atlas.html#entry-183)
 
 - **本片实现**　逐位比较 EAST 与 WEST 的二值阵列，发生变化的点沿横轴翻转并过冲，保留其余圆片和金属轴。
 - **源码**　[screens.js](studio/screens.js) · `python3 studio/make.py 183 --output out`
@@ -5743,7 +5743,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　速度感 / 对比鲜明
 - **使用场景**　音乐卡点 / 转场 / 片头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/184.mp4) · [HTML](index.html#entry-184)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/184.mp4) · [HTML](atlas.html#entry-184)
 
 - **本片实现**　以亮部启动行内区间，将每段像素按明度稳定排序，局部扫过橱窗与地面，逐行复原。
 - **源码**　[screens.js](studio/screens.js) · `python3 studio/make.py 184 --output out`
@@ -5778,7 +5778,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　梦幻 / 对比鲜明
 - **使用场景**　产品展示 / 教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/185.mp4) · [HTML](index.html#entry-185)
+- **媒体**　1280 × 720 · 24 fps · 134 帧 · 静音 · [MP4](media/185.mp4) · [HTML](atlas.html#entry-185)
 
 - **本片实现**　两套独立的连续线网叠在黄铜印版上，刻度和朱红标记随上层旋转，让宽波纹和细栅距同时可读。
 - **源码**　[screens.js](studio/screens.js) · `python3 studio/make.py 185 --output out`
@@ -5813,7 +5813,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 节奏感
 - **使用场景**　产品展示 / 片头 / 教程演示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/186.mp4) · [HTML](index.html#entry-186)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 静音 · [MP4](media/186.mp4) · [HTML](atlas.html#entry-186)
 
 - **本片实现**　重绘六个鲸尾姿态，按两像素窄缝交织图版和滑栅，给遮栅补透光以保留手机端的层次。
 - **源码**　[screens.js](studio/screens.js) · `python3 studio/make.py 186 --output out`
@@ -5848,7 +5848,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　空间感 / 逐层展开 / 手作感
 - **使用场景**　产品展示 / 叙事镜头 / 片头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/187.mp4) · [HTML](index.html#entry-187)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/187.mp4) · [HTML](atlas.html#entry-187)
 
 - **本片实现**　封面、纸页和三排模切山景与房屋共用转轴，分别延迟抬起，加入页边、折脚、烫金封面及环绕镜头。
 - **源码**　[craft.js](studio/craft.js) · `python3 studio/make.py 187 --output out`
@@ -5883,7 +5883,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　手作感 / 逐层展开
 - **使用场景**　教程演示 / 产品展示 / 叙事镜头
 - **取帧方式**　K · 素材或关键帧
-- **媒体**　1280 × 720 · 24 fps · 151 帧 · 静音 · [MP4](media/188.mp4) · [HTML](index.html#entry-188)
+- **媒体**　1280 × 720 · 24 fps · 151 帧 · 静音 · [MP4](media/188.mp4) · [HTML](atlas.html#entry-188)
 
 - **本片实现**　从纸片中脊抬起两舷，围绕四根斜折线刚性旋转两端，折角合拢再撑舱，转到侧面看船体。
 - **源码**　[craft.js](studio/craft.js) · `python3 studio/make.py 188 --output out`
@@ -5918,7 +5918,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 手作感
 - **使用场景**　产品展示 / 教程演示 / 片头
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 137 帧 · 静音 · [MP4](media/189.mp4) · [HTML](index.html#entry-189)
+- **媒体**　1280 × 720 · 24 fps · 137 帧 · 静音 · [MP4](media/189.mp4) · [HTML](atlas.html#entry-189)
 
 - **本片实现**　将梭子和打纬梳分开计时，每交一行就交换经纬遮挡。镜头推近看捻线、压痕和靛蓝赤陶花纹。
 - **源码**　[craft.js](studio/craft.js) · `python3 studio/make.py 189 --output out`
@@ -5953,7 +5953,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　自然真实 / 逐层展开
 - **使用场景**　叙事镜头 / 氛围背景 / 教程演示
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 150 帧 · 静音 · [MP4](media/190.mp4) · [HTML](index.html#entry-190)
+- **媒体**　1280 × 720 · 24 fps · 150 帧 · 静音 · [MP4](media/190.mp4) · [HTML](atlas.html#entry-190)
 
 - **本片实现**　建立温室与背光叶脉，嫩梢接触后沿圆柱螺旋生长，按前后深度分层并让相机跟随。
 - **源码**　[craft.js](studio/craft.js) · `python3 studio/make.py 190 --output out`
@@ -5988,7 +5988,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 自然真实
 - **使用场景**　教程演示 / 产品展示 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/191.mp4) · [HTML](index.html#entry-191)
+- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/191.mp4) · [HTML](atlas.html#entry-191)
 
 - **本片实现**　给水滴加曲面反光和边缘折射，按不规则到达时间场露出分叉晶纹，结冰处才改变粗糙度。
 - **源码**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 191 --output out`
@@ -6023,7 +6023,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　炫酷 / 自然真实
 - **使用场景**　产品展示 / 教程演示 / 音乐卡点
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/192.mp4) · [HTML](index.html#entry-192)
+- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/192.mp4) · [HTML](atlas.html#entry-192)
 
 - **本片实现**　在同一高度场叠加错列的磁峰，移动激励并延迟松弛。由表面法线计算青色与玫红条光的收窄和遮挡。
 - **源码**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 192 --output out`
@@ -6058,7 +6058,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　舒缓 / 自然真实
 - **使用场景**　数据讲解 / 教程演示 / 产品展示
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/193.mp4) · [HTML](index.html#entry-193)
+- **媒体**　1280 × 720 · 24 fps · 144 帧 · 静音 · [MP4](media/193.mp4) · [HTML](atlas.html#entry-193)
 
 - **本片实现**　用高度场记录落下和堆积的沙量，临界坡度触发三次滑移。飞溅和贴坡滚动的砂粒用于显示流向。
 - **源码**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 193 --output out`
@@ -6093,7 +6093,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　丝滑 / 自然真实
 - **使用场景**　产品展示 / 教程演示 / 动作高光
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/194.mp4) · [HTML](index.html#entry-194)
+- **媒体**　1280 × 720 · 24 fps · 142 帧 · 静音 · [MP4](media/194.mp4) · [HTML](atlas.html#entry-194)
 
 - **本片实现**　木纹勺和液面各有独立反光，颈缩、断裂、上端回缩与下端坠落错开，最后由落点向外荡开三圈涟漪。
 - **源码**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 194 --output out`
@@ -6128,7 +6128,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　突然 / 自然真实
 - **使用场景**　动作高光 / 教程演示 / 叙事镜头
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 130 帧 · 有声 · [MP4](media/195.mp4) · [HTML](index.html#entry-195)
+- **媒体**　1280 × 720 · 24 fps · 130 帧 · 有声 · [MP4](media/195.mp4) · [HTML](atlas.html#entry-195)
 
 - **本片实现**　按曲面厚度计算干涉色，原声第 60 帧开孔，沿球面传播到对侧。每颗散滴从当地膜边到达时开始飞行。
 - **源码**　[fluids.js](studio/fluids.js) · `python3 studio/make.py 195 --output out`
@@ -6163,7 +6163,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　轻快 / 逐层展开
 - **使用场景**　片头 / 产品展示 / 字幕
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/196.mp4) · [HTML](index.html#entry-196)
+- **媒体**　1280 × 720 · 24 fps · 126 帧 · 静音 · [MP4](media/196.mp4) · [HTML](atlas.html#entry-196)
 
 - **本片实现**　在固定缝线和字腔边界内求解膜面高度，压力分三拍升高，由曲面的法线计算亮带和折皱。
 - **源码**　[finale.js](studio/finale.js) · `python3 studio/make.py 196 --output out`
@@ -6198,7 +6198,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 自然真实
 - **使用场景**　教程演示 / 数据讲解 / 氛围背景
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 154 帧 · 静音 · [MP4](media/197.mp4) · [HTML](index.html#entry-197)
+- **媒体**　1280 × 720 · 24 fps · 154 帧 · 静音 · [MP4](media/197.mp4) · [HTML](atlas.html#entry-197)
 
 - **本片实现**　用错开半周期、反向旋转的涡核卷曲两股示踪带。涡心向下游平移衰减，展示交替脱落的规律，流线为教学近似。
 - **源码**　[finale.js](studio/finale.js) · `python3 studio/make.py 197 --output out`
@@ -6233,7 +6233,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 炫酷
 - **使用场景**　教程演示 / 数据讲解 / 音乐卡点
 - **取帧方式**　S · 预模拟
-- **媒体**　1280 × 720 · 24 fps · 151 帧 · 有声 · [MP4](media/198.mp4) · [HTML](index.html#entry-198)
+- **媒体**　1280 × 720 · 24 fps · 151 帧 · 有声 · [MP4](media/198.mp4) · [HTML](atlas.html#entry-198)
 
 - **本片实现**　根据音轨中的 162 Hz 和 245 Hz 切换两种示意振型。一万多粒砂向节线移动，图案用于解释原理，频率与板的响应未经实物标定。
 - **源码**　[finale.js](studio/finale.js) · `python3 studio/make.py 198 --output out`
@@ -6268,7 +6268,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　逐层展开 / 丝滑
 - **使用场景**　数据讲解 / 教程演示 / 产品展示
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/199.mp4) · [HTML](index.html#entry-199)
+- **媒体**　1280 × 720 · 24 fps · 146 帧 · 静音 · [MP4](media/199.mp4) · [HTML](atlas.html#entry-199)
 
 - **本片实现**　保留两期客流比例，东站至码头的主带置顶并动态标数，九条带共用同一数值尺度和节点堆叠。
 - **源码**　[finale.js](studio/finale.js) · `python3 studio/make.py 199 --output out`
@@ -6303,7 +6303,7 @@ LLM 调用版 · 中文 · [HTML](index.html) · [English](llms.en.md)
 - **观看效果**　节奏感 / 舒缓
 - **使用场景**　音乐卡点 / 教程演示 / 氛围背景
 - **取帧方式**　D · 按帧计算
-- **媒体**　1280 × 720 · 24 fps · 198 帧 · 静音 · [MP4](media/200.mp4) · [HTML](index.html#entry-200)
+- **媒体**　1280 × 720 · 24 fps · 198 帧 · 静音 · [MP4](media/200.mp4) · [HTML](atlas.html#entry-200)
 
 - **本片实现**　十五个摆球从固定支点沿圆弧运动。它们在八秒内分别完成 8 至 22 周，按深度互相遮挡，在八秒后同相复位。
 - **源码**　[finale.js](studio/finale.js) · `python3 studio/make.py 200 --output out`

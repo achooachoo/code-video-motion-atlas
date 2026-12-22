@@ -1,48 +1,119 @@
-# Motion Atlas · 代码生成视频动效图鉴
+# 代码成片指南 · Code-to-Film Guide
 
-[![Motion Atlas · 200 个代码动效，22 个家族。剪纸丹顶鹤飞过芦荡，下方是六个不同技法的镜头。](assets/motion-atlas-cover.jpg)](index.html)
+[网站](https://achooachoo.github.io/code-video-motion-atlas/)　·　[动效图鉴](https://achooachoo.github.io/code-video-motion-atlas/atlas.html)　·　[大模型读的指南](guide/README.md)　·　[English](#english)
 
-[中文图鉴](index.html)　·　[English](index.en.html)　·　[渲染与验证](studio/README.md)　·　[模型用中文资料](llms.zh.md)　·　[English Markdown](llms.en.md)
+把 `guide/` 文件夹交给大模型，说一句话，它就写代码画出每一帧，再渲染成 MP4。讲解、数据、故事、片头都可以做，不用剪辑软件，也不用视频模型。
 
-为了让纸鹤看起来像折出来的纸，抬翅时投影要离纸面多远？一块纸板怎样撑起一座小镇？这套图鉴把 **200 个镜头** 和实现它们的代码放在一起。每个条目都能逐帧看，附有实际做法、可改写的提示词和验收方法。
+[![四段用指南里的代码渲染的画面：云海里的塔、入夜的小镇、打铁花、跃过龙门的鲤鱼](guide/三维和特效样张.jpg)](https://achooachoo.github.io/code-video-motion-atlas/)
 
-## 先看三个镜头
+上面四张都是 [guide/示例](guide/示例/) 里的代码渲染出来的，可以直接跑。
 
-[![左侧铜箔蛾翼在热边后碎成细粒，中间山村随书页打开，右侧液面在灯带下隆起尖峰。](assets/motion-atlas-reel.gif)](index.html#catalog)
+## 怎么用
 
-| 编号 | 看哪里 | 实现 |
-| --- | --- | --- |
-| [034　纹理溶蚀](media/034.mp4) | 停在半片翅膀尚存的瞬间，火星应该跟着正在分解的边缘。 | [masks.js](studio/masks.js) |
-| [187　立体书开页联动弹起](media/187.mp4) | 书页半开时，看近处房屋的折脚是否还连着纸面。 | [craft.js](studio/craft.js) |
-| [192　磁流体尖峰簇](media/192.mp4) | 追踪一条玫红反光，看它如何从低丘到尖顶逐渐收窄。 | [fluids.js](studio/fluids.js) |
+1. **拿到文件夹。** 整个仓库约 500 MB，大半是图鉴的视频。只拿指南和动效源码，用这几行：
 
-## 打开图鉴
+   ~~~sh
+   git clone --filter=blob:none --sparse https://github.com/achooachoo/code-video-motion-atlas.git
+   cd code-video-motion-atlas
+   git sparse-checkout set guide studio
+   ~~~
 
-- [线上中文图鉴](https://achooachoo.github.io/code-video-motion-atlas/) 和 [英文图鉴](https://achooachoo.github.io/code-video-motion-atlas/index.en.html) 显示 GitHub Pages 已部署的版本。查看当前分支，可在 GitHub 选择 **Code → Download ZIP**，完整解压后打开 index.html 或 index.en.html。浏览和播放无需安装依赖。
-- 先看 24 条精选，或按场景、类型、观感、家族和取帧方式交叉筛选。点击书签可在浏览器中收藏。盲看会打乱当前结果，等你揭晓后再显示技法。
-- 按 / 搜索，输入 062 会精确定位纸鹤。在播放器里用左右方向键逐帧前后移动，J 看下一条，K 看上一条。帧号从 0 开始。链接中的 #entry-062 可直接定位条目。
-- 200 条成片均为 1280 × 720、24 fps、H.264，保留 19 条 AAC 音轨和 6 套英文字幕。每一帧右上角的字标都使用同一个 [achooachoo 矢量文件](assets/achooachoo.svg)。
+2. **说一句话。** 用 Claude Code、Codex 这类能读写文件、能跑命令的工具打开它，然后说：
 
-## 用代码复现
+   > 先读 guide/README.md 的第一部分，按里面的八步做一条 30 秒的片，讲【你的题目】。画法你自己选，写明理由。
 
-在仓库根目录执行以下命令，可以直接画出第 062 号剪纸鹤。
+3. **看片，点名改。** 说清哪一秒、哪样东西、怎么不对。只说“再改改”，它会往画面里加东西，不一定更好。
+
+电脑上要有 Node 22 以上、Chrome 或 Edge、ffmpeg，不用装别的包。ffmpeg 不在 PATH 里时，把完整路径写进 [guide/kit/config.json](guide/kit/config.json)。没有显卡，把里面的 `gpu` 改成 `false`，能用，三维和粒子会慢很多。
+
+想先试试工具，跑一条自带的示例，成片在 `guide/示例/小镇/out/`：
 
 ~~~sh
-npm ci --prefix studio
-python3 studio/make.py 062 --output out
-python3 studio/verify.py 062 --media out
+node guide/kit/kit.mjs render guide/示例/小镇 --force
 ~~~
 
-[渲染说明](studio/README.md) 列出了 Node.js、Python、FFmpeg 和字体要求，也说明如何一次重建全部成片。126 条可独立绘制，另外 74 条会读取早期版本的画面或音轨。完整克隆可以直接从版本历史提取所需文件。
+`--force` 是跳过出片前的检查，示例没有写方案，所以要加。自己做片时不要加。
 
-想改编镜头时，可查 [六种制作路线](references/methods.zh.html)、[工具与项目实测](references/github.zh.html)、[样本调研](references/research.zh.html) 和 [35 项扩充记录](references/expansion.zh.html)。把条目交给模型时，在 [llms.zh.md](llms.zh.md) 中按三位编号检索，取完整的二级标题段落。建议的制作路线、示意模型与实际渲染代码在条目中分开标明。
+## 文件夹
+
+| 在哪 | 是什么 |
+| --- | --- |
+| [guide/](guide/) | 指南。正文、出片工具、模板、示例、25 种画法、200 条动效的连续帧图 |
+| [atlas.html](https://achooachoo.github.io/code-video-motion-atlas/atlas.html) | 动效图鉴。200 条动效的视频、写法、参数和提示词 |
+| [studio/](studio/README.md) | 200 条动效的源码和渲染脚本 |
+| [media/](media/) | 200 条成片、封面和字幕，还有首页用的示例片 |
+| [references/](references/) | 调研记录：[六种制作路线](references/methods.zh.html)、[工具与项目实测](references/github.zh.html)、[样本调研](references/research.zh.html)、[35 项扩充记录](references/expansion.zh.html) |
+| [llms.zh.md](llms.zh.md)、[llms.en.md](llms.en.md) | 图鉴的纯文字版，给大模型查 |
+
+## 动效图鉴
+
+[![Motion Atlas，200 个代码动效，22 个家族](assets/motion-atlas-cover.jpg)](https://achooachoo.github.io/code-video-motion-atlas/atlas.html)
+
+想不出怎么动的时候翻它。200 个镜头和实现它们的代码放在一起，每条都能逐帧看，附有做法、可改写的提示词和验收方法。
+
+[![图鉴里的三个镜头](assets/motion-atlas-reel.gif)](https://achooachoo.github.io/code-video-motion-atlas/atlas.html#catalog)
+
+- 在本机看：完整克隆，或者 **Code → Download ZIP** 解压，打开 `atlas.html`。不用装任何东西。
+- 可以按场景、类型、观感、家族和取帧方式交叉筛选，点书签收藏。盲看会打乱当前结果，等你揭晓后再显示技法。
+- 按 / 搜索，输入三位编号直接定位。播放时左右方向键逐帧走，J 看下一条，K 看上一条。网址末尾写 `atlas.html#entry-编号`，可以直接打开某一条。
+- 成片都是 1280 × 720、24 fps、H.264，右上角的字标用同一个[矢量文件](assets/achooachoo.svg)。少数带声音，其中几条有英文字幕。
+- 交给大模型时，让它在 [llms.zh.md](llms.zh.md) 里按三位编号检索，取完整的二级标题段落。
+
+### 用代码重画一条
+
+每个条目的“源码”一行写着自己的脚本和命令，在仓库根目录运行。命令有两种：
+
+~~~sh
+# 源码在 studio/films/编号/ 的，用指南里的出片工具，成片在该文件夹的 out/
+node guide/kit/kit.mjs render studio/films/编号 --force
+
+# 源码是 studio/ 下其他脚本的
+npm ci --prefix studio
+python3 studio/make.py 编号 --output out
+python3 studio/verify.py 编号 --media out
+~~~
+
+[渲染说明](studio/README.md)里写了 Node.js、Python、FFmpeg 和字体要求，也写了怎样重建全部成片。一部分条目会读取早期版本的画面或音轨，完整克隆可以直接从版本历史里提取。
+
+## 用到的别人的东西
+
+25 种画法的原文来自 [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)，MIT 许可证，没有改动。出片工具和示例里有几行算法来自 BakingLab、PCG3D 和 hash-prospector。来处和许可证全文列在[第三方来源](guide/第三方来源.md)里。
+
+[提交问题或勘误](https://github.com/achooachoo/code-video-motion-atlas/issues)，请附编号和时间点。
 
 ## English
 
-Motion Atlas is a bilingual collection of **200 playable studies in 22 families**. Each pairs a shot with its actual rendering code, an adaptable brief and practical review criteria. Try [034](media/034.mp4) for a moving erosion front, [187](media/187.mp4) for a hinged pop-up town and [192](media/192.mp4) for specular reflections on a rising fluid surface.
+[Website](https://achooachoo.github.io/code-video-motion-atlas/index.en.html)　·　[Motion Atlas](https://achooachoo.github.io/code-video-motion-atlas/atlas.en.html)　·　[Guide for LLMs](guide/README.md) (in Chinese)
 
-The [live English site](https://achooachoo.github.io/code-video-motion-atlas/index.en.html) follows the deployed Pages version. To see this branch, download its ZIP, extract the whole folder and open index.en.html. Search by ID, combine filters, save clips locally or shuffle the current results for a blind screening. Press the arrow keys to step through frames, J for the next clip and K for the previous one. Six clips include timed English subtitles.
+Hand the `guide/` folder to a coding agent, describe your video in a sentence, and it writes code to draw every frame and renders an MP4. Use it for explainers, data stories, short narratives and openings. There is no editing software and no video model involved.
 
-The [rendering guide](studio/README.md) covers dependencies, source footage and tests. The commands above draw the cut-paper crane using code alone. For an adaptable brief, find the corresponding three-digit heading in the [English Markdown edition](llms.en.md). See also the [six workflows](references/methods.en.html), [tool studies](references/github.en.html), [research notes](references/research.en.html) and [additional review criteria](references/expansion.en.html).
+**Get the folder.** The full repository is about 500 MB, mostly atlas clips. The three commands under [怎么用](#怎么用) fetch only the guide and the motion source.
 
-[提交问题或勘误 / Report an issue](https://github.com/achooachoo/code-video-motion-atlas/issues)　请附编号和时间点。Include the clip ID and timestamp.
+**Say what you want.** Open the folder in a tool that can edit files and run commands, such as Claude Code or Codex, and send:
+
+> Read Part One of guide/README.md, then follow its eight steps to make a 30-second video about [your subject]. Choose the look yourself and tell me why. Work and reply in English.
+
+The guide is written in Chinese for now. Current models read it directly, so you can brief them in English.
+
+**Watch, then give notes.** Name the second, the object and the problem. “Make it better” tends to add things rather than fix them.
+
+You need Node 22 or later, Chrome or Edge, and ffmpeg. There are no packages to install. If ffmpeg is not on your PATH, put its full path in [guide/kit/config.json](guide/kit/config.json). Without a graphics card, set `gpu` to `false` in the same file; 3D and particle scenes will render much more slowly. To try the kit on a bundled example:
+
+~~~sh
+node guide/kit/kit.mjs render guide/示例/小镇 --force
+~~~
+
+| Folder | What is in it |
+| --- | --- |
+| [guide/](guide/) | The guide, render kit, template, examples, 25 looks and frame strips for 200 motions |
+| [atlas.en.html](https://achooachoo.github.io/code-video-motion-atlas/atlas.en.html) | Motion Atlas: 200 playable studies in 22 families, with approaches, timings and prompts |
+| [studio/](studio/README.md) | Source and render scripts for the 200 studies |
+| [media/](media/) | The clips, posters and subtitles, plus the example films on the home page |
+| [references/](references/) | Research notes: [six workflows](references/methods.en.html), [tool studies](references/github.en.html), [samples](references/research.en.html), [additional criteria](references/expansion.en.html) |
+| [llms.en.md](llms.en.md) | The atlas as plain text for models |
+
+In the atlas, search by ID, combine filters, save clips locally or shuffle the results for a blind screening. The arrow keys step through frames, J plays the next clip and K the previous one. End a link with `atlas.en.html#entry-` and the three-digit ID to open one study. To browse offline, clone the repository or download the ZIP and open `atlas.en.html`. The Source line of each study names its command: `node guide/kit/kit.mjs render studio/films/ID --force` for studies in `studio/films/`, `python3 studio/make.py ID --output out` for the others. The [rendering guide](studio/README.md) covers dependencies, source footage and tests.
+
+The 25 look descriptions come from [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) under the MIT licence. Other sources and full licences are in [the third-party list](guide/第三方来源.md).
+
+[Report an issue](https://github.com/achooachoo/code-video-motion-atlas/issues) with the clip ID and timestamp.

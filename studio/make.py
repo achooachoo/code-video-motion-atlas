@@ -6,6 +6,7 @@ import hashlib
 import json
 import shutil
 import subprocess as sp
+import sys
 import tempfile
 import time
 from contextlib import nullcontext
@@ -109,6 +110,15 @@ def main():
     except ValueError:
         ap.error("Expected IDs or ranges within 1–200, such as 3,17,89-92")
     cfg = json.loads((HERE / "shots.json").read_text())
+    for i in ids[:]:
+        if cfg[str(i)]["reel"].startswith("films/"):
+            ids.remove(i)
+            print(
+                f"{i:03d} is a film for guide/kit. Its entry in llms.en.md has the command.",
+                file=sys.stderr,
+            )
+    if not ids:
+        return
     files = {name for i in ids for name in cfg[str(i)].get("plates", [])}
     needed = {i for i in ids if cfg[str(i)].get("track") or DATA[f"{i:03d}"]["sound"]}
     needed.update(PLATES[name][0] for name in files)

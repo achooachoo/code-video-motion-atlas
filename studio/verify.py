@@ -29,6 +29,10 @@ def need(condition, message):
         raise ValueError(message)
 
 
+def is_film(index):
+    return SHOT[str(index)]["reel"].startswith("films/")
+
+
 def wordmark():
     js = """
     const {begin,createCanvas,loadImage}=require('./ink')
@@ -155,7 +159,7 @@ def check(index, media, original, template):
     if spec["sound"]:
         need(streams[1]["codec_name"] == "aac", num + " audio codec")
         h = audio_hash(path)
-        if original:
+        if original and not is_film(index):
             need(h == audio_hash(original / path.name), num + " audio packets")
     payload = path.read_bytes()
     need(
@@ -223,6 +227,10 @@ def main():
     ap.add_argument("--jobs", type=int, default=3, choices=range(1, 9))
     args = ap.parse_args()
     ids = parse(args.selection)
+    if args.media.resolve() != ROOT / "media":
+        # make.py does not draw the films in studio/films.
+        ids = [i for i in ids if not is_film(i)]
+        need(ids, "Only films selected")
     template = wordmark()
     with concurrent.futures.ThreadPoolExecutor(args.jobs) as pool:
         results = list(
