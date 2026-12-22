@@ -10,7 +10,7 @@
 
 ## 怎么用
 
-1. **拿到文件夹。** 整个仓库约 500 MB，大半是图鉴的视频。只拿指南和动效源码，用这几行：
+1. **拿到文件夹。** 整个仓库约 900 MB，大半是图鉴的视频。只拿指南和动效源码，用这几行：
 
    ~~~sh
    git clone --filter=blob:none --sparse https://github.com/achooachoo/code-video-motion-atlas.git
@@ -87,7 +87,7 @@ python3 studio/verify.py 编号 --media out
 
 Hand the `guide/` folder to a coding agent, describe your video in a sentence, and it writes code to draw every frame and renders an MP4. Use it for explainers, data stories, short narratives and openings. There is no editing software and no video model involved.
 
-**Get the folder.** The full repository is about 500 MB, mostly atlas clips. The three commands under [怎么用](#怎么用) fetch only the guide and the motion source.
+**Get the folder.** The full repository is about 900 MB, mostly atlas clips. The three commands under [怎么用](#怎么用) fetch only the guide and the motion source.
 
 **Say what you want.** Open the folder in a tool that can edit files and run commands, such as Claude Code or Codex, and send:
 
