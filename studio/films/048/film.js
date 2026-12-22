@@ -149,6 +149,7 @@ export default {
     for (let k = 0; k <= 6; k++) { const [x, y] = project([X0 + k * 2, -4.35, 0.2]); halo(ctx, String(k * 10), x, y + 40, { size: 36, weight: 700, fill: '#5a4320', align: 'center' }); }
     // 标题、时钟、温度计
     halo(ctx, '今天卖出几杯', 70, 122, { size: 68, weight: 900, fill: '#2b2320' });
+    halo(ctx, '示意', 494, 122, { size: 42, weight: 700, fill: '#5a4a40' });
     const mins = Math.round(hour * 60), hh = 10 + Math.floor(mins / 60), mm = String(mins % 60).padStart(2, '0');
     halo(ctx, `${hh}:${mm}`, 790, 126, { size: 80, weight: 700, fill: '#2b2320', align: 'center', family: '"Bahnschrift","Noto Sans SC",sans-serif' });
     const bx = 970, by = 100, len = 330, k = (temp - 20) / 20, red = '#e3301f';

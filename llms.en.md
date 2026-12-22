@@ -1546,7 +1546,7 @@ Review: Freeze on a frame where the plane straddles a gap, around 1.55 s: fusela
 
 - **In this clip**　Tubes, brass fittings and juice are rendered in 3D, with the liquid end set by the interpolated cup count. Names, counts and scale marks are text placed by projecting through the same camera, and a rising tube swings forward to pass the one above.
 - **Source**　[films/048/film.js](studio/films/048/film.js) · `node guide/kit/kit.mjs render studio/films/048 --force`
-- **Reference scene**　Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first.
+- **Reference scene**　Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first. Sales and temperatures are illustrative.
 - **Uses or shot design**　Values determine bar lengths, and labels exchange rank when the values cross.
 - **Visual intent**　Viewers compare lengths, notice the heat rising and understand why watermelon is catching up. At every swap the two tubes are visibly almost equal.
 - **Implementation**　Map all values to length on one scale, rank them at the same instant with ties keeping the previous order, and interpolate the swap separately from the growth.
@@ -1557,7 +1557,7 @@ Review: Freeze on a frame where the plane straddles a gap, around 1.55 s: fusela
 **Adaptable production prompt**
 
 ~~~text
-Create a 146-frame shot at 24 fps (1280 × 720) using Growing Bars and Bar Chart Race. Reference scene: Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first.
+Create a 146-frame shot at 24 fps (1280 × 720) using Growing Bars and Bar Chart Race. Reference scene: Four glass juice tubes on a white tiled wall: watermelon, orange, grape and lime. The clock runs from 10:00 to 14:00, the temperature climbs and watermelon overtakes the other three to finish first. Sales and temperatures are illustrative.
 Implementation: Map all values to length on one scale, rank them at the same instant with ties keeping the previous order, and interpolate the swap separately from the growth.
 Timing: The clock goes from 10:00 to 14:00 between 0.55 and 5.1 s, with hourly data interpolated linearly. A swap takes 0.36 s, the rising tube moving 1.35 units forward and the other 0.28 back. A rosette drops in at 5.18 s. Total length 6.1 s.
 Review: Just after a swap the two liquid ends should be nearly level. The final readings are 53, 45, 40 and 31 cups and match the scale. Deliver runnable code and the rendered MP4.
@@ -1576,7 +1576,7 @@ Review: Just after a swap the two liquid ends should be nearly level. The final 
 
 - **In this clip**　Linen, frame, thread, needle and tailor's chalk are drawn on a 2D canvas, with 80 px per hour on the x axis. The needle tip marks the current value, stitches appear one by one along the path, and the view starts close and pulls back.
 - **Source**　[films/049/film.js](studio/films/049/film.js) · `node guide/kit/kit.mjs render studio/films/049 --force`
-- **Reference scene**　A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00.
+- **Reference scene**　A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00. The temperatures are illustrative.
 - **Uses or shot design**　A curve advances on the actual time scale, showing the current value at its endpoint.
 - **Visual intent**　Viewers read along with the needle and see knots spaced unevenly. A ridge travelling under the cloth across the gap says nothing was measured there, not that the temperature fell.
 - **Implementation**　Set x from timestamps and draw only between neighboring valid readings, marking the gap in a different visual language. Let the pen tip carry the current value and call out the last and highest values at the end.
@@ -1587,7 +1587,7 @@ Review: Just after a swap the two liquid ends should be nearly level. The final 
 **Adaptable production prompt**
 
 ~~~text
-Create a 151-frame shot at 24 fps (1280 × 720) using Progressive Line Chart. Reference scene: A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00.
+Create a 151-frame shot at 24 fps (1280 × 720) using Progressive Line Chart. Reference scene: A linen on a wooden frame on a blue table, where a steel needle stitches the day's temperature. There are no readings from 10:30 to 14:00, so the needle travels under the cloth and comes back up at 14:00. The temperatures are illustrative.
 Implementation: Set x from timestamps and draw only between neighboring valid readings, marking the gap in a different visual language. Let the pen tip carry the current value and call out the last and highest values at the end.
 Timing: Morning stitches run from 0.35 to 2.05 s, the needle is under the cloth from 2.16 to 2.92 s, the afternoon runs from 3.0 to 4.9 s, the end tag appears at 4.95 s and the peak knot at 5.3 s. Stitches are 24 px apart; total length 6.3 s.
 Review: On the last frame the hour ticks from 6 to 22 are evenly spaced, the knots are not, and no thread lies between 10:30 and 14:00. Deliver runnable code and the rendered MP4.
@@ -1636,7 +1636,7 @@ Review: At 2.2 s and 5.4 s the dark marker and drums should read 420 and 999, wh
 
 - **In this clip**　Each of 88 stars holds two positions, one scattered across the sky and one in the chart, and travels a quadratic Bézier between them with a tapered 0.4-second trail. The sky and Milky Way are a shader drawn once; hills, trees, village lights and silhouettes are canvas paths.
 - **Source**　[films/051/film.js](studio/films/051/film.js) · `node guide/kit/kit.mjs render studio/films/051 --force`
-- **Reference scene**　On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant.
+- **Reference scene**　On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant. The star positions are illustrative.
 - **Uses or shot design**　Remap the same sample population from one dimension to another.
 - **Visual intent**　The eye goes first to the pointer and the ringed star, then the whole sky moves and the loose lights settle into a diagonal band, revealing that an ordinary-looking bright star is a giant.
 - **Implementation**　Pair start and end positions by a fixed index and push every control point to the same side by 20% of the travel distance, so the flight reads as one swirl. Keep size and colour unchanged, build trails from the position at t − k × 0.018 s, and have the selection ring read the same position function.
@@ -1647,7 +1647,7 @@ Review: At 2.2 s and 5.4 s the dark marker and drums should read 420 and 999, wh
 **Adaptable production prompt**
 
 ~~~text
-Create a 144-frame shot at 24 fps (1280 × 720) using Scatterplot Rearrangement. Reference scene: On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant.
+Create a 144-frame shot at 24 fps (1280 × 720) using Scatterplot Rearrangement. Reference scene: On a hillside at night, a stargazer puts a laser pointer on one orange-red star. Every star then leaves its place in the sky and regroups by surface temperature and true brightness into an H–R diagram, and the chosen one ends up alone at top right, swelling into a red giant. The star positions are illustrative.
 Implementation: Pair start and end positions by a fixed index and push every control point to the same side by 20% of the travel distance, so the flight reads as one swirl. Keep size and colour unchanged, build trails from the position at t − k × 0.018 s, and have the selection ring read the same position function.
 Timing: The laser sweeps up from 0.12 to 0.82 s and the ring lands at 0.8 s. From 1.55 s stars leave hottest first over a 0.52 s stagger and fly 1.22–1.5 s each; the chosen star leaves at 1.97 s and arrives last after 1.72 s. Axes draw from 2.35 to 3.35 s, then the giant springs up to a 50 px radius and the frame holds for about 1.7 s.
 Review: Step through 2.3 to 3.0 s and confirm the ring stays on the same orange-red star, no star appears or vanishes, and none but the chosen one changes colour or size. Once the axes are in, blue should sit on the left and red on the right. Deliver runnable code and the rendered MP4.

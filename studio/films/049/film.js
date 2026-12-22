@@ -157,6 +157,7 @@ export default {
     ctx.drawImage(base(), 0, 0);
     // 字
     text(ctx, '今天的气温', 250, 214, { size: 76, weight: 900, fill: INK });
+    text(ctx, '示意', 650, 214, { size: 44, weight: 700, fill: INK });
     text(ctx, '℃', X(6) - 62, Y(33) - 16, { size: 40, weight: 700, fill: INK, align: 'center' });
     for (const v of [15, 20, 25, 30]) text(ctx, String(v), X(6) - 74, Y(v) + 14, { size: 40, weight: 700, fill: INK, align: 'right' });
     for (const hh of [6, 9, 12, 15, 18, 21]) text(ctx, hh + ' 点', X(hh), 944, { size: 40, weight: 700, fill: INK, align: 'center' });

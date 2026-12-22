@@ -380,6 +380,7 @@ export default {
     const { x0, x1, y0, y1 } = PLOT, al = seg(t, 2.95, 3.4), f = { size: 56, weight: 700, fill: '#e4eaff', alpha: al };
     if (al > 0) {
       text(ctx, '实际亮度', x0 - 22, y0 + 40, { ...f, align: 'right' });
+      text(ctx, '示意', x0 - 22, y0 + 98, { ...f, size: 40, align: 'right' });
       text(ctx, '热', x0 + 6, y1 + 66, f);
       text(ctx, '表面温度', (x0 + x1) / 2, y1 + 66, { ...f, align: 'center' });
       text(ctx, '冷', x1 - 6, y1 + 66, { ...f, align: 'right' });
