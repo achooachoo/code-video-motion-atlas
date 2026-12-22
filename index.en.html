@@ -12,18 +12,17 @@
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f8f6ef">
+<meta name="theme-color" content="#2c2032">
 <title>Code-to-Film Guide · achooachoo</title>
 <meta name="description" content="Hand the guide/ folder to a coding agent, describe your video in a sentence, and it draws every frame in code. Includes a render kit, 25 looks and an atlas of 200 motion studies.">
 <link rel="alternate" hreflang="zh-CN" href="index.html">
 <link rel="stylesheet" href="assets/home.css">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<script src="assets/home-films.js" defer></script>
 <script src="assets/home.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="mast frame">
+<header class="mast">
   <a class="home" href="#top"><img src="assets/achooachoo.svg" width="152" height="23" alt="achooachoo"></a>
   <nav aria-label="Main">
     <a href="index.en.html" aria-current="page">Code-to-Film Guide</a>
@@ -37,110 +36,94 @@
 </header>
 
 <main id="main">
-<div class="hero frame">
-  <div>
-    <div class="eyebrow"><i class="bars-mark" aria-hidden="true"></i>CODE-GENERATED VIDEO</div>
-    <h1>Code-to-Film Guide</h1>
-    <p class="lead">One folder that teaches a coding agent to make videos. It writes code to draw every frame, then renders an MP4. Use it for explainers, data stories, short narratives and openings, with no editing software and no video model.</p>
-    <div class="say">
-      <h2>Give your agent the <code>guide/</code> folder and say:</h2>
-      <p id="say">Read Part One of guide/README.md, then follow its eight steps to make a 30-second video about <mark>[your subject]</mark>. Choose the look yourself and tell me why. Work and reply in English.</p>
-      <div class="row">
-        <button type="button" class="solid needs-js" data-copy="#say">Copy this</button>
-        <a class="ghost" href="https://github.com/achooachoo/code-video-motion-atlas/tree/HEAD/guide">Open guide/</a>
-      </div>
-    </div>
-    <p class="need">The agent must be able to edit files and run commands. You need Node 22 or later, Chrome or Edge, and ffmpeg. There are no packages to install. The guide itself is in Chinese for now, and current models read it directly, so you can brief them in English.</p>
+<div class="hall" id="films">
+  <div class="pitch">
+    <div><h1>Code-to-Film Guide</h1><p>One folder that teaches a coding agent to make videos. It writes code to draw every frame, then renders an MP4. Use it for explainers, data stories, short narratives and openings, with no editing software and no video model.</p></div>
+    <div class="say"><p>Give your agent the <code>guide/</code> folder and say:</p><p id="say">Read Part One of guide/README.md, then follow its eight steps to make a 30-second video about <mark>[your subject]</mark>. Choose the look yourself and tell me why. Work and reply in English.</p><button type="button" class="btn needs-js" data-copy="#say">Copy this</button></div>
   </div>
-  <figure class="show">
-    <div class="footage">
-      <video id="clip" src="media/films/dragon-gate.mp4" poster="media/films/dragon-gate.jpg" width="1280" height="720" muted loop playsinline preload="metadata" controls></video>
-      <button type="button" class="play" id="clip-play" hidden>Play</button>
-      <button type="button" class="play" id="clip-sound" hidden></button>
-    </div>
-    <figcaption><span><b id="clip-name">Dragon Gate</b><span id="clip-about">A giant carp leaps a stone gate above the clouds.</span></span><a id="clip-code" href="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/龙门/film.js">See the code</a></figcaption>
-    <div class="thumbs needs-js">
-        <button type="button" aria-pressed="true" data-film="media/films/dragon-gate.mp4" data-poster="media/films/dragon-gate.jpg" data-name="Dragon Gate" data-about="A giant carp leaps a stone gate above the clouds." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/龙门/film.js" data-sound><img src="media/films/dragon-gate.jpg" width="1280" height="720" alt="">Dragon Gate</button>
-        <button type="button" aria-pressed="false" data-film="media/films/iron-flower.mp4" data-poster="media/films/iron-flower.jpg" data-name="Iron Flower" data-about="Three strikes, each bigger than the last. A formula places every spark." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/打铁花/film.js" data-sound><img src="media/films/iron-flower.jpg" width="1280" height="720" alt="">Iron Flower</button>
-        <button type="button" aria-pressed="false" data-film="media/films/little-town.mp4" data-poster="media/films/little-town.jpg" data-name="Little Town" data-about="One tabletop town, from morning to night." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/小镇/film.js"><img src="media/films/little-town.jpg" width="1280" height="720" alt="">Little Town</button>
-        <button type="button" aria-pressed="false" data-film="media/films/cloud-sea.mp4" data-poster="media/films/cloud-sea.jpg" data-name="Sea of Clouds" data-about="Four seconds of drifting cloud around a backlit tower." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/云海起步/film.js"><img src="media/films/cloud-sea.jpg" width="1280" height="720" alt="">Sea of Clouds</button>
-    </div>
-  </figure>
+  <div class="wrap"><div class="stage" id="stage">
+    <figure class="film on" data-len="9" data-name="Dragon Gate" data-about="A giant carp leaps a stone gate above the clouds." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/龙门/film.js" data-room="#2c2032" data-ink="#f6dcc4" data-sound><video src="media/films/dragon-gate.mp4" poster="media/films/dragon-gate.jpg" width="1280" height="720" muted playsinline preload="none" controls aria-label="Dragon Gate"></video><figcaption>Dragon Gate</figcaption></figure>
+    <figure class="film" data-len="9" data-name="Iron Flower" data-about="Three strikes, each bigger than the last. A formula places every spark." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/打铁花/film.js" data-room="#1c120b" data-ink="#f8ddb0" data-sound><video src="media/films/iron-flower.mp4" poster="media/films/iron-flower.jpg" width="1280" height="720" muted playsinline preload="none" controls aria-label="Iron Flower"></video><figcaption>Iron Flower</figcaption></figure>
+    <figure class="film" data-len="9" data-name="Little Town" data-about="One tabletop town, from morning to night." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/小镇/film.js" data-room="#1d2745" data-ink="#f4dfc8"><video src="media/films/little-town.mp4" poster="media/films/little-town.jpg" width="1280" height="720" muted playsinline preload="none" controls aria-label="Little Town"></video><figcaption>Little Town</figcaption></figure>
+    <figure class="film" data-len="4" data-name="Sea of Clouds" data-about="Four seconds of drifting cloud around a backlit tower." data-code="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/云海起步/film.js" data-room="#40312c" data-ink="#f3e0cf"><video src="media/films/cloud-sea.mp4" poster="media/films/cloud-sea.jpg" width="1280" height="720" muted playsinline preload="none" controls aria-label="Sea of Clouds"></video><figcaption>Sea of Clouds</figcaption></figure>
+  </div></div>
+  <div class="now needs-js"><b id="clip-name">Dragon Gate</b><span id="clip-about">A giant carp leaps a stone gate above the clouds.</span><button type="button" class="ghost" id="snd">Sound on</button><a class="ghost" id="clip-code" href="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/龙门/film.js">See the code</a></div>
+  <div class="deck needs-js"><button type="button" class="go" id="go">Play</button><div class="track" id="track" role="slider" tabindex="0" aria-label="Scrub the films" aria-valuemin="0" aria-valuemax="31" aria-valuenow="0"><i></i></div><div class="clock" id="clock">0.0 s</div></div>
 </div>
 
-<nav class="jump" aria-label="On this page"><div class="frame">
-    <a href="#films" data-films hidden>Films</a>
-    <a href="#start">How to use it</a>
-    <a href="#rules">Three rules</a>
-    <a href="#order">Write a brief</a>
-    <a href="#looks">Looks</a>
-    <a href="#steps">Eight steps</a>
-    <a href="#moves">Twelve moves</a>
-    <a href="#motions">Motion Atlas</a>
-    <a href="#feedback">Giving notes</a>
-    <a href="#limits">Limits</a>
-    <a href="#sources">Sources</a>
-</div></nav>
+<nav class="bar" aria-label="On this page"><b><a href="#top">Code-to-Film Guide</a></b><div class="rail">
+<a href="#start">How to use it</a>
+<a href="#rules">Three rules</a>
+<a href="#order">Write a brief</a>
+<a href="#looks">Looks</a>
+<a href="#steps">Eight steps</a>
+<a href="#moves">Twelve moves</a>
+<a href="#motions">Motion Atlas</a>
+<a href="#feedback">Giving notes</a>
+<a href="#limits">Limits</a>
+<a href="#sources">Sources</a>
+<i></i></div></nav>
 
-<!-- 真片：清单在 assets/home-films.js，空着时这一块不出现 -->
-<section id="films" class="frame" data-films hidden>
-  <h2></h2>
-  <p id="films-note"></p>
-  <div class="wall" id="wall"></div>
-  <div class="deck"><button type="button" class="solid" id="films-play">Play</button><div class="track" id="track" role="slider" tabindex="0" aria-label="Scrub all clips together" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><i></i></div><div class="clock" id="films-clock">0.0 s</div></div>
-  <dialog id="dlg" aria-label="Enlarged player"><button type="button" class="ghost" style="background:var(--white)">Close</button><video controls playsinline></video></dialog>
-</section>
-
-<section id="start" class="frame">
-  <h2>How to use it</h2>
-  <div class="three use" style="margin-top:24px">
+<section id="start"><h2>How to use it</h2>
+  <div class="three">
   <div><h3 data-n="1">Get the folder</h3><p>The full repository is about 900 MB, mostly atlas clips. To fetch only the guide and the motion source:</p><pre class="cmd" id="get">git clone --filter=blob:none --sparse https://github.com/achooachoo/code-video-motion-atlas.git
 cd code-video-motion-atlas
-git sparse-checkout set guide studio</pre><button type="button" class="ghost needs-js" data-copy="#get">Copy commands</button><p class="note">To browse the atlas offline, clone everything or <a href="https://github.com/achooachoo/code-video-motion-atlas">download the ZIP from GitHub</a>.</p></div>
-  <div><h3 data-n="2">Say what you want</h3><p>Open the folder in a tool that can act on it, such as Claude Code or Codex, and send the sentence above. Put any narration, music or photos in a folder called <code>assets</code>.</p><p>To say more, <a href="#order">write a fuller brief</a> below.</p></div>
-  <div><h3 data-n="3">Watch, then give notes</h3><p>The agent draws three stills in different looks and picks one. It then builds the main subject, the hardest three seconds and finally the whole film.</p><p>When you have watched it, name the second, the object and the problem. Here is <a href="#feedback">what works best</a>.</p></div>
+git sparse-checkout set guide studio</pre><button type="button" class="btn plain needs-js" data-copy="#get">Copy commands</button> <a class="btn plain" href="https://github.com/achooachoo/code-video-motion-atlas/tree/HEAD/guide">Open guide/</a><p class="small">To browse the atlas offline, clone everything or <a href="https://github.com/achooachoo/code-video-motion-atlas">download the ZIP from GitHub</a>.</p></div>
+<div><h3 data-n="2">Say what you want</h3><p>Open the folder in a tool that can act on it, such as Claude Code or Codex, and send the sentence above. Put any narration, music or photos in a folder called <code>assets</code>.</p><p>To say more, <a href="#order">write a fuller brief</a> below.</p></div>
+<div><h3 data-n="3">Watch, then give notes</h3><p>The agent draws three stills in different looks and picks one. It then builds the main subject, the hardest three seconds and finally the whole film.</p><p>When you have watched it, name the second, the object and the problem. Here is <a href="#feedback">what works best</a>.</p></div>
   </div>
+  <p class="small">The agent must be able to edit files and run commands. You need Node 22 or later, Chrome or Edge, and ffmpeg. There are no packages to install. The guide itself is in Chinese for now, and current models read it directly, so you can brief them in English.</p>
 </section>
 
-<section id="rules" class="frame two"><h2>Three things decide how good it looks</h2><div>
-  <p>Models can already write the pictures. When a film feels like slides or a template, one of these three is nearly always missing. They come from 13 production projects, 28 published code-made videos measured frame by frame, and a dozen or so films of our own.</p>
-  <div class="three" style="margin-top:26px">
-  <div><h3>Made of one material</h3><p>Cut paper, shadow puppets, woodblock, a tabletop model: choose one for the whole film. Colour, edges, light and scene changes all follow from it. Without one, a model drifts to navy gradients and glowing cards.</p></div>
-  <div><h3>Something stays alive</h3><p>When the scene changes, something from the last shot walks into the next one or turns into it. If one screen vanishes and another appears, it is still a slide deck, however good the timing.</p></div>
-  <div><h3>Something happens in every shot</h3><p>An object is pushed, pressed, cracked or grown. A title fading in and an icon appearing is only arranging things.</p></div>
+<section id="rules"><h2>Three things decide how good it looks</h2>
+  <p class="lead">Models can already write the pictures. When a film feels like slides or a template, one of these three is nearly always missing. They come from 13 production projects, 28 published code-made videos measured frame by frame, and a dozen or so films of our own.</p>
+  <div class="three">
+  <div><div class="strip" role="img" aria-label="One seedling in five materials"><span class="cut pot" style="--c:1;--r:0"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut pot" style="--c:2;--r:0"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut pot" style="--c:1;--r:1"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut pot" style="--c:2;--r:1"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut pot" style="--c:2;--r:2"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span></div><h3>Made of one material</h3><p>Cut paper, shadow puppets, woodblock, a tabletop model: choose one for the whole film. Colour, edges, light and scene changes all follow from it. Without one, a model drifts to navy gradients and glowing cards.</p></div>
+  <div><div class="strip" role="img" aria-label="Five frames of one thing turning into the next"><span class="cut act" style="--c:1;--r:0;--f:0"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:1;--r:0;--f:1"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:1;--r:0;--f:2"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:1;--r:0;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:1;--r:0;--f:4"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span></div><h3>Something stays alive</h3><p>When the scene changes, something from the last shot walks into the next one or turns into it. If one screen vanishes and another appears, it is still a slide deck, however good the timing.</p></div>
+  <div><div class="strip" role="img" aria-label="Five frames of winding up and striking"><span class="cut act" style="--c:0;--r:2;--f:0"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:0;--r:2;--f:1"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:0;--r:2;--f:2"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:0;--r:2;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut act" style="--c:0;--r:2;--f:4"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span></div><h3>Something happens in every shot</h3><p>An object is pushed, pressed, cracked or grown. A title fading in and an icon appearing is only arranging things.</p></div>
   </div>
-  <figure><img src="guide/材料样张.jpg" alt="One seedling drawn nine ways: default flat, cut paper, ink wash, watercolour, overprint, chalk, backlit silhouette, soft solid and folded paper" loading="lazy" width="1920" height="1146"><figcaption>One seedling, nine materials. Top left is what a model draws when nobody asks for anything in particular.</figcaption></figure>
-  <h3>You can measure “feels like slides”</h3>
-  <p>The share of each film in which nothing on screen moves:</p>
-  <dl class="still-chart">
-    <dt>Middle of 17 popular videos</dt><dd><i style="width:3.2%"></i>4%</dd>
-    <dt>Our samples made with this method, lowest of three</dt><dd><i style="width:6.4%"></i>8%</dd>
-    <dt>Our samples made with this method, highest of three</dt><dd><i style="width:17.6%"></i>22%</dd>
-    <dt>An explainer with music and transitions added</dt><dd><i style="width:65.6%"></i>82%</dd>
-    <dt>Its first version, which a viewer called “like PowerPoint”</dt><dd class="hot"><i style="width:72%"></i>90%</dd>
+  <div class="block"><h3>One seedling, nine materials</h3><p class="small">The largest is what a model draws when nobody asks for anything in particular.</p><div class="pots">
+  <figure><span class="cut pot" style="--c:0;--r:0"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Default flat</figcaption></figure>
+  <figure><span class="cut pot" style="--c:1;--r:0"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Cut paper</figcaption></figure>
+  <figure><span class="cut pot" style="--c:2;--r:0"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Ink wash</figcaption></figure>
+  <figure><span class="cut pot" style="--c:0;--r:1"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Watercolour</figcaption></figure>
+  <figure><span class="cut pot" style="--c:1;--r:1"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Overprint</figcaption></figure>
+  <figure><span class="cut pot" style="--c:2;--r:1"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Chalk</figcaption></figure>
+  <figure><span class="cut pot" style="--c:0;--r:2"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Backlit silhouette</figcaption></figure>
+  <figure><span class="cut pot" style="--c:1;--r:2"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Soft solid</figcaption></figure>
+  <figure><span class="cut pot" style="--c:2;--r:2"><img src="guide/材料样张.jpg" alt="" loading="lazy" decoding="async"></span><figcaption>Folded paper</figcaption></figure>
+  </div></div>
+  <div class="block"><h3>You can measure “feels like slides”</h3><p>The share of each film in which nothing on screen moves:</p>
+  <dl class="still">
+    <dt>Middle of 17 popular videos</dt><dd><i style="--p:4%"></i><b>4%</b></dd>
+    <dt>Our samples made with this method, lowest of three</dt><dd><i style="--p:8%"></i><b>8%</b></dd>
+    <dt>Our samples made with this method, highest of three</dt><dd><i style="--p:22%"></i><b>22%</b></dd>
+    <dt>An explainer with music and transitions added</dt><dd><i style="--p:82%"></i><b>82%</b></dd>
+    <dt>Its first version, which a viewer called “like PowerPoint”</dt><dd class="hot"><i style="--p:90%"></i><b>90%</b></dd>
   </dl>
-  <p class="note">Moving more does not make a film good. Of 11 videos that almost nobody liked, 7 had numbers as good as the popular ones. Their subjects were too small, the layout never changed and nothing carried across the cuts. Those take a pair of eyes to spot.</p>
-</div></section>
+  <p class="small">Moving more does not make a film good. Of 11 videos that almost nobody liked, 7 had numbers as good as the popular ones. Their subjects were too small, the layout never changed and nothing carried across the cuts. Those take a pair of eyes to spot.</p></div>
+</section>
 
-<section id="order" class="frame two"><h2>Write a brief</h2><div>
-  <p>Fill in the blanks and the text updates. Copy it and send it to your agent.</p>
-  <div class="order"><div>
-    <label>Subject<input id="o-what" placeholder="For example: why tides happen"></label>
-    <label>Length<input id="o-len" value="30 seconds"></label>
-    <label>Frame<select id="o-size"><option>1920×1080 landscape</option><option>1080×1920 portrait</option></select></label>
-    <label>Sound<select id="o-snd"><option value="both">Narration and music</option><option value="voice">Narration only</option><option value="music">Music only</option><option value="none">Neither</option></select></label>
-    <label>Look<select id="o-look"><option value="">Let the agent choose</option></select></label>
-    <label>Energy<select id="o-hot"><option value="">No preference</option><option value="quiet, with plenty of empty space">quiet, with plenty of empty space</option><option value="moderate">moderate</option><option value="lively, with strong hits">lively, with strong hits</option></select></label>
-  </div><div><pre id="o-out">Read Part One of guide/README.md, then make a video by following its eight steps. The guide is in Chinese; work and reply in English.
+<section id="order"><h2>Write a brief</h2>
+  <p class="lead">Fill in the blanks and the text updates. Copy it and send it to your agent.</p>
+  <div class="order"><form>
+    <label class="f"><span>Subject</span><input type="text" id="o-what" placeholder="For example: why tides happen" autocomplete="off"></label>
+    <label class="f"><span>Length</span><input type="text" id="o-len" value="30 seconds" autocomplete="off"></label>
+    <fieldset class="f"><legend>Frame</legend><div class="seg"><label><input type="radio" name="size" value="1920×1080 landscape" checked><span>1920×1080 landscape</span></label><label><input type="radio" name="size" value="1080×1920 portrait"><span>1080×1920 portrait</span></label></div></fieldset>
+    <fieldset class="f"><legend>Sound</legend><div class="seg"><label><input type="radio" name="snd" value="both" checked><span>Narration and music</span></label><label><input type="radio" name="snd" value="voice"><span>Narration only</span></label><label><input type="radio" name="snd" value="music"><span>Music only</span></label><label><input type="radio" name="snd" value="none"><span>Neither</span></label></div></fieldset>
+    <label class="f"><span>Look</span><select id="o-look"><option value="">Let the agent choose</option></select></label>
+    <fieldset class="f"><legend>Energy</legend><div class="seg"><label><input type="radio" name="hot" value="" checked><span>No preference</span></label><label><input type="radio" name="hot" value="quiet, with plenty of empty space"><span>quiet, with plenty of empty space</span></label><label><input type="radio" name="hot" value="moderate"><span>moderate</span></label><label><input type="radio" name="hot" value="lively, with strong hits"><span>lively, with strong hits</span></label></div></fieldset>
+  </form><div class="brief"><pre id="o-out">Read Part One of guide/README.md, then make a video by following its eight steps. The guide is in Chinese; work and reply in English.
 
 Subject: [what it is about]
 Length and size: 30 seconds, 1920×1080 landscape
 Look: your choice. Say why you picked it and what you ruled out.
 
-Do not skip the three concept stills or the self-review. Fix the flaw that hurts the film most before you hand it over.</pre><button type="button" class="solid needs-js" data-copy="#o-out">Copy the brief</button></div></div>
-</div></section>
+Do not skip the three concept stills or the self-review. Fix the flaw that hurts the film most before you hand it over.</pre><button type="button" class="btn needs-js" data-copy="#o-out">Copy the brief</button></div></div>
+</section>
 
-<section id="looks" class="frame"><div class="two"><h2>Choose a look</h2><p>Start with one question: should viewers understand, believe, feel, or be amazed? Each calls for a different kind of picture. If you are not sure, let the agent choose. It will draw three stills in different looks, score them and keep one.</p></div>
+<section id="looks"><h2>Choose a look</h2>
+  <p class="lead">Start with one question: should viewers understand, believe, feel, or be amazed? Each calls for a different kind of picture. If you are not sure, let the agent choose. It will draw three stills in different looks, score them and keep one.</p>
   <div class="kinds">
   <figure><img src="media/posters/061.jpg" width="800" height="450" alt="Terrain Layers and Contours" loading="lazy"><b>Explanatory diagrams</b><p>How something works, a process, a structure. Isometric is a good first choice.</p><a href="atlas.en.html#entry-061">Atlas 061 Terrain Layers and Contours</a></figure>
   <figure><img src="media/posters/062.jpg" width="800" height="450" alt="Cut-Paper Collage" loading="lazy"><b>Handmade materials</b><p>Training, daily life, culture, children. The safest option.</p><a href="atlas.en.html#entry-062">Atlas 062 Cut-Paper Collage</a></figure>
@@ -151,7 +134,8 @@ Do not skip the three concept stills or the self-review. Fix the flaw that hurts
   <figure><img src="media/films/little-town.jpg" width="1280" height="720" alt="Little Town" loading="lazy"><b>3D miniature</b><p>How a city, a factory or a business runs.</p><a href="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/小镇/film.js">Bundled example: Little Town</a></figure>
   <figure><img src="media/films/dragon-gate.jpg" width="1280" height="720" alt="Dragon Gate" loading="lazy"><b>3D landscape</b><p>An opening that stops people. There is no room for explanations.</p><a href="https://github.com/achooachoo/code-video-motion-atlas/blob/HEAD/guide/示例/龙门/film.js">Bundled example: Dragon Gate</a></figure>
   </div>
-  <div class="two"><h3 class="first">What suits what</h3><div><div><table><thead><tr><th scope="col">Content</th><th scope="col">First choice</th><th scope="col">Alternative</th><th scope="col">Avoid</th></tr></thead><tbody>
+  <div class="block suit"><h3>What suits what</h3>
+  <table><thead><tr><th scope="col">Content</th><th scope="col">First choice</th><th scope="col">Alternative</th><th scope="col">Avoid</th></tr></thead><tbody>
 <tr><td>Science, how things work</td><td data-h="First choice">Explanatory diagrams</td><td data-h="Alternative">3D when size or distance matters</td><td data-h="Avoid">Archive collage without an archive</td></tr>
 <tr><td>Training and teaching</td><td data-h="First choice">Handmade scenes, diagrams for the steps</td><td data-h="Alternative">A miniature for a whole process</td><td data-h="Avoid">Glowing tech on black</td></tr>
 <tr><td>Documented history</td><td data-h="First choice">Real photos, papers and maps</td><td data-h="Alternative">The art of that period</td><td data-h="Avoid">Flat cartoons</td></tr>
@@ -164,8 +148,9 @@ Do not skip the three concept stills or the self-review. Fix the flaw that hurts
 <tr><td>Epic openings</td><td data-h="First choice">A 3D landscape</td><td data-h="Alternative">Particles forming a shape</td><td data-h="Avoid">Blocks of explanation</td></tr>
 <tr><td>Children</td><td data-h="First choice">Storybook, clay</td><td data-h="Alternative">Cut paper</td><td data-h="Avoid">Dark tech</td></tr>
 <tr><td>Pictures for a talking head</td><td data-h="First choice">Go passage by passage: reasoning, evidence, experience or figures</td><td data-h="Alternative">One handmade material throughout</td><td data-h="Avoid">Two looks in one passage</td></tr>
-</tbody></table></div><p class="note" style="margin-top:14px">This table draws on the advice of several open-source projects and on films we have made. It has not been tested with audiences.</p></div>
-  <h3 class="first" style="margin-top:26px">Twenty-five looks</h3><div style="margin-top:26px"><p class="note">Open one for details. The swatches are a starting palette. To ask for a look by name, pick it in <a href="#order">the brief</a>.</p><div class="cards">
+</tbody></table>
+  <p class="small">This table draws on the advice of several open-source projects and on films we have made. It has not been tested with audiences.</p></div>
+  <div class="block"><h3>Twenty-five looks</h3><p class="small">Open one for details. The swatches are a starting palette. To ask for a look by name, pick it in <a href="#order">the brief</a>.</p><div class="cards">
     <h4>Explanatory diagrams</h4>
     <details data-look="Whiteboard drawing" data-group="Explanatory diagrams" data-file="whiteboard-explainer"><summary><b>Whiteboard drawing</b><span class="sw"><i style="background:#FAFAF5"></i><i style="background:#26343A"></i><i style="background:#D66B42"></i></span></summary><dl><dt>Tells</dt><dd>The pen tip stays on the end of the line. It lifts, moves and starts again. Earlier drawings stay on the board and join into one map.</dd><dt>Motion</dt><dd>Draw the easy parts first and slowly, repeated detail fast. Hold the camera while drawing, then move.</dd><dt>Cliché</dt><dd>A stock hand sketches a light bulb and gears, a swipe reveals the text, the board is wiped.</dd><dt>Goes wrong</dt><dd>Pen and line drift apart. Text is too small in the wide view, so lay out the whole board before planning close-ups.</dd></dl></details>
     <details data-look="Geometric morph" data-group="Explanatory diagrams" data-file="concept-morph"><summary><b>Geometric morph</b><span class="sw"><i style="background:#17252D"></i><i style="background:#73D0C3"></i><i style="background:#F2BB68"></i><i style="background:#F5F3ED"></i><i style="background:#285D75"></i></span></summary><dl><dt>Tells</dt><dd>The same points keep their colours before and after, so you can see what changed and what did not. Symbols and shapes share a colour.</dd><dt>Motion</dt><dd>Hold so the start is clear, morph, then hold again to read. No springs and no overshoot on values.</dd><dt>Cliché</dt><dd>Coloured lines on black, floating formulas, a circle turning into a square with particles.</dd><dt>Goes wrong</dt><dd>Points are matched wrongly and tangle halfway. The scale changes without saying so.</dd></dl></details>
@@ -199,127 +184,144 @@ Do not skip the three concept stills or the self-review. Fix the flaw that hurts
     <h4>Giant type, only if you ask for it</h4>
     <details data-look="Brutalist type" data-group="Giant type, only if you ask for it" data-file="kinetic-brutalist"><summary><b>Brutalist type</b><span class="sw"><i style="background:#0A0A0A"></i><i style="background:#F4F4F4"></i><i style="background:#E8FF00"></i><i style="background:#FF2A1F"></i></span></summary><dl><dt>Tells</dt><dd>A word so large the frame crops it. Outline and solid swap, letters are sliced and shifted. Hard cuts only.</dd><dt>Motion</dt><dd>Words land on the beat with 2 to 4 frames of preparation. Big moves take 3 to 6 frames. Slow down at least once.</dd><dt>Cliché</dt><dd>Neon yellow on black, one word a beat, a flash on every downbeat.</dd><dt>Goes wrong</dt><dd>Cut too fast to read: hold each word for 0.4 to 0.5 s. If every screen hits as hard, none does.</dd></dl></details>
     <details data-look="Swiss editorial" data-group="Giant type, only if you ask for it" data-file="swiss-editorial"><summary><b>Swiss editorial</b><span class="sw"><i style="background:#EAE9E5"></i><i style="background:#111111"></i><i style="background:#E30613"></i></span></summary><dl><dt>Tells</dt><dd>A visible grid that everything obeys. Very large type beside very small notes. One element has colour.</dd><dt>Motion</dt><dd>Steps from cell to cell on the beat. Masks reveal; nothing fades or bounces. Quiet stretches alternate with jumps.</dd><dt>Cliché</dt><dd>Black on white with a red square, grid lines throughout, a centred logo.</dd><dt>Goes wrong</dt><dd>A second accent colour, or things that miss the grid.</dd></dl></details>
-  </div></div></div>
+  </div></div>
 </section>
 
-<section id="steps" class="frame two"><h2>What the agent does, and where you can step in</h2><div>
+<section id="steps"><h2>What the agent does, and where you can step in</h2>
   <ol class="steps">
     <li><b>Plan the events</b><p>For every line of narration, write down which object viewers see and what it does.</p></li>
-    <li><b>Three stills</b><p>The same key moment in three different looks, all actually drawn before choosing. <em>To pick the look yourself, step in here.</em></p></li>
+    <li class="you"><b>Three stills</b><p>The same key moment in three different looks, all actually drawn before choosing.</p><p class="hand">To pick the look yourself, step in here.</p></li>
     <li><b>Material rules</b><p>Five colours at most, where the light comes from, how this material moves and how it changes scene.</p></li>
     <li><b>Shot list</b><p>Rate each section from 1 to 5 in strength, with at least one pause and one rush. Note what carries over at every cut.</p></li>
     <li><b>Draw the subject first</b><p>One large picture of the main subject. It goes in the film only if you can name it as a black silhouette and its parts belong together.</p></li>
     <li><b>The hardest 3 seconds</b><p>Get the reveal or the most difficult transition right before laying out the rest.</p></li>
     <li><b>Check and revise</b><p>The kit flags tiny text, overlaps, dark frames and long holds. The agent then lists at least five flaws of its own and revises two or three times.</p></li>
-    <li><b>Self-review and render</b><p>The worst flaw must be fixed before delivery, and the kit refuses to render if an earlier step was skipped. <em>Once you have the film, one or two specific notes do the most good.</em></p></li>
+    <li class="you"><b>Self-review and render</b><p>The worst flaw must be fixed before delivery, and the kit refuses to render if an earlier step was skipped.</p><p class="hand">Once you have the film, one or two specific notes do the most good.</p></li>
   </ol>
-</div></section>
+</section>
 
-<section id="moves" class="frame two"><h2>Twelve everyday moves</h2><div>
-  <p>Each lasts 2.4 seconds. The code is written and tested, and sits in section 11 of the guide for the agent to copy and adapt.</p>
-  <video class="wide" src="guide/示例/十二个动作/成片.mp4" width="1280" height="720" controls muted loop playsinline preload="none" poster="guide/示例/十二个动作/总图.jpg"></video>
-  <p class="note" style="margin-top:12px">In order: walk across, turn into the next thing, pass through, cover and swap, wind up and strike, stagger, trail behind, pile up, gather into a shape, tear open, single one out, reverse.</p>
-</div></section>
+<section id="moves"><h2>Twelve everyday moves</h2>
+  <p class="lead">Each lasts 2.4 seconds. The code is written and tested, and sits in section 11 of the guide for the agent to copy and adapt.</p>
+  <div class="moves"><div><video src="guide/示例/十二个动作/成片.mp4" width="1280" height="720" controls muted loop playsinline preload="none" poster="media/films/twelve-moves.jpg" aria-label="Twelve everyday moves"></video><p class="small" id="move-note">Play it through to see all twelve, or click one to loop it.</p></div><div class="mv">
+    <button type="button"><span><span class="cut act" style="--c:0;--r:0;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Walk across</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:0;--f:2"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Turn into the next thing</b></button>
+    <button type="button"><span><span class="cut act" style="--c:0;--r:1;--f:1"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Pass through</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:1;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Cover and swap</b></button>
+    <button type="button"><span><span class="cut act" style="--c:0;--r:2;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Wind up and strike</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:2;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Stagger</b></button>
+    <button type="button"><span><span class="cut act" style="--c:0;--r:3;--f:2"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Trail behind</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:3;--f:3"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Pile up</b></button>
+    <button type="button"><span><span class="cut act" style="--c:0;--r:4;--f:4"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Gather into a shape</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:4;--f:1"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Tear open</b></button>
+    <button type="button"><span><span class="cut act" style="--c:0;--r:5;--f:2"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Single one out</b></button>
+    <button type="button"><span><span class="cut act" style="--c:1;--r:5;--f:0"><img src="guide/示例/十二个动作/总图.jpg" alt="" loading="lazy" decoding="async"></span><i></i></span><b>Reverse</b></button>
+  </div></div>
+</section>
 
-<section id="motions" class="atlas-band"><div class="frame">
-  <div class="band-head"><div><h2>Motion Atlas: 200 studies</h2><p>Decide what you want to say, then pick a movement. Each study has a clip, an approach, timings and a prompt. Tell your agent the number of the one you like.</p></div><a class="solid" href="atlas.en.html">Open the atlas</a></div>
+<section id="motions">
+  <div class="head"><div><h2>Motion Atlas: 200 studies</h2><p class="lead">Decide what you want to say, then pick a movement. Each study has a clip, an approach, timings and a prompt. Tell your agent the number of the one you like.</p></div><a class="btn" href="atlas.en.html">Open the atlas</a></div>
   <div class="ask" role="group" hidden></div>
   <div class="meaning"><h3>Bringing something in</h3><div class="tiles">
-    <a href="atlas.en.html#entry-023" data-film="media/023.mp4"><span class="pic"><img src="media/posters/023.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Draw-On Linework</b><small><i>023</i></small></a>
-    <a href="atlas.en.html#entry-187" data-film="media/187.mp4"><span class="pic"><img src="media/posters/187.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Linked Pop-Up Book Mechanism</b><small><i>187</i></small></a>
-    <a href="atlas.en.html#entry-188" data-film="media/188.mp4"><span class="pic"><img src="media/posters/188.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Continuous-Crease Origami</b><small><i>188</i></small></a>
-    <a href="atlas.en.html#entry-096" data-film="media/096.mp4"><span class="pic"><img src="media/posters/096.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Assembly from Instanced Elements</b><small><i>096</i></small></a>
-    <a href="atlas.en.html#entry-063" data-film="media/063.mp4"><span class="pic"><img src="media/posters/063.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Watercolor Wash</b><small><i>063</i></small></a>
-    <a href="atlas.en.html#entry-118" data-film="media/118.mp4"><span class="pic"><img src="media/posters/118.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Spot-Color Overprinting and Misregistration</b><small><i>118</i></small></a>
-    <a href="atlas.en.html#entry-190" data-film="media/190.mp4"><span class="pic"><img src="media/posters/190.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Tendril Search and Coiling</b><small><i>190</i></small></a>
-    <a href="atlas.en.html#entry-189" data-film="media/189.mp4"><span class="pic"><img src="media/posters/189.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Warp-and-Weft Weaving</b><small><i>189</i></small></a>
+    <a href="atlas.en.html#entry-023" data-film="media/023.mp4"><span class="pic"><img src="media/posters/023.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Draw-On Linework</b><small>023</small></span></a>
+    <a href="atlas.en.html#entry-187" data-film="media/187.mp4"><span class="pic"><img src="media/posters/187.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Linked Pop-Up Book Mechanism</b><small>187</small></span></a>
+    <a href="atlas.en.html#entry-188" data-film="media/188.mp4"><span class="pic"><img src="media/posters/188.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Continuous-Crease Origami</b><small>188</small></span></a>
+    <a href="atlas.en.html#entry-096" data-film="media/096.mp4"><span class="pic"><img src="media/posters/096.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Assembly from Instanced Elements</b><small>096</small></span></a>
+    <a href="atlas.en.html#entry-063" data-film="media/063.mp4"><span class="pic"><img src="media/posters/063.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Watercolor Wash</b><small>063</small></span></a>
+    <a href="atlas.en.html#entry-118" data-film="media/118.mp4"><span class="pic"><img src="media/posters/118.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Spot-Color Overprinting and Misregistration</b><small>118</small></span></a>
+    <a href="atlas.en.html#entry-190" data-film="media/190.mp4"><span class="pic"><img src="media/posters/190.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Tendril Search and Coiling</b><small>190</small></span></a>
+    <a href="atlas.en.html#entry-189" data-film="media/189.mp4"><span class="pic"><img src="media/posters/189.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Warp-and-Weft Weaving</b><small>189</small></span></a>
   </div></div>
   <div class="meaning"><h3>Changing scenes</h3><div class="tiles">
-    <a href="atlas.en.html#entry-025" data-film="media/025.mp4"><span class="pic"><img src="media/posters/025.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Contour Morphing</b><small><i>025</i></small></a>
-    <a href="atlas.en.html#entry-073" data-film="media/073.mp4"><span class="pic"><img src="media/posters/073.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Shape Match Cut</b><small><i>073</i></small></a>
-    <a href="atlas.en.html#entry-075" data-film="media/075.mp4"><span class="pic"><img src="media/posters/075.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Push-Through Transition</b><small><i>075</i></small></a>
-    <a href="atlas.en.html#entry-015" data-film="media/015.mp4"><span class="pic"><img src="media/posters/015.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Footage Inside Letterforms</b><small><i>015</i></small></a>
-    <a href="atlas.en.html#entry-071" data-film="media/071.mp4"><span class="pic"><img src="media/posters/071.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Foreground Occlusion Cut</b><small><i>071</i></small></a>
-    <a href="atlas.en.html#entry-167" data-film="media/167.mp4"><span class="pic"><img src="media/posters/167.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Paper-Tear Transition Along the Grain</b><small><i>167</i></small></a>
-    <a href="atlas.en.html#entry-072" data-film="media/072.mp4"><span class="pic"><img src="media/posters/072.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Page Turn and Folding Curtain</b><small><i>072</i></small></a>
-    <a href="atlas.en.html#entry-161" data-film="media/161.mp4"><span class="pic"><img src="media/posters/161.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Infinite Zoom Loop</b><small><i>161</i></small></a>
-    <a href="atlas.en.html#entry-047" data-film="media/047.mp4"><span class="pic"><img src="media/posters/047.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Cross-Panel Handoff</b><small><i>047</i></small></a>
+    <a href="atlas.en.html#entry-025" data-film="media/025.mp4"><span class="pic"><img src="media/posters/025.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Contour Morphing</b><small>025</small></span></a>
+    <a href="atlas.en.html#entry-073" data-film="media/073.mp4"><span class="pic"><img src="media/posters/073.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Shape Match Cut</b><small>073</small></span></a>
+    <a href="atlas.en.html#entry-075" data-film="media/075.mp4"><span class="pic"><img src="media/posters/075.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Push-Through Transition</b><small>075</small></span></a>
+    <a href="atlas.en.html#entry-015" data-film="media/015.mp4"><span class="pic"><img src="media/posters/015.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Footage Inside Letterforms</b><small>015</small></span></a>
+    <a href="atlas.en.html#entry-071" data-film="media/071.mp4"><span class="pic"><img src="media/posters/071.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Foreground Occlusion Cut</b><small>071</small></span></a>
+    <a href="atlas.en.html#entry-167" data-film="media/167.mp4"><span class="pic"><img src="media/posters/167.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Paper-Tear Transition Along the Grain</b><small>167</small></span></a>
+    <a href="atlas.en.html#entry-072" data-film="media/072.mp4"><span class="pic"><img src="media/posters/072.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Page Turn and Folding Curtain</b><small>072</small></span></a>
+    <a href="atlas.en.html#entry-161" data-film="media/161.mp4"><span class="pic"><img src="media/posters/161.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Infinite Zoom Loop</b><small>161</small></span></a>
+    <a href="atlas.en.html#entry-047" data-film="media/047.mp4"><span class="pic"><img src="media/posters/047.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Cross-Panel Handoff</b><small>047</small></span></a>
   </div></div>
   <div class="meaning"><h3>Moving through one world</h3><div class="tiles">
-    <a href="atlas.en.html#entry-056" data-film="media/056.mp4"><span class="pic"><img src="media/posters/056.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Route Draw-On</b><small><i>056</i></small></a>
-    <a href="atlas.en.html#entry-046" data-film="media/046.mp4"><span class="pic"><img src="media/posters/046.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Filmstrip and Comic Panels</b><small><i>046</i></small></a>
-    <a href="atlas.en.html#entry-088" data-film="media/088.mp4"><span class="pic"><img src="media/posters/088.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Multiplane Parallax</b><small><i>088</i></small></a>
-    <a href="atlas.en.html#entry-091" data-film="media/091.mp4"><span class="pic"><img src="media/posters/091.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Pan, Tracking Shot, and Crane Move</b><small><i>091</i></small></a>
-    <a href="atlas.en.html#entry-089" data-film="media/089.mp4"><span class="pic"><img src="media/posters/089.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Rack Focus</b><small><i>089</i></small></a>
-    <a href="atlas.en.html#entry-180" data-film="media/180.mp4"><span class="pic"><img src="media/posters/180.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Photomosaic Zoom Reveal</b><small><i>180</i></small></a>
+    <a href="atlas.en.html#entry-056" data-film="media/056.mp4"><span class="pic"><img src="media/posters/056.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Route Draw-On</b><small>056</small></span></a>
+    <a href="atlas.en.html#entry-046" data-film="media/046.mp4"><span class="pic"><img src="media/posters/046.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Filmstrip and Comic Panels</b><small>046</small></span></a>
+    <a href="atlas.en.html#entry-088" data-film="media/088.mp4"><span class="pic"><img src="media/posters/088.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Multiplane Parallax</b><small>088</small></span></a>
+    <a href="atlas.en.html#entry-091" data-film="media/091.mp4"><span class="pic"><img src="media/posters/091.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Pan, Tracking Shot, and Crane Move</b><small>091</small></span></a>
+    <a href="atlas.en.html#entry-089" data-film="media/089.mp4"><span class="pic"><img src="media/posters/089.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Rack Focus</b><small>089</small></span></a>
+    <a href="atlas.en.html#entry-180" data-film="media/180.mp4"><span class="pic"><img src="media/posters/180.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Photomosaic Zoom Reveal</b><small>180</small></span></a>
   </div></div>
   <div class="meaning"><h3>Building up</h3><div class="tiles">
-    <a href="atlas.en.html#entry-193" data-film="media/193.mp4"><span class="pic"><img src="media/posters/193.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Granular Deposition and Slope Failure</b><small><i>193</i></small></a>
-    <a href="atlas.en.html#entry-156" data-film="media/156.mp4"><span class="pic"><img src="media/posters/156.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Surface Snow Accumulation and Shedding</b><small><i>156</i></small></a>
-    <a href="atlas.en.html#entry-005" data-film="media/005.mp4"><span class="pic"><img src="media/posters/005.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Staggered Motion</b><small><i>005</i></small></a>
-    <a href="atlas.en.html#entry-028" data-film="media/028.mp4"><span class="pic"><img src="media/posters/028.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Evenly Spaced Repeats and Arrays</b><small><i>028</i></small></a>
+    <a href="atlas.en.html#entry-193" data-film="media/193.mp4"><span class="pic"><img src="media/posters/193.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Granular Deposition and Slope Failure</b><small>193</small></span></a>
+    <a href="atlas.en.html#entry-156" data-film="media/156.mp4"><span class="pic"><img src="media/posters/156.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Surface Snow Accumulation and Shedding</b><small>156</small></span></a>
+    <a href="atlas.en.html#entry-005" data-film="media/005.mp4"><span class="pic"><img src="media/posters/005.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Staggered Motion</b><small>005</small></span></a>
+    <a href="atlas.en.html#entry-028" data-film="media/028.mp4"><span class="pic"><img src="media/posters/028.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Evenly Spaced Repeats and Arrays</b><small>028</small></span></a>
   </div></div>
   <div class="meaning"><h3>Strain, tension and drag</h3><div class="tiles">
-    <a href="atlas.en.html#entry-027" data-film="media/027.mp4"><span class="pic"><img src="media/posters/027.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Rope and Cord Sway</b><small><i>027</i></small></a>
-    <a href="atlas.en.html#entry-114" data-film="media/114.mp4"><span class="pic"><img src="media/posters/114.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Soft Bodies and Elastic Compression</b><small><i>114</i></small></a>
-    <a href="atlas.en.html#entry-112" data-film="media/112.mp4"><span class="pic"><img src="media/posters/112.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Springs and Suspended Objects</b><small><i>112</i></small></a>
-    <a href="atlas.en.html#entry-196" data-film="media/196.mp4"><span class="pic"><img src="media/posters/196.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Inflation with Seam Constraints</b><small><i>196</i></small></a>
+    <a href="atlas.en.html#entry-027" data-film="media/027.mp4"><span class="pic"><img src="media/posters/027.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Rope and Cord Sway</b><small>027</small></span></a>
+    <a href="atlas.en.html#entry-114" data-film="media/114.mp4"><span class="pic"><img src="media/posters/114.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Soft Bodies and Elastic Compression</b><small>114</small></span></a>
+    <a href="atlas.en.html#entry-112" data-film="media/112.mp4"><span class="pic"><img src="media/posters/112.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Springs and Suspended Objects</b><small>112</small></span></a>
+    <a href="atlas.en.html#entry-196" data-film="media/196.mp4"><span class="pic"><img src="media/posters/196.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Inflation with Seam Constraints</b><small>196</small></span></a>
   </div></div>
   <div class="meaning"><h3>Breaking, losing, collapsing</h3><div class="tiles">
-    <a href="atlas.en.html#entry-034" data-film="media/034.mp4"><span class="pic"><img src="media/posters/034.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Textured Dissolve</b><small><i>034</i></small></a>
-    <a href="atlas.en.html#entry-117" data-film="media/117.mp4"><span class="pic"><img src="media/posters/117.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Fracture and Collapse</b><small><i>117</i></small></a>
-    <a href="atlas.en.html#entry-195" data-film="media/195.mp4"><span class="pic"><img src="media/posters/195.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Thin-Film Rupture and Bubble Popping</b><small><i>195</i></small></a>
-    <a href="atlas.en.html#entry-191" data-film="media/191.mp4"><span class="pic"><img src="media/posters/191.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Nucleation and the Freezing Front</b><small><i>191</i></small></a>
-    <a href="atlas.en.html#entry-111" data-film="media/111.mp4"><span class="pic"><img src="media/posters/111.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Rigid-Body Collisions and Chain Reactions</b><small><i>111</i></small></a>
+    <a href="atlas.en.html#entry-034" data-film="media/034.mp4"><span class="pic"><img src="media/posters/034.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Textured Dissolve</b><small>034</small></span></a>
+    <a href="atlas.en.html#entry-117" data-film="media/117.mp4"><span class="pic"><img src="media/posters/117.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Fracture and Collapse</b><small>117</small></span></a>
+    <a href="atlas.en.html#entry-195" data-film="media/195.mp4"><span class="pic"><img src="media/posters/195.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Thin-Film Rupture and Bubble Popping</b><small>195</small></span></a>
+    <a href="atlas.en.html#entry-191" data-film="media/191.mp4"><span class="pic"><img src="media/posters/191.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Nucleation and the Freezing Front</b><small>191</small></span></a>
+    <a href="atlas.en.html#entry-111" data-film="media/111.mp4"><span class="pic"><img src="media/posters/111.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Rigid-Body Collisions and Chain Reactions</b><small>111</small></span></a>
   </div></div>
   <div class="meaning"><h3>Cause and effect</h3><div class="tiles">
-    <a href="atlas.en.html#entry-052" data-film="media/052.mp4"><span class="pic"><img src="media/posters/052.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Network Propagation</b><small><i>052</i></small></a>
-    <a href="atlas.en.html#entry-163" data-film="media/163.mp4"><span class="pic"><img src="media/posters/163.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Surface Ripples and Wave Superposition</b><small><i>163</i></small></a>
-    <a href="atlas.en.html#entry-157" data-film="media/157.mp4"><span class="pic"><img src="media/posters/157.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Ground-Slam Shockwave and Hit Feedback</b><small><i>157</i></small></a>
-    <a href="atlas.en.html#entry-051" data-film="media/051.mp4"><span class="pic"><img src="media/posters/051.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Scatterplot Rearrangement</b><small><i>051</i></small></a>
+    <a href="atlas.en.html#entry-052" data-film="media/052.mp4"><span class="pic"><img src="media/posters/052.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Network Propagation</b><small>052</small></span></a>
+    <a href="atlas.en.html#entry-163" data-film="media/163.mp4"><span class="pic"><img src="media/posters/163.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Surface Ripples and Wave Superposition</b><small>163</small></span></a>
+    <a href="atlas.en.html#entry-157" data-film="media/157.mp4"><span class="pic"><img src="media/posters/157.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Ground-Slam Shockwave and Hit Feedback</b><small>157</small></span></a>
+    <a href="atlas.en.html#entry-051" data-film="media/051.mp4"><span class="pic"><img src="media/posters/051.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Scatterplot Rearrangement</b><small>051</small></span></a>
   </div></div>
   <div class="meaning"><h3>Revealing and focusing</h3><div class="tiles">
-    <a href="atlas.en.html#entry-032" data-film="media/032.mp4"><span class="pic"><img src="media/posters/032.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Spotlight Window and Magnifier</b><small><i>032</i></small></a>
-    <a href="atlas.en.html#entry-022" data-film="media/022.mp4"><span class="pic"><img src="media/posters/022.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Circles and Highlighter Strokes</b><small><i>022</i></small></a>
-    <a href="atlas.en.html#entry-094" data-film="media/094.mp4"><span class="pic"><img src="media/posters/094.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Cutaway and Cross Section</b><small><i>094</i></small></a>
-    <a href="atlas.en.html#entry-154" data-film="media/154.mp4"><span class="pic"><img src="media/posters/154.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Anamorphic Alignment</b><small><i>154</i></small></a>
-    <a href="atlas.en.html#entry-126" data-film="media/126.mp4"><span class="pic"><img src="media/posters/126.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Moving Cast Shadows and Contact Shadows</b><small><i>126</i></small></a>
-    <a href="atlas.en.html#entry-105" data-film="media/105.mp4"><span class="pic"><img src="media/posters/105.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Particle Assembly and Dispersal</b><small><i>105</i></small></a>
-    <a href="atlas.en.html#entry-175" data-film="media/175.mp4"><span class="pic"><img src="media/posters/175.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Long-Exposure Light Painting</b><small><i>175</i></small></a>
+    <a href="atlas.en.html#entry-032" data-film="media/032.mp4"><span class="pic"><img src="media/posters/032.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Spotlight Window and Magnifier</b><small>032</small></span></a>
+    <a href="atlas.en.html#entry-022" data-film="media/022.mp4"><span class="pic"><img src="media/posters/022.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Circles and Highlighter Strokes</b><small>022</small></span></a>
+    <a href="atlas.en.html#entry-094" data-film="media/094.mp4"><span class="pic"><img src="media/posters/094.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Cutaway and Cross Section</b><small>094</small></span></a>
+    <a href="atlas.en.html#entry-154" data-film="media/154.mp4"><span class="pic"><img src="media/posters/154.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Anamorphic Alignment</b><small>154</small></span></a>
+    <a href="atlas.en.html#entry-126" data-film="media/126.mp4"><span class="pic"><img src="media/posters/126.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Moving Cast Shadows and Contact Shadows</b><small>126</small></span></a>
+    <a href="atlas.en.html#entry-105" data-film="media/105.mp4"><span class="pic"><img src="media/posters/105.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Particle Assembly and Dispersal</b><small>105</small></span></a>
+    <a href="atlas.en.html#entry-175" data-film="media/175.mp4"><span class="pic"><img src="media/posters/175.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Long-Exposure Light Painting</b><small>175</small></span></a>
   </div></div>
   <div class="meaning"><h3>Weight and life</h3><div class="tiles">
-    <a href="atlas.en.html#entry-003" data-film="media/003.mp4"><span class="pic"><img src="media/posters/003.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Anticipation and Launch</b><small><i>003</i></small></a>
-    <a href="atlas.en.html#entry-006" data-film="media/006.mp4"><span class="pic"><img src="media/posters/006.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Squash and Stretch</b><small><i>006</i></small></a>
-    <a href="atlas.en.html#entry-007" data-film="media/007.mp4"><span class="pic"><img src="media/posters/007.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Follow-Through and Overlapping Action</b><small><i>007</i></small></a>
-    <a href="atlas.en.html#entry-008" data-film="media/008.mp4"><span class="pic"><img src="media/posters/008.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Idle Breathing and Sway</b><small><i>008</i></small></a>
-    <a href="atlas.en.html#entry-099" data-film="media/099.mp4"><span class="pic"><img src="media/posters/099.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Walk and Run Cycles with Foot Plants</b><small><i>099</i></small></a>
-    <a href="atlas.en.html#entry-107" data-film="media/107.mp4"><span class="pic"><img src="media/posters/107.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Flocking and Schooling</b><small><i>107</i></small></a>
-    <a href="atlas.en.html#entry-200" data-film="media/200.mp4"><span class="pic"><img src="media/posters/200.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Pendulum Waves from Detuned Oscillators</b><small><i>200</i></small></a>
+    <a href="atlas.en.html#entry-003" data-film="media/003.mp4"><span class="pic"><img src="media/posters/003.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Anticipation and Launch</b><small>003</small></span></a>
+    <a href="atlas.en.html#entry-006" data-film="media/006.mp4"><span class="pic"><img src="media/posters/006.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Squash and Stretch</b><small>006</small></span></a>
+    <a href="atlas.en.html#entry-007" data-film="media/007.mp4"><span class="pic"><img src="media/posters/007.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Follow-Through and Overlapping Action</b><small>007</small></span></a>
+    <a href="atlas.en.html#entry-008" data-film="media/008.mp4"><span class="pic"><img src="media/posters/008.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Idle Breathing and Sway</b><small>008</small></span></a>
+    <a href="atlas.en.html#entry-099" data-film="media/099.mp4"><span class="pic"><img src="media/posters/099.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Walk and Run Cycles with Foot Plants</b><small>099</small></span></a>
+    <a href="atlas.en.html#entry-107" data-film="media/107.mp4"><span class="pic"><img src="media/posters/107.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Flocking and Schooling</b><small>107</small></span></a>
+    <a href="atlas.en.html#entry-200" data-film="media/200.mp4"><span class="pic"><img src="media/posters/200.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Pendulum Waves from Detuned Oscillators</b><small>200</small></span></a>
   </div></div>
   <div class="meaning"><h3>Type in motion</h3><div class="tiles">
-    <a href="atlas.en.html#entry-010" data-film="media/010.mp4"><span class="pic"><img src="media/posters/010.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Staggered Word Reveal</b><small><i>010</i></small></a>
-    <a href="atlas.en.html#entry-011" data-film="media/011.mp4"><span class="pic"><img src="media/posters/011.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Animated Handwritten Signature</b><small><i>011</i></small></a>
-    <a href="atlas.en.html#entry-012" data-film="media/012.mp4"><span class="pic"><img src="media/posters/012.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Outline-to-Fill Reveal</b><small><i>012</i></small></a>
-    <a href="atlas.en.html#entry-014" data-film="media/014.mp4"><span class="pic"><img src="media/posters/014.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Rolling Type</b><small><i>014</i></small></a>
-    <a href="atlas.en.html#entry-150" data-film="media/150.mp4"><span class="pic"><img src="media/posters/150.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Semantic Keyword Triggers</b><small><i>150</i></small></a>
+    <a href="atlas.en.html#entry-010" data-film="media/010.mp4"><span class="pic"><img src="media/posters/010.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Staggered Word Reveal</b><small>010</small></span></a>
+    <a href="atlas.en.html#entry-011" data-film="media/011.mp4"><span class="pic"><img src="media/posters/011.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Animated Handwritten Signature</b><small>011</small></span></a>
+    <a href="atlas.en.html#entry-012" data-film="media/012.mp4"><span class="pic"><img src="media/posters/012.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Outline-to-Fill Reveal</b><small>012</small></span></a>
+    <a href="atlas.en.html#entry-014" data-film="media/014.mp4"><span class="pic"><img src="media/posters/014.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Rolling Type</b><small>014</small></span></a>
+    <a href="atlas.en.html#entry-150" data-film="media/150.mp4"><span class="pic"><img src="media/posters/150.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Semantic Keyword Triggers</b><small>150</small></span></a>
   </div></div>
   <div class="meaning"><h3>Hitting the beat</h3><div class="tiles">
-    <a href="atlas.en.html#entry-077" data-film="media/077.mp4"><span class="pic"><img src="media/posters/077.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Freeze Frame and Release</b><small><i>077</i></small></a>
-    <a href="atlas.en.html#entry-149" data-film="media/149.mp4"><span class="pic"><img src="media/posters/149.jpg" width="800" height="450" alt="" loading="lazy"></span><b>Downbeat Triggers and Onset Flashes</b><small><i>149</i></small></a>
+    <a href="atlas.en.html#entry-077" data-film="media/077.mp4"><span class="pic"><img src="media/posters/077.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Freeze Frame and Release</b><small>077</small></span></a>
+    <a href="atlas.en.html#entry-149" data-film="media/149.mp4"><span class="pic"><img src="media/posters/149.jpg" width="800" height="450" alt="" loading="lazy"></span><span class="cap"><b>Downbeat Triggers and Onset Flashes</b><small>149</small></span></a>
   </div></div>
-</div></section>
+</section>
 
-<section id="feedback" class="frame two"><h2>How to give notes</h2><div>
-  <p>After several rounds the pattern was clear. Name the second, the object and the problem, and the agent fixes it. Say “make it better” and it adds new things, which may not help.</p>
-  <div><table><thead><tr><th scope="col">Does little</th><th scope="col">Works</th></tr></thead><tbody>
-<tr><td data-h="Does little">Make it look more premium</td><td data-h="Works">The first 2 seconds are too dark. Light the outline of the person.</td></tr>
-<tr><td data-h="Does little">More dynamic</td><td data-h="Works">At 12 seconds the coins appear all at once. Drop them one by one, faster and faster.</td></tr>
-<tr><td data-h="Does little">The transition is harsh</td><td data-h="Works">Nothing carries from shot 3 to shot 4. Keep the lamp and turn it into the moon.</td></tr>
-<tr><td data-h="Does little">This part looks bad</td><td data-h="Works">At 8 seconds the pillar hides the person. Move it left.</td></tr>
-</tbody></table></div>
-  <figure><img src="guide/同题四版.jpg" alt="Four attempts at one brief, one film per row, five frames from left to right" loading="lazy" width="2400" height="1080"><figcaption>Four attempts at one brief, one film per row. In row 2 the subject is only a dot of light and the first 4 seconds are nearly black; it was the weakest. In row 4 the only note was “fix the three worst problems”. The bones improved, and a badly drawn fish appeared.</figcaption></figure>
-  <h3>What your reaction usually means</h3>
-  <div><table><thead><tr><th scope="col">It feels</th><th scope="col">The likely cause</th><th scope="col">What to say</th></tr></thead><tbody>
+<section id="feedback"><h2>How to give notes</h2>
+  <p class="lead">After several rounds the pattern was clear. Name the second, the object and the problem, and the agent fixes it. Say “make it better” and it adds new things, which may not help.</p>
+  <div class="tell"><div class="hd"><p>Does little</p><p>Works</p></div>
+    <div><p data-h="Does little">Make it look more premium</p><p data-h="Works">The first 2 seconds are too dark. Light the outline of the person.</p></div>
+    <div><p data-h="Does little">More dynamic</p><p data-h="Works">At 12 seconds the coins appear all at once. Drop them one by one, faster and faster.</p></div>
+    <div><p data-h="Does little">The transition is harsh</p><p data-h="Works">Nothing carries from shot 3 to shot 4. Keep the lamp and turn it into the moon.</p></div>
+    <div><p data-h="Does little">This part looks bad</p><p data-h="Works">At 8 seconds the pillar hides the person. Move it left.</p></div>
+  </div>
+  <div class="block"><h3>Four attempts at one brief</h3><p class="small">One film per row, five frames from left to right.</p><div class="tries">
+    <div class="try"><p><b>Attempt 1</b></p><div class="strip"><span class="cut take" style="--c:0;--r:0"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:1;--r:0"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:2;--r:0"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:3;--r:0"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:4;--r:0"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+    <div class="try"><p><b>Attempt 2</b>The subject is only a dot of light and the first 4 seconds are nearly black. This was the weakest.</p><div class="strip"><span class="cut take" style="--c:0;--r:1"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:1;--r:1"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:2;--r:1"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:3;--r:1"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:4;--r:1"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+    <div class="try"><p><b>Attempt 3</b></p><div class="strip"><span class="cut take" style="--c:0;--r:2"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:1;--r:2"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:2;--r:2"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:3;--r:2"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:4;--r:2"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+    <div class="try"><p><b>Attempt 4</b>The only note was “fix the three worst problems”. The bones improved, and a badly drawn fish appeared.</p><div class="strip"><span class="cut take" style="--c:0;--r:3"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:1;--r:3"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:2;--r:3"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:3;--r:3"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span><span class="cut take" style="--c:4;--r:3"><img src="guide/同题四版.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+  </div></div>
+  <div class="block"><h3>What your reaction usually means</h3>
+  <table><thead><tr><th scope="col">It feels</th><th scope="col">The likely cause</th><th scope="col">What to say</th></tr></thead><tbody>
 <tr><td>Like slides</td><td data-h="The likely cause">Nothing carries across the cut, or things stop once they are placed</td><td data-h="What to say">Between these two seconds, keep this object on screen</td></tr>
 <tr><td>Like a template</td><td data-h="The likely cause">No material, and the subject would fit any topic</td><td data-h="What to say">Draw three new stills around something only this topic has</td></tr>
 <tr><td>Cheap, plastic</td><td data-h="The likely cause">Simple shapes, no shadows, everything equally bright</td><td data-h="What to say">Redraw this object with thickness and a shadow on the ground</td></tr>
@@ -328,41 +330,41 @@ Do not skip the three concept stills or the self-review. Fix the flaw that hurts
 <tr><td>Tiring</td><td data-h="The likely cause">The camera never stops drifting</td><td data-h="What to say">Stop the camera once it arrives at this second</td></tr>
 <tr><td>Out of step with the voice</td><td data-h="The likely cause">The action starts on the word and finishes late</td><td data-h="What to say">The action should be complete when this word is spoken</td></tr>
 </tbody></table></div>
-</div></section>
+</section>
 
-<section id="limits" class="frame two"><h2>What it cannot do, and what we have not solved</h2><div>
-  <h3 class="first">Where code struggles</h3>
+<section id="limits"><h2>What it cannot do, and what we have not solved</h2>
+  <div class="two"><div><h3>Where code struggles</h3>
   <ul>
     <li>Realistic faces, hands and subtle acting. Use silhouettes, backs or details, or film them.</li>
     <li>Large waves up close, fire on a real person, buildings collapsing realistically. Stay far away or use other software.</li>
     <li>Real products and interfaces. Supply photos and screenshots rather than have them drawn.</li>
-  </ul>
-  <h3>Still unsolved</h3>
+  </ul></div>
+  <div><h3>Still unsolved</h3>
   <ul>
     <li>Smaller models draw people like toy blocks. Ask for animals, objects or silhouettes.</li>
     <li>A model will list a flaw in its self-review and deliver the film anyway. Rules in the guide have not stopped this. Look at it yourself and name the fix.</li>
     <li>It judges still frames, so it cannot tell whether motion feels right. Someone has to watch at normal speed.</li>
     <li>We have measured the timing and loudness of sound. Whether it sounds good is unproven.</li>
     <li>The table of looks has not been tested with audiences.</li>
-  </ul>
-</div></section>
+  </ul></div></div>
+</section>
 
-<section id="sources" class="frame two"><h2>Where this guide comes from</h2><div>
-  <div><table><thead><tr><th scope="col">Round</th><th scope="col">What we did</th><th scope="col">What we kept</th></tr></thead><tbody>
+<section id="sources"><h2>Where this guide comes from</h2>
+  <table><thead><tr><th scope="col">Round</th><th scope="col">What we did</th><th scope="col">What we kept</th></tr></thead><tbody>
 <tr><td>Projects and skills</td><td data-h="What we did">Studied ten leading GitHub projects and ten video skills to see how they teach a model</td><td data-h="What we kept">Models have the ability. They lack references and constraints.</td></tr>
 <tr><td>Popular videos on Douyin and Bilibili</td><td data-h="What we did">Measured 17 popular code-made videos frame by frame, plus 11 that nobody watched</td><td data-h="What we kept">Few holds, linked cuts, changes in strength. Good numbers do not guarantee a good film.</td></tr>
 <tr><td>200 motion studies</td><td data-h="What we did">A clip, an approach, timings and a pass mark for each, in the <a href="atlas.en.html">Motion Atlas</a></td><td data-h="What we kept">Three to five kinds of movement are enough for a film</td></tr>
 <tr><td>Three one-minute samples</td><td data-h="What we did">Three models each made an explainer</td><td data-h="What we kept">The method moved all three away from slides</td></tr>
 <tr><td>Choosing a look</td><td data-h="What we did">Three reference videos, a set of test briefs and 25 descriptions of looks</td><td data-h="What we kept">Ask whether viewers should understand, believe, feel or be amazed. In 3D, build the world before framing it.</td></tr>
 <tr><td>Four trial runs</td><td data-h="What we did">Models new to the project worked from this folder alone. We fixed the method and tried again with a fresh one.</td><td data-h="What we kept">Specific notes work. Do not let revisions add things.</td></tr>
-</tbody></table></div>
-  <h3>License</h3>
+</tbody></table>
+  <div class="block"><h3>License</h3>
   <p>The code, text, images and clips here are under the <a href="https://github.com/achooachoo/code-video-motion-atlas/blob/main/LICENSE">MIT License</a>. Use, change and sell them, as long as you keep the copyright notice.</p>
-  <p>The full text of the 25 looks comes from <a href="https://github.com/ConardLi/garden-skills">garden-skills</a>, also MIT, unchanged. A few lines of colour and random-number code come from BakingLab, PCG3D, hash-prospector, Dave Hoskins and Krzysztof Narkowicz. Sources and full licences are in <a href="guide/第三方来源.md">the third-party list</a> (in Chinese, licences in English).</p>
-</div></section>
+  <p>The full text of the 25 looks comes from <a href="https://github.com/ConardLi/garden-skills">garden-skills</a>, also MIT, unchanged. A few lines of colour and random-number code come from BakingLab, PCG3D, hash-prospector, Dave Hoskins and Krzysztof Narkowicz. Sources and full licences are in <a href="guide/第三方来源.md">the third-party list</a> (in Chinese, licences in English).</p></div>
+</section>
 </main>
 
-<footer class="frame colophon">
+<footer class="foot">
   <a class="home" href="#top"><img src="assets/achooachoo.svg" width="152" height="23" alt="achooachoo"></a>
   <a href="studio/README.md">Render the atlas</a>
   <a href="llms.en.md">Atlas for LLMs</a>
