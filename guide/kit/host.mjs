@@ -95,12 +95,12 @@ export async function browser() {
 }
 
 // 打开片子：返回若干个网页，每个网页能执行 run('表达式')
-export async function open(film, n = 1) {
+export async function open(film, n = 1, query = '') {
   film = path.resolve(film);
   if (!fs.existsSync(path.join(film, 'film.js'))) throw Error(`${film} 里没有 film.js`);
   const host = await serve(film), chrome = await browser();
   const pages = await Promise.all(Array.from({ length: n }, async () => {
-    const { run } = await chrome.page(host.url + '?render');
+    const { run } = await chrome.page(host.url + '?render' + query);
     for (let k = 0; !(await run('!!window.K').catch(() => false)); k++) { if (k > 200) throw Error('播放页没有加载出来'); await new Promise((r) => setTimeout(r, 50)); }
     await run('K.ready');
     return { run };

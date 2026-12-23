@@ -3,7 +3,7 @@
 :root {
   --page: #edf2ef; --sheet: #fbfdfc; --deep: #dde7e2; --ink: #182b28; --sub: #4f625d; --line: #c9d6d0;
   --mark: #c8371d; --tint: #f7d8ce;
-  --room: #2c2032; --room-ink: #f6dcc4; --head: #ff6a4a;
+  --room: #16233f; --room-ink: #f6dcc0; --head: #ff6a4a;
   --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STZhongsong, "HarmonyOS Sans SC", "Microsoft YaHei", serif;
   --sans: "HarmonyOS Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;

@@ -22,7 +22,7 @@ import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import { open, serve, ffmpeg, ffmpegPath } from './host.mjs';
 
-const [cmd, target, ...rest] = process.argv.slice(2);
+const [cmd, target, ...rest] = process.argv.slice(2), query = rest.filter((x) => /^\w+=/.test(x)).map((x) => '&' + x).join('');   // 名字=值 会传进网页地址，film.js 里用 location.search 取
 const flag = (k) => rest.includes('--' + k), opt = (k, d) => (flag(k) ? Number(rest[rest.indexOf('--' + k) + 1]) : d), num = (i, d) => (rest[i] && !rest[i].startsWith('--') ? Number(rest[i]) : d);
 if (!cmd || !target) { console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 18).join('\n').replaceAll('//', '')); process.exit(1); }
 const film = path.resolve(target), OUT = path.join(film, 'out'), range = (a, b, s) => Array.from({ length: Math.max(1, Math.ceil((b - a) / s - 1e-6)) }, (_, i) => a + i * s);
@@ -176,7 +176,7 @@ else if (cmd === 'beats') beats(film);
 else if (cmd === 'motion' && !fs.statSync(film).isDirectory()) { const b = ffmpeg(['-i', film, '-an', '-vf', 'fps=10,scale=48:27:flags=area,format=gray16le', '-f', 'rawvideo', '-']), a = Float32Array.from(new Uint16Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)), (v) => v / 257); measure(a, a.length / (48 * 27)); }
 else {
   fs.mkdirSync(OUT, { recursive: true });
-  const F = await open(film, cmd === 'render' ? opt('jobs', Math.max(2, Math.min(10, os.cpus().length >> 1))) : ['motion', 'check'].includes(cmd) ? 4 : 1), m = F.meta;
+  const F = await open(film, cmd === 'render' ? opt('jobs', Math.max(2, Math.min(10, os.cpus().length >> 1))) : ['motion', 'check'].includes(cmd) ? 4 : 1, query), m = F.meta;
   try {
     if (cmd === 'plan') plan(m);
     else if (cmd === 'shots') await picture(F, '每镜三帧', m.shots.flatMap((s) => [s.from + 0.1, (s.from + s.to) / 2, s.to - 0.1]), 3, 620, m.shots.flatMap((s) => ['开头', '中间', '结尾'].map((x, i) => `${s.id} ${x} ${f2([s.from + 0.1, (s.from + s.to) / 2, s.to - 0.1][i])}s`)));

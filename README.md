@@ -4,9 +4,9 @@
 
 把 `guide/` 文件夹交给大模型，说一句话，它就写代码画出每一帧，再渲染成 MP4。讲解、数据、故事、片头都可以做，不用剪辑软件，也不用视频模型。
 
-[![四段用指南里的代码渲染的画面：云海里的塔、入夜的小镇、打铁花、跃过龙门的鲤鱼](guide/三维和特效样张.jpg)](https://achooachoo.github.io/code-video-motion-atlas/)
+[![四条代码写成的样片：一座唐式大殿、黑洞撕开恒星、金缮的青瓷碗、一只镂空的机械表](media/films/four-films.jpg)](https://achooachoo.github.io/code-video-motion-atlas/)
 
-上面四张都是 [guide/示例](guide/示例/) 里的代码渲染出来的，可以直接跑。
+上面是四条样片的定格，没用视频模型，也没用图片素材。代码都在 [guide/示例](guide/示例/)，可以直接跑，要独立显卡。会动的、带声音的在[网站](https://achooachoo.github.io/code-video-motion-atlas/)上看。
 
 ## 怎么用
 
