@@ -19,7 +19,7 @@ $$('[data-copy]').forEach((b) => { b.onclick = () => copy(b, $(b.dataset.copy).t
   const len = F.map((f) => +f.dataset.len), from = len.map((_, i) => len.slice(0, i).reduce((a, b) => a + b, 0)), all = from.at(-1) + len.at(-1), sec = (t) => T(`${t.toFixed(1)} 秒`, `${t.toFixed(1)} s`);
   let cur = 0, playing = false, loud = false, ticking = false;
   const S = F.map((f, i) => { const s = el('span', { textContent: f.dataset.name }); s.style.width = (len[i] / all) * 100 + '%'; track.insertBefore(s, mark); return s; });
-  const B = F.map((f, i) => { V[i].controls = false; const b = el('button', { type: 'button', className: 'pick', onclick: () => (i === cur ? set(!playing) : pick(i)) }); f.append(b); return b; });
+  const B = F.map((f, i) => { V[i].controls = false; const b = el('button', { type: 'button', className: 'pick', onclick: () => (i === cur ? set(!playing) : pick(i)), onpointerenter: () => { V[i].preload = 'auto'; } }); f.append(b); return b; });
   track.setAttribute('aria-valuemax', all);
   const draw = () => { const t = Math.min(V[cur].currentTime, len[cur]), at = from[cur] + t; mark.style.left = (at / all) * 100 + '%'; $('#clock').textContent = sec(t); track.setAttribute('aria-valuenow', at.toFixed(1)); track.setAttribute('aria-valuetext', F[cur].dataset.name + T('，', ', ') + sec(t)); };
   const tick = () => { ticking = playing; if (playing) { draw(); requestAnimationFrame(tick); } };
@@ -37,7 +37,7 @@ $$('[data-copy]').forEach((b) => { b.onclick = () => copy(b, $(b.dataset.copy).t
   /* 点了才让画面走过去；自己接到下一条时直接换，不打扰正在往下读的人 */
   const pick = (i) => { playing = true; if (!document.startViewTransition || calm.matches) return swap(i); F.forEach((f, k) => { f.style.viewTransitionName = 'film' + k; }); document.startViewTransition(() => swap(i)).finished.finally(() => F.forEach((f) => { f.style.viewTransitionName = ''; })); };
   const seek = (t) => { t = Math.max(0, Math.min(all - 0.1, t)); let i = F.length - 1; while (from[i] > t) i--; if (i !== cur) swap(i, t - from[i]); else { V[cur].currentTime = t - from[cur]; draw(); } };
-  V.forEach((v, i) => { v.onended = () => i === cur && swap((i + 1) % F.length); v.onseeked = () => i === cur && draw(); });
+  V.forEach((v, i) => { v.onended = () => i === cur && swap((i + 1) % F.length); v.onseeked = () => i === cur && draw(); v.oncanplaythrough = () => { if (i === cur) V[(i + 1) % F.length].preload = 'auto'; }; });   // 这条够播完了，就先下好下一条，接上去不用等
   go.onclick = () => set(!playing); snd.onclick = () => { loud = !loud; if (loud && !playing) set(true); else lit(); };
   let drag = false; const at = (e) => { const r = track.getBoundingClientRect(); seek(((e.clientX - r.left) / r.width) * all); };
   track.onpointerdown = (e) => { drag = true; track.setPointerCapture(e.pointerId); at(e); }; track.onpointermove = (e) => drag && at(e); track.onpointerup = track.onpointercancel = () => { drag = false; };
